@@ -4620,5 +4620,287 @@ nav.querySelector('#st-teach').onclick=()=>home('teach');nav.querySelector('#st-
 .dc-topic:hover,.aw-card:hover,.dc-cast-card:hover,.cast-card:hover,.dc-species-card:hover,.st-card:hover{
  transform:none!important}
 </style>
+<!-- Samra core loop layer 2026-12-24: resources, rival steal, echo, guide rescue, scar map.
+     Overlay only: questions, scoring, exam/teach and AbuWordle keys untouched. -->
+<style id="samra-loop-css">
+#samra-loop,#samra-scar{width:min(880px,calc(100% - 32px));margin-left:auto;margin-right:auto;position:relative;z-index:5;--sl-brass:#e8a13d;--sl-brass2:#ffc857;--sl-bone:#f3e8cf;--sl-dim:rgba(243,232,207,.72);--sl-red:#f0715f;--sl-teal:#2dd4bf;--sl-ink:rgba(10,20,38,.88);box-sizing:border-box;max-width:calc(100% - 32px);margin:12px auto;padding:12px 14px;border:1px solid rgba(232,161,61,.45);border-radius:16px;background:var(--sl-ink);color:var(--sl-bone);font:inherit}
+#samra-loop .sl-res{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+#samra-loop .sl-r{display:inline-flex;align-items:center;gap:7px;font-size:14px;color:var(--sl-dim)}
+#samra-loop .sl-r b{color:var(--sl-bone);font-variant-numeric:tabular-nums slashed-zero;font-size:16px}
+#samra-loop .sl-stars{letter-spacing:2px;color:var(--sl-brass2);font-size:17px}
+#samra-loop .sl-stars .cracked{position:relative;color:rgba(243,232,207,.35)}
+#samra-loop .sl-stars .cracked::after{content:"";position:absolute;left:45%;top:-2px;width:2px;height:20px;background:var(--sl-red);transform:rotate(24deg)}
+#samra-loop .sl-route{display:inline-flex;gap:5px;align-items:center}
+#samra-loop .sl-node,#samra-scar .sl-node{width:22px;height:22px;border-radius:50%;display:inline-grid;place-items:center;font-size:12px;border:1.5px solid rgba(243,232,207,.4);color:var(--sl-dim);background:rgba(243,232,207,.05)}
+#samra-loop .sl-node.lit,#samra-scar .sl-node.lit{border-color:var(--sl-brass2);color:#241a05;background:var(--sl-brass2)}
+#samra-loop .sl-node.half,#samra-scar .sl-node.half{border-color:var(--sl-teal);color:var(--sl-teal)}
+#samra-loop .sl-node.scar,#samra-scar .sl-node.scar{border-color:var(--sl-red);color:var(--sl-red);background:rgba(240,113,95,.14);transform:rotate(-8deg)}
+#samra-loop .sl-node.saved,#samra-scar .sl-node.saved{border-color:var(--sl-teal);color:#06231d;background:var(--sl-teal)}
+#samra-loop .sl-node.now{outline:2px solid rgba(255,200,87,.65);outline-offset:2px}
+#samra-loop .sl-msg{margin:9px 0 0;font-size:15px;line-height:1.45;min-height:22px}
+#samra-loop .sl-msg .steal{color:var(--sl-red);font-weight:700}
+#samra-loop .sl-msg .save{color:var(--sl-teal);font-weight:700}
+#samra-loop .sl-msg .gain{color:var(--sl-brass2);font-weight:700}
+#samra-loop .sl-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:10px}
+#samra-loop button,#samra-scar button{min-height:46px;padding:10px 16px;border-radius:999px;border:1.5px solid rgba(232,161,61,.6);background:rgba(232,161,61,.1);color:var(--sl-bone);font:inherit;font-weight:650;cursor:pointer;transition:transform .18s ease,background .18s ease,opacity .18s ease}
+#samra-loop button:hover:not(:disabled),#samra-scar button:hover{background:rgba(232,161,61,.22)}
+#samra-loop button:focus-visible,#samra-scar button:focus-visible{outline:3px solid var(--sl-brass2);outline-offset:2px}
+#samra-loop button.armed{background:var(--sl-teal);border-color:var(--sl-teal);color:#06231d;transform:scale(1.03)}
+#samra-loop button:disabled{opacity:.45;cursor:default}
+#samra-loop .sl-clue{margin:10px 0 0;padding:11px 13px;border-left:3px solid var(--sl-teal);background:rgba(45,212,191,.08);font-size:15px;line-height:1.5;border-radius:0 12px 12px 0}
+#samra-loop.sl-shake{animation:slshake .45s ease}
+#samra-loop.sl-saved{animation:slsave .6s ease}
+@keyframes slshake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}55%{transform:translateX(4px)}80%{transform:translateX(-2px)}}
+@keyframes slsave{0%{transform:scale(1)}40%{transform:scale(1.015)}100%{transform:scale(1)}}
+body.samra-guide-dim div[aria-label="Characters with you"] canvas{filter:brightness(.5) grayscale(.65);transition:filter .4s ease}
+#samra-scar .sl-scar-route{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0}
+#samra-scar .sl-node{width:34px;height:34px;font-size:16px}
+#samra-scar textarea{width:100%;box-sizing:border-box;margin-top:10px;padding:11px 13px;border-radius:12px;border:1px solid rgba(232,161,61,.4);background:rgba(6,15,29,.7);color:var(--sl-bone);font:inherit;font-size:14px;line-height:1.55;resize:none}
+#samra-scar p{margin:0;font-size:15px;line-height:1.5;color:var(--sl-dim)}
+@media(max-width:480px){#samra-loop .sl-res{gap:7px 13px}#samra-loop button{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){#samra-loop,#samra-loop button,#samra-scar button{animation:none!important;transition:none!important}}
+html[data-dc-motion="off"] #samra-loop,html[data-dc-motion="off"] #samra-loop button{animation:none!important;transition:none!important}
+</style>
+<script id="samra-loop-js">
+(function(){
+"use strict";
+var KEY="samra-loop-v1";
+function fresh(){return{brass:10,rival:0,light:3,nodes:[null,null,null,null,null,null,null],outcomes:{},choice2:null,echoDone:false,echoMsg:"",ability:"ready",saved:false,stolen:0,firstWrong:{},msg:"Mizan is watching your brass. Wrong answers feed him.",msgKind:"",rescue:"Guide rescue"};}
+var S=fresh();
+try{var saved=sessionStorage.getItem(KEY);if(saved){var p=JSON.parse(saved);if(p&&p.nodes)S=p;}}catch(e){}
+var predict={station:0,stage:0,clue:""};
+var lastSig="",rendering=false;
+function persist(){try{sessionStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function reset(){S=fresh();predict={station:0,stage:0,clue:""};lastSig="";document.body.classList.remove("samra-guide-dim");persist();}
+function stationNo(){
+  var el=document.querySelector(".dc-station-count");
+  if(el){var m=el.textContent.match(/(\d+)\s*\/\s*7/);if(m)return +m[1];}
+  var h=document.querySelector(".app-bar");if(h){var m2=h.textContent.match(/Station\s+(\d+)\s+of\s+7/);if(m2)return +m2[1];}
+  return 0;
+}
+function rootText(){var r=document.getElementById("root");return r?r.innerText:"";}
+function feedbackPresent(){
+  return !!document.querySelector('#root button[aria-label="Next station"],#root button[aria-label="See results"]');
+}
+function outcomeOf(){
+  var t=rootText();
+  if(/:\s*not correct/i.test(t)||/\bNot correct\./.test(t))return "wrong";
+  if(/partly correct/i.test(t))return "partly";
+  if(/:\s*correct/i.test(t)||/\bCorrect\./.test(t))return "correct";
+  return null;
+}
+function rescueName(){
+  var m=rootText().match(/([A-Z][a-z]+ Rescue)\s+live/);
+  if(m)S.rescue=m[1];
+  return S.rescue;
+}
+function steal(n,why){
+  n=Math.min(n,S.brass);S.brass-=n;S.rival+=n;S.stolen+=n;
+  return n;
+}
+function applyOutcome(n,out){
+  if(S.outcomes[n])return;
+  S.outcomes[n]=out;
+  if(n===2&&!S.choice2)S.choice2="your station 2 answer";
+  var armed=S.ability==="armed";
+  if(out==="correct"){
+    S.brass+=2;S.nodes[n-1]="lit";
+    document.body.classList.remove("samra-guide-dim");
+    if(armed){S.ability="ready";S.msg='<span class="gain">Clean station. +2 brass.</span> '+rescueName()+' was not needed, so it stays ready.';}
+    else S.msg='<span class="gain">Clean station. +2 brass.</span> Mizan gets nothing.';
+    S.msgKind="gain";
+  }else if(armed){
+    S.ability="used";S.saved=true;S.nodes[n-1]="saved";
+    document.body.classList.remove("samra-guide-dim");
+    S.msg='<span class="save">✧ '+rescueName()+' saved you.</span> Mizan reached for your brass and came up empty. No star cracked.';
+    S.msgKind="saved";
+  }else if(out==="partly"){
+    var got=steal(1);S.nodes[n-1]="half";
+    S.msg='<span class="steal">Mizan snatched '+got+' brass</span> while you were close. The route node dims.';
+    S.msgKind="steal";
+  }else{
+    var already=S.firstWrong[n]?1:0;
+    var got2=steal(Math.max(0,3-already));
+    S.light=Math.max(0,S.light-1);S.nodes[n-1]="scar";
+    document.body.classList.add("samra-guide-dim");
+    S.msg='<span class="steal">Mizan stole '+(got2+already)+' brass.</span> A star cracks, your guide dims, and the route keeps the scar.';
+    S.msgKind="steal";
+  }
+  persist();
+}
+function checkFirstWrong(n){
+  if(!n||S.outcomes[n]||S.firstWrong[n]||feedbackPresent())return;
+  if(/One try left/.test(rootText())){
+    S.firstWrong[n]=true;
+    if(S.ability==="armed"){
+      S.msg='<span class="save">Mizan reached for your brass.</span> '+rescueName()+' is holding him off. One try left.';
+      S.msgKind="saved";
+    }else{
+      var got=steal(1);
+      S.msg='<span class="steal">Wrong. Mizan snatched '+got+' brass</span> and is circling for more. One try left.';
+      S.msgKind="steal";
+    }
+    persist();
+  }
+}
+function checkEcho(n){
+  if(n!==5||S.echoDone||feedbackPresent())return;
+  S.echoDone=true;
+  var choice=S.choice2||"your station 2 answer";
+  if(S.outcomes[2]==="correct"){
+    S.brass+=2;
+    S.echoMsg='Echo: at station 2 you chose “'+choice+'” and it held. <span class="gain">+2 brass</span> arrives here, at station 5.';
+  }else if(S.outcomes[2]){
+    var got=steal(1);
+    S.echoMsg='Echo: at station 2 you chose “'+choice+'” and it cost you. Mizan remembered. <span class="steal">He takes '+got+' more brass</span> here, at station 5.';
+  }else{
+    S.echoMsg='Echo: at station 2 you chose “'+choice+'”. Station 5 is where it lands.';
+  }
+  S.msg=S.echoMsg;S.msgKind="echo";persist();
+}
+function starsHtml(){
+  var out="";
+  for(var i=0;i<3;i++)out+='<span class="'+(i<S.light?"":"cracked")+'" aria-hidden="true">★</span>';
+  return out;
+}
+function nodesHtml(now,big){
+  var glyph={lit:"✦",half:"◐",scar:"✕",saved:"✧"};
+  return S.nodes.map(function(nd,i){
+    return '<span class="sl-node '+(nd||"")+(now===i+1?" now":"")+'" title="Station '+(i+1)+(nd?": "+nd:": not played")+'">'+(nd?glyph[nd]:(i+1))+"</span>";
+  }).join("");
+}
+function loopHtml(n){
+  var armed=S.ability==="armed",used=S.ability==="used";
+  var abilityLabel=used?rescueName()+" used":armed?rescueName()+" armed for this station":"Use "+rescueName()+" (once this run)";
+  var predictHtml="";
+  if(!feedbackPresent()){
+    if(predict.station!==n||predict.stage===0){
+      predictHtml='<button type="button" id="sl-predict">Predict first, then reveal a clue</button>';
+    }else if(predict.stage===1){
+      predictHtml='<button type="button" id="sl-reveal">I have a guess. Reveal the clue</button>';
+    }
+  }
+  var clueHtml="";
+  if(predict.station===n&&predict.stage===1&&!feedbackPresent())
+    clueHtml='<p class="sl-clue">Say your guess in your head first. What would make it wrong? Then reveal the clue. You stay in the run.</p>';
+  if(predict.station===n&&predict.stage===2&&predict.clue)
+    clueHtml='<p class="sl-clue">'+predict.clue+"</p>";
+  return '<div class="sl-res" role="status" aria-label="Run resources">'
+    +'<span class="sl-r">Light <span class="sl-stars">'+starsHtml()+'</span><b>'+S.light+"/3</b></span>"
+    +'<span class="sl-r">Your brass <b>'+S.brass+"</b></span>"
+    +'<span class="sl-r">Mizan\'s brass <b>'+S.rival+"</b></span>"
+    +'<span class="sl-r">Route <span class="sl-route">'+nodesHtml(n)+"</span></span></div>"
+    +'<p class="sl-msg" aria-live="polite">'+S.msg+"</p>"
+    +clueHtml
+    +'<div class="sl-actions"><button type="button" id="sl-ability" class="'+(armed?"armed":"")+'" '+(used||feedbackPresent()?"disabled":"")+' aria-pressed="'+armed+'">'+abilityLabel+"</button>"
+    +predictHtml+"</div>";
+}
+function bindLoop(n){
+  var ab=document.getElementById("sl-ability");
+  if(ab)ab.addEventListener("click",function(){
+    if(S.ability==="ready"){S.ability="armed";S.msg='<span class="save">'+rescueName()+' armed.</span> If this station goes wrong, Mizan gets nothing and no star cracks.';S.msgKind="saved";}
+    else if(S.ability==="armed"){S.ability="ready";S.msg=rescueName()+" stood down. It is still ready, once this run.";S.msgKind="";}
+    persist();lastSig="";render();
+  });
+  var pr=document.getElementById("sl-predict");
+  if(pr)pr.addEventListener("click",function(){predict={station:n,stage:1,clue:""};lastSig="";render();});
+  var rv=document.getElementById("sl-reveal");
+  if(rv)rv.addEventListener("click",function(){
+    var hintBtn=document.querySelector('#root button[aria-label="Show hint"]');
+    if(hintBtn&&!/^Think:/.test(hintBtn.textContent.trim()))hintBtn.click();
+    setTimeout(function(){
+      var hb=document.querySelector('#root button[aria-label="Show hint"]');
+      var clue=hb?hb.textContent.trim():"";
+      if(clue&&clue!=="Hint")predict.clue="Clue: "+clue.replace(/^Think:\s*/,"")+" Now commit to your guess.";
+      else{
+        var t=rootText();var m=t.match(/WHAT TO DO\s*\n([^\n]+)/);
+        predict.clue="Clue: "+(m?m[1]:"Read the question once more, slowly.")+" Cross out the answer that only sounds right. Then commit.";
+      }
+      predict.stage=2;lastSig="";render();
+    },350);
+  });
+}
+function shareText(){
+  var glyph={lit:"✦",half:"◐",scar:"✕",saved:"✧"};
+  var route=S.nodes.map(function(nd){return nd?glyph[nd]:"·";}).join(" ");
+  return "Samra Nights · tonight's route\n"+route
+    +"\nBrass kept "+S.brass+" · Mizan stole "+S.stolen
+    +(S.saved?" · "+S.rescue+" saved me once":"")
+    +"\nNo answers. Just the scars.";
+}
+function renderScar(){
+  var copyBtn=document.querySelector('#root button[aria-label="Copy result grid"]');
+  if(!copyBtn)return false;
+  if(document.getElementById("samra-scar"))return true;
+  var host=copyBtn.closest("section")||copyBtn.parentElement;
+  var div=document.createElement("div");div.id="samra-scar";
+  div.innerHTML="<p>Your scar map. Spoiler-free: the route, the thefts, the save. No answers.</p>"
+    +'<div class="sl-scar-route">'+nodesHtml(0,true)+"</div>"
+    +"<p>Brass kept <b>"+S.brass+"</b> · Mizan stole <b>"+S.stolen+"</b>"
+    +(S.saved?" · "+S.rescue+" saved you once":"")+"</p>"
+    +'<textarea id="sl-share-text" rows="4" readonly aria-label="Spoiler-free scar map share text"></textarea>'
+    +'<div style="margin-top:10px"><button type="button" id="sl-copy-scar">Copy scar map</button> <span id="sl-copy-status" aria-live="polite"></span></div>';
+  if(host.parentNode)host.parentNode.insertBefore(div,host.nextSibling);else host.appendChild(div);
+  var ta=div.querySelector("#sl-share-text");ta.value=shareText();
+  div.querySelector("#sl-copy-scar").addEventListener("click",function(){
+    var status=div.querySelector("#sl-copy-status");
+    function done(){status.textContent="Copied. Paste it anywhere.";}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(ta.value).then(done,function(){ta.select();document.execCommand("copy");done();});
+    }else{ta.select();document.execCommand("copy");done();}
+  });
+  return true;
+}
+function render(){
+  if(rendering)return;rendering=true;
+  try{
+    var n=stationNo();
+    if(renderScar()&&!n)return;
+    if(!n)return;
+    rescueName();
+    checkFirstWrong(n);
+    if(feedbackPresent()){var out=outcomeOf();if(out)applyOutcome(n,out);}
+    checkEcho(n);
+    var quit=document.querySelector('#root button[aria-label="Quit run"]');
+    if(!quit)return;
+    var section=quit.closest("section");if(!section)return;
+    var bar=document.getElementById("samra-loop");
+    if(!bar||bar.nextSibling!==section){
+      if(!bar){bar=document.createElement("div");bar.id="samra-loop";}
+      section.parentNode.insertBefore(bar,section);
+      lastSig="";
+    }
+    var sig=[n,S.brass,S.rival,S.light,S.nodes.join(","),S.ability,S.msg,predict.station,predict.stage,predict.clue,feedbackPresent()].join("|");
+    if(sig===lastSig)return;
+    lastSig=sig;
+    bar.innerHTML=loopHtml(n);
+    bar.classList.remove("sl-shake","sl-saved");
+    if(S.msgKind==="steal")bar.classList.add("sl-shake");
+    if(S.msgKind==="saved")bar.classList.add("sl-saved");
+    bindLoop(n);
+  }finally{rendering=false;}
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest("button"):null;if(!b)return;
+  var label=b.getAttribute("aria-label")||"";
+  var text=b.textContent.trim();
+  if(b.id==="dc-start-today"||b.id==="dc-characters-start"||label==="Quit run"||/Play another|Practice .* next/.test(label+" "+text)){reset();return;}
+  var n=stationNo();
+  if(n===2&&b.closest("#root")&&!b.closest("#samra-loop")&&label!=="Quit run"&&label!=="Skip station"&&label!=="Show hint"&&!feedbackPresent()){
+    var btns=[].slice.call(document.querySelectorAll("#root button")).filter(function(x){return x.offsetParent&&!x.closest("#samra-loop");});
+    var idx=btns.indexOf(b);
+    if(idx>=1&&idx<=3){S.choice2=text;persist();}
+  }
+},true);
+var timer=0;
+function schedule(){clearTimeout(timer);timer=setTimeout(render,90);}
+if(window.MutationObserver){
+  var root=document.getElementById("root");
+  if(root)new MutationObserver(schedule).observe(root,{childList:true,subtree:true,characterData:true});
+}
+setInterval(render,500);
+render();
+})();
+</script>
 </body>
 </html>
