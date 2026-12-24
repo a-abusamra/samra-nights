@@ -4437,55 +4437,188 @@ if (reduced){
 })();
 </script>
 <script id="samra-exam-teach">
-(()=>{const PACKS=[['finance','Finance & FMVA',150],['pharma','Pharma Clinical',150],['healthcare','Healthcare Management',100],['public-health','Saudi Public Health',100],['spl','SPL Commercial',100],['philosophy','Philosophy',100],['ai','AI Agents',100],['niosh','NIOSH',100]];
+(()=>{const PACKS=[['finance','Finance & FMVA','Mizan',150],['pharma','Pharma Clinical','Hakim',150],['healthcare','Healthcare Management','Hakim',100],['public-health','Saudi Public Health','Atlas',100],['spl','SPL Commercial','Saqr',100],['philosophy','Philosophy','Qalam',100],['ai','AI Agents','Jisr',100],['niosh','NIOSH','Maha',100]];
 const css=document.createElement('style');css.textContent=`
 #st-navbtns{position:fixed;right:14px;bottom:92px;z-index:9998;display:flex;gap:8px}
-#st-navbtns button{background:#aef6cf;color:#07111f;border:0;border-radius:999px;padding:13px 18px;font:700 15px system-ui;box-shadow:0 8px 30px #5fe6a066;cursor:pointer}
-#st-panel{position:fixed;inset:0;z-index:9999;background:#0a0a24f2;color:#eafff2;overflow:auto;padding:22px;font-family:system-ui}
-#st-panel[hidden]{display:none}.st-wrap{max-width:980px;margin:auto}.st-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.st-top h1{font-size:clamp(34px,7vw,64px);margin:8px 0}.st-x{background:#ffffff1a;color:#fff;border:1px solid #ffffff33;border-radius:999px;padding:10px 16px;cursor:pointer}
-.st-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin:20px 0}.st-card{background:#ffffff12;border:1px solid #aef6cf44;border-radius:20px;padding:18px;text-align:left;color:#eafff2;cursor:pointer}
-.st-card b{font-size:20px}.st-card span{display:block;color:#aef6cf;margin-top:6px}.st-btn{background:#aef6cf;color:#07111f;border:0;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer;margin:6px 6px 6px 0}
-.st-ghost{background:transparent;color:#eafff2;border:1px solid #aef6cf88}.st-q{font-size:clamp(21px,4vw,30px);line-height:1.35}.st-opt{display:block;width:100%;text-align:left;margin:10px 0;padding:16px;border-radius:16px;background:#ffffff12;color:#fff;border:1px solid #ffffff2a;font-size:17px;cursor:pointer}
-.st-opt.right{background:#14532d;border-color:#5fe6a0}.st-opt.wrong{background:#5b1a1a;border-color:#ff8a80}.st-box{background:#ffffff10;border-radius:18px;padding:18px;margin:14px 0;line-height:1.6}
-.st-lesson{width:100%;text-align:left}.st-muted{color:#c9d4e8}@media(max-width:640px){#st-navbtns{bottom:86px;right:10px}#st-panel{padding:16px}}`;
+#st-navbtns button{background:#aef6cf;color:#07111f;border:0;border-radius:999px;padding:13px 18px;font:700 15px system-ui;box-shadow:0 10px 34px #5fe6a055;cursor:pointer}
+#st-navbtns button:active{transform:scale(.97)}
+#st-panel{position:fixed;inset:0;z-index:9999;overflow:auto;padding:26px 22px 90px;color:#eafff2;font-family:Geist,system-ui,-apple-system,sans-serif;
+background:radial-gradient(900px 520px at 85% -10%,#5fe6a02e,transparent 60%),radial-gradient(700px 500px at -10% 110%,#ffc8571f,transparent 55%),#0a0a24;
+font-variant-numeric:tabular-nums slashed-zero}
+#st-panel[hidden]{display:none}#st-panel ::selection{background:#5fe6a0;color:#07111f}
+#st-panel :focus-visible{outline:3px solid #ffc857;outline-offset:3px}
+.st-wrap{max-width:1120px;margin:auto;animation:stIn .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes stIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.st-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.st-top h1{font-family:Georgia,'Times New Roman',serif;font-weight:600;font-size:clamp(38px,7vw,72px);line-height:1.02;margin:10px 0 8px;letter-spacing:-.01em}
+.st-shimmer{background:linear-gradient(100deg,#eafff2 20%,#aef6cf 42%,#5fe6a0 55%,#ffc857 72%,#eafff2 92%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:stShim 5s ease-in-out infinite}
+@keyframes stShim{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+.st-lede{font-size:clamp(17px,2.4vw,21px);line-height:1.5;color:#d7e6dc;max-width:44em;margin:0 0 8px}
+.st-x{background:transparent;color:#eafff2;border:1px solid #aef6cf55;border-radius:999px;padding:10px 16px;cursor:pointer;font:600 14px system-ui;white-space:nowrap}
+.st-row{display:flex;width:100%;align-items:baseline;gap:18px;text-align:left;background:none;border:0;border-bottom:1px solid #aef6cf26;color:#eafff2;padding:20px 4px;cursor:pointer;font-family:inherit}
+.st-row:hover{background:#aef6cf0d}.st-row .st-num{font-family:Georgia,serif;font-size:20px;color:#ffc857;min-width:2.2em}
+.st-row b{font-size:clamp(20px,3vw,27px);font-weight:650;line-height:1.2}
+.st-row small{display:block;color:#b9cdbf;font-size:15px;line-height:1.45;margin-top:4px;font-weight:400}
+.st-row .st-meta{margin-left:auto;color:#aef6cf;font-size:14px;white-space:nowrap;text-align:right}
+.st-done{color:#5fe6a0}
+.st-btn{background:#aef6cf;color:#07111f;border:0;border-radius:999px;padding:14px 22px;font:800 16px system-ui;cursor:pointer;margin:10px 8px 10px 0;box-shadow:0 10px 30px #5fe6a044}
+.st-btn:active{transform:scale(.97)}.st-ghost{background:transparent;color:#eafff2;border:1px solid #aef6cf77;box-shadow:none}
+.st-step{margin:38px 0 0}.st-step h2{font-family:Georgia,serif;font-weight:600;font-size:clamp(26px,4.4vw,40px);margin:0 0 6px}
+.st-step p{color:#d7e6dc;line-height:1.55;font-size:17px;max-width:46em}
+.st-q{font-size:clamp(21px,3.6vw,30px);line-height:1.35;font-weight:650}
+.st-opt{display:flex;gap:14px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #aef6cf26;color:#fff;padding:17px 6px;font-size:17px;line-height:1.45;cursor:pointer;font-family:inherit}
+.st-opt .st-letter{color:#ffc857;font-weight:800}.st-opt:hover{background:#aef6cf0d}
+.st-opt.right{background:#5fe6a026;box-shadow:inset 3px 0 #5fe6a0}.st-opt.wrong{background:#ff8a801f;box-shadow:inset 3px 0 #ff8a80}
+.st-opt:disabled{cursor:default;opacity:.92}
+.st-fb{margin:18px 0;padding:18px 0 4px;border-top:1px solid #ffc85755;line-height:1.6;font-size:17px;animation:stIn .4s both}
+.st-check{width:34px;height:34px;vertical-align:-9px;margin-right:8px}
+.st-check circle{fill:none;stroke:#5fe6a0;stroke-width:2.4;stroke-dasharray:151;stroke-dashoffset:151;animation:stDraw .55s ease forwards}
+.st-check path{fill:none;stroke:#5fe6a0;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:stDraw .4s .35s ease forwards}
+@keyframes stDraw{to{stroke-dashoffset:0}}
+.st-scene{position:relative;margin:20px 0 8px;border:1px solid #aef6cf33;border-radius:18px;overflow:hidden;background:radial-gradient(640px 340px at 50% 0%,#5fe6a01f,transparent 65%),#07111fb8;min-height:340px}
+.st-scene svg{display:block;width:100%;height:auto}
+.st-node{position:absolute;width:46px;height:46px;margin:-23px;border-radius:50%;border:2px solid #ffc857;background:#0a0a24e6;color:#ffc857;font:800 17px system-ui;cursor:pointer;box-shadow:0 0 0 0 #ffc85755;animation:stPulse 2.6s ease-in-out infinite}
+.st-node.on{background:#aef6cf;color:#07111f;border-color:#aef6cf;animation:none;transform:scale(1.14)}
+@keyframes stPulse{0%,100%{box-shadow:0 0 0 0 #ffc85744}50%{box-shadow:0 0 0 12px #ffc85700}}
+.st-point{min-height:86px;padding:16px 2px 4px;font-size:clamp(18px,2.8vw,22px);line-height:1.5}
+.st-point b{color:#aef6cf}
+.st-dial{display:flex;align-items:center;gap:16px;margin:8px 0 4px;flex-wrap:wrap}
+.st-dial label{font-weight:650}.st-dial output{font-family:Georgia,serif;font-size:30px;color:#ffc857;min-width:2.4em}
+.st-dial output.pop{animation:stPop .35s cubic-bezier(.2,1.6,.4,1)}
+@keyframes stPop{40%{transform:scale(1.28)}}
+.st-dial input[type=range]{flex:1;min-width:180px;accent-color:#5fe6a0;height:32px}
+.st-remember{font-family:Georgia,serif;font-size:clamp(22px,3.6vw,32px);line-height:1.35;margin:26px 0;padding-left:18px;border-left:3px solid #ffc857}
+.st-guide{color:#aef6cf;font-weight:650}
+.st-big{font-family:Georgia,serif;font-size:clamp(56px,10vw,96px);line-height:1;animation:stPop .6s cubic-bezier(.2,1.6,.4,1)}
+.st-burst{position:fixed;width:8px;height:8px;border-radius:2px;pointer-events:none;z-index:10000}
+.st-note{color:#b9cdbf;line-height:1.55}
+@media(max-width:640px){#st-navbtns{bottom:86px;right:10px}#st-panel{padding:18px 16px 90px}.st-scene{min-height:280px}.st-row{gap:12px;padding:17px 2px}}
+@media(prefers-reduced-motion:reduce){#st-panel *,#st-panel *::before,#st-panel *::after{animation:none!important;transition:none!important}}
+`;
 document.head.append(css);
 const nav=document.createElement('div');nav.id='st-navbtns';nav.innerHTML='<button id="st-teach">Teach</button><button id="st-exam">Exam bank</button>';document.body.append(nav);
-const panel=document.createElement('section');panel.id='st-panel';panel.hidden=true;panel.innerHTML='<div class="st-wrap" id="st-wrap"></div>';document.body.append(panel);
-const wrap=panel.querySelector('#st-wrap');let cache={},mode='teach',pack=null,qs=[],idx=0,score=0,log=[];
+const panel=document.createElement('section');panel.id='st-panel';panel.hidden=true;panel.setAttribute('aria-label','Teach and exam bank');panel.innerHTML='<div class="st-wrap" id="st-wrap"></div>';document.body.append(panel);
+const wrap=panel.querySelector('#st-wrap');let cache={},mode='teach',pack=null,packId=null,qs=[],idx=0,score=0,log=[];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function head(t,sub){return `<div class="st-top"><div><h1>${esc(t)}</h1><p class="st-muted">${esc(sub||'')}</p></div><button class="st-x" id="st-close">Close ✕</button></div>`}
-function bindClose(){wrap.querySelector('#st-close').onclick=()=>panel.hidden=true}
-async function load(id){if(cache[id])return cache[id];wrap.innerHTML=head('Loading…','Fetching this pack only.');bindClose();const r=await fetch('bank/'+id+'.json');if(!r.ok)throw new Error(r.status);cache[id]=await r.json();return cache[id]}
-function home(m){mode=m;panel.hidden=false;wrap.innerHTML=head(m==='teach'?'Teach':'Exam bank',m==='teach'?'Learn first. Then play the stations.':'Original exam-style practice. Answer log saved on this device.')+
-`<div class="st-grid">${PACKS.map(p=>`<button class="st-card" data-p="${p[0]}"><b>${p[1]}</b><span>${p[2]} questions · 12 lessons</span></button>`).join('')}</div>
-<p class="st-muted">Finance is FMVA-type. Pharma is PharmD licensing-type. NIOSH is unofficial practice, not official guidance.</p>`;bindClose();
-wrap.querySelectorAll('[data-p]').forEach(b=>b.onclick=async()=>{pack=await load(b.dataset.p);mode==='teach'?lessons():examHome()})}
-function lessons(){wrap.innerHTML=head(pack.title+' — Teach',pack.exam)+pack.lessons.map((l,i)=>`<button class="st-card st-lesson" data-i="${i}"><b>${i+1}. ${esc(l.title)}</b><span>${esc(l.plain)}</span></button>`).join('')+
-`<button class="st-btn" id="st-goexam">Now test me</button>`;bindClose();wrap.querySelector('#st-goexam').onclick=examHome;
-wrap.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>{const l=pack.lessons[+b.dataset.i];wrap.innerHTML=head(l.title,l.plain)+`<div class="st-box"><ul>${l.points.map(x=>'<li>'+esc(x)+'</li>').join('')}</ul><p><b>Example:</b> ${esc(l.example)}</p><p><b>Remember:</b> ${esc(l.remember)}</p></div><button class="st-btn" id="st-back">All lessons</button><button class="st-btn st-ghost" id="st-goexam">Test me</button>`;bindClose();wrap.querySelector('#st-back').onclick=lessons;wrap.querySelector('#st-goexam').onclick=examHome;panel.scrollTop=0})}
-function examHome(){const saved=JSON.parse(localStorage.getItem('samra-answer-log')||'[]').filter(x=>x.pack===pack.pack);
-wrap.innerHTML=head(pack.title+' — Exam',pack.questions.length+' questions · '+saved.length+' answers logged')+
-`<div class="st-box">${esc(pack.disclaimer||'Original practice questions.')}</div>
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function top(title,lede){return `<div class="st-top"><div><h1>${title}</h1>${lede?`<p class="st-lede">${lede}</p>`:''}</div><button class="st-x" id="st-close">Close ✕</button></div>`}
+function bindClose(){const b=wrap.querySelector('#st-close');if(b)b.onclick=()=>panel.hidden=true}
+function burst(x,y){if(reduced)return;const cols=['#aef6cf','#5fe6a0','#ffc857','#eafff2'];for(let i=0;i<26;i++){const p=document.createElement('i');p.className='st-burst';p.style.background=cols[i%4];p.style.left=x+'px';p.style.top=y+'px';document.body.append(p);const a=Math.random()*6.283,d=60+Math.random()*130;p.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+70}px) rotate(${Math.random()*540-270}deg)`,opacity:0}],{duration:750+Math.random()*450,easing:'cubic-bezier(.2,.8,.3,1)'}).onfinish=()=>p.remove()}}
+const checkSvg=`<svg class="st-check" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg>`;
+async function load(id){if(cache[id])return cache[id];wrap.innerHTML=top('One moment…','');bindClose();const r=await fetch('bank/'+id+'.json');if(!r.ok)throw new Error(r.status);cache[id]=await r.json();return cache[id]}
+function doneSet(){try{return new Set(JSON.parse(localStorage.getItem('samra-teach-done')||'[]'))}catch(e){return new Set()}}
+function markDone(key){const s=doneSet();s.add(key);localStorage.setItem('samra-teach-done',JSON.stringify([...s]))}
+function home(m){mode=m;panel.hidden=false;panel.scrollTop=0;const done=doneSet();
+wrap.innerHTML=top(m==='teach'?'Learn it by <span class="st-shimmer">touching it.</span>':'Exam <span class="st-shimmer">bank</span>',
+m==='teach'?'Predict first. Then move the scene until it clicks. Then practise.':'Original exam-style practice. Your answer log stays on this device.')
++PACKS.map((p,i)=>{const n=[...done].filter(k=>k.startsWith(p[0]+':')).length;return `<button class="st-row" data-p="${p[0]}"><span class="st-num">${String(i+1).padStart(2,'0')}</span><span><b>${p[1]}</b><small>with ${p[2]} · ${p[3]} questions</small></span><span class="st-meta">${m==='teach'?(n?`<span class="st-done">${n}/12 learned</span>`:'12 lessons'):p[3]+' questions'}</span></button>`}).join('')
++`<p class="st-note">Finance is FMVA-type. Pharma is PharmD licensing-type. NIOSH is unofficial practice, not official guidance.</p>`;
+bindClose();wrap.querySelectorAll('[data-p]').forEach(b=>b.onclick=async()=>{packId=b.dataset.p;pack=await load(packId);mode==='teach'?lessons():examHome()})}
+function lessons(){panel.scrollTop=0;const done=doneSet();const guide=(PACKS.find(p=>p[0]===packId)||[])[2]||'';
+wrap.innerHTML=top(esc(pack.title.replace(/^Samra /,'').replace(/ — .*$/,'')),`<span class="st-guide">${esc(guide)}</span> walks you through twelve scenes. Pick one.`)
++pack.lessons.map((l,i)=>`<button class="st-row" data-i="${i}"><span class="st-num">${String(i+1).padStart(2,'0')}</span><span><b>${esc(l.title)}</b><small>${esc(l.plain)}</small></span><span class="st-meta">${done.has(packId+':'+i)?'<span class="st-done">Learned ✓</span>':''}</span></button>`).join('')
++`<button class="st-btn" id="st-goexam">Now test me</button><button class="st-btn st-ghost" id="st-all">All topics</button>`;
+bindClose();wrap.querySelector('#st-goexam').onclick=examHome;wrap.querySelector('#st-all').onclick=()=>home('teach');
+wrap.querySelectorAll('[data-i]').forEach(b=>b.onclick=()=>lesson(+b.dataset.i))}
+function matchQs(l,i){const words=(l.title+' '+l.plain).toLowerCase().replace(/[^a-z ]/g,'').split(/\s+/).filter(w=>w.length>3);
+const scored=pack.questions.map((q,j)=>{const hay=(q.topic+' '+q.q).toLowerCase();return{j,s:words.reduce((a,w)=>a+(hay.includes(w)?1:0),0)}}).sort((a,b)=>b.s-a.s||a.j-b.j);
+const a=scored[0].j;let b=scored.find(x=>x.j!==a&&x.s>0);b=b?b.j:(a+5)%pack.questions.length;
+return[pack.questions[a],pack.questions[b]]}
+const MOTIF={
+finance:'<g stroke="#5fe6a0" stroke-width="3"><path d="M120 330V210M220 330V150M320 330V240M420 330V110M520 330V180M620 330V90" stroke-linecap="round"/></g><g fill="#ffc857"><rect x="104" y="230" width="32" height="70" rx="6"/><rect x="204" y="170" width="32" height="90" rx="6"/><rect x="404" y="130" width="32" height="110" rx="6"/><rect x="604" y="110" width="32" height="90" rx="6"/></g><path d="M90 300 C240 250 360 210 500 150 S660 90 720 60" fill="none" stroke="#aef6cf" stroke-width="4" stroke-linecap="round"/>',
+pharma:'<g stroke="#aef6cf" stroke-width="4"><path d="M250 250L380 160L520 230L620 130M380 160L430 300L520 230"/></g><g fill="#5fe6a0"><circle cx="250" cy="250" r="34"/><circle cx="520" cy="230" r="28"/></g><circle cx="380" cy="160" r="44" fill="#ffc857"/><circle cx="620" cy="130" r="24" fill="#eafff2"/><circle cx="430" cy="300" r="20" fill="#aef6cf"/>',
+healthcare:'<path d="M60 220h150l34-90 52 170 40-80h404" fill="none" stroke="#5fe6a0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/><g fill="#ffc857"><circle cx="244" cy="130" r="10"/><circle cx="296" cy="300" r="10"/></g>',
+'public-health':'<path d="M70 340 C220 330 300 300 390 190 S560 70 730 60" fill="none" stroke="#5fe6a0" stroke-width="6" stroke-linecap="round"/><path d="M70 340 C260 340 420 330 730 320" fill="none" stroke="#ffc857" stroke-width="3" stroke-dasharray="8 10"/><g fill="#aef6cf"><circle cx="220" cy="318" r="9"/><circle cx="390" cy="190" r="11"/><circle cx="560" cy="96" r="9"/></g>',
+spl:'<g fill="none" stroke="#5fe6a0" stroke-width="4"><ellipse cx="400" cy="215" rx="310" ry="140"/><ellipse cx="400" cy="215" rx="180" ry="78"/><circle cx="400" cy="215" r="46"/></g><path d="M400 75v280" stroke="#aef6cf" stroke-width="3"/><circle cx="400" cy="215" r="10" fill="#ffc857"/>',
+philosophy:'<g stroke="#ffc857" stroke-width="5" stroke-linecap="round"><path d="M400 70v240M250 120h300M250 120l-55 95M250 120l55 95M550 120l-55 95M550 120l55 95"/></g><path d="M185 215a65 26 0 0 0 130 0Z" fill="#5fe6a0"/><path d="M485 215a65 26 0 0 0 130 0Z" fill="#aef6cf"/><circle cx="400" cy="62" r="14" fill="#eafff2"/><path d="M330 330h140" stroke="#eafff2" stroke-width="6" stroke-linecap="round"/>',
+ai:'<g fill="none" stroke="#5fe6a0" stroke-width="3"><circle cx="400" cy="205" r="150"/><circle cx="400" cy="205" r="96" stroke-dasharray="7 11"/></g><circle cx="400" cy="205" r="42" fill="#ffc857"/><g fill="#aef6cf"><circle cx="550" cy="205" r="16"/><circle cx="305" cy="120" r="12"/><circle cx="470" cy="290" r="12"/></g><path d="M400 205L550 205M400 205L305 120M400 205L470 290" stroke="#eafff2" stroke-width="2.5"/>',
+niosh:'<g><rect x="150" y="250" width="500" height="54" rx="10" fill="#ffc857"/><path d="M190 304l60-54M310 304l60-54M430 304l60-54M550 304l60-54" stroke="#0a0a24" stroke-width="20"/></g><path d="M400 70l95 34v78c0 62-42 104-95 128-53-24-95-66-95-128V104Z" fill="none" stroke="#5fe6a0" stroke-width="6"/><path d="M355 185l32 32 62-68" fill="none" stroke="#aef6cf" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>'};
+function sceneSvg(){const pts=pack.lessons[0].points.length;return `<svg viewBox="0 0 800 400" role="img" aria-label="Animated scene for this lesson">
+<defs><linearGradient id="stg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#aef6cf"/><stop offset="1" stop-color="#ffc857"/></linearGradient></defs>
+<g class="st-motif" style="transform-origin:400px 200px">${MOTIF[packId]||MOTIF.ai}</g>
+<path class="st-route" d="M90 350 C240 270 330 330 450 240 S650 130 720 80" fill="none" stroke="url(#stg)" stroke-width="3" stroke-dasharray="4 12" stroke-linecap="round" opacity=".8"/>
+<g fill="#eafff2">${Array.from({length:26},(_,i)=>`<circle cx="${(i*173)%790+5}" cy="${(i*97)%380+10}" r="${1+(i%3)}" opacity="${.35+(i%5)*.13}"/>`).join('')}</g></svg>`}
+const NODE_POS=[[11,87],[32,72],[50,82],[68,58],[88,34]];
+function lesson(i){panel.scrollTop=0;const l=pack.lessons[i];const[qp,qr]=matchQs(l,i);const guide=(PACKS.find(p=>p[0]===packId)||[])[2]||'';
+let explored=new Set(),predicted=false,practised=false;
+wrap.innerHTML=top(esc(l.title),`<span class="st-guide">${esc(guide)}:</span> ${esc(l.plain)}`)
++`<div class="st-step"><h2>Predict</h2><p class="st-q">${esc(qp.q)}</p><div id="st-pred">${qp.options.map((o,j)=>`<button class="st-opt" data-j="${j}"><span class="st-letter">${'ABCD'[j]}</span><span>${esc(o)}</span></button>`).join('')}</div><div id="st-pred-fb"></div></div>
+<div class="st-step" id="st-explore" hidden><h2>Now move it</h2><p>Tap each numbered point in the scene. Drag the dial and watch the scene answer.</p>
+<div class="st-scene" id="st-scene">${sceneSvg()}${l.points.map((_,j)=>`<button class="st-node" data-j="${j}" style="left:${NODE_POS[j%5][0]}%;top:${NODE_POS[j%5][1]}%" aria-label="Point ${j+1}">${j+1}</button>`).join('')}</div>
+<div class="st-dial"><label for="st-range">Turn it up</label><input type="range" id="st-range" min="0" max="100" value="35"><output id="st-out">35</output></div>
+<div class="st-point" id="st-point">Tap <b>1</b> to begin.</div></div>
+<div class="st-step" id="st-practise" hidden><h2>Practise</h2><p class="st-q">${esc(qr.q)}</p><div id="st-prac">${qr.options.map((o,j)=>`<button class="st-opt" data-j="${j}"><span class="st-letter">${'ABCD'[j]}</span><span>${esc(o)}</span></button>`).join('')}</div><div id="st-prac-fb"></div></div>
+<div id="st-finish" hidden><p class="st-remember">${esc(l.remember)}</p>
+<p class="st-note">Worked example: ${esc(l.example)}</p>
+<button class="st-btn" id="st-test">Now test me</button>
+${i+1<pack.lessons.length?`<button class="st-btn st-ghost" id="st-next-lesson">Next scene</button>`:''}
+<button class="st-btn st-ghost" id="st-back">All scenes</button></div>`;
+bindClose();
+const maybeFinish=()=>{if(predicted&&practised&&explored.size>=Math.min(3,l.points.length)){markDone(packId+':'+i);const f=wrap.querySelector('#st-finish');if(f.hidden){f.hidden=false;f.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'})}}};
+function wireOpts(boxId,fbId,q,done){wrap.querySelectorAll('#'+boxId+' .st-opt').forEach(b=>b.onclick=e=>{const j=+b.dataset.j,ok=j===q.answer;
+wrap.querySelectorAll('#'+boxId+' .st-opt').forEach((x,k)=>{x.disabled=true;if(k===q.answer)x.classList.add('right');if(k===j&&!ok)x.classList.add('wrong')});
+wrap.querySelector('#'+fbId).innerHTML=`<div class="st-fb">${ok?checkSvg+'<b>Exactly.</b>':'<b>Not quite.</b>'} ${esc(q.why)}<br><span class="st-note">${esc(q.remember)}</span></div>`;
+if(ok)burst(e.clientX,e.clientY);done()} )}
+wireOpts('st-pred','st-pred-fb',qp,()=>{predicted=true;const ex=wrap.querySelector('#st-explore');ex.hidden=false;wrap.querySelector('#st-practise').hidden=false;
+setTimeout(()=>ex.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'}),350);maybeFinish()});
+wireOpts('st-prac','st-prac-fb',qr,()=>{practised=true;maybeFinish()});
+const scene=wrap.querySelector('#st-scene'),motif=scene.querySelector('.st-motif'),route=scene.querySelector('.st-route');
+wrap.querySelectorAll('.st-node').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;explored.add(j);
+wrap.querySelectorAll('.st-node').forEach(x=>x.classList.toggle('on',+x.dataset.j===j));
+wrap.querySelector('#st-point').innerHTML=`<b>${j+1} of ${l.points.length}.</b> ${esc(l.points[j])}`;
+if(!reduced)motif.animate([{transform:'scale(1)'},{transform:'scale(1.035)'},{transform:'scale(1)'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'});
+maybeFinish()});
+const range=wrap.querySelector('#st-range'),out=wrap.querySelector('#st-out');
+range.oninput=()=>{const v=+range.value;out.textContent=v;out.classList.remove('pop');void out.offsetWidth;out.classList.add('pop');
+motif.style.transform=`scale(${0.92+v/420}) rotate(${(v-50)/90}deg)`;motif.style.opacity=String(.55+v/220);
+route.style.strokeDashoffset=String(-v*1.6)};
+range.oninput();
+if(!reduced&&matchMedia('(hover:hover)').matches){scene.onpointermove=e=>{const r=scene.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+scene.querySelector('svg').style.transform=`translate(${x*10}px,${y*8}px)`};scene.onpointerleave=()=>scene.querySelector('svg').style.transform=''}
+wrap.querySelector('#st-test').onclick=examHome;wrap.querySelector('#st-back').onclick=lessons;
+const nl=wrap.querySelector('#st-next-lesson');if(nl)nl.onclick=()=>lesson(i+1)}
+function examHome(){panel.scrollTop=0;const saved=JSON.parse(localStorage.getItem('samra-answer-log')||'[]').filter(x=>x.pack===pack.pack);
+wrap.innerHTML=top(esc(pack.title.replace(/^Samra /,'').replace(/ — .*$/,'')),`${pack.questions.length} questions${saved.length?` · ${saved.filter(x=>x.ok).length}/${saved.length} correct so far`:''}`)
++`<p class="st-note">${esc(pack.disclaimer||'Original practice questions.')}</p>
 <button class="st-btn" data-n="20">20-question exam</button><button class="st-btn" data-n="50">50-question exam</button><button class="st-btn st-ghost" data-n="999">Full bank</button>
 <button class="st-btn st-ghost" id="st-teachfirst">Teach me first</button>
-${saved.length?`<div class="st-box"><b>Answer log</b><br>Correct ${saved.filter(x=>x.ok).length}/${saved.length} (${Math.round(100*saved.filter(x=>x.ok).length/saved.length)}%)</div>`:''}`;
-bindClose();wrap.querySelector('#st-teachfirst').onclick=lessons;
+<button class="st-btn st-ghost" id="st-all">All topics</button>`;
+bindClose();wrap.querySelector('#st-teachfirst').onclick=lessons;wrap.querySelector('#st-all').onclick=()=>home('exam');
 wrap.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>start(+b.dataset.n))}
 function start(n){qs=[...pack.questions].sort(()=>Math.random()-.5).slice(0,Math.min(n,pack.questions.length));idx=0;score=0;log=[];question()}
-function question(){const q=qs[idx];panel.scrollTop=0;wrap.innerHTML=head('Question '+(idx+1)+' / '+qs.length,pack.title+' · '+q.topic+' · Level '+q.difficulty)+
-`<p class="st-q">${esc(q.q)}</p>${q.options.map((o,i)=>`<button class="st-opt" data-i="${i}">${'ABCD'[i]}. ${esc(o)}</button>`).join('')}<div id="st-fb"></div>`;bindClose();
-wrap.querySelectorAll('.st-opt').forEach(b=>b.onclick=()=>{const i=+b.dataset.i,ok=i===q.answer;if(ok)score++;
+function question(){const q=qs[idx];panel.scrollTop=0;
+wrap.innerHTML=top(`Question ${idx+1} <span class="st-shimmer">/ ${qs.length}</span>`,`${esc(q.topic)} · level ${esc(q.difficulty)}`)
++`<p class="st-q">${esc(q.q)}</p>${q.options.map((o,i)=>`<button class="st-opt" data-i="${i}"><span class="st-letter">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`).join('')}<div id="st-fb"></div>`;
+bindClose();wrap.querySelectorAll('.st-opt').forEach(b=>b.onclick=e=>{const i=+b.dataset.i,ok=i===q.answer;if(ok){score++;burst(e.clientX,e.clientY)}
 wrap.querySelectorAll('.st-opt').forEach((x,j)=>{x.disabled=true;if(j===q.answer)x.classList.add('right');if(j===i&&!ok)x.classList.add('wrong')});
 const entry={pack:pack.pack,id:q.id,topic:q.topic,chosen:i,answer:q.answer,ok,at:new Date().toISOString()};log.push(entry);
 const all=JSON.parse(localStorage.getItem('samra-answer-log')||'[]');all.push(entry);localStorage.setItem('samra-answer-log',JSON.stringify(all.slice(-5000)));
-wrap.querySelector('#st-fb').innerHTML=`<div class="st-box"><b>${ok?'Correct ✓':'Not quite ✕'}</b><p><b>Why:</b> ${esc(q.why)}</p><p><b>Remember:</b> ${esc(q.remember)}</p></div><button class="st-btn" id="st-next">${idx+1<qs.length?'Next question':'See result'}</button>`;
+wrap.querySelector('#st-fb').innerHTML=`<div class="st-fb">${ok?checkSvg+'<b>Correct.</b>':'<b>Not quite.</b>'} ${esc(q.why)}<br><span class="st-note">${esc(q.remember)}</span></div><button class="st-btn" id="st-next">${idx+1<qs.length?'Next question':'See result'}</button>`;
 wrap.querySelector('#st-next').onclick=()=>{idx++;idx<qs.length?question():result()}})}
-function result(){wrap.innerHTML=head('Result',pack.title)+`<div class="st-box"><b style="font-size:42px">${score}/${qs.length}</b><p>${Math.round(100*score/qs.length)}% · logged on this device.</p></div>
-${log.filter(x=>!x.ok).map(x=>{const q=pack.questions.find(y=>y.id===x.id);return `<div class="st-box"><b>${esc(q.topic)}</b><p>${esc(q.q)}</p><p>Correct: ${esc(q.options[q.answer])}</p><p>${esc(q.why)}</p></div>`}).join('')||'<div class="st-box">Perfect run.</div>'}
-<button class="st-btn" id="st-again">Another exam</button><button class="st-btn st-ghost" id="st-lessons">Teach me</button>`;bindClose();
-wrap.querySelector('#st-again').onclick=examHome;wrap.querySelector('#st-lessons').onclick=lessons}
+function result(){panel.scrollTop=0;wrap.innerHTML=top('Result',esc(pack.title))
++`<div class="st-big">${score}/${qs.length}</div><p class="st-lede">${Math.round(100*score/qs.length)}% · logged on this device.</p>`
++(log.filter(x=>!x.ok).map(x=>{const q=pack.questions.find(y=>y.id===x.id);return `<div class="st-fb"><b>${esc(q.topic)}</b><p>${esc(q.q)}</p><p>Correct: ${esc(q.options[q.answer])}. ${esc(q.why)}</p></div>`}).join('')||'<p class="st-remember">Perfect run.</p>')
++`<button class="st-btn" id="st-again">Another exam</button><button class="st-btn st-ghost" id="st-lessons">Teach me</button>`;
+bindClose();wrap.querySelector('#st-again').onclick=examHome;wrap.querySelector('#st-lessons').onclick=lessons}
 nav.querySelector('#st-teach').onclick=()=>home('teach');nav.querySelector('#st-exam').onclick=()=>home('exam');
 })();
-</script></body>
+
+</script>
+<style id="eyebrow-cuts">
+/* Cut default eyebrows and card formula; keep purposeful labels. */
+.dc-hero-name,.dc-home-zone-label{display:none!important}
+.dc-byline,.dc-route-label,.dc-station-count,.dc-station-meta,.v9-motif,.v9pack-motif,.v10-scene-top,.dc-fb-label{
+ text-transform:none!important;letter-spacing:0!important}
+/* Library: title rows, not title+subtext cards. NIOSH disclaimer subtext kept. */
+.dc-topic{border:0!important;border-bottom:1px solid #aef6cf2a!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
+.dc-topic em{display:none!important}
+.dc-topic-niosh em{display:block!important}
+/* Teach/exam: flatten default cards/boxes, drop generic subhead */
+.st-card,.st-box{border:0!important;border-bottom:1px solid #aef6cf2a!important;border-radius:0!important;background:transparent!important}
+#st-panel .st-top p.st-muted{display:none!important}
+/* Hover: colour feedback only, no default lift/tilt */
+.dc-topic:hover,.aw-card:hover,.dc-cast-card:hover,.cast-card:hover,.dc-species-card:hover,.st-card:hover{
+ transform:none!important}
+</style>
+</body>
 </html>
