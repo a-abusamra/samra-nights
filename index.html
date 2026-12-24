@@ -252,7 +252,7 @@ body.rh-hero-active .dc-sky-labels{opacity:0!important;pointer-events:none!impor
 ::selection{background:var(--rh-jade);color:#04140b}
 @media (prefers-reduced-motion:reduce){#dc-today-heading .rh-line2{animation:none}.rh-check circle,.rh-check path{animation:none;stroke-dashoffset:0}.rh-tilt{transition:none!important}}
 </style>
-</head>
+<style>#dc-library-due,#spl-entry{display:none!important}</style></head>
   <body>
     
     <div id="dc-sky" aria-hidden="true">
@@ -347,7 +347,7 @@ body.rh-hero-active .dc-sky-labels{opacity:0!important;pointer-events:none!impor
           <h1 id="dc-library-heading">Library</h1>
           <p>Choose one topic. Seven stations, about 3 minutes.</p>
         </div>
-        <div class="dc-due-card" id="dc-library-due" hidden></div>
+        
         <div class="dc-topic-list" id="dc-topic-list"></div>
         <p class="dc-shell-status" id="dc-library-status" aria-live="polite"></p>
       </section>
@@ -2669,7 +2669,7 @@ window.DC_NIOSH_INIT = function () {
 "use strict";
 var $=function(id){return document.getElementById(id)};
 var view=$("dc-spl-sim"),panel=$("spl-panel");
-function addEntry(){
+function addEntry(){return;/* library: real topics only */
  var list=$("dc-topic-list"); if(!list||$("spl-entry"))return;
  var b=document.createElement("button");b.type="button";b.id="spl-entry";b.className="dc-secondary";
  b.style.cssText="display:block;width:100%;min-height:56px;margin:0 0 10px;border-color:#ffc857";
