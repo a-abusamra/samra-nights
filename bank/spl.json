@@ -1,0 +1,1666 @@
+{
+  "pack": "spl",
+  "title": "SPL Commercial and Football Business",
+  "exam": "Samra Nights Exam: SPL Commercial and Football Business",
+  "disclaimer": "Original educational material about football business concepts. All figures in examples and questions are hypothetical teaching numbers, not current statistics for any club or league. Not financial advice.",
+  "lessons": [
+    {
+      "title": "How a club makes money",
+      "plain": "A football club is a business with three main taps: matchday, broadcast, and commercial income.",
+      "points": [
+        "Matchday income comes from tickets, hospitality, food, and drink on game days.",
+        "Broadcast income is the club share of league television and streaming deals.",
+        "Commercial income covers sponsors, merchandise, licensing, and partnerships.",
+        "Player trading can add profit, but it is irregular and risky to rely on.",
+        "Costs, above all player wages, decide whether revenue becomes profit."
+      ],
+      "example": "Hypothetical: a club earning 100 units might get 20 from matchday, 50 from broadcast, and 30 from commercial deals.",
+      "remember": "Three taps in: matchday, broadcast, commercial. Wages decide what is left."
+    },
+    {
+      "title": "Matchday revenue",
+      "plain": "Every seat, meal, and programme sold at the stadium adds up across a season.",
+      "points": [
+        "Gate receipts depend on capacity, attendance, and ticket price together.",
+        "Hospitality seats sell comfort, food, and networking at premium prices.",
+        "Food, drink, and retail inside the ground earn per fan who attends.",
+        "No-shows hurt twice: empty seats and lost spending inside the stadium.",
+        "A fuller stadium also looks better on television, helping other income."
+      ],
+      "example": "Hypothetical: 20,000 fans spending 10 units each inside the ground adds 200,000 units in one match.",
+      "remember": "Attendance times spend per fan equals matchday power."
+    },
+    {
+      "title": "Broadcast rights",
+      "plain": "Leagues sell the right to show matches, then share the money with clubs.",
+      "points": [
+        "Rights are usually sold in packages, by territory and by platform.",
+        "Collective selling means the league negotiates for all clubs together.",
+        "Distribution formulas mix equal shares, league position, and appearances.",
+        "Live rights are worth most; highlights and clips add smaller amounts.",
+        "Piracy and weak audiences reduce what broadcasters will pay next time."
+      ],
+      "example": "Hypothetical: if a league deal is 180 units and half is shared equally, each of 18 clubs starts with 5 units.",
+      "remember": "The league sells the show; the formula decides each club slice."
+    },
+    {
+      "title": "Sponsorship and naming rights",
+      "plain": "Brands pay to be seen by fans: on shirts, boards, stadiums, and content.",
+      "points": [
+        "Shirt-front sponsorship is usually the most visible club asset.",
+        "Stadium naming rights trade a long-term name for long-term income.",
+        "Sponsors buy exposure, association, and access to the fan audience.",
+        "Category exclusivity means one brand per industry, raising the price.",
+        "Sponsor value falls if the club brand or audience weakens."
+      ],
+      "example": "Hypothetical: a drinks brand pays more if no rival drinks brand can also sponsor the club.",
+      "remember": "Sponsors buy attention and association, not just logo space."
+    },
+    {
+      "title": "Merchandise and retail",
+      "plain": "Shirts and scarves turn identity into income, if stock and sizing are right.",
+      "points": [
+        "Replica kits are the flagship product, refreshed each season.",
+        "Margin matters: selling price minus manufacturing and retail costs.",
+        "Licensing lets partners make products while the club takes a royalty.",
+        "Star signings can lift shirt sales, but rarely pay for themselves alone.",
+        "Unsold stock at season end must be discounted, cutting profit."
+      ],
+      "example": "Hypothetical: a shirt sold for 80 units with 50 units of costs leaves 30 units of margin.",
+      "remember": "Merchandise profit is margin times volume, minus leftover stock."
+    },
+    {
+      "title": "Ticket pricing and yield",
+      "plain": "The best price is not always the highest price; empty seats earn nothing.",
+      "points": [
+        "Yield is total ticket income divided by seats available.",
+        "Dynamic pricing adjusts prices by demand, opponent, and timing.",
+        "Season tickets trade a discount for guaranteed early cash.",
+        "Price rises can anger loyal fans and damage long-term demand.",
+        "Segmenting seats lets premium buyers pay more without pricing out others."
+      ],
+      "example": "Hypothetical: 10,000 seats at 50 units earns the same as 20,000 seats at 25 units, but the fuller ground spends more inside.",
+      "remember": "Fill the ground first; price is a lever, not the goal."
+    },
+    {
+      "title": "Wages and cost control",
+      "plain": "Player wages are usually a club largest cost, so discipline here protects everything else.",
+      "points": [
+        "The wage-to-revenue ratio shows how much income wages consume.",
+        "Long contracts lock in costs even if form or revenue falls.",
+        "Bonuses link part of pay to appearances, results, or qualification.",
+        "Relegation clauses can cut wages if a club drops a division.",
+        "Spending ahead of revenue creates losses that owners must cover."
+      ],
+      "example": "Hypothetical: wages of 70 units on revenue of 100 units give a 70 percent wage ratio.",
+      "remember": "Watch the wage ratio: it is the club heartbeat monitor."
+    },
+    {
+      "title": "Transfers and amortisation",
+      "plain": "A transfer fee is spread across the contract years in the accounts, not charged all at once.",
+      "points": [
+        "Amortisation divides the fee by the contract length each year.",
+        "A longer contract lowers the yearly charge but adds wage commitment.",
+        "Selling a player can book profit if the fee beats remaining book value.",
+        "Add-ons and sell-on clauses change the final cost or income.",
+        "Agent fees and wages are part of the true cost of a signing."
+      ],
+      "example": "Hypothetical: a 40-unit fee on a four-year contract charges 10 units per year.",
+      "remember": "Fee divided by contract years equals yearly amortisation."
+    },
+    {
+      "title": "Academy and player trading",
+      "plain": "Developing young players can supply the first team or become valuable sales.",
+      "points": [
+        "Academy graduates carry no transfer fee, so sales are mostly profit.",
+        "A clear pathway to first-team minutes attracts talented youngsters.",
+        "Loan spells develop players who are not yet ready for the squad.",
+        "Selling well requires timing: contract length protects value.",
+        "Over-reliance on sales can weaken the team and future revenue."
+      ],
+      "example": "Hypothetical: an academy player sold for 15 units with near-zero book value books close to 15 units of profit.",
+      "remember": "Homegrown talent is both a team asset and a financial asset."
+    },
+    {
+      "title": "Fans, CRM, and digital",
+      "plain": "Knowing your fans lets a club serve them better and sell more honestly.",
+      "points": [
+        "CRM systems store fan data to personalise offers and communication.",
+        "Social media reach grows sponsor value even without direct sales.",
+        "Direct-to-fan channels, like club apps, reduce dependence on platforms.",
+        "Consent and privacy law govern how fan data may be used.",
+        "Engagement quality matters more than raw follower counts."
+      ],
+      "example": "Hypothetical: emailing lapsed ticket buyers a targeted offer costs far less than broad advertising.",
+      "remember": "First-party fan data is a club asset; treat it with consent and care."
+    },
+    {
+      "title": "Stadium and operations",
+      "plain": "A stadium earns on matchdays and can earn all year with events and rentals.",
+      "points": [
+        "Owning a stadium gives control; renting limits income and scheduling.",
+        "Non-matchday events, tours, and conferences add year-round revenue.",
+        "Maintenance, safety, and staffing are fixed costs of opening gates.",
+        "Transport and parking shape the fan experience and attendance.",
+        "Expansion only pays if extra seats regularly sell."
+      ],
+      "example": "Hypothetical: a stadium hosting 20 concerts a year earns rent on days football cannot.",
+      "remember": "A stadium should work 365 days, not just matchdays."
+    },
+    {
+      "title": "Governance, risk, and Saudi context",
+      "plain": "Good governance keeps ambition sustainable; in Saudi football, growth must be built to last.",
+      "points": [
+        "Budgets should stress-test relegation, injuries, and sponsor loss.",
+        "Financial rules in many leagues limit losses or squad costs.",
+        "Transparent ownership and audited accounts build trust with partners.",
+        "Saudi clubs operate within a national push to grow sport and entertainment.",
+        "Long-term value comes from fans, facilities, and youth development, not one season."
+      ],
+      "example": "Hypothetical: a club that budgets for a mid-table finish survives a bad season better than one budgeting for a title.",
+      "remember": "Plan for the bad season; enjoy the good one."
+    }
+  ],
+  "questions": [
+    {
+      "id": "spl-001",
+      "topic": "How a club makes money",
+      "difficulty": "easy",
+      "q": "Which three streams form the classic revenue model of a football club?",
+      "options": [
+        "Matchday, broadcast, and commercial",
+        "Tickets, trophies, and transfers",
+        "Sponsors, loans, and fines",
+        "Merchandise, parking, and programmes"
+      ],
+      "answer": 0,
+      "why": "These are the three standard income categories in club accounts.",
+      "remember": "Three taps: matchday, broadcast, commercial."
+    },
+    {
+      "id": "spl-002",
+      "topic": "How a club makes money",
+      "difficulty": "easy",
+      "q": "A club sells advertising boards around the pitch. Which stream is that?",
+      "options": [
+        "Matchday",
+        "Commercial",
+        "Broadcast",
+        "Player trading"
+      ],
+      "answer": 1,
+      "why": "Advertising and sponsorship sit in commercial income.",
+      "remember": "Boards and brands mean commercial."
+    },
+    {
+      "id": "spl-003",
+      "topic": "How a club makes money",
+      "difficulty": "medium",
+      "q": "Why is relying on player sales to cover wages risky?",
+      "options": [
+        "Wages are paid only after sales",
+        "Player sales are taxed at 100 percent",
+        "Sales income is irregular while wages are fixed",
+        "Fans dislike all transfers"
+      ],
+      "answer": 2,
+      "why": "Wages recur every month; big sales may not happen every year.",
+      "remember": "Fixed costs need reliable income."
+    },
+    {
+      "id": "spl-004",
+      "topic": "How a club makes money",
+      "difficulty": "medium",
+      "q": "Hypothetical club: revenue 200 units, wages 150 units. Wage ratio?",
+      "options": [
+        "50 percent",
+        "150 percent",
+        "25 percent",
+        "75 percent"
+      ],
+      "answer": 3,
+      "why": "150 divided by 200 equals 0.75.",
+      "remember": "Wage ratio equals wages over revenue."
+    },
+    {
+      "id": "spl-005",
+      "topic": "How a club makes money",
+      "difficulty": "hard",
+      "q": "Revenue rises 10 percent but wages rise 25 percent. Likely effect?",
+      "options": [
+        "Profit margin shrinks despite growth",
+        "Profit automatically rises 15 percent",
+        "Costs become irrelevant",
+        "Broadcast income doubles"
+      ],
+      "answer": 0,
+      "why": "Costs growing faster than income squeezes the margin.",
+      "remember": "Growth without cost control is not health."
+    },
+    {
+      "id": "spl-006",
+      "topic": "How a club makes money",
+      "difficulty": "easy",
+      "q": "Which income is most directly linked to fans attending in person?",
+      "options": [
+        "Broadcast",
+        "Matchday",
+        "Licensing royalties abroad",
+        "Sponsor bonuses"
+      ],
+      "answer": 1,
+      "why": "Tickets and in-stadium spending need people present.",
+      "remember": "Bodies in seats drive matchday."
+    },
+    {
+      "id": "spl-007",
+      "topic": "How a club makes money",
+      "difficulty": "medium",
+      "q": "What does diversification of revenue protect against?",
+      "options": [
+        "All costs disappearing",
+        "Players never getting injured",
+        "One stream collapsing hurts less",
+        "Sponsors paying double"
+      ],
+      "answer": 2,
+      "why": "Multiple streams reduce dependence on any single source.",
+      "remember": "Do not live on one tap."
+    },
+    {
+      "id": "spl-008",
+      "topic": "How a club makes money",
+      "difficulty": "hard",
+      "q": "A club reports record revenue and a record loss. Best explanation?",
+      "options": [
+        "Revenue and loss cannot coexist",
+        "Losses are always accounting errors",
+        "Tickets were too cheap to count",
+        "Costs grew even faster than revenue"
+      ],
+      "answer": 3,
+      "why": "Profit depends on the gap between income and costs.",
+      "remember": "Revenue is vanity; margin is sanity."
+    },
+    {
+      "id": "spl-009",
+      "topic": "Matchday revenue",
+      "difficulty": "easy",
+      "q": "Gate receipts mainly depend on which combination?",
+      "options": [
+        "Capacity, attendance, and price",
+        "Weather, kit colour, and referee",
+        "Sponsors, loans, and agents",
+        "Social followers only"
+      ],
+      "answer": 0,
+      "why": "All three factors multiply together.",
+      "remember": "Seats times fans times price."
+    },
+    {
+      "id": "spl-010",
+      "topic": "Matchday revenue",
+      "difficulty": "easy",
+      "q": "Hospitality packages usually sell what extra?",
+      "options": [
+        "Guaranteed wins",
+        "Comfort, food, and premium service",
+        "Player contracts",
+        "Referee decisions"
+      ],
+      "answer": 1,
+      "why": "Hospitality is a premium matchday experience.",
+      "remember": "Hospitality sells comfort at a premium."
+    },
+    {
+      "id": "spl-011",
+      "topic": "Matchday revenue",
+      "difficulty": "medium",
+      "q": "Why do no-show season-ticket holders still hurt the club?",
+      "options": [
+        "Their ticket is refunded automatically",
+        "The match is cancelled",
+        "Lost in-stadium spending and atmosphere",
+        "Broadcasters pay nothing"
+      ],
+      "answer": 2,
+      "why": "The seat is paid for, but food, drink, and atmosphere are lost.",
+      "remember": "Empty seats spend nothing."
+    },
+    {
+      "id": "spl-012",
+      "topic": "Matchday revenue",
+      "difficulty": "medium",
+      "q": "Hypothetical: 30,000 fans spend 8 units each inside. Total?",
+      "options": [
+        "38,000 units",
+        "24,000 units",
+        "2,400,000 units",
+        "240,000 units"
+      ],
+      "answer": 3,
+      "why": "30,000 times 8 equals 240,000.",
+      "remember": "Attendance times spend per fan."
+    },
+    {
+      "id": "spl-013",
+      "topic": "Matchday revenue",
+      "difficulty": "hard",
+      "q": "Cutting ticket prices 20 percent raises attendance 30 percent. Gate income?",
+      "options": [
+        "It rises, since 0.8 times 1.3 equals 1.04",
+        "It falls 50 percent",
+        "It stays identical always",
+        "It cannot be estimated"
+      ],
+      "answer": 0,
+      "why": "The combined effect is a 4 percent rise.",
+      "remember": "Multiply the two changes together."
+    },
+    {
+      "id": "spl-014",
+      "topic": "Matchday revenue",
+      "difficulty": "easy",
+      "q": "Which is a matchday income item?",
+      "options": [
+        "Television rights",
+        "Food and drink sales",
+        "Shirt sponsor fee",
+        "Player sale profit"
+      ],
+      "answer": 1,
+      "why": "Concessions are sold on the day to attendees.",
+      "remember": "Concessions equal matchday."
+    },
+    {
+      "id": "spl-015",
+      "topic": "Matchday revenue",
+      "difficulty": "medium",
+      "q": "A fuller stadium helps broadcast value mainly because?",
+      "options": [
+        "Cameras work faster",
+        "Commentators get paid more",
+        "It looks and sounds better on screen",
+        "The pitch grows"
+      ],
+      "answer": 2,
+      "why": "Atmosphere is part of the television product.",
+      "remember": "Atmosphere is part of the show."
+    },
+    {
+      "id": "spl-016",
+      "topic": "Matchday revenue",
+      "difficulty": "hard",
+      "q": "Per-capita spend rises but attendance falls sharply. Best first check?",
+      "options": [
+        "Only the spend figure",
+        "Kit sales abroad",
+        "Sponsor logo size",
+        "Whether total matchday income rose or fell"
+      ],
+      "answer": 3,
+      "why": "Totals matter, not one ratio alone.",
+      "remember": "Judge the total, not one ratio."
+    },
+    {
+      "id": "spl-017",
+      "topic": "Broadcast rights",
+      "difficulty": "easy",
+      "q": "Who usually sells league broadcast rights?",
+      "options": [
+        "The league, collectively for its clubs",
+        "Each fan individually",
+        "The referee association",
+        "Kit manufacturers"
+      ],
+      "answer": 0,
+      "why": "Collective selling bundles all clubs into one product.",
+      "remember": "The league sells the show."
+    },
+    {
+      "id": "spl-018",
+      "topic": "Broadcast rights",
+      "difficulty": "easy",
+      "q": "Live rights are usually worth more than highlights because?",
+      "options": [
+        "Highlights are illegal",
+        "Live sport loses value once the result is known",
+        "Live matches are longer",
+        "Fans dislike replays"
+      ],
+      "answer": 1,
+      "why": "Uncertainty makes live viewing premium.",
+      "remember": "Live uncertainty is the product."
+    },
+    {
+      "id": "spl-019",
+      "topic": "Broadcast rights",
+      "difficulty": "medium",
+      "q": "A distribution formula mixing equal share and league position aims to?",
+      "options": [
+        "Punish small clubs only",
+        "Remove all competition",
+        "Balance stability with reward for performance",
+        "Pay only the champions"
+      ],
+      "answer": 2,
+      "why": "It blends solidarity with merit.",
+      "remember": "Equal share plus merit."
+    },
+    {
+      "id": "spl-020",
+      "topic": "Broadcast rights",
+      "difficulty": "medium",
+      "q": "Hypothetical: deal 360 units, half shared equally among 18 clubs. Equal part each?",
+      "options": [
+        "20 units",
+        "5 units",
+        "36 units",
+        "10 units"
+      ],
+      "answer": 3,
+      "why": "Half is 180; 180 divided by 18 equals 10.",
+      "remember": "Halve first, then divide."
+    },
+    {
+      "id": "spl-021",
+      "topic": "Broadcast rights",
+      "difficulty": "hard",
+      "q": "Why can splitting rights among many platforms hurt fans?",
+      "options": [
+        "They may need several subscriptions to follow one club",
+        "Matches become shorter",
+        "Tickets become free",
+        "Players refuse to play"
+      ],
+      "answer": 0,
+      "why": "Fragmentation raises the total cost of watching.",
+      "remember": "Fragmented rights, fragmented wallets."
+    },
+    {
+      "id": "spl-022",
+      "topic": "Broadcast rights",
+      "difficulty": "easy",
+      "q": "Piracy harms clubs mainly by?",
+      "options": [
+        "Making stadiums bigger",
+        "Reducing what legitimate broadcasters will pay",
+        "Increasing ticket demand only",
+        "Improving picture quality"
+      ],
+      "answer": 1,
+      "why": "Stolen audiences shrink the value of legal rights.",
+      "remember": "Piracy steals future rights value."
+    },
+    {
+      "id": "spl-023",
+      "topic": "Broadcast rights",
+      "difficulty": "medium",
+      "q": "Territorial packages mean rights are sold?",
+      "options": [
+        "Only to stadium owners",
+        "Without contracts",
+        "Separately for different countries or regions",
+        "To players directly"
+      ],
+      "answer": 2,
+      "why": "Broadcast markets differ by territory.",
+      "remember": "Rights are sliced by territory."
+    },
+    {
+      "id": "spl-024",
+      "topic": "Broadcast rights",
+      "difficulty": "hard",
+      "q": "A broadcaster overpays for rights, then audiences disappoint. Next cycle likely?",
+      "options": [
+        "Prices must rise forever",
+        "Clubs refund all fans",
+        "Rights become free",
+        "Bids may fall as buyers correct expectations"
+      ],
+      "answer": 3,
+      "why": "Rights values follow expected audience and advertising returns.",
+      "remember": "Rights follow expected returns."
+    },
+    {
+      "id": "spl-025",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "easy",
+      "q": "Sponsors primarily buy what?",
+      "options": [
+        "Exposure and association with the club",
+        "Ownership of players",
+        "Referee appointments",
+        "League points"
+      ],
+      "answer": 0,
+      "why": "Brands pay to reach fans through the club identity.",
+      "remember": "Attention plus association."
+    },
+    {
+      "id": "spl-026",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "easy",
+      "q": "Stadium naming rights mean a brand pays to?",
+      "options": [
+        "Own the team",
+        "Put its name on the stadium",
+        "Pick the lineup",
+        "Rename the city"
+      ],
+      "answer": 1,
+      "why": "The venue carries the sponsor name for a term.",
+      "remember": "Name on the building, fee in the bank."
+    },
+    {
+      "id": "spl-027",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "medium",
+      "q": "Category exclusivity raises sponsor price because?",
+      "options": [
+        "Logos get smaller",
+        "Fans pay the sponsor",
+        "No rival in that industry can also sponsor",
+        "Contracts become shorter"
+      ],
+      "answer": 2,
+      "why": "Scarcity of the category slot increases value.",
+      "remember": "Exclusivity creates scarcity."
+    },
+    {
+      "id": "spl-028",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "medium",
+      "q": "Why might a sponsor pay less after relegation?",
+      "options": [
+        "Players become taller",
+        "Stadium seats multiply",
+        "Kits change colour",
+        "Audience and media exposure shrink"
+      ],
+      "answer": 3,
+      "why": "Lower division means less visibility for the brand.",
+      "remember": "Less exposure, lower fee."
+    },
+    {
+      "id": "spl-029",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "hard",
+      "q": "A long naming-rights deal at a fixed fee risks what?",
+      "options": [
+        "The fee looking cheap if the club value grows fast",
+        "The stadium disappearing",
+        "Fans forgetting football",
+        "Sponsors owning trophies"
+      ],
+      "answer": 0,
+      "why": "Fixed long deals can underprice future growth.",
+      "remember": "Long fixed deals can age badly."
+    },
+    {
+      "id": "spl-030",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "easy",
+      "q": "Shirt-front sponsorship is valuable mainly due to?",
+      "options": [
+        "Being hidden under jackets",
+        "High visibility in matches and photos",
+        "Small print",
+        "Only away fans seeing it"
+      ],
+      "answer": 1,
+      "why": "The chest logo appears constantly on screen.",
+      "remember": "Most seen logo wins."
+    },
+    {
+      "id": "spl-031",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "medium",
+      "q": "Activation in sponsorship means?",
+      "options": [
+        "Turning on stadium lights",
+        "Signing players",
+        "Activities that bring the partnership to life for fans",
+        "Printing tickets"
+      ],
+      "answer": 2,
+      "why": "Activation turns logo rights into fan engagement.",
+      "remember": "Rights plus activation equals value."
+    },
+    {
+      "id": "spl-032",
+      "topic": "Sponsorship and naming rights",
+      "difficulty": "hard",
+      "q": "Two sponsors offer equal cash; one also funds youth programmes. Better deal?",
+      "options": [
+        "Always the shorter logo",
+        "Neither can be compared",
+        "The one with no contract",
+        "Usually the one adding community and development value"
+      ],
+      "answer": 3,
+      "why": "Total value includes non-cash benefits and reputation.",
+      "remember": "Compare total value, not cash alone."
+    },
+    {
+      "id": "spl-033",
+      "topic": "Merchandise and retail",
+      "difficulty": "easy",
+      "q": "Replica kits are refreshed each season mainly to?",
+      "options": [
+        "Give fans a new design to buy",
+        "Confuse referees",
+        "Reduce laundry",
+        "Hide player numbers"
+      ],
+      "answer": 0,
+      "why": "New designs drive repeat purchases.",
+      "remember": "New kit, new purchase cycle."
+    },
+    {
+      "id": "spl-034",
+      "topic": "Merchandise and retail",
+      "difficulty": "medium",
+      "q": "Hypothetical: shirt price 90, total costs 55. Margin per shirt?",
+      "options": [
+        "145 units",
+        "35 units",
+        "55 units",
+        "90 units"
+      ],
+      "answer": 1,
+      "why": "90 minus 55 equals 35.",
+      "remember": "Margin is price minus costs."
+    },
+    {
+      "id": "spl-035",
+      "topic": "Merchandise and retail",
+      "difficulty": "easy",
+      "q": "Licensing means the club?",
+      "options": [
+        "Gives products away free",
+        "Bans merchandise",
+        "Lets partners make products for a royalty",
+        "Sells the stadium"
+      ],
+      "answer": 2,
+      "why": "The club earns royalties without manufacturing.",
+      "remember": "Royalty without factory risk."
+    },
+    {
+      "id": "spl-036",
+      "topic": "Merchandise and retail",
+      "difficulty": "medium",
+      "q": "Why do clubs discount kits late in the season?",
+      "options": [
+        "To increase storage costs",
+        "Fans demand higher prices",
+        "Kits become more valuable",
+        "To clear stock before the new design arrives"
+      ],
+      "answer": 3,
+      "why": "Unsold old-design stock loses value.",
+      "remember": "Clear stock before it dates."
+    },
+    {
+      "id": "spl-037",
+      "topic": "Merchandise and retail",
+      "difficulty": "hard",
+      "q": "A star signing sells many shirts. Why might it still not pay for itself?",
+      "options": [
+        "Shirt margin is small versus fee and wages",
+        "Shirts are free to make",
+        "Fans never buy kits",
+        "Sponsors ban sales"
+      ],
+      "answer": 0,
+      "why": "Only the margin counts, and wages dwarf it.",
+      "remember": "Count margin, not shirt revenue."
+    },
+    {
+      "id": "spl-038",
+      "topic": "Merchandise and retail",
+      "difficulty": "easy",
+      "q": "Which is a merchandise product?",
+      "options": [
+        "A broadcast package",
+        "A club scarf",
+        "A season ticket",
+        "A hospitality meal"
+      ],
+      "answer": 1,
+      "why": "Scarves are retail goods.",
+      "remember": "Retail goods equal merchandise."
+    },
+    {
+      "id": "spl-039",
+      "topic": "Merchandise and retail",
+      "difficulty": "medium",
+      "q": "Stocking too many sizes of a slow product causes?",
+      "options": [
+        "Automatic profit",
+        "Higher broadcast income",
+        "Cash tied up in unsold inventory",
+        "Fewer fans"
+      ],
+      "answer": 2,
+      "why": "Inventory that does not sell traps cash.",
+      "remember": "Unsold stock traps cash."
+    },
+    {
+      "id": "spl-040",
+      "topic": "Merchandise and retail",
+      "difficulty": "hard",
+      "q": "Online retail helps smaller clubs mainly by?",
+      "options": [
+        "Removing all costs",
+        "Guaranteeing sales",
+        "Replacing matchday income",
+        "Reaching distant fans without physical shops"
+      ],
+      "answer": 3,
+      "why": "E-commerce widens the market cheaply.",
+      "remember": "Online widens the shop window."
+    },
+    {
+      "id": "spl-041",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "easy",
+      "q": "Yield in ticketing means?",
+      "options": [
+        "Ticket income relative to seats available",
+        "Grass quality",
+        "Player speed",
+        "Sponsor satisfaction"
+      ],
+      "answer": 0,
+      "why": "It measures how well seats convert to income.",
+      "remember": "Yield measures seat conversion."
+    },
+    {
+      "id": "spl-042",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "medium",
+      "q": "Dynamic pricing adjusts prices based on?",
+      "options": [
+        "Player height",
+        "Demand, opponent, and timing",
+        "Referee mood",
+        "Kit colour only"
+      ],
+      "answer": 1,
+      "why": "Prices flex with expected demand.",
+      "remember": "Price follows demand signals."
+    },
+    {
+      "id": "spl-043",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "easy",
+      "q": "Season tickets benefit clubs by?",
+      "options": [
+        "Removing all fans",
+        "Ending matchday sales",
+        "Guaranteeing income early",
+        "Paying players directly"
+      ],
+      "answer": 2,
+      "why": "Upfront cash improves planning.",
+      "remember": "Early cash, guaranteed seats."
+    },
+    {
+      "id": "spl-044",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "medium",
+      "q": "Why can big price rises backfire long term?",
+      "options": [
+        "Stadiums shrink",
+        "Broadcasters pay more",
+        "Players train less",
+        "Loyal fans may stop coming and not return"
+      ],
+      "answer": 3,
+      "why": "Pricing out core fans damages future demand.",
+      "remember": "Protect the loyal base."
+    },
+    {
+      "id": "spl-045",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "hard",
+      "q": "Hypothetical: 10,000 seats at 60 units versus 15,000 at 45 units. Higher gate?",
+      "options": [
+        "15,000 at 45 units, totalling 675,000",
+        "10,000 at 60 units, totalling 600,000",
+        "They are equal",
+        "Cannot compare"
+      ],
+      "answer": 0,
+      "why": "675,000 beats 600,000.",
+      "remember": "Fuller and cheaper can win."
+    },
+    {
+      "id": "spl-046",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "easy",
+      "q": "Segmenting seats means?",
+      "options": [
+        "Closing the stadium",
+        "Different prices for different seat experiences",
+        "One price for everyone always",
+        "Selling seats twice"
+      ],
+      "answer": 1,
+      "why": "Premium and standard areas priced differently.",
+      "remember": "Different seats, different prices."
+    },
+    {
+      "id": "spl-047",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "medium",
+      "q": "A waiting list for season tickets signals?",
+      "options": [
+        "Nobody wants tickets",
+        "Prices must fall",
+        "Demand exceeds supply at current prices",
+        "The stadium is empty"
+      ],
+      "answer": 2,
+      "why": "Excess demand suggests pricing or capacity headroom.",
+      "remember": "Waiting lists signal headroom."
+    },
+    {
+      "id": "spl-048",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "hard",
+      "q": "Free tickets fill seats but may hurt because?",
+      "options": [
+        "Atmosphere always worsens",
+        "Food sales stop",
+        "Broadcast ends",
+        "Paying fans feel devalued and revenue per seat drops"
+      ],
+      "answer": 3,
+      "why": "Giveaways can cannibalise paid demand.",
+      "remember": "Free can devalue paid."
+    },
+    {
+      "id": "spl-049",
+      "topic": "Wages and cost control",
+      "difficulty": "easy",
+      "q": "Usually the largest cost at a football club is?",
+      "options": [
+        "Player wages",
+        "Programme printing",
+        "Corner flags",
+        "Team bus fuel"
+      ],
+      "answer": 0,
+      "why": "Squad salaries dominate club spending.",
+      "remember": "Wages dominate costs."
+    },
+    {
+      "id": "spl-050",
+      "topic": "Wages and cost control",
+      "difficulty": "medium",
+      "q": "A relegation wage clause does what?",
+      "options": [
+        "Raises pay after relegation",
+        "Reduces pay if the club drops a division",
+        "Cancels all contracts",
+        "Pays fans compensation"
+      ],
+      "answer": 1,
+      "why": "It protects the club when revenue falls.",
+      "remember": "Clauses cushion the drop."
+    },
+    {
+      "id": "spl-051",
+      "topic": "Wages and cost control",
+      "difficulty": "medium",
+      "q": "Performance bonuses help because they?",
+      "options": [
+        "Remove all fixed pay",
+        "Guarantee trophies",
+        "Link part of pay to results or appearances",
+        "Replace training"
+      ],
+      "answer": 2,
+      "why": "Variable pay aligns cost with outcomes.",
+      "remember": "Link pay to performance."
+    },
+    {
+      "id": "spl-052",
+      "topic": "Wages and cost control",
+      "difficulty": "hard",
+      "q": "Wages 90, revenue 100, other costs 30. Result before player trading?",
+      "options": [
+        "A 20-unit profit",
+        "Break-even",
+        "A 120-unit profit",
+        "A 20-unit loss"
+      ],
+      "answer": 3,
+      "why": "100 minus 90 minus 30 equals minus 20.",
+      "remember": "Add all costs before judging."
+    },
+    {
+      "id": "spl-053",
+      "topic": "Wages and cost control",
+      "difficulty": "easy",
+      "q": "Long player contracts risk what if form drops?",
+      "options": [
+        "Locked-in wages for an underperforming player",
+        "Automatic sale",
+        "Lower wages instantly",
+        "More fans"
+      ],
+      "answer": 0,
+      "why": "Commitment remains even if value falls.",
+      "remember": "Long deals lock in risk."
+    },
+    {
+      "id": "spl-054",
+      "topic": "Wages and cost control",
+      "difficulty": "medium",
+      "q": "Why compare wage ratio rather than wage total between clubs?",
+      "options": [
+        "Totals are secret",
+        "It scales wages against each club income",
+        "Ratios ignore money",
+        "Bigger is always better"
+      ],
+      "answer": 1,
+      "why": "Affordability depends on revenue, not size alone.",
+      "remember": "Scale wages to income."
+    },
+    {
+      "id": "spl-055",
+      "topic": "Wages and cost control",
+      "difficulty": "hard",
+      "q": "Cutting wages sharply may still hurt finances if?",
+      "options": [
+        "Fans celebrate losses",
+        "Sponsors pay double",
+        "The team weakens and revenue falls further",
+        "Tickets sell out anyway"
+      ],
+      "answer": 2,
+      "why": "False economy: savings can cost more income.",
+      "remember": "Do not cut into revenue."
+    },
+    {
+      "id": "spl-056",
+      "topic": "Wages and cost control",
+      "difficulty": "easy",
+      "q": "Spending ahead of revenue creates what?",
+      "options": [
+        "Guaranteed profit",
+        "Free players",
+        "Bigger stadiums",
+        "Losses someone must fund"
+      ],
+      "answer": 3,
+      "why": "Overspending must be covered by owners or debt.",
+      "remember": "Losses need funding."
+    },
+    {
+      "id": "spl-057",
+      "topic": "Transfers and amortisation",
+      "difficulty": "easy",
+      "q": "Amortisation spreads a transfer fee over what?",
+      "options": [
+        "The contract length",
+        "One match",
+        "The player lifetime",
+        "Ten seasons always"
+      ],
+      "answer": 0,
+      "why": "The fee is charged across contract years.",
+      "remember": "Fee over contract years."
+    },
+    {
+      "id": "spl-058",
+      "topic": "Transfers and amortisation",
+      "difficulty": "medium",
+      "q": "Hypothetical: fee 60 units, five-year contract. Yearly charge?",
+      "options": [
+        "60 units",
+        "12 units",
+        "5 units",
+        "300 units"
+      ],
+      "answer": 1,
+      "why": "60 divided by 5 equals 12.",
+      "remember": "Divide fee by years."
+    },
+    {
+      "id": "spl-059",
+      "topic": "Transfers and amortisation",
+      "difficulty": "medium",
+      "q": "Extending a contract can lower yearly amortisation but adds?",
+      "options": [
+        "Free trophies",
+        "Guaranteed resale",
+        "More years of wage commitment",
+        "No risk"
+      ],
+      "answer": 2,
+      "why": "Lower annual charge, longer obligation.",
+      "remember": "Lower charge, longer promise."
+    },
+    {
+      "id": "spl-060",
+      "topic": "Transfers and amortisation",
+      "difficulty": "hard",
+      "q": "Player book value 8 units, sold for 20 units. Profit on sale?",
+      "options": [
+        "28 units",
+        "8 units",
+        "20 units",
+        "12 units"
+      ],
+      "answer": 3,
+      "why": "20 minus 8 equals 12.",
+      "remember": "Sale price minus book value."
+    },
+    {
+      "id": "spl-061",
+      "topic": "Transfers and amortisation",
+      "difficulty": "easy",
+      "q": "A sell-on clause gives the selling club?",
+      "options": [
+        "A share of a future transfer fee",
+        "Free tickets",
+        "The player boots",
+        "League points"
+      ],
+      "answer": 0,
+      "why": "It retains upside in the next move.",
+      "remember": "Sell-on keeps future upside."
+    },
+    {
+      "id": "spl-062",
+      "topic": "Transfers and amortisation",
+      "difficulty": "medium",
+      "q": "True cost of a signing includes fee plus what?",
+      "options": [
+        "Only the fee",
+        "Wages and agent fees",
+        "Fan travel",
+        "Referee wages"
+      ],
+      "answer": 1,
+      "why": "Total package cost decides affordability.",
+      "remember": "Count the whole package."
+    },
+    {
+      "id": "spl-063",
+      "topic": "Transfers and amortisation",
+      "difficulty": "hard",
+      "q": "Buying older players on high wages risks?",
+      "options": [
+        "Guaranteed profit",
+        "Academy growth",
+        "Little resale value when contracts end",
+        "Lower costs"
+      ],
+      "answer": 2,
+      "why": "Value declines with age while wages stay high.",
+      "remember": "Age plus wages equals risk."
+    },
+    {
+      "id": "spl-064",
+      "topic": "Transfers and amortisation",
+      "difficulty": "easy",
+      "q": "Add-ons in a transfer are payments triggered by?",
+      "options": [
+        "Weather",
+        "Ticket sales only",
+        "Kit colour",
+        "Milestones like appearances or trophies"
+      ],
+      "answer": 3,
+      "why": "Conditional payments depend on events.",
+      "remember": "Add-ons follow milestones."
+    },
+    {
+      "id": "spl-065",
+      "topic": "Academy and player trading",
+      "difficulty": "easy",
+      "q": "Academy graduates are financially attractive because?",
+      "options": [
+        "No transfer fee was paid for them",
+        "They play for free",
+        "They never get injured",
+        "Fans pay their wages"
+      ],
+      "answer": 0,
+      "why": "Homegrown players carry near-zero book value.",
+      "remember": "Homegrown means low book value."
+    },
+    {
+      "id": "spl-066",
+      "topic": "Academy and player trading",
+      "difficulty": "medium",
+      "q": "A clear first-team pathway helps academies by?",
+      "options": [
+        "Hiding players",
+        "Attracting talented young players",
+        "Raising ticket prices",
+        "Ending loans"
+      ],
+      "answer": 1,
+      "why": "Youngsters join where they can play.",
+      "remember": "Pathway attracts talent."
+    },
+    {
+      "id": "spl-067",
+      "topic": "Academy and player trading",
+      "difficulty": "medium",
+      "q": "Loan spells mainly help young players by?",
+      "options": [
+        "Raising their wages automatically",
+        "Selling shirts",
+        "Giving them competitive minutes",
+        "Avoiding training"
+      ],
+      "answer": 2,
+      "why": "Match experience speeds development.",
+      "remember": "Minutes develop players."
+    },
+    {
+      "id": "spl-068",
+      "topic": "Academy and player trading",
+      "difficulty": "hard",
+      "q": "Selling an academy star can be smart if?",
+      "options": [
+        "Fans demand it weekly",
+        "The player is the only scorer with no backup",
+        "Contracts never matter",
+        "The fee funds several needs and a replacement exists"
+      ],
+      "answer": 3,
+      "why": "Timing and replacement planning make sales work.",
+      "remember": "Sell with a plan, not panic."
+    },
+    {
+      "id": "spl-069",
+      "topic": "Academy and player trading",
+      "difficulty": "easy",
+      "q": "Contract length protects player value because?",
+      "options": [
+        "Buyers must pay to release a contracted player",
+        "Players cannot move ever",
+        "Wages vanish",
+        "Fans set fees"
+      ],
+      "answer": 0,
+      "why": "Longer contracts strengthen the selling position.",
+      "remember": "Contract length is leverage."
+    },
+    {
+      "id": "spl-070",
+      "topic": "Academy and player trading",
+      "difficulty": "medium",
+      "q": "Over-reliance on player sales can weaken what?",
+      "options": [
+        "Stadium paint",
+        "Team quality and future revenue",
+        "Programme sales only",
+        "Nothing at all"
+      ],
+      "answer": 1,
+      "why": "Selling core players repeatedly erodes performance.",
+      "remember": "Do not sell the engine yearly."
+    },
+    {
+      "id": "spl-071",
+      "topic": "Academy and player trading",
+      "difficulty": "hard",
+      "q": "Hypothetical academy costs 5 units yearly and sells one player for 25 units every five years. Rough verdict?",
+      "options": [
+        "Academy loses 25 yearly",
+        "Academy profits 25 yearly",
+        "Sales roughly cover academy cost before first-team value",
+        "Impossible to assess"
+      ],
+      "answer": 2,
+      "why": "Five years cost 25, matching the sale.",
+      "remember": "Compare over the full cycle."
+    },
+    {
+      "id": "spl-072",
+      "topic": "Academy and player trading",
+      "difficulty": "easy",
+      "q": "Scouting networks help clubs find?",
+      "options": [
+        "Cheaper corner flags",
+        "New referees",
+        "Sponsor logos",
+        "Undervalued talent before rivals"
+      ],
+      "answer": 3,
+      "why": "Early identification creates trading edge.",
+      "remember": "Find value early."
+    },
+    {
+      "id": "spl-073",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "easy",
+      "q": "CRM in football means managing what?",
+      "options": [
+        "Fan data and relationships",
+        "Player boots",
+        "Pitch grass",
+        "Referee reports"
+      ],
+      "answer": 0,
+      "why": "Customer relationship management, applied to fans.",
+      "remember": "CRM equals fan relationships."
+    },
+    {
+      "id": "spl-074",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "medium",
+      "q": "First-party fan data is valuable because?",
+      "options": [
+        "It is bought from rivals",
+        "The club owns the direct relationship",
+        "Fans cannot opt out",
+        "It replaces players"
+      ],
+      "answer": 1,
+      "why": "Direct channels reduce platform dependence.",
+      "remember": "Own the fan relationship."
+    },
+    {
+      "id": "spl-075",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "medium",
+      "q": "Why must clubs handle fan data carefully?",
+      "options": [
+        "Data is worthless",
+        "Fans dislike email always",
+        "Privacy law and trust require consent",
+        "Sponsors forbid it"
+      ],
+      "answer": 2,
+      "why": "Consent and security are legal and ethical duties.",
+      "remember": "Consent first, marketing second."
+    },
+    {
+      "id": "spl-076",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "hard",
+      "q": "Huge follower counts but low engagement suggest?",
+      "options": [
+        "Guaranteed sponsor riches",
+        "Fans attend every match",
+        "Tickets are underpriced",
+        "Reach without real commercial value"
+      ],
+      "answer": 3,
+      "why": "Sponsors value active audiences over vanity numbers.",
+      "remember": "Engagement beats vanity metrics."
+    },
+    {
+      "id": "spl-077",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "easy",
+      "q": "A club app can help by?",
+      "options": [
+        "Selling tickets and content directly to fans",
+        "Replacing the stadium",
+        "Training players",
+        "Printing money"
+      ],
+      "answer": 0,
+      "why": "Direct digital channels serve and sell.",
+      "remember": "Apps put the club in pockets."
+    },
+    {
+      "id": "spl-078",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "medium",
+      "q": "Segmenting fan emails improves results because?",
+      "options": [
+        "Everyone gets identical spam",
+        "Offers match each group interests",
+        "Emails cost more",
+        "Fans unsubscribe faster"
+      ],
+      "answer": 1,
+      "why": "Relevance raises response rates.",
+      "remember": "Relevance drives response."
+    },
+    {
+      "id": "spl-079",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "hard",
+      "q": "Buying followers is a poor strategy because?",
+      "options": [
+        "Followers are illegal",
+        "Real fans leave instantly always",
+        "Fake reach fools no sponsor for long",
+        "Platforms pay clubs per follower"
+      ],
+      "answer": 2,
+      "why": "Authentic engagement is what brands audit.",
+      "remember": "Fake reach, real risk."
+    },
+    {
+      "id": "spl-080",
+      "topic": "Fans, CRM, and digital",
+      "difficulty": "easy",
+      "q": "Social content grows sponsor value by?",
+      "options": [
+        "Hiding logos",
+        "Reducing audiences",
+        "Ending matchdays",
+        "Increasing brand exposure to fans"
+      ],
+      "answer": 3,
+      "why": "More quality content means more sponsor visibility.",
+      "remember": "Content carries the brand."
+    },
+    {
+      "id": "spl-081",
+      "topic": "Stadium and operations",
+      "difficulty": "easy",
+      "q": "Owning a stadium rather than renting gives a club?",
+      "options": [
+        "Control over income and scheduling",
+        "Free players",
+        "No maintenance costs",
+        "Guaranteed wins"
+      ],
+      "answer": 0,
+      "why": "Ownership captures stadium revenue streams.",
+      "remember": "Own the ground, own the income."
+    },
+    {
+      "id": "spl-082",
+      "topic": "Stadium and operations",
+      "difficulty": "medium",
+      "q": "Non-matchday events help because they?",
+      "options": [
+        "Replace football",
+        "Earn revenue year-round from the venue",
+        "Reduce safety costs to zero",
+        "Fill player contracts"
+      ],
+      "answer": 1,
+      "why": "Concerts and conferences monetise idle days.",
+      "remember": "Make the stadium work daily."
+    },
+    {
+      "id": "spl-083",
+      "topic": "Stadium and operations",
+      "difficulty": "medium",
+      "q": "Stadium expansion only pays if?",
+      "options": [
+        "Seats stay empty",
+        "Costs are ignored",
+        "Extra seats regularly sell",
+        "Fans dislike it"
+      ],
+      "answer": 2,
+      "why": "New capacity needs demand to justify cost.",
+      "remember": "Build for proven demand."
+    },
+    {
+      "id": "spl-084",
+      "topic": "Stadium and operations",
+      "difficulty": "hard",
+      "q": "Fixed stadium costs are dangerous when attendance falls because?",
+      "options": [
+        "Costs fall faster",
+        "Fans pay double",
+        "Sponsors cover everything",
+        "Costs stay while income drops"
+      ],
+      "answer": 3,
+      "why": "Operating leverage cuts both ways.",
+      "remember": "Fixed costs punish empty seats."
+    },
+    {
+      "id": "spl-085",
+      "topic": "Stadium and operations",
+      "difficulty": "easy",
+      "q": "Good transport links help attendance by?",
+      "options": [
+        "Making the trip easier for fans",
+        "Shortening matches",
+        "Raising wages",
+        "Improving kits"
+      ],
+      "answer": 0,
+      "why": "Access shapes the decision to attend.",
+      "remember": "Easy trip, bigger crowd."
+    },
+    {
+      "id": "spl-086",
+      "topic": "Stadium and operations",
+      "difficulty": "medium",
+      "q": "Stadium tours earn money from?",
+      "options": [
+        "Players paying rent",
+        "Fans paying to see behind the scenes",
+        "Referees visiting",
+        "Broadcasters only"
+      ],
+      "answer": 1,
+      "why": "Heritage and access are sellable experiences.",
+      "remember": "Sell the story of the ground."
+    },
+    {
+      "id": "spl-087",
+      "topic": "Stadium and operations",
+      "difficulty": "hard",
+      "q": "A new stadium debt is safest when?",
+      "options": [
+        "Based on winning every trophy",
+        "Fans guarantee loans",
+        "Repayments fit conservative revenue forecasts",
+        "Costs are unknown"
+      ],
+      "answer": 2,
+      "why": "Debt must survive bad seasons.",
+      "remember": "Borrow against the bad season."
+    },
+    {
+      "id": "spl-088",
+      "topic": "Stadium and operations",
+      "difficulty": "easy",
+      "q": "Safety and staffing costs exist to?",
+      "options": [
+        "Decorate offices",
+        "Pay sponsors",
+        "Buy players",
+        "Open the stadium safely and legally"
+      ],
+      "answer": 3,
+      "why": "Matchday operations require people and compliance.",
+      "remember": "Safety is a fixed duty."
+    },
+    {
+      "id": "spl-089",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "easy",
+      "q": "Stress-testing a budget means checking?",
+      "options": [
+        "How finances cope with bad outcomes",
+        "Player fitness only",
+        "Kit durability",
+        "Fan singing volume"
+      ],
+      "answer": 0,
+      "why": "It models relegation, injuries, or sponsor loss.",
+      "remember": "Plan for the bad season."
+    },
+    {
+      "id": "spl-090",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "medium",
+      "q": "Financial fair-play style rules generally aim to?",
+      "options": [
+        "Ban all transfers",
+        "Limit losses or squad costs relative to income",
+        "Fix match results",
+        "Set ticket prices"
+      ],
+      "answer": 1,
+      "why": "They tie spending to sustainable revenue.",
+      "remember": "Spend within your means."
+    },
+    {
+      "id": "spl-091",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "medium",
+      "q": "Audited accounts help clubs by?",
+      "options": [
+        "Hiding losses",
+        "Raising wages",
+        "Building trust with sponsors and lenders",
+        "Winning matches"
+      ],
+      "answer": 2,
+      "why": "Transparency reassures commercial partners.",
+      "remember": "Transparency builds trust."
+    },
+    {
+      "id": "spl-092",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "hard",
+      "q": "Budgeting assuming a title win is risky because?",
+      "options": [
+        "Titles are guaranteed",
+        "Costs fall after titles",
+        "Fans refund tickets",
+        "Prize and sponsor income may never arrive"
+      ],
+      "answer": 3,
+      "why": "Optimistic budgets collapse when results dip.",
+      "remember": "Never budget the trophy."
+    },
+    {
+      "id": "spl-093",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "easy",
+      "q": "Long-term club value grows most from?",
+      "options": [
+        "Fans, facilities, and youth development",
+        "One expensive signing",
+        "Short-term loans",
+        "Ignoring costs"
+      ],
+      "answer": 0,
+      "why": "Durable assets outlast single seasons.",
+      "remember": "Build assets, not moments."
+    },
+    {
+      "id": "spl-094",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "medium",
+      "q": "In Saudi football growth, sustainable progress needs?",
+      "options": [
+        "Only star signings",
+        "Local fan engagement and youth pathways alongside investment",
+        "No stadiums",
+        "Ignoring grassroots"
+      ],
+      "answer": 1,
+      "why": "Stars attract attention; systems keep it.",
+      "remember": "Stars open doors, systems keep them open."
+    },
+    {
+      "id": "spl-095",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "hard",
+      "q": "A sponsor offers huge cash but demands control over team selection. Best response?",
+      "options": [
+        "Accept immediately",
+        "Sell the academy too",
+        "Refuse: sporting integrity is not for sale",
+        "Hide it from fans"
+      ],
+      "answer": 2,
+      "why": "Governance protects football decisions from commercial control.",
+      "remember": "Integrity is not inventory."
+    },
+    {
+      "id": "spl-096",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "easy",
+      "q": "Diversifying income, controlling wages, and developing youth together create?",
+      "options": [
+        "Guaranteed trophies",
+        "Zero risk",
+        "Free stadiums",
+        "A sustainable club model"
+      ],
+      "answer": 3,
+      "why": "Balanced finances survive cycles.",
+      "remember": "Balance beats boom and bust."
+    },
+    {
+      "id": "spl-097",
+      "topic": "Broadcast rights",
+      "difficulty": "hard",
+      "q": "Why might a league accept a slightly lower broadcast bid from a free-to-air partner?",
+      "options": [
+        "Wider reach can grow fans and sponsor value",
+        "Free television pays clubs more per viewer always",
+        "Reach never matters",
+        "Sponsors dislike audiences"
+      ],
+      "answer": 0,
+      "why": "Exposure can outweigh a small rights gap.",
+      "remember": "Reach can beat a small fee gap."
+    },
+    {
+      "id": "spl-098",
+      "topic": "Ticket pricing and yield",
+      "difficulty": "hard",
+      "q": "Two stands: premium sells out, family stand half empty. Smartest move?",
+      "options": [
+        "Raise all prices",
+        "Rebalance prices or inventory between segments",
+        "Close the family stand",
+        "Ignore demand signals"
+      ],
+      "answer": 1,
+      "why": "Segment-level data should drive segment-level pricing.",
+      "remember": "Price each segment on its demand."
+    },
+    {
+      "id": "spl-099",
+      "topic": "Transfers and amortisation",
+      "difficulty": "hard",
+      "q": "Selling a player for a headline fee paid over five years still risks what?",
+      "options": [
+        "Nothing, cash is instant",
+        "Wages rising automatically",
+        "Cash-flow strain and buyer default",
+        "Fan refunds"
+      ],
+      "answer": 2,
+      "why": "Accounting profit is not immediate cash.",
+      "remember": "Profit is not cash."
+    },
+    {
+      "id": "spl-100",
+      "topic": "Governance, risk, and Saudi context",
+      "difficulty": "hard",
+      "q": "A club dependent on one sponsor for most commercial income faces?",
+      "options": [
+        "Guaranteed stability",
+        "Lower wages",
+        "Automatic renewal",
+        "Concentration risk if that sponsor exits"
+      ],
+      "answer": 3,
+      "why": "Single-source dependence is fragile.",
+      "remember": "One sponsor, one point of failure."
+    }
+  ]
+}

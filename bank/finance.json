@@ -1,0 +1,3316 @@
+{
+  "pack": "finance",
+  "title": "Samra Finance — FMVA-Type Practice Bank",
+  "exam": "FMVA-type financial modelling and valuation practice (original questions)",
+  "disclaimer": "Original practice questions written for Samra Nights. Not affiliated with, endorsed by, or copied from CFI or any FMVA exam. Simplified assumptions are stated in each question; verify methods against current course materials before relying on them.",
+  "lessons": [
+    {
+      "title": "The three statements link together",
+      "plain": "Profit, position and cash are three views of the same business.",
+      "points": [
+        "Income statement: revenue to net income over a period.",
+        "Balance sheet: assets = liabilities + equity at a point in time.",
+        "Cash-flow statement: operating, investing and financing cash movements.",
+        "Net income flows into retained earnings.",
+        "Ending cash on the cash-flow statement equals balance-sheet cash."
+      ],
+      "example": "Net income $10m, dividends $3m: retained earnings rise $7m.",
+      "remember": "Profit is opinion-shaped; cash and the balance sheet keep it honest."
+    },
+    {
+      "title": "Income statement and margins",
+      "plain": "Margins show how much of each sales dollar survives each cost layer.",
+      "points": [
+        "Gross profit = revenue - COGS.",
+        "EBITDA excludes depreciation and amortisation.",
+        "EBIT = EBITDA - depreciation and amortisation.",
+        "Margins divide a profit line by revenue.",
+        "One-off items should be identified, not buried."
+      ],
+      "example": "Revenue $200m, gross profit $70m: gross margin is 35%.",
+      "remember": "Gross, operating, net: each margin answers a different question."
+    },
+    {
+      "title": "Balance sheet and working capital",
+      "plain": "Working capital is cash trapped in receivables and inventory, partly funded by payables.",
+      "points": [
+        "Operating working capital often excludes cash and debt.",
+        "Receivables rise when customers pay slowly.",
+        "Inventory rise consumes cash.",
+        "Payables rise preserves cash, within supplier terms.",
+        "Growth can consume cash even when profitable."
+      ],
+      "example": "Receivables $30m + inventory $20m - payables $15m = $35m operating working capital.",
+      "remember": "Sales growth eats cash before it makes cash."
+    },
+    {
+      "title": "Cash flow and free cash flow",
+      "plain": "Free cash flow is cash available after maintaining and growing the asset base.",
+      "points": [
+        "CFO starts from net income and adjusts non-cash items.",
+        "Depreciation is added back in CFO.",
+        "Capex is an investing outflow.",
+        "Simple FCF = CFO - capex.",
+        "Unlevered FCF is before debt payments and belongs to all capital providers."
+      ],
+      "example": "CFO $80m - capex $25m = $55m simple FCF.",
+      "remember": "EBITDA is not cash: tax, working capital and capex still bite."
+    },
+    {
+      "title": "Ratios that diagnose",
+      "plain": "A ratio is useful only against history, peers and the business model.",
+      "points": [
+        "Current ratio = current assets / current liabilities.",
+        "Quick ratio excludes inventory.",
+        "Interest coverage = EBIT / interest.",
+        "ROE can rise from leverage, not only performance.",
+        "DuPont splits ROE into margin, asset turnover and leverage."
+      ],
+      "example": "EBIT $60m / interest $15m = 4.0x coverage.",
+      "remember": "Never read a ratio alone; ask what moved it."
+    },
+    {
+      "title": "Forecasting with drivers",
+      "plain": "Forecast the drivers, not just the totals.",
+      "points": [
+        "Revenue = volume x price, or users x revenue per user.",
+        "COGS often modelled as % of revenue or unit cost x volume.",
+        "Working-capital lines often scale with revenue or COGS.",
+        "Capex links to depreciation and capacity.",
+        "Every forecast needs a source or a labelled assumption."
+      ],
+      "example": "1.2m units x $50 = $60m revenue.",
+      "remember": "Drivers first, totals second, plugs never."
+    },
+    {
+      "title": "Time value, NPV and IRR",
+      "plain": "A dollar later is worth less than a dollar now.",
+      "points": [
+        "PV = FV / (1+r)^n.",
+        "NPV discounts all project cash flows and subtracts initial cost.",
+        "IRR is the discount rate making NPV zero.",
+        "Positive NPV at the hurdle rate creates value in theory.",
+        "Payback ignores cash flows after payback and usually time value."
+      ],
+      "example": "FV $121m in 2 years at 10%: PV = 121/1.21 = $100m.",
+      "remember": "Discount the cash, not the profit."
+    },
+    {
+      "title": "Cost of capital: CAPM and WACC",
+      "plain": "WACC blends what debt and equity investors require, at market weights.",
+      "points": [
+        "CAPM: cost of equity = risk-free rate + beta x equity risk premium.",
+        "After-tax cost of debt = pre-tax cost x (1 - tax rate).",
+        "Use target/market weights, not book weights, where possible.",
+        "WACC suits cash flows of similar risk to the firm.",
+        "A higher WACC lowers DCF value."
+      ],
+      "example": "60% equity at 12% + 40% debt at 5% after tax = 9.2% WACC.",
+      "remember": "Weights at market value; debt after tax."
+    },
+    {
+      "title": "DCF and terminal value",
+      "plain": "Most DCF value often sits in the terminal value, so interrogate it.",
+      "points": [
+        "Project unlevered FCF for an explicit period.",
+        "Discount FCF at WACC.",
+        "Gordon terminal value = FCF x (1+g)/(WACC-g).",
+        "Exit-multiple terminal value uses a final-year multiple.",
+        "Check implied exit multiple and terminal growth for sanity."
+      ],
+      "example": "FCF $50m, g 2%, WACC 10%: TV = 51/(0.08) = $637.5m.",
+      "remember": "If terminal value is the story, say so."
+    },
+    {
+      "title": "Enterprise value and multiples",
+      "plain": "Enterprise value is the value of operations to all capital providers.",
+      "points": [
+        "EV = market cap + debt + minorities - cash (simplified).",
+        "Equity value = EV - debt + cash (simplified).",
+        "EV/EBITDA compares operations before capital structure.",
+        "P/E is an equity multiple, after interest and tax.",
+        "Multiples need comparable growth, margins and risk."
+      ],
+      "example": "Market cap $500m + debt $200m - cash $50m = EV $650m.",
+      "remember": "EV for the firm; P/E for the shareholder."
+    },
+    {
+      "title": "Debt, credit and LBO basics",
+      "plain": "Leverage magnifies equity returns and distress risk together.",
+      "points": [
+        "Debt capacity is often expressed as x EBITDA.",
+        "DSCR = cash available for debt service / debt service.",
+        "Sources must equal uses in an LBO.",
+        "Sponsor equity = purchase price + fees - debt - rollover (simplified).",
+        "Covenants are lender tripwires, not decoration."
+      ],
+      "example": "EBITDA $40m x 4.0x = $160m illustrative debt capacity.",
+      "remember": "Debt is cheap until cash flow misses."
+    },
+    {
+      "title": "Model checks, scenarios and sensitivity",
+      "plain": "A good model is auditable, balanced and honest about uncertainty.",
+      "points": [
+        "Balance sheet must balance every period.",
+        "Cash must never silently go negative without a facility.",
+        "Use one assumption per input cell; avoid hard-codes in formulas.",
+        "Sensitivity tables flex key drivers one or two at a time.",
+        "Scenarios change coherent driver sets, not random cells."
+      ],
+      "example": "Flex WACC up 1%: DCF value should fall; if it rises, find the error.",
+      "remember": "Balance, cash, signs: check all three every time."
+    }
+  ],
+  "questions": [
+    {
+      "id": "FIN-001",
+      "topic": "Three statements",
+      "difficulty": 1,
+      "q": "Which statement shows financial position at a specific date?",
+      "options": [
+        "Income statement",
+        "Cash-flow statement",
+        "Balance sheet",
+        "Statement of changes in equity only"
+      ],
+      "answer": 2,
+      "why": "The balance sheet is a snapshot at a date; the others cover a period.",
+      "whyWrong": [
+        "Incorrect. The balance sheet is a snapshot at a date; the others cover a period.",
+        "Incorrect. The balance sheet is a snapshot at a date; the others cover a period.",
+        "This is the correct answer.",
+        "Incorrect. The balance sheet is a snapshot at a date; the others cover a period."
+      ],
+      "remember": "Snapshot = balance sheet."
+    },
+    {
+      "id": "FIN-002",
+      "topic": "Cash flow",
+      "difficulty": 2,
+      "q": "A profitable firm with heavy capex may still need funding because:",
+      "options": [
+        "Profit equals cash",
+        "Investment outflows can exceed operating cash flow",
+        "Capex is revenue",
+        "Depreciation creates cash"
+      ],
+      "answer": 1,
+      "why": "Growth investment consumes cash before returns arrive.",
+      "whyWrong": [
+        "Incorrect. Growth investment consumes cash before returns arrive.",
+        "This is the correct answer.",
+        "Incorrect. Growth investment consumes cash before returns arrive.",
+        "Incorrect. Growth investment consumes cash before returns arrive."
+      ],
+      "remember": "Profit funds growth only after capex."
+    },
+    {
+      "id": "FIN-003",
+      "topic": "Time value",
+      "difficulty": 2,
+      "q": "What is the future value of $250m invested for 3 years at 8% per year, compounded annually?",
+      "options": [
+        "$314.9m",
+        "$236.2m",
+        "$393.7m",
+        "$503.9m"
+      ],
+      "answer": 0,
+      "why": "FV = 250 x (1.08)^3 = $314.9m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "FV = PV(1+r)^n.",
+        "FV = PV(1+r)^n.",
+        "FV = PV(1+r)^n."
+      ],
+      "remember": "Compound, do not just add interest."
+    },
+    {
+      "id": "FIN-004",
+      "topic": "Debt",
+      "difficulty": 1,
+      "q": "Debt principal $250m at 8% annual interest. Annual interest expense (simple) is:",
+      "options": [
+        "$15m",
+        "$25m",
+        "$32m",
+        "$20m"
+      ],
+      "answer": 3,
+      "why": "Interest = 250 x 8% = $20m.",
+      "whyWrong": [
+        "Multiply principal by the interest rate.",
+        "Multiply principal by the interest rate.",
+        "Multiply principal by the interest rate.",
+        "This is the correct answer."
+      ],
+      "remember": "Principal times rate."
+    },
+    {
+      "id": "FIN-005",
+      "topic": "Risk",
+      "difficulty": 1,
+      "q": "Diversifiable risk is also called:",
+      "options": [
+        "Market risk",
+        "Beta",
+        "Idiosyncratic or unsystematic risk",
+        "Inflation risk"
+      ],
+      "answer": 2,
+      "why": "Firm-specific risk can be diversified away.",
+      "whyWrong": [
+        "Incorrect. Firm-specific risk can be diversified away.",
+        "Incorrect. Firm-specific risk can be diversified away.",
+        "This is the correct answer.",
+        "Incorrect. Firm-specific risk can be diversified away."
+      ],
+      "remember": "Specific risk diversifies."
+    },
+    {
+      "id": "FIN-006",
+      "topic": "Growth",
+      "difficulty": 1,
+      "q": "Revenue rises from $200m to $230m. What is revenue growth?",
+      "options": [
+        "11.2%",
+        "15.0%",
+        "18.8%",
+        "24.0%"
+      ],
+      "answer": 1,
+      "why": "Growth = (230-200)/200 = 15.0%.",
+      "whyWrong": [
+        "Divide the increase by the starting revenue.",
+        "This is the correct answer.",
+        "Divide the increase by the starting revenue.",
+        "Divide the increase by the starting revenue."
+      ],
+      "remember": "Change over starting value."
+    },
+    {
+      "id": "FIN-007",
+      "topic": "Tax shield",
+      "difficulty": 2,
+      "q": "Interest expense $80m and tax rate 25%. Annual interest tax shield is:",
+      "options": [
+        "$20m",
+        "$15m",
+        "$25m",
+        "$32m"
+      ],
+      "answer": 0,
+      "why": "Tax shield = 80 x 25% = $20m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Multiply interest by the tax rate.",
+        "Multiply interest by the tax rate.",
+        "Multiply interest by the tax rate."
+      ],
+      "remember": "Interest times tax rate."
+    },
+    {
+      "id": "FIN-008",
+      "topic": "Working capital",
+      "difficulty": 3,
+      "q": "Negative working capital can be healthy when a firm:",
+      "options": [
+        "Cannot pay any bills",
+        "Has no revenue",
+        "Hides liabilities",
+        "Collects from customers before paying suppliers sustainably"
+      ],
+      "answer": 3,
+      "why": "Some models are supplier/customer funded by design.",
+      "whyWrong": [
+        "Incorrect. Some models are supplier/customer funded by design.",
+        "Incorrect. Some models are supplier/customer funded by design.",
+        "Incorrect. Some models are supplier/customer funded by design.",
+        "This is the correct answer."
+      ],
+      "remember": "Negative WC: model or distress? Check."
+    },
+    {
+      "id": "FIN-009",
+      "topic": "Working capital",
+      "difficulty": 2,
+      "q": "Inventory is $28m and annual COGS is $204.4m. What are days inventory outstanding (DIO)?",
+      "options": [
+        "38 days",
+        "62 days",
+        "50 days",
+        "80 days"
+      ],
+      "answer": 2,
+      "why": "DIO = 28/204.4 x 365 = 50 days.",
+      "whyWrong": [
+        "Inventory/COGS x 365, not revenue.",
+        "Inventory/COGS x 365, not revenue.",
+        "This is the correct answer.",
+        "Inventory/COGS x 365, not revenue."
+      ],
+      "remember": "Inventory days from COGS."
+    },
+    {
+      "id": "FIN-010",
+      "topic": "Forecasting",
+      "difficulty": 1,
+      "q": "Forecast volume is 0.8m units at $125 each. Forecast revenue is:",
+      "options": [
+        "$75m",
+        "$100m",
+        "$125m",
+        "$160m"
+      ],
+      "answer": 1,
+      "why": "Revenue = 0.8m x $125 = $100m.",
+      "whyWrong": [
+        "Multiply units by price.",
+        "This is the correct answer.",
+        "Multiply units by price.",
+        "Multiply units by price."
+      ],
+      "remember": "Volume times price."
+    },
+    {
+      "id": "FIN-011",
+      "topic": "Debt",
+      "difficulty": 2,
+      "q": "A revolving credit facility is mainly used for:",
+      "options": [
+        "Short-term liquidity and working-capital swings",
+        "Permanent equity",
+        "Paying dividends forever",
+        "Avoiding all covenants"
+      ],
+      "answer": 0,
+      "why": "Revolvers flex with seasonal cash needs.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Revolvers flex with seasonal cash needs.",
+        "Incorrect. Revolvers flex with seasonal cash needs.",
+        "Incorrect. Revolvers flex with seasonal cash needs."
+      ],
+      "remember": "Revolver = liquidity buffer."
+    },
+    {
+      "id": "FIN-012",
+      "topic": "Returns",
+      "difficulty": 1,
+      "q": "Net income is $33m and average assets are $550m. What is ROA?",
+      "options": [
+        "4.5%",
+        "7.5%",
+        "9.6%",
+        "6.0%"
+      ],
+      "answer": 3,
+      "why": "ROA = 33/550 = 6.0%.",
+      "whyWrong": [
+        "Net income divided by average assets.",
+        "Net income divided by average assets.",
+        "Net income divided by average assets.",
+        "This is the correct answer."
+      ],
+      "remember": "Return on assets."
+    },
+    {
+      "id": "FIN-013",
+      "topic": "LBO",
+      "difficulty": 2,
+      "q": "EBITDA is $110m and lenders provide 3.5x EBITDA of debt. Debt financing is:",
+      "options": [
+        "$289m",
+        "$481m",
+        "$385m",
+        "$616m"
+      ],
+      "answer": 2,
+      "why": "Debt = 110 x 3.5 = $385m.",
+      "whyWrong": [
+        "Multiply EBITDA by the leverage multiple.",
+        "Multiply EBITDA by the leverage multiple.",
+        "This is the correct answer.",
+        "Multiply EBITDA by the leverage multiple."
+      ],
+      "remember": "Leverage multiple times EBITDA."
+    },
+    {
+      "id": "FIN-014",
+      "topic": "Accounting",
+      "difficulty": 1,
+      "q": "Goodwill arises in an acquisition when purchase price exceeds:",
+      "options": [
+        "Revenue",
+        "Fair value of identifiable net assets acquired",
+        "Cash acquired only",
+        "Share capital"
+      ],
+      "answer": 1,
+      "why": "Goodwill is the residual premium for unidentifiable value.",
+      "whyWrong": [
+        "Incorrect. Goodwill is the residual premium for unidentifiable value.",
+        "This is the correct answer.",
+        "Incorrect. Goodwill is the residual premium for unidentifiable value.",
+        "Incorrect. Goodwill is the residual premium for unidentifiable value."
+      ],
+      "remember": "Goodwill is the residual."
+    },
+    {
+      "id": "FIN-015",
+      "topic": "Credit",
+      "difficulty": 1,
+      "q": "EBIT is $150m and interest expense is $30m. What is interest coverage?",
+      "options": [
+        "5.0x",
+        "-5.0x",
+        "15.0x",
+        "30.0x"
+      ],
+      "answer": 0,
+      "why": "Coverage = 150/30 = 5.0x.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "EBIT divided by interest.",
+        "EBIT divided by interest.",
+        "EBIT divided by interest."
+      ],
+      "remember": "EBIT covers interest how many times?"
+    },
+    {
+      "id": "FIN-016",
+      "topic": "Cash roll-forward",
+      "difficulty": 2,
+      "q": "Beginning cash $80m, CFO $120m, CFI $-70m, CFF -20m. Ending cash is:",
+      "options": [
+        "$82m",
+        "$138m",
+        "$176m",
+        "$110m"
+      ],
+      "answer": 3,
+      "why": "Ending cash = 80 + 120 -70 -20 = $110m.",
+      "whyWrong": [
+        "Respect the signs of investing and financing flows.",
+        "Respect the signs of investing and financing flows.",
+        "Respect the signs of investing and financing flows.",
+        "This is the correct answer."
+      ],
+      "remember": "Add all three cash flows with signs."
+    },
+    {
+      "id": "FIN-017",
+      "topic": "Sensitivity",
+      "difficulty": 3,
+      "q": "A two-variable sensitivity table is best used to show:",
+      "options": [
+        "Exact future value",
+        "Audited results",
+        "How value changes across two key drivers",
+        "Management intent"
+      ],
+      "answer": 2,
+      "why": "Sensitivity shows fragility, not prophecy.",
+      "whyWrong": [
+        "Incorrect. Sensitivity shows fragility, not prophecy.",
+        "Incorrect. Sensitivity shows fragility, not prophecy.",
+        "This is the correct answer.",
+        "Incorrect. Sensitivity shows fragility, not prophecy."
+      ],
+      "remember": "Sensitivity maps fragility."
+    },
+    {
+      "id": "FIN-018",
+      "topic": "Liquidity",
+      "difficulty": 1,
+      "q": "Current assets are $420m and current liabilities are $300m. What is the current ratio?",
+      "options": [
+        "-8.60x",
+        "1.40x",
+        "11.40x",
+        "26.40x"
+      ],
+      "answer": 1,
+      "why": "Current ratio = 420/300 = 1.40x.",
+      "whyWrong": [
+        "Current assets divided by current liabilities.",
+        "This is the correct answer.",
+        "Current assets divided by current liabilities.",
+        "Current assets divided by current liabilities."
+      ],
+      "remember": "Current over current."
+    },
+    {
+      "id": "FIN-019",
+      "topic": "Break-even",
+      "difficulty": 2,
+      "q": "Fixed costs $400k, price $25 per unit, variable cost $15 per unit. Break-even units are:",
+      "options": [
+        "40,000 units",
+        "30,000 units",
+        "50,000 units",
+        "64,000 units"
+      ],
+      "answer": 0,
+      "why": "Break-even = $400,000/($25-$15) = 40,000 units.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Convert fixed costs from $k to $, then divide by price minus variable cost.",
+        "Convert fixed costs from $k to $, then divide by price minus variable cost.",
+        "Convert fixed costs from $k to $, then divide by price minus variable cost."
+      ],
+      "remember": "Fixed over contribution per unit."
+    },
+    {
+      "id": "FIN-020",
+      "topic": "LBO",
+      "difficulty": 2,
+      "q": "In an LBO, sources of funds must equal:",
+      "options": [
+        "Revenue",
+        "EBITDA",
+        "Exit value",
+        "Uses of funds"
+      ],
+      "answer": 3,
+      "why": "Every dollar used to buy the firm must come from a source.",
+      "whyWrong": [
+        "Incorrect. Every dollar used to buy the firm must come from a source.",
+        "Incorrect. Every dollar used to buy the firm must come from a source.",
+        "Incorrect. Every dollar used to buy the firm must come from a source.",
+        "This is the correct answer."
+      ],
+      "remember": "Sources = uses, always."
+    },
+    {
+      "id": "FIN-021",
+      "topic": "Income statement",
+      "difficulty": 1,
+      "q": "Revenue is $720m and COGS is $468m. What is gross profit?",
+      "options": [
+        "$189m",
+        "$315m",
+        "$252m",
+        "$403m"
+      ],
+      "answer": 2,
+      "why": "Gross profit = 720 - 468 = $252m.",
+      "whyWrong": [
+        "Subtract COGS from revenue; do not add them.",
+        "Subtract COGS from revenue; do not add them.",
+        "This is the correct answer.",
+        "Subtract COGS from revenue; do not add them."
+      ],
+      "remember": "Revenue minus COGS."
+    },
+    {
+      "id": "FIN-022",
+      "topic": "Multiples",
+      "difficulty": 1,
+      "q": "Share price is $45 and EPS is $3. What is P/E?",
+      "options": [
+        "11.2x",
+        "15.0x",
+        "18.8x",
+        "24.0x"
+      ],
+      "answer": 1,
+      "why": "P/E = 45/3 = 15.0x.",
+      "whyWrong": [
+        "Share price divided by EPS.",
+        "This is the correct answer.",
+        "Share price divided by EPS.",
+        "Share price divided by EPS."
+      ],
+      "remember": "Price over earnings per share."
+    },
+    {
+      "id": "FIN-023",
+      "topic": "DCF",
+      "difficulty": 1,
+      "q": "Terminal growth above long-run nominal GDP forever is:",
+      "options": [
+        "Generally unsustainable",
+        "Required in every DCF",
+        "Conservative",
+        "Proof of quality"
+      ],
+      "answer": 0,
+      "why": "A firm cannot outgrow the economy forever.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. A firm cannot outgrow the economy forever.",
+        "Incorrect. A firm cannot outgrow the economy forever.",
+        "Incorrect. A firm cannot outgrow the economy forever."
+      ],
+      "remember": "g must stay believable."
+    },
+    {
+      "id": "FIN-024",
+      "topic": "Margins",
+      "difficulty": 1,
+      "q": "Revenue is $500m and EBIT is $75m. What is operating (EBIT) margin?",
+      "options": [
+        "11.2%",
+        "18.8%",
+        "24.0%",
+        "15.0%"
+      ],
+      "answer": 3,
+      "why": "EBIT margin = 75/500 = 15.0%.",
+      "whyWrong": [
+        "Use EBIT in the numerator and revenue in the denominator.",
+        "Use EBIT in the numerator and revenue in the denominator.",
+        "Use EBIT in the numerator and revenue in the denominator.",
+        "This is the correct answer."
+      ],
+      "remember": "Operating margin uses EBIT."
+    },
+    {
+      "id": "FIN-025",
+      "topic": "Valuation",
+      "difficulty": 2,
+      "q": "EV is $900m, debt $300m, cash $100m, shares 100m. What is implied value per share?",
+      "options": [
+        "$5.25",
+        "$8.75",
+        "$7.00",
+        "$11.20"
+      ],
+      "answer": 2,
+      "why": "Equity value = 900-300+100 = $700m; /100m shares = $7.00.",
+      "whyWrong": [
+        "Subtract debt, add cash, then divide by shares.",
+        "Subtract debt, add cash, then divide by shares.",
+        "This is the correct answer.",
+        "Subtract debt, add cash, then divide by shares."
+      ],
+      "remember": "EV to equity, then per share."
+    },
+    {
+      "id": "FIN-026",
+      "topic": "WACC",
+      "difficulty": 3,
+      "q": "WACC weights should ideally reflect:",
+      "options": [
+        "Book equity only",
+        "Target market-value capital structure",
+        "Last year's revenue mix",
+        "Equal weights always"
+      ],
+      "answer": 1,
+      "why": "Investors' required returns apply to market values.",
+      "whyWrong": [
+        "Incorrect. Investors' required returns apply to market values.",
+        "This is the correct answer.",
+        "Incorrect. Investors' required returns apply to market values.",
+        "Incorrect. Investors' required returns apply to market values."
+      ],
+      "remember": "Market weights, not book weights."
+    },
+    {
+      "id": "FIN-027",
+      "topic": "Income statement",
+      "difficulty": 1,
+      "q": "Non-recurring items should be treated in analysis by:",
+      "options": [
+        "Identifying and normalising them transparently",
+        "Deleting all bad news",
+        "Calling every loss one-off",
+        "Ignoring cash effects"
+      ],
+      "answer": 0,
+      "why": "Normalisation must be symmetric and disclosed.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Normalisation must be symmetric and disclosed.",
+        "Incorrect. Normalisation must be symmetric and disclosed.",
+        "Incorrect. Normalisation must be symmetric and disclosed."
+      ],
+      "remember": "Normalise openly, both ways."
+    },
+    {
+      "id": "FIN-028",
+      "topic": "Terminal value",
+      "difficulty": 3,
+      "q": "Final-year FCF is $30m, terminal growth 2%, WACC 9%. What is Gordon terminal value at end of final year?",
+      "options": [
+        "$327.9m",
+        "$546.4m",
+        "$699.4m",
+        "$437.1m"
+      ],
+      "answer": 3,
+      "why": "TV = 30 x 1.02/(0.09-0.02) = $437.1m.",
+      "whyWrong": [
+        "Numerator is next-year FCF; denominator is WACC minus g.",
+        "Numerator is next-year FCF; denominator is WACC minus g.",
+        "Numerator is next-year FCF; denominator is WACC minus g.",
+        "This is the correct answer."
+      ],
+      "remember": "Grow FCF once, divide by WACC-g."
+    },
+    {
+      "id": "FIN-029",
+      "topic": "Forecasting",
+      "difficulty": 2,
+      "q": "A 'plug' in a forecast is dangerous because it:",
+      "options": [
+        "Balances the model transparently",
+        "Is required by accounting standards",
+        "Hides errors instead of explaining them",
+        "Always equals cash"
+      ],
+      "answer": 2,
+      "why": "Plugs force balance and conceal broken links.",
+      "whyWrong": [
+        "Incorrect. Plugs force balance and conceal broken links.",
+        "Incorrect. Plugs force balance and conceal broken links.",
+        "This is the correct answer.",
+        "Incorrect. Plugs force balance and conceal broken links."
+      ],
+      "remember": "If it plugs, it lies."
+    },
+    {
+      "id": "FIN-030",
+      "topic": "Valuation",
+      "difficulty": 3,
+      "q": "A fairness opinion is not the same as:",
+      "options": [
+        "An assessment of financial fairness",
+        "A guarantee that price will create value",
+        "A board support document",
+        "A valuation exercise"
+      ],
+      "answer": 1,
+      "why": "It opines on fairness, not future performance.",
+      "whyWrong": [
+        "Incorrect. It opines on fairness, not future performance.",
+        "This is the correct answer.",
+        "Incorrect. It opines on fairness, not future performance.",
+        "Incorrect. It opines on fairness, not future performance."
+      ],
+      "remember": "Fair is not guaranteed."
+    },
+    {
+      "id": "FIN-031",
+      "topic": "Free cash flow",
+      "difficulty": 1,
+      "q": "Operating cash flow is $180m and capex is $55m. What is simple free cash flow?",
+      "options": [
+        "$125m",
+        "$94m",
+        "$156m",
+        "$200m"
+      ],
+      "answer": 0,
+      "why": "FCF = 180 - 55 = $125m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Subtract capex from operating cash flow.",
+        "Subtract capex from operating cash flow.",
+        "Subtract capex from operating cash flow."
+      ],
+      "remember": "CFO minus capex."
+    },
+    {
+      "id": "FIN-032",
+      "topic": "Cash flow",
+      "difficulty": 1,
+      "q": "Dividends paid are generally:",
+      "options": [
+        "An operating expense in net income",
+        "Part of COGS",
+        "An asset",
+        "A financing cash outflow (presentation can vary by standard)"
+      ],
+      "answer": 3,
+      "why": "Dividends distribute equity capital; they are not an income-statement expense.",
+      "whyWrong": [
+        "Incorrect. Dividends distribute equity capital; they are not an income-statement expense.",
+        "Incorrect. Dividends distribute equity capital; they are not an income-statement expense.",
+        "Incorrect. Dividends distribute equity capital; they are not an income-statement expense.",
+        "This is the correct answer."
+      ],
+      "remember": "Dividends distribute, they do not expense."
+    },
+    {
+      "id": "FIN-033",
+      "topic": "Modeling",
+      "difficulty": 2,
+      "q": "Version control and an assumptions log primarily improve:",
+      "options": [
+        "Share price",
+        "Tax deductibility",
+        "Auditability and reproducibility",
+        "Revenue"
+      ],
+      "answer": 2,
+      "why": "Others must be able to retrace decisions.",
+      "whyWrong": [
+        "Incorrect. Others must be able to retrace decisions.",
+        "Incorrect. Others must be able to retrace decisions.",
+        "This is the correct answer.",
+        "Incorrect. Others must be able to retrace decisions."
+      ],
+      "remember": "If it is not logged, it is folklore."
+    },
+    {
+      "id": "FIN-034",
+      "topic": "CAPM",
+      "difficulty": 2,
+      "q": "Risk-free rate is 5%, beta is 1.5 and equity risk premium is 4%. What is cost of equity under CAPM?",
+      "options": [
+        "8.2%",
+        "11.0%",
+        "13.8%",
+        "17.6%"
+      ],
+      "answer": 1,
+      "why": "Cost of equity = 5 + 1.5 x 4 = 11.0%.",
+      "whyWrong": [
+        "Multiply beta by the equity risk premium, then add Rf.",
+        "This is the correct answer.",
+        "Multiply beta by the equity risk premium, then add Rf.",
+        "Multiply beta by the equity risk premium, then add Rf."
+      ],
+      "remember": "Rf + beta x ERP."
+    },
+    {
+      "id": "FIN-035",
+      "topic": "Balance sheet",
+      "difficulty": 3,
+      "q": "Assets must equal:",
+      "options": [
+        "Liabilities plus equity",
+        "Revenue minus expenses",
+        "Cash plus debt",
+        "Equity minus liabilities"
+      ],
+      "answer": 0,
+      "why": "The accounting equation is Assets = Liabilities + Equity.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. The accounting equation is Assets = Liabilities + Equity.",
+        "Incorrect. The accounting equation is Assets = Liabilities + Equity.",
+        "Incorrect. The accounting equation is Assets = Liabilities + Equity."
+      ],
+      "remember": "A = L + E."
+    },
+    {
+      "id": "FIN-036",
+      "topic": "Balance sheet",
+      "difficulty": 1,
+      "q": "Treasury shares are presented as:",
+      "options": [
+        "An asset at market value",
+        "Revenue",
+        "A liability",
+        "A deduction from equity"
+      ],
+      "answer": 3,
+      "why": "Own shares repurchased reduce equity.",
+      "whyWrong": [
+        "Incorrect. Own shares repurchased reduce equity.",
+        "Incorrect. Own shares repurchased reduce equity.",
+        "Incorrect. Own shares repurchased reduce equity.",
+        "This is the correct answer."
+      ],
+      "remember": "Treasury shares shrink equity."
+    },
+    {
+      "id": "FIN-037",
+      "topic": "IRR",
+      "difficulty": 3,
+      "q": "An investment of $200m returns a single $242m after 2 years, with no other cash flows. What is IRR?",
+      "options": [
+        "7.5%",
+        "12.5%",
+        "10.0%",
+        "16.0%"
+      ],
+      "answer": 2,
+      "why": "IRR = (242/200)^(1/2) - 1 = 10.0%.",
+      "whyWrong": [
+        "Use the nth root of FV/PV minus one.",
+        "Use the nth root of FV/PV minus one.",
+        "This is the correct answer.",
+        "Use the nth root of FV/PV minus one."
+      ],
+      "remember": "Single-flow IRR is a CAGR."
+    },
+    {
+      "id": "FIN-038",
+      "topic": "Three statements",
+      "difficulty": 2,
+      "q": "Net income most directly increases which balance-sheet account, before dividends?",
+      "options": [
+        "Share capital",
+        "Retained earnings",
+        "Accounts payable",
+        "Inventory"
+      ],
+      "answer": 1,
+      "why": "Profit retained in the business accumulates in retained earnings.",
+      "whyWrong": [
+        "Incorrect. Profit retained in the business accumulates in retained earnings.",
+        "This is the correct answer.",
+        "Incorrect. Profit retained in the business accumulates in retained earnings.",
+        "Incorrect. Profit retained in the business accumulates in retained earnings."
+      ],
+      "remember": "Profit retained, retained earnings."
+    },
+    {
+      "id": "FIN-039",
+      "topic": "Valuation",
+      "difficulty": 3,
+      "q": "Control premium in acquisitions reflects value of:",
+      "options": [
+        "Control and expected synergies to the buyer",
+        "Minority illiquidity only",
+        "Book value",
+        "Tax losses always"
+      ],
+      "answer": 0,
+      "why": "Buyers pay for control and synergy potential.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Buyers pay for control and synergy potential.",
+        "Incorrect. Buyers pay for control and synergy potential.",
+        "Incorrect. Buyers pay for control and synergy potential."
+      ],
+      "remember": "Control costs extra."
+    },
+    {
+      "id": "FIN-040",
+      "topic": "Time value",
+      "difficulty": 2,
+      "q": "What is the present value of $121m received in 2 years at a 10% discount rate?",
+      "options": [
+        "$75.0m",
+        "$125.0m",
+        "$160.0m",
+        "$100.0m"
+      ],
+      "answer": 3,
+      "why": "PV = 121/(1+0.10)^2 = $100.0m.",
+      "whyWrong": [
+        "PV = FV/(1+r)^n.",
+        "PV = FV/(1+r)^n.",
+        "PV = FV/(1+r)^n.",
+        "This is the correct answer."
+      ],
+      "remember": "Discount future cash back."
+    },
+    {
+      "id": "FIN-041",
+      "topic": "Returns",
+      "difficulty": 2,
+      "q": "NOPAT $90m and invested capital $600m. ROIC is:",
+      "options": [
+        "11.2%",
+        "18.8%",
+        "15.0%",
+        "24.0%"
+      ],
+      "answer": 2,
+      "why": "ROIC = 90/600 = 15.0%.",
+      "whyWrong": [
+        "Use after-tax operating profit, not net income.",
+        "Use after-tax operating profit, not net income.",
+        "This is the correct answer.",
+        "Use after-tax operating profit, not net income."
+      ],
+      "remember": "NOPAT over invested capital."
+    },
+    {
+      "id": "FIN-042",
+      "topic": "Risk",
+      "difficulty": 2,
+      "q": "Systematic risk cannot be removed by:",
+      "options": [
+        "Holding the market portfolio",
+        "Diversification alone",
+        "Lower beta assets",
+        "Hedging in some cases"
+      ],
+      "answer": 1,
+      "why": "Market-wide risk remains in a diversified portfolio.",
+      "whyWrong": [
+        "Incorrect. Market-wide risk remains in a diversified portfolio.",
+        "This is the correct answer.",
+        "Incorrect. Market-wide risk remains in a diversified portfolio.",
+        "Incorrect. Market-wide risk remains in a diversified portfolio."
+      ],
+      "remember": "Market risk stays."
+    },
+    {
+      "id": "FIN-043",
+      "topic": "Growth",
+      "difficulty": 1,
+      "q": "Revenue rises from $80m to $100m. What is revenue growth?",
+      "options": [
+        "25.0%",
+        "18.8%",
+        "31.2%",
+        "40.0%"
+      ],
+      "answer": 0,
+      "why": "Growth = (100-80)/80 = 25.0%.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Divide the increase by the starting revenue.",
+        "Divide the increase by the starting revenue.",
+        "Divide the increase by the starting revenue."
+      ],
+      "remember": "Change over starting value."
+    },
+    {
+      "id": "FIN-044",
+      "topic": "Tax shield",
+      "difficulty": 2,
+      "q": "Interest expense $120m and tax rate 30%. Annual interest tax shield is:",
+      "options": [
+        "$27m",
+        "$45m",
+        "$58m",
+        "$36m"
+      ],
+      "answer": 3,
+      "why": "Tax shield = 120 x 30% = $36m.",
+      "whyWrong": [
+        "Multiply interest by the tax rate.",
+        "Multiply interest by the tax rate.",
+        "Multiply interest by the tax rate.",
+        "This is the correct answer."
+      ],
+      "remember": "Interest times tax rate."
+    },
+    {
+      "id": "FIN-045",
+      "topic": "Ratios",
+      "difficulty": 1,
+      "q": "Asset turnover measures:",
+      "options": [
+        "Profit per share",
+        "Debt per equity",
+        "Revenue generated per unit of assets",
+        "Cash per employee"
+      ],
+      "answer": 2,
+      "why": "Turnover = revenue / assets.",
+      "whyWrong": [
+        "Incorrect. Turnover = revenue / assets.",
+        "Incorrect. Turnover = revenue / assets.",
+        "This is the correct answer.",
+        "Incorrect. Turnover = revenue / assets."
+      ],
+      "remember": "Turnover = sales from assets."
+    },
+    {
+      "id": "FIN-046",
+      "topic": "Working capital",
+      "difficulty": 2,
+      "q": "DIO is 65 days, DSO is 35 days and DPO is 45 days. What is the cash conversion cycle?",
+      "options": [
+        "41 days",
+        "55 days",
+        "69 days",
+        "88 days"
+      ],
+      "answer": 1,
+      "why": "CCC = 65 + 35 - 45 = 55 days.",
+      "whyWrong": [
+        "CCC = DIO + DSO - DPO.",
+        "This is the correct answer.",
+        "CCC = DIO + DSO - DPO.",
+        "CCC = DIO + DSO - DPO."
+      ],
+      "remember": "Add stock and receivables, subtract payables."
+    },
+    {
+      "id": "FIN-047",
+      "topic": "Forecasting",
+      "difficulty": 2,
+      "q": "Forecast revenue $450m and COGS is 60% of revenue. Forecast gross profit is:",
+      "options": [
+        "$180m",
+        "$135m",
+        "$225m",
+        "$288m"
+      ],
+      "answer": 0,
+      "why": "Gross profit = 450 x 0.40 = $180m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Apply gross margin percentage to revenue.",
+        "Apply gross margin percentage to revenue.",
+        "Apply gross margin percentage to revenue."
+      ],
+      "remember": "Gross margin is 100% minus COGS %."
+    },
+    {
+      "id": "FIN-048",
+      "topic": "Debt",
+      "difficulty": 3,
+      "q": "Fixed-charge coverage is stricter than interest coverage because it also includes items such as:",
+      "options": [
+        "Revenue",
+        "Goodwill",
+        "Share price",
+        "Scheduled principal and lease payments"
+      ],
+      "answer": 3,
+      "why": "Debt service is more than interest.",
+      "whyWrong": [
+        "Incorrect. Debt service is more than interest.",
+        "Incorrect. Debt service is more than interest.",
+        "Incorrect. Debt service is more than interest.",
+        "This is the correct answer."
+      ],
+      "remember": "Principal counts too."
+    },
+    {
+      "id": "FIN-049",
+      "topic": "Working capital",
+      "difficulty": 2,
+      "q": "Receivables are $60m and annual revenue is $730m. What are days sales outstanding (DSO)?",
+      "options": [
+        "22 days",
+        "38 days",
+        "30 days",
+        "48 days"
+      ],
+      "answer": 2,
+      "why": "DSO = 60/730 x 365 = 30 days.",
+      "whyWrong": [
+        "Receivables/revenue x 365.",
+        "Receivables/revenue x 365.",
+        "This is the correct answer.",
+        "Receivables/revenue x 365."
+      ],
+      "remember": "Receivables days from revenue."
+    },
+    {
+      "id": "FIN-050",
+      "topic": "LBO",
+      "difficulty": 2,
+      "q": "Purchase price (uses, simplified) $800m, debt $400m, rollover equity $100m, no fees. Sponsor equity required is:",
+      "options": [
+        "$225m",
+        "$300m",
+        "$375m",
+        "$480m"
+      ],
+      "answer": 1,
+      "why": "Sponsor equity = 800 - 400 - 100 = $300m.",
+      "whyWrong": [
+        "Subtract debt and rollover from uses.",
+        "This is the correct answer.",
+        "Subtract debt and rollover from uses.",
+        "Subtract debt and rollover from uses."
+      ],
+      "remember": "Uses minus other sources."
+    },
+    {
+      "id": "FIN-051",
+      "topic": "Cash flow",
+      "difficulty": 2,
+      "q": "Share-based compensation is non-cash but still matters because it:",
+      "options": [
+        "Dilutes existing shareholders",
+        "Creates cash",
+        "Reduces share count",
+        "Is not a real cost"
+      ],
+      "answer": 0,
+      "why": "Dilution is an economic cost even without cash leaving.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Dilution is an economic cost even without cash leaving.",
+        "Incorrect. Dilution is an economic cost even without cash leaving.",
+        "Incorrect. Dilution is an economic cost even without cash leaving."
+      ],
+      "remember": "Non-cash is not costless."
+    },
+    {
+      "id": "FIN-052",
+      "topic": "Credit",
+      "difficulty": 1,
+      "q": "EBIT is $210m and interest expense is $60m. What is interest coverage?",
+      "options": [
+        "-6.5x",
+        "13.5x",
+        "28.5x",
+        "3.5x"
+      ],
+      "answer": 3,
+      "why": "Coverage = 210/60 = 3.5x.",
+      "whyWrong": [
+        "EBIT divided by interest.",
+        "EBIT divided by interest.",
+        "EBIT divided by interest.",
+        "This is the correct answer."
+      ],
+      "remember": "EBIT covers interest how many times?"
+    },
+    {
+      "id": "FIN-053",
+      "topic": "Cash roll-forward",
+      "difficulty": 2,
+      "q": "Beginning cash $200m, CFO $150m, CFI $-180m, CFF +30m. Ending cash is:",
+      "options": [
+        "$150m",
+        "$250m",
+        "$200m",
+        "$320m"
+      ],
+      "answer": 2,
+      "why": "Ending cash = 200 + 150 -180 +30 = $200m.",
+      "whyWrong": [
+        "Respect the signs of investing and financing flows.",
+        "Respect the signs of investing and financing flows.",
+        "This is the correct answer.",
+        "Respect the signs of investing and financing flows."
+      ],
+      "remember": "Add all three cash flows with signs."
+    },
+    {
+      "id": "FIN-054",
+      "topic": "Scenarios",
+      "difficulty": 1,
+      "q": "A downside scenario should be:",
+      "options": [
+        "Every input at its worst possible value",
+        "A coherent set of weaker drivers",
+        "Identical to base case",
+        "Hidden from decision-makers"
+      ],
+      "answer": 1,
+      "why": "Coherent downside cases inform risk without fantasy stacking.",
+      "whyWrong": [
+        "Incorrect. Coherent downside cases inform risk without fantasy stacking.",
+        "This is the correct answer.",
+        "Incorrect. Coherent downside cases inform risk without fantasy stacking.",
+        "Incorrect. Coherent downside cases inform risk without fantasy stacking."
+      ],
+      "remember": "Downside, but coherent."
+    },
+    {
+      "id": "FIN-055",
+      "topic": "Liquidity",
+      "difficulty": 2,
+      "q": "Current assets are $150m including inventory of $45m. Current liabilities are $75m. What is the quick ratio?",
+      "options": [
+        "1.40x",
+        "-8.60x",
+        "11.40x",
+        "26.40x"
+      ],
+      "answer": 0,
+      "why": "Quick ratio = (150-45)/75 = 1.40x.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Remove inventory before dividing by current liabilities.",
+        "Remove inventory before dividing by current liabilities.",
+        "Remove inventory before dividing by current liabilities."
+      ],
+      "remember": "Quick excludes inventory."
+    },
+    {
+      "id": "FIN-056",
+      "topic": "Depreciation",
+      "difficulty": 1,
+      "q": "Asset cost $240m, salvage $0m, life 8 years. Straight-line depreciation per year is:",
+      "options": [
+        "$22m",
+        "$38m",
+        "$48m",
+        "$30m"
+      ],
+      "answer": 3,
+      "why": "Depreciation = (240-0)/8 = $30m.",
+      "whyWrong": [
+        "Subtract salvage, then divide by life.",
+        "Subtract salvage, then divide by life.",
+        "Subtract salvage, then divide by life.",
+        "This is the correct answer."
+      ],
+      "remember": "Depreciable amount over life."
+    },
+    {
+      "id": "FIN-057",
+      "topic": "LBO",
+      "difficulty": 3,
+      "q": "Leverage in an LBO primarily magnifies:",
+      "options": [
+        "Revenue recognition",
+        "Tax law",
+        "Equity gains and equity losses",
+        "Working capital only"
+      ],
+      "answer": 2,
+      "why": "Debt is fixed; equity absorbs the swing.",
+      "whyWrong": [
+        "Incorrect. Debt is fixed; equity absorbs the swing.",
+        "Incorrect. Debt is fixed; equity absorbs the swing.",
+        "This is the correct answer.",
+        "Incorrect. Debt is fixed; equity absorbs the swing."
+      ],
+      "remember": "Leverage magnifies both ways."
+    },
+    {
+      "id": "FIN-058",
+      "topic": "Income statement",
+      "difficulty": 1,
+      "q": "Revenue is $95m and COGS is $57m. What is gross profit?",
+      "options": [
+        "$28m",
+        "$38m",
+        "$48m",
+        "$61m"
+      ],
+      "answer": 1,
+      "why": "Gross profit = 95 - 57 = $38m.",
+      "whyWrong": [
+        "Subtract COGS from revenue; do not add them.",
+        "This is the correct answer.",
+        "Subtract COGS from revenue; do not add them.",
+        "Subtract COGS from revenue; do not add them."
+      ],
+      "remember": "Revenue minus COGS."
+    },
+    {
+      "id": "FIN-059",
+      "topic": "Dividends",
+      "difficulty": 1,
+      "q": "Dividend per share is $2 and share price is $50. What is dividend yield?",
+      "options": [
+        "4.0%",
+        "-6.0%",
+        "14.0%",
+        "29.0%"
+      ],
+      "answer": 0,
+      "why": "Yield = 2/50 = 4.0%.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "DPS divided by share price.",
+        "DPS divided by share price.",
+        "DPS divided by share price."
+      ],
+      "remember": "Dividend over price."
+    },
+    {
+      "id": "FIN-060",
+      "topic": "Multiples",
+      "difficulty": 2,
+      "q": "EV/EBITDA is preferred over P/E for comparing firms with different:",
+      "options": [
+        "Revenue currencies only",
+        "Employee counts",
+        "Audit firms",
+        "Capital structures"
+      ],
+      "answer": 3,
+      "why": "EV and EBITDA are both before financing structure effects.",
+      "whyWrong": [
+        "Incorrect. EV and EBITDA are both before financing structure effects.",
+        "Incorrect. EV and EBITDA are both before financing structure effects.",
+        "Incorrect. EV and EBITDA are both before financing structure effects.",
+        "This is the correct answer."
+      ],
+      "remember": "EV matches EBITDA."
+    },
+    {
+      "id": "FIN-061",
+      "topic": "Margins",
+      "difficulty": 1,
+      "q": "Revenue is $300m and EBIT is $36m. What is operating (EBIT) margin?",
+      "options": [
+        "9.0%",
+        "15.0%",
+        "12.0%",
+        "19.2%"
+      ],
+      "answer": 2,
+      "why": "EBIT margin = 36/300 = 12.0%.",
+      "whyWrong": [
+        "Use EBIT in the numerator and revenue in the denominator.",
+        "Use EBIT in the numerator and revenue in the denominator.",
+        "This is the correct answer.",
+        "Use EBIT in the numerator and revenue in the denominator."
+      ],
+      "remember": "Operating margin uses EBIT."
+    },
+    {
+      "id": "FIN-062",
+      "topic": "Valuation",
+      "difficulty": 2,
+      "q": "EV is $650m, debt $200m, cash $50m, shares 50m. What is implied value per share?",
+      "options": [
+        "$7.50",
+        "$10.00",
+        "$12.50",
+        "$16.00"
+      ],
+      "answer": 1,
+      "why": "Equity value = 650-200+50 = $500m; /50m shares = $10.00.",
+      "whyWrong": [
+        "Subtract debt, add cash, then divide by shares.",
+        "This is the correct answer.",
+        "Subtract debt, add cash, then divide by shares.",
+        "Subtract debt, add cash, then divide by shares."
+      ],
+      "remember": "EV to equity, then per share."
+    },
+    {
+      "id": "FIN-063",
+      "topic": "WACC",
+      "difficulty": 1,
+      "q": "The after-tax cost of debt is used because:",
+      "options": [
+        "Interest is usually tax-deductible",
+        "Debt is risk-free",
+        "Equity is tax-deductible",
+        "Tax raises cash interest"
+      ],
+      "answer": 0,
+      "why": "The tax shield lowers the effective cost of debt.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. The tax shield lowers the effective cost of debt.",
+        "Incorrect. The tax shield lowers the effective cost of debt.",
+        "Incorrect. The tax shield lowers the effective cost of debt."
+      ],
+      "remember": "Interest shield, cheaper debt."
+    },
+    {
+      "id": "FIN-064",
+      "topic": "Modeling",
+      "difficulty": 2,
+      "q": "The best check that a DCF share price is plausible includes:",
+      "options": [
+        "One exact decimal answer",
+        "Management approval",
+        "A colourful chart",
+        "Implied multiples and sensitivity ranges"
+      ],
+      "answer": 3,
+      "why": "Cross-checks expose heroic assumptions.",
+      "whyWrong": [
+        "Incorrect. Cross-checks expose heroic assumptions.",
+        "Incorrect. Cross-checks expose heroic assumptions.",
+        "Incorrect. Cross-checks expose heroic assumptions.",
+        "This is the correct answer."
+      ],
+      "remember": "One number is a claim; ranges are analysis."
+    },
+    {
+      "id": "FIN-065",
+      "topic": "Multiples",
+      "difficulty": 1,
+      "q": "EBITDA is $90m and EV/EBITDA is 8.0x. What is enterprise value?",
+      "options": [
+        "$540m",
+        "$900m",
+        "$720m",
+        "$1,152m"
+      ],
+      "answer": 2,
+      "why": "EV = 90 x 8 = $720m.",
+      "whyWrong": [
+        "Multiply EBITDA by the EV/EBITDA multiple.",
+        "Multiply EBITDA by the EV/EBITDA multiple.",
+        "This is the correct answer.",
+        "Multiply EBITDA by the EV/EBITDA multiple."
+      ],
+      "remember": "Multiple times EBITDA."
+    },
+    {
+      "id": "FIN-066",
+      "topic": "Time value",
+      "difficulty": 3,
+      "q": "If the discount rate rises, the present value of a fixed future cash flow:",
+      "options": [
+        "Rises",
+        "Falls",
+        "Stays identical",
+        "Becomes negative automatically"
+      ],
+      "answer": 1,
+      "why": "Higher discounting penalises future cash more heavily.",
+      "whyWrong": [
+        "Incorrect. Higher discounting penalises future cash more heavily.",
+        "This is the correct answer.",
+        "Incorrect. Higher discounting penalises future cash more heavily.",
+        "Incorrect. Higher discounting penalises future cash more heavily."
+      ],
+      "remember": "Rate up, PV down."
+    },
+    {
+      "id": "FIN-067",
+      "topic": "Forecasting",
+      "difficulty": 1,
+      "q": "Triangulating a forecast means checking it against:",
+      "options": [
+        "Capacity, market size, history and unit economics",
+        "Only management hope",
+        "One ratio",
+        "The exit multiple"
+      ],
+      "answer": 0,
+      "why": "Independent checks catch fantasy growth.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Independent checks catch fantasy growth.",
+        "Incorrect. Independent checks catch fantasy growth.",
+        "Incorrect. Independent checks catch fantasy growth."
+      ],
+      "remember": "Triangulate or hallucinate."
+    },
+    {
+      "id": "FIN-068",
+      "topic": "Free cash flow",
+      "difficulty": 1,
+      "q": "Operating cash flow is $320m and capex is $110m. What is simple free cash flow?",
+      "options": [
+        "$158m",
+        "$262m",
+        "$336m",
+        "$210m"
+      ],
+      "answer": 3,
+      "why": "FCF = 320 - 110 = $210m.",
+      "whyWrong": [
+        "Subtract capex from operating cash flow.",
+        "Subtract capex from operating cash flow.",
+        "Subtract capex from operating cash flow.",
+        "This is the correct answer."
+      ],
+      "remember": "CFO minus capex."
+    },
+    {
+      "id": "FIN-069",
+      "topic": "Ratios",
+      "difficulty": 2,
+      "q": "A rising ROE driven only by more debt is best described as:",
+      "options": [
+        "Pure operating improvement",
+        "Impossible",
+        "Leverage-driven, with higher risk",
+        "Proof of higher cash flow"
+      ],
+      "answer": 2,
+      "why": "DuPont leverage can lift ROE while increasing financial risk.",
+      "whyWrong": [
+        "Incorrect. DuPont leverage can lift ROE while increasing financial risk.",
+        "Incorrect. DuPont leverage can lift ROE while increasing financial risk.",
+        "This is the correct answer.",
+        "Incorrect. DuPont leverage can lift ROE while increasing financial risk."
+      ],
+      "remember": "ROE up? Ask which DuPont lever moved."
+    },
+    {
+      "id": "FIN-070",
+      "topic": "Cash flow",
+      "difficulty": 3,
+      "q": "Cash conversion improves when a firm:",
+      "options": [
+        "Delays customer invoices",
+        "Collects faster, holds less inventory, or pays suppliers on better terms",
+        "Builds obsolete stock",
+        "Pays suppliers instantly always"
+      ],
+      "answer": 1,
+      "why": "Shorter cycle frees cash.",
+      "whyWrong": [
+        "Incorrect. Shorter cycle frees cash.",
+        "This is the correct answer.",
+        "Incorrect. Shorter cycle frees cash.",
+        "Incorrect. Shorter cycle frees cash."
+      ],
+      "remember": "Collect fast, stock lean."
+    },
+    {
+      "id": "FIN-071",
+      "topic": "WACC",
+      "difficulty": 1,
+      "q": "Pre-tax cost of debt is 8% and tax rate is 20%. What is after-tax cost of debt?",
+      "options": [
+        "6.40%",
+        "4.80%",
+        "8.00%",
+        "10.24%"
+      ],
+      "answer": 0,
+      "why": "After-tax cost = 8% x (1-0.20) = 6.40%.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Multiply by (1 - tax rate).",
+        "Multiply by (1 - tax rate).",
+        "Multiply by (1 - tax rate)."
+      ],
+      "remember": "Debt cost after tax shield."
+    },
+    {
+      "id": "FIN-072",
+      "topic": "Working capital",
+      "difficulty": 1,
+      "q": "An increase in accounts receivable, all else equal, does what to operating cash flow?",
+      "options": [
+        "Increases it",
+        "No effect ever",
+        "Converts it to equity",
+        "Reduces it"
+      ],
+      "answer": 3,
+      "why": "Sales recognised but not yet collected consume cash relative to profit.",
+      "whyWrong": [
+        "Incorrect. Sales recognised but not yet collected consume cash relative to profit.",
+        "Incorrect. Sales recognised but not yet collected consume cash relative to profit.",
+        "Incorrect. Sales recognised but not yet collected consume cash relative to profit.",
+        "This is the correct answer."
+      ],
+      "remember": "Uncollected sales are not cash."
+    },
+    {
+      "id": "FIN-073",
+      "topic": "Multiples",
+      "difficulty": 2,
+      "q": "Price-to-book is most informative for firms where:",
+      "options": [
+        "Brands dominate and assets are minimal",
+        "Earnings are negative forever",
+        "Assets and book equity drive value, such as banks",
+        "Cash is the only asset"
+      ],
+      "answer": 2,
+      "why": "Book value matters when balance sheet is the business.",
+      "whyWrong": [
+        "Incorrect. Book value matters when balance sheet is the business.",
+        "Incorrect. Book value matters when balance sheet is the business.",
+        "This is the correct answer.",
+        "Incorrect. Book value matters when balance sheet is the business."
+      ],
+      "remember": "Banks: book matters."
+    },
+    {
+      "id": "FIN-074",
+      "topic": "Payback",
+      "difficulty": 1,
+      "q": "A project costs $120m and generates even cash flow of $40m per year. What is simple payback?",
+      "options": [
+        "-7.0 years",
+        "3.0 years",
+        "13.0 years",
+        "28.0 years"
+      ],
+      "answer": 1,
+      "why": "Payback = 120/40 = 3.0 years.",
+      "whyWrong": [
+        "Initial cost divided by annual cash flow.",
+        "This is the correct answer.",
+        "Initial cost divided by annual cash flow.",
+        "Initial cost divided by annual cash flow."
+      ],
+      "remember": "Cost over annual cash."
+    },
+    {
+      "id": "FIN-075",
+      "topic": "Three statements",
+      "difficulty": 3,
+      "q": "Depreciation is added back in operating cash flow mainly because it is:",
+      "options": [
+        "A non-cash expense",
+        "A financing inflow",
+        "Revenue",
+        "Always tax-free"
+      ],
+      "answer": 0,
+      "why": "Depreciation reduced net income without a current cash outflow.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Depreciation reduced net income without a current cash outflow.",
+        "Incorrect. Depreciation reduced net income without a current cash outflow.",
+        "Incorrect. Depreciation reduced net income without a current cash outflow."
+      ],
+      "remember": "Non-cash back, cash reality forward."
+    },
+    {
+      "id": "FIN-076",
+      "topic": "Credit",
+      "difficulty": 1,
+      "q": "A covenant breach typically allows lenders to:",
+      "options": [
+        "Own the equity automatically in all cases",
+        "Ignore the loan",
+        "Raise revenue",
+        "Demand remedies, fees, or repayment under the agreement"
+      ],
+      "answer": 3,
+      "why": "Covenants give lenders contractual leverage.",
+      "whyWrong": [
+        "Incorrect. Covenants give lenders contractual leverage.",
+        "Incorrect. Covenants give lenders contractual leverage.",
+        "Incorrect. Covenants give lenders contractual leverage.",
+        "This is the correct answer."
+      ],
+      "remember": "Breach gives lenders a seat at the table."
+    },
+    {
+      "id": "FIN-077",
+      "topic": "Time value",
+      "difficulty": 2,
+      "q": "What is the present value of $110.25m received in 2 years at a 5% discount rate?",
+      "options": [
+        "$75.0m",
+        "$125.0m",
+        "$100.0m",
+        "$160.0m"
+      ],
+      "answer": 2,
+      "why": "PV = 110.25/(1+0.05)^2 = $100.0m.",
+      "whyWrong": [
+        "PV = FV/(1+r)^n.",
+        "PV = FV/(1+r)^n.",
+        "This is the correct answer.",
+        "PV = FV/(1+r)^n."
+      ],
+      "remember": "Discount future cash back."
+    },
+    {
+      "id": "FIN-078",
+      "topic": "Returns",
+      "difficulty": 2,
+      "q": "NOPAT $66m and invested capital $550m. ROIC is:",
+      "options": [
+        "9.0%",
+        "12.0%",
+        "15.0%",
+        "19.2%"
+      ],
+      "answer": 1,
+      "why": "ROIC = 66/550 = 12.0%.",
+      "whyWrong": [
+        "Use after-tax operating profit, not net income.",
+        "This is the correct answer.",
+        "Use after-tax operating profit, not net income.",
+        "Use after-tax operating profit, not net income."
+      ],
+      "remember": "NOPAT over invested capital."
+    },
+    {
+      "id": "FIN-079",
+      "topic": "Modeling",
+      "difficulty": 3,
+      "q": "Circularity in a model (interest on average debt) is best handled by:",
+      "options": [
+        "A controlled iteration switch or algebraic solution, documented",
+        "Deleting interest",
+        "Plugging cash",
+        "Ignoring debt"
+      ],
+      "answer": 0,
+      "why": "Circular refs need deliberate, auditable handling.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Circular refs need deliberate, auditable handling.",
+        "Incorrect. Circular refs need deliberate, auditable handling.",
+        "Incorrect. Circular refs need deliberate, auditable handling."
+      ],
+      "remember": "Break the circle on purpose."
+    },
+    {
+      "id": "FIN-080",
+      "topic": "Growth",
+      "difficulty": 3,
+      "q": "Revenue grows from $200m to $292.82m over 4 years. What is CAGR?",
+      "options": [
+        "7.5%",
+        "12.5%",
+        "16.0%",
+        "10.0%"
+      ],
+      "answer": 3,
+      "why": "CAGR = (292.82/200)^(1/4) - 1 = 10.0%.",
+      "whyWrong": [
+        "Use the nth root, not total growth divided by years.",
+        "Use the nth root, not total growth divided by years.",
+        "Use the nth root, not total growth divided by years.",
+        "This is the correct answer."
+      ],
+      "remember": "CAGR is geometric, not average growth."
+    },
+    {
+      "id": "FIN-081",
+      "topic": "Bonds",
+      "difficulty": 2,
+      "q": "A bond pays $6 annual coupon and trades at $120. Current yield is:",
+      "options": [
+        "-5.00%",
+        "15.00%",
+        "5.00%",
+        "30.00%"
+      ],
+      "answer": 2,
+      "why": "Current yield = 6/120 = 5.00%.",
+      "whyWrong": [
+        "Annual coupon divided by market price.",
+        "Annual coupon divided by market price.",
+        "This is the correct answer.",
+        "Annual coupon divided by market price."
+      ],
+      "remember": "Coupon over price."
+    },
+    {
+      "id": "FIN-082",
+      "topic": "Margins",
+      "difficulty": 2,
+      "q": "Gross margin expansion with falling revenue could indicate:",
+      "options": [
+        "Guaranteed growth",
+        "Price/mix improvement or cost cuts, but shrinking scale",
+        "Higher cash automatically",
+        "Lower quality always"
+      ],
+      "answer": 1,
+      "why": "Margin % and absolute profit must be read together.",
+      "whyWrong": [
+        "Incorrect. Margin % and absolute profit must be read together.",
+        "This is the correct answer.",
+        "Incorrect. Margin % and absolute profit must be read together.",
+        "Incorrect. Margin % and absolute profit must be read together."
+      ],
+      "remember": "Percent up, pounds? Check both."
+    },
+    {
+      "id": "FIN-083",
+      "topic": "Working capital",
+      "difficulty": 1,
+      "q": "Operating working capital: receivables $80m, inventory $55m, payables $40m. What is operating working capital?",
+      "options": [
+        "$95m",
+        "$71m",
+        "$119m",
+        "$152m"
+      ],
+      "answer": 0,
+      "why": "OWC = 80 + 55 - 40 = $95m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Add receivables and inventory, subtract payables.",
+        "Add receivables and inventory, subtract payables.",
+        "Add receivables and inventory, subtract payables."
+      ],
+      "remember": "Receivables + inventory - payables."
+    },
+    {
+      "id": "FIN-084",
+      "topic": "Sensitivity",
+      "difficulty": 2,
+      "q": "Sales rise $100m with 40% contribution margin and no extra fixed cost. Incremental EBITDA is:",
+      "options": [
+        "$30m",
+        "$50m",
+        "$64m",
+        "$40m"
+      ],
+      "answer": 3,
+      "why": "Incremental EBITDA = 100 x 40% = $40m.",
+      "whyWrong": [
+        "Only contribution margin on extra sales drops through.",
+        "Only contribution margin on extra sales drops through.",
+        "Only contribution margin on extra sales drops through.",
+        "This is the correct answer."
+      ],
+      "remember": "Incremental sales times contribution."
+    },
+    {
+      "id": "FIN-085",
+      "topic": "Equity",
+      "difficulty": 1,
+      "q": "Share buybacks reduce share count and can raise EPS even if:",
+      "options": [
+        "Revenue doubles",
+        "Debt disappears",
+        "Net income is unchanged",
+        "Tax is abolished"
+      ],
+      "answer": 2,
+      "why": "EPS = earnings / fewer shares.",
+      "whyWrong": [
+        "Incorrect. EPS = earnings / fewer shares.",
+        "Incorrect. EPS = earnings / fewer shares.",
+        "This is the correct answer.",
+        "Incorrect. EPS = earnings / fewer shares."
+      ],
+      "remember": "Fewer shares, higher EPS."
+    },
+    {
+      "id": "FIN-086",
+      "topic": "Working capital",
+      "difficulty": 2,
+      "q": "Receivables are $90m and annual revenue is $1095m. What are days sales outstanding (DSO)?",
+      "options": [
+        "22 days",
+        "30 days",
+        "38 days",
+        "48 days"
+      ],
+      "answer": 1,
+      "why": "DSO = 90/1095 x 365 = 30 days.",
+      "whyWrong": [
+        "Receivables/revenue x 365.",
+        "This is the correct answer.",
+        "Receivables/revenue x 365.",
+        "Receivables/revenue x 365."
+      ],
+      "remember": "Receivables days from revenue."
+    },
+    {
+      "id": "FIN-087",
+      "topic": "LBO",
+      "difficulty": 2,
+      "q": "Purchase price (uses, simplified) $500m, debt $250m, rollover equity $50m, no fees. Sponsor equity required is:",
+      "options": [
+        "$200m",
+        "$150m",
+        "$250m",
+        "$320m"
+      ],
+      "answer": 0,
+      "why": "Sponsor equity = 500 - 250 - 50 = $200m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Subtract debt and rollover from uses.",
+        "Subtract debt and rollover from uses.",
+        "Subtract debt and rollover from uses."
+      ],
+      "remember": "Uses minus other sources."
+    },
+    {
+      "id": "FIN-088",
+      "topic": "Valuation",
+      "difficulty": 3,
+      "q": "A DCF is most sensitive to assumptions when:",
+      "options": [
+        "Cash flows are next month",
+        "WACC is zero",
+        "There is no growth",
+        "Terminal value dominates total value"
+      ],
+      "answer": 3,
+      "why": "Distant value compounds small assumption changes.",
+      "whyWrong": [
+        "Incorrect. Distant value compounds small assumption changes.",
+        "Incorrect. Distant value compounds small assumption changes.",
+        "Incorrect. Distant value compounds small assumption changes.",
+        "This is the correct answer."
+      ],
+      "remember": "Distant value, delicate value."
+    },
+    {
+      "id": "FIN-089",
+      "topic": "Returns",
+      "difficulty": 1,
+      "q": "Net income is $45m and average equity is $300m. What is ROE?",
+      "options": [
+        "11.2%",
+        "18.8%",
+        "15.0%",
+        "24.0%"
+      ],
+      "answer": 2,
+      "why": "ROE = 45/300 = 15.0%.",
+      "whyWrong": [
+        "Net income divided by average equity.",
+        "Net income divided by average equity.",
+        "This is the correct answer.",
+        "Net income divided by average equity."
+      ],
+      "remember": "Return on equity."
+    },
+    {
+      "id": "FIN-090",
+      "topic": "Credit",
+      "difficulty": 2,
+      "q": "Cash available for debt service is $120m and debt service is $80m. What is DSCR?",
+      "options": [
+        "-8.50x",
+        "1.50x",
+        "11.50x",
+        "26.50x"
+      ],
+      "answer": 1,
+      "why": "DSCR = 120/80 = 1.50x.",
+      "whyWrong": [
+        "CFADS divided by total debt service.",
+        "This is the correct answer.",
+        "CFADS divided by total debt service.",
+        "CFADS divided by total debt service."
+      ],
+      "remember": "Cash available over debt service."
+    },
+    {
+      "id": "FIN-091",
+      "topic": "Accounting",
+      "difficulty": 2,
+      "q": "Revenue is recognised when:",
+      "options": [
+        "Performance obligations are satisfied, not merely when cash arrives",
+        "Cash is always received",
+        "An invoice is printed only",
+        "The year ends"
+      ],
+      "answer": 0,
+      "why": "Accrual accounting separates earning from collecting.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Accrual accounting separates earning from collecting.",
+        "Incorrect. Accrual accounting separates earning from collecting.",
+        "Incorrect. Accrual accounting separates earning from collecting."
+      ],
+      "remember": "Earned, not just collected."
+    },
+    {
+      "id": "FIN-092",
+      "topic": "Liquidity",
+      "difficulty": 2,
+      "q": "Current assets are $330m including inventory of $90m. Current liabilities are $160m. What is the quick ratio?",
+      "options": [
+        "-8.50x",
+        "11.50x",
+        "26.50x",
+        "1.50x"
+      ],
+      "answer": 3,
+      "why": "Quick ratio = (330-90)/160 = 1.50x.",
+      "whyWrong": [
+        "Remove inventory before dividing by current liabilities.",
+        "Remove inventory before dividing by current liabilities.",
+        "Remove inventory before dividing by current liabilities.",
+        "This is the correct answer."
+      ],
+      "remember": "Quick excludes inventory."
+    },
+    {
+      "id": "FIN-093",
+      "topic": "Depreciation",
+      "difficulty": 1,
+      "q": "Asset cost $900m, salvage $100m, life 10 years. Straight-line depreciation per year is:",
+      "options": [
+        "$60m",
+        "$100m",
+        "$80m",
+        "$128m"
+      ],
+      "answer": 2,
+      "why": "Depreciation = (900-100)/10 = $80m.",
+      "whyWrong": [
+        "Subtract salvage, then divide by life.",
+        "Subtract salvage, then divide by life.",
+        "This is the correct answer.",
+        "Subtract salvage, then divide by life."
+      ],
+      "remember": "Depreciable amount over life."
+    },
+    {
+      "id": "FIN-094",
+      "topic": "Modeling",
+      "difficulty": 1,
+      "q": "Hard-coding a number inside many formulas is poor practice because it:",
+      "options": [
+        "Speeds scenario analysis",
+        "Makes auditing and updating error-prone",
+        "Is required for accuracy",
+        "Balances the sheet"
+      ],
+      "answer": 1,
+      "why": "Inputs belong in labelled input cells.",
+      "whyWrong": [
+        "Incorrect. Inputs belong in labelled input cells.",
+        "This is the correct answer.",
+        "Incorrect. Inputs belong in labelled input cells.",
+        "Incorrect. Inputs belong in labelled input cells."
+      ],
+      "remember": "One input, one home."
+    },
+    {
+      "id": "FIN-095",
+      "topic": "EBITDA",
+      "difficulty": 1,
+      "q": "EBIT is $45m and depreciation & amortisation is $15m. What is EBITDA?",
+      "options": [
+        "$60m",
+        "$45m",
+        "$75m",
+        "$96m"
+      ],
+      "answer": 0,
+      "why": "EBITDA = 45 + 15 = $60m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "EBITDA adds back depreciation and amortisation.",
+        "EBITDA adds back depreciation and amortisation.",
+        "EBITDA adds back depreciation and amortisation."
+      ],
+      "remember": "Add DA back to EBIT."
+    },
+    {
+      "id": "FIN-096",
+      "topic": "Dividends",
+      "difficulty": 1,
+      "q": "Dividend per share is $3 and share price is $75. What is dividend yield?",
+      "options": [
+        "-6.0%",
+        "14.0%",
+        "29.0%",
+        "4.0%"
+      ],
+      "answer": 3,
+      "why": "Yield = 3/75 = 4.0%.",
+      "whyWrong": [
+        "DPS divided by share price.",
+        "DPS divided by share price.",
+        "DPS divided by share price.",
+        "This is the correct answer."
+      ],
+      "remember": "Dividend over price."
+    },
+    {
+      "id": "FIN-097",
+      "topic": "Multiples",
+      "difficulty": 3,
+      "q": "A high P/E can reflect:",
+      "options": [
+        "Guaranteed future returns",
+        "Low risk always",
+        "Expected growth, quality, or overvaluation",
+        "No earnings"
+      ],
+      "answer": 2,
+      "why": "Multiple alone does not prove cheap or expensive.",
+      "whyWrong": [
+        "Incorrect. Multiple alone does not prove cheap or expensive.",
+        "Incorrect. Multiple alone does not prove cheap or expensive.",
+        "This is the correct answer.",
+        "Incorrect. Multiple alone does not prove cheap or expensive."
+      ],
+      "remember": "High multiple, ask why."
+    },
+    {
+      "id": "FIN-098",
+      "topic": "Margins",
+      "difficulty": 1,
+      "q": "Revenue is $640m and net income is $64m. What is net margin?",
+      "options": [
+        "7.5%",
+        "10.0%",
+        "12.5%",
+        "16.0%"
+      ],
+      "answer": 1,
+      "why": "Net margin = 64/640 = 10.0%.",
+      "whyWrong": [
+        "Net income over revenue.",
+        "This is the correct answer.",
+        "Net income over revenue.",
+        "Net income over revenue."
+      ],
+      "remember": "Net margin is the final slice."
+    },
+    {
+      "id": "FIN-099",
+      "topic": "EPS",
+      "difficulty": 2,
+      "q": "Net income $120m, preferred dividends $20m, shares 50m. What is EPS?",
+      "options": [
+        "$2.00",
+        "$-8.00",
+        "$12.00",
+        "$27.00"
+      ],
+      "answer": 0,
+      "why": "EPS = (120-20)/50 = $2.00.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Subtract preferred dividends before dividing by shares.",
+        "Subtract preferred dividends before dividing by shares.",
+        "Subtract preferred dividends before dividing by shares."
+      ],
+      "remember": "Earnings for common over shares."
+    },
+    {
+      "id": "FIN-100",
+      "topic": "CAPM",
+      "difficulty": 2,
+      "q": "Beta in CAPM measures:",
+      "options": [
+        "Total volatility only",
+        "Credit quality",
+        "Dividend yield",
+        "Sensitivity to market movements"
+      ],
+      "answer": 3,
+      "why": "Beta is systematic-risk sensitivity versus the market.",
+      "whyWrong": [
+        "Incorrect. Beta is systematic-risk sensitivity versus the market.",
+        "Incorrect. Beta is systematic-risk sensitivity versus the market.",
+        "Incorrect. Beta is systematic-risk sensitivity versus the market.",
+        "This is the correct answer."
+      ],
+      "remember": "Beta = market sensitivity."
+    },
+    {
+      "id": "FIN-101",
+      "topic": "Margins",
+      "difficulty": 1,
+      "q": "Revenue is $200m and gross profit is $70m. What is gross margin?",
+      "options": [
+        "26.2%",
+        "43.8%",
+        "35.0%",
+        "56.0%"
+      ],
+      "answer": 2,
+      "why": "Gross margin = 70/200 = 35.0%.",
+      "whyWrong": [
+        "Divide gross profit by revenue, not by COGS.",
+        "Divide gross profit by revenue, not by COGS.",
+        "This is the correct answer.",
+        "Divide gross profit by revenue, not by COGS."
+      ],
+      "remember": "Margin = profit / revenue."
+    },
+    {
+      "id": "FIN-102",
+      "topic": "Multiples",
+      "difficulty": 1,
+      "q": "EBITDA is $160m and EV/EBITDA is 7.0x. What is enterprise value?",
+      "options": [
+        "$840m",
+        "$1,120m",
+        "$1,400m",
+        "$1,792m"
+      ],
+      "answer": 1,
+      "why": "EV = 160 x 7 = $1120m.",
+      "whyWrong": [
+        "Multiply EBITDA by the EV/EBITDA multiple.",
+        "This is the correct answer.",
+        "Multiply EBITDA by the EV/EBITDA multiple.",
+        "Multiply EBITDA by the EV/EBITDA multiple."
+      ],
+      "remember": "Multiple times EBITDA."
+    },
+    {
+      "id": "FIN-103",
+      "topic": "NPV/IRR",
+      "difficulty": 1,
+      "q": "A project with NPV above zero at the hurdle rate should, in theory:",
+      "options": [
+        "Create value and be accepted, subject to risk and constraints",
+        "Always be rejected",
+        "Be accepted only if payback is one year",
+        "Ignore capital constraints"
+      ],
+      "answer": 0,
+      "why": "Positive NPV means expected return exceeds the required return.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Positive NPV means expected return exceeds the required return.",
+        "Incorrect. Positive NPV means expected return exceeds the required return.",
+        "Incorrect. Positive NPV means expected return exceeds the required return."
+      ],
+      "remember": "NPV positive, value positive."
+    },
+    {
+      "id": "FIN-104",
+      "topic": "Accounting",
+      "difficulty": 2,
+      "q": "Impairment of an asset is recognised when carrying amount exceeds:",
+      "options": [
+        "Original cost always",
+        "Revenue",
+        "Cash balance",
+        "Recoverable amount"
+      ],
+      "answer": 3,
+      "why": "Assets must not be carried above recoverable value.",
+      "whyWrong": [
+        "Incorrect. Assets must not be carried above recoverable value.",
+        "Incorrect. Assets must not be carried above recoverable value.",
+        "Incorrect. Assets must not be carried above recoverable value.",
+        "This is the correct answer."
+      ],
+      "remember": "Carry no more than recoverable."
+    },
+    {
+      "id": "FIN-105",
+      "topic": "Free cash flow",
+      "difficulty": 3,
+      "q": "EBIT $120m, tax 20%, D&A $25m, capex $35m, working-capital increase $5m. What is unlevered FCF?",
+      "options": [
+        "$61m",
+        "$101m",
+        "$81m",
+        "$130m"
+      ],
+      "answer": 2,
+      "why": "FCF = 120 x 0.80 + 25 - 35 - 5 = $81m.",
+      "whyWrong": [
+        "Tax EBIT, add back D&A, subtract capex and WC increase.",
+        "Tax EBIT, add back D&A, subtract capex and WC increase.",
+        "This is the correct answer.",
+        "Tax EBIT, add back D&A, subtract capex and WC increase."
+      ],
+      "remember": "NOPAT + DA - capex - WC increase."
+    },
+    {
+      "id": "FIN-106",
+      "topic": "Ratios",
+      "difficulty": 3,
+      "q": "The quick ratio is more conservative than the current ratio because it excludes:",
+      "options": [
+        "Cash",
+        "Inventory",
+        "Receivables",
+        "Current liabilities"
+      ],
+      "answer": 1,
+      "why": "Inventory may not convert to cash quickly.",
+      "whyWrong": [
+        "Incorrect. Inventory may not convert to cash quickly.",
+        "This is the correct answer.",
+        "Incorrect. Inventory may not convert to cash quickly.",
+        "Incorrect. Inventory may not convert to cash quickly."
+      ],
+      "remember": "Quick means near-cash."
+    },
+    {
+      "id": "FIN-107",
+      "topic": "Equity",
+      "difficulty": 1,
+      "q": "Diluted EPS assumes:",
+      "options": [
+        "In-the-money dilutive securities are exercised/converted",
+        "No options exist",
+        "Shares are repurchased",
+        "Net income rises"
+      ],
+      "answer": 0,
+      "why": "Dilution shows worst-case share count effect.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Dilution shows worst-case share count effect.",
+        "Incorrect. Dilution shows worst-case share count effect.",
+        "Incorrect. Dilution shows worst-case share count effect."
+      ],
+      "remember": "Diluted = shares if converted."
+    },
+    {
+      "id": "FIN-108",
+      "topic": "WACC",
+      "difficulty": 2,
+      "q": "Capital structure is 60% equity at 12% cost and 40% debt at 5% after-tax cost. What is WACC?",
+      "options": [
+        "6.9%",
+        "11.5%",
+        "14.7%",
+        "9.2%"
+      ],
+      "answer": 3,
+      "why": "WACC = 0.6 x 12% + 0.4 x 5% = 9.2%.",
+      "whyWrong": [
+        "Weight equity and after-tax debt costs by their shares.",
+        "Weight equity and after-tax debt costs by their shares.",
+        "Weight equity and after-tax debt costs by their shares.",
+        "This is the correct answer."
+      ],
+      "remember": "Weight each cost."
+    },
+    {
+      "id": "FIN-109",
+      "topic": "Working capital",
+      "difficulty": 2,
+      "q": "Stretching payables beyond agreed supplier terms mainly risks:",
+      "options": [
+        "Higher gross margin automatically",
+        "Lower revenue recognition",
+        "Supplier, pricing and continuity problems",
+        "Immediate equity increase"
+      ],
+      "answer": 2,
+      "why": "Payables fund operations, but abusing terms damages supply relationships.",
+      "whyWrong": [
+        "Incorrect. Payables fund operations, but abusing terms damages supply relationships.",
+        "Incorrect. Payables fund operations, but abusing terms damages supply relationships.",
+        "This is the correct answer.",
+        "Incorrect. Payables fund operations, but abusing terms damages supply relationships."
+      ],
+      "remember": "Free funding with a relationship price."
+    },
+    {
+      "id": "FIN-110",
+      "topic": "DCF",
+      "difficulty": 3,
+      "q": "If WACC equals terminal growth in Gordon formula, terminal value is:",
+      "options": [
+        "Zero",
+        "Undefined/infinite, so assumptions are invalid",
+        "Equal to FCF",
+        "Conservative"
+      ],
+      "answer": 1,
+      "why": "Denominator WACC-g cannot be zero or negative.",
+      "whyWrong": [
+        "Incorrect. Denominator WACC-g cannot be zero or negative.",
+        "This is the correct answer.",
+        "Incorrect. Denominator WACC-g cannot be zero or negative.",
+        "Incorrect. Denominator WACC-g cannot be zero or negative."
+      ],
+      "remember": "g must stay below WACC."
+    },
+    {
+      "id": "FIN-111",
+      "topic": "Payback",
+      "difficulty": 1,
+      "q": "A project costs $90m and generates even cash flow of $30m per year. What is simple payback?",
+      "options": [
+        "3.0 years",
+        "-7.0 years",
+        "13.0 years",
+        "28.0 years"
+      ],
+      "answer": 0,
+      "why": "Payback = 90/30 = 3.0 years.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Initial cost divided by annual cash flow.",
+        "Initial cost divided by annual cash flow.",
+        "Initial cost divided by annual cash flow."
+      ],
+      "remember": "Cost over annual cash."
+    },
+    {
+      "id": "FIN-112",
+      "topic": "Income statement",
+      "difficulty": 1,
+      "q": "EBITDA differs from EBIT by excluding:",
+      "options": [
+        "Interest and tax",
+        "Revenue and COGS",
+        "Cash and debt",
+        "Depreciation and amortisation"
+      ],
+      "answer": 3,
+      "why": "EBITDA = EBIT + depreciation + amortisation.",
+      "whyWrong": [
+        "Incorrect. EBITDA = EBIT + depreciation + amortisation.",
+        "Incorrect. EBITDA = EBIT + depreciation + amortisation.",
+        "Incorrect. EBITDA = EBIT + depreciation + amortisation.",
+        "This is the correct answer."
+      ],
+      "remember": "DA is the bridge."
+    },
+    {
+      "id": "FIN-113",
+      "topic": "Forecasting",
+      "difficulty": 2,
+      "q": "Back-testing a forecast model helps reveal:",
+      "options": [
+        "Future certainty",
+        "Audit opinion",
+        "Whether drivers would have predicted past outcomes",
+        "Share price"
+      ],
+      "answer": 2,
+      "why": "History tests driver logic, not destiny.",
+      "whyWrong": [
+        "Incorrect. History tests driver logic, not destiny.",
+        "Incorrect. History tests driver logic, not destiny.",
+        "This is the correct answer.",
+        "Incorrect. History tests driver logic, not destiny."
+      ],
+      "remember": "Back-test logic, not luck."
+    },
+    {
+      "id": "FIN-114",
+      "topic": "NPV",
+      "difficulty": 3,
+      "q": "A project costs $200m today and returns a single $292.82m in 4 years. At a 10% discount rate, what is NPV?",
+      "options": [
+        "$-10.0m",
+        "$-0.0m",
+        "$10.0m",
+        "$25.0m"
+      ],
+      "answer": 1,
+      "why": "NPV = -200 + 292.82/1.10^4 = $-0.0m.",
+      "whyWrong": [
+        "NPV subtracts today's cost from discounted inflows.",
+        "This is the correct answer.",
+        "NPV subtracts today's cost from discounted inflows.",
+        "NPV subtracts today's cost from discounted inflows."
+      ],
+      "remember": "Discount first, then subtract cost."
+    },
+    {
+      "id": "FIN-115",
+      "topic": "Accounting",
+      "difficulty": 1,
+      "q": "Deferred tax liabilities arise when:",
+      "options": [
+        "Taxable profit timing differs from accounting profit",
+        "Cash tax is prepaid only",
+        "Revenue is zero",
+        "Equity is negative"
+      ],
+      "answer": 0,
+      "why": "Temporary differences create deferred tax.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Temporary differences create deferred tax.",
+        "Incorrect. Temporary differences create deferred tax.",
+        "Incorrect. Temporary differences create deferred tax."
+      ],
+      "remember": "Timing creates deferred tax."
+    },
+    {
+      "id": "FIN-116",
+      "topic": "Time value",
+      "difficulty": 2,
+      "q": "What is the future value of $100m invested for 2 years at 10% per year, compounded annually?",
+      "options": [
+        "$90.8m",
+        "$151.3m",
+        "$193.6m",
+        "$121.0m"
+      ],
+      "answer": 3,
+      "why": "FV = 100 x 1.10^2 = $121.0m.",
+      "whyWrong": [
+        "FV = PV(1+r)^n.",
+        "FV = PV(1+r)^n.",
+        "FV = PV(1+r)^n.",
+        "This is the correct answer."
+      ],
+      "remember": "Compound, do not just add interest."
+    },
+    {
+      "id": "FIN-117",
+      "topic": "Debt",
+      "difficulty": 1,
+      "q": "Debt principal $400m at 6% annual interest. Annual interest expense (simple) is:",
+      "options": [
+        "$18m",
+        "$30m",
+        "$24m",
+        "$38m"
+      ],
+      "answer": 2,
+      "why": "Interest = 400 x 6% = $24m.",
+      "whyWrong": [
+        "Multiply principal by the interest rate.",
+        "Multiply principal by the interest rate.",
+        "This is the correct answer.",
+        "Multiply principal by the interest rate."
+      ],
+      "remember": "Principal times rate."
+    },
+    {
+      "id": "FIN-118",
+      "topic": "DCF",
+      "difficulty": 3,
+      "q": "Mid-year discounting assumes cash flows arrive:",
+      "options": [
+        "Only on 1 January",
+        "Roughly evenly through the year",
+        "Never",
+        "At exit only"
+      ],
+      "answer": 1,
+      "why": "It approximates intra-year timing.",
+      "whyWrong": [
+        "Incorrect. It approximates intra-year timing.",
+        "This is the correct answer.",
+        "Incorrect. It approximates intra-year timing.",
+        "Incorrect. It approximates intra-year timing."
+      ],
+      "remember": "Mid-year = evenly spread."
+    },
+    {
+      "id": "FIN-119",
+      "topic": "Working capital",
+      "difficulty": 1,
+      "q": "Operating working capital: receivables $120m, inventory $70m, payables $65m. What is operating working capital?",
+      "options": [
+        "$125m",
+        "$94m",
+        "$156m",
+        "$200m"
+      ],
+      "answer": 0,
+      "why": "OWC = 120 + 70 - 65 = $125m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Add receivables and inventory, subtract payables.",
+        "Add receivables and inventory, subtract payables.",
+        "Add receivables and inventory, subtract payables."
+      ],
+      "remember": "Receivables + inventory - payables."
+    },
+    {
+      "id": "FIN-120",
+      "topic": "Sensitivity",
+      "difficulty": 2,
+      "q": "Sales rise $200m with 30% contribution margin and no extra fixed cost. Incremental EBITDA is:",
+      "options": [
+        "$45m",
+        "$75m",
+        "$96m",
+        "$60m"
+      ],
+      "answer": 3,
+      "why": "Incremental EBITDA = 200 x 30% = $60m.",
+      "whyWrong": [
+        "Only contribution margin on extra sales drops through.",
+        "Only contribution margin on extra sales drops through.",
+        "Only contribution margin on extra sales drops through.",
+        "This is the correct answer."
+      ],
+      "remember": "Incremental sales times contribution."
+    },
+    {
+      "id": "FIN-121",
+      "topic": "Forecasting",
+      "difficulty": 2,
+      "q": "Seasonality should be modelled by:",
+      "options": [
+        "Annual averages for every month",
+        "Ignoring peak months",
+        "Period-specific drivers or indices",
+        "Using only December"
+      ],
+      "answer": 2,
+      "why": "Averages hide cash peaks and troughs.",
+      "whyWrong": [
+        "Incorrect. Averages hide cash peaks and troughs.",
+        "Incorrect. Averages hide cash peaks and troughs.",
+        "This is the correct answer.",
+        "Incorrect. Averages hide cash peaks and troughs."
+      ],
+      "remember": "Averages hide the squeeze."
+    },
+    {
+      "id": "FIN-122",
+      "topic": "Working capital",
+      "difficulty": 2,
+      "q": "Inventory is $40m and annual COGS is $292m. What are days inventory outstanding (DIO)?",
+      "options": [
+        "38 days",
+        "50 days",
+        "62 days",
+        "80 days"
+      ],
+      "answer": 1,
+      "why": "DIO = 40/292 x 365 = 50 days.",
+      "whyWrong": [
+        "Inventory/COGS x 365, not revenue.",
+        "This is the correct answer.",
+        "Inventory/COGS x 365, not revenue.",
+        "Inventory/COGS x 365, not revenue."
+      ],
+      "remember": "Inventory days from COGS."
+    },
+    {
+      "id": "FIN-123",
+      "topic": "Forecasting",
+      "difficulty": 1,
+      "q": "Forecast volume is 1.2m units at $50 each. Forecast revenue is:",
+      "options": [
+        "$60m",
+        "$45m",
+        "$75m",
+        "$96m"
+      ],
+      "answer": 0,
+      "why": "Revenue = 1.2m x $50 = $60m.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Multiply units by price.",
+        "Multiply units by price.",
+        "Multiply units by price."
+      ],
+      "remember": "Volume times price."
+    },
+    {
+      "id": "FIN-124",
+      "topic": "Valuation",
+      "difficulty": 1,
+      "q": "Sum-of-the-parts valuation suits a firm with:",
+      "options": [
+        "One product only",
+        "No segments",
+        "Identical margins everywhere",
+        "Distinct divisions with different economics"
+      ],
+      "answer": 3,
+      "why": "Different businesses deserve different methods/multiples.",
+      "whyWrong": [
+        "Incorrect. Different businesses deserve different methods/multiples.",
+        "Incorrect. Different businesses deserve different methods/multiples.",
+        "Incorrect. Different businesses deserve different methods/multiples.",
+        "This is the correct answer."
+      ],
+      "remember": "Parts with different economics, value separately."
+    },
+    {
+      "id": "FIN-125",
+      "topic": "Returns",
+      "difficulty": 1,
+      "q": "Net income is $18m and average equity is $150m. What is ROE?",
+      "options": [
+        "9.0%",
+        "15.0%",
+        "12.0%",
+        "19.2%"
+      ],
+      "answer": 2,
+      "why": "ROE = 18/150 = 12.0%.",
+      "whyWrong": [
+        "Net income divided by average equity.",
+        "Net income divided by average equity.",
+        "This is the correct answer.",
+        "Net income divided by average equity."
+      ],
+      "remember": "Return on equity."
+    },
+    {
+      "id": "FIN-126",
+      "topic": "Credit",
+      "difficulty": 2,
+      "q": "Cash available for debt service is $75m and debt service is $50m. What is DSCR?",
+      "options": [
+        "-8.50x",
+        "1.50x",
+        "11.50x",
+        "26.50x"
+      ],
+      "answer": 1,
+      "why": "DSCR = 75/50 = 1.50x.",
+      "whyWrong": [
+        "CFADS divided by total debt service.",
+        "This is the correct answer.",
+        "CFADS divided by total debt service.",
+        "CFADS divided by total debt service."
+      ],
+      "remember": "Cash available over debt service."
+    },
+    {
+      "id": "FIN-127",
+      "topic": "Accounting",
+      "difficulty": 3,
+      "q": "Capitalising a cost instead of expensing it generally:",
+      "options": [
+        "Raises current profit and creates an asset to depreciate",
+        "Lowers assets",
+        "Eliminates cash outflow",
+        "Removes tax forever"
+      ],
+      "answer": 0,
+      "why": "Capitalisation spreads cost over useful life.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Capitalisation spreads cost over useful life.",
+        "Incorrect. Capitalisation spreads cost over useful life.",
+        "Incorrect. Capitalisation spreads cost over useful life."
+      ],
+      "remember": "Capitalise = spread it."
+    },
+    {
+      "id": "FIN-128",
+      "topic": "Leverage",
+      "difficulty": 1,
+      "q": "Total debt is $90m and total equity is $150m. What is debt-to-equity?",
+      "options": [
+        "-9.40x",
+        "10.60x",
+        "25.60x",
+        "0.60x"
+      ],
+      "answer": 3,
+      "why": "D/E = 90/150 = 0.60x.",
+      "whyWrong": [
+        "Debt divided by equity, not assets.",
+        "Debt divided by equity, not assets.",
+        "Debt divided by equity, not assets.",
+        "This is the correct answer."
+      ],
+      "remember": "Debt over equity."
+    },
+    {
+      "id": "FIN-129",
+      "topic": "Equity roll-forward",
+      "difficulty": 1,
+      "q": "Retained earnings begin at $250m, net income $45m, dividends $15m. Ending retained earnings are:",
+      "options": [
+        "$210m",
+        "$350m",
+        "$280m",
+        "$448m"
+      ],
+      "answer": 2,
+      "why": "Ending RE = 250 + 45 - 15 = $280m.",
+      "whyWrong": [
+        "Add net income, subtract dividends.",
+        "Add net income, subtract dividends.",
+        "This is the correct answer.",
+        "Add net income, subtract dividends."
+      ],
+      "remember": "Begin + profit - dividends."
+    },
+    {
+      "id": "FIN-130",
+      "topic": "Modeling",
+      "difficulty": 2,
+      "q": "A balance sheet that does not balance indicates:",
+      "options": [
+        "A profitable firm",
+        "A model error to find, not to plug",
+        "Conservative accounting",
+        "A strong cash position"
+      ],
+      "answer": 1,
+      "why": "The accounting equation must hold every period.",
+      "whyWrong": [
+        "Incorrect. The accounting equation must hold every period.",
+        "This is the correct answer.",
+        "Incorrect. The accounting equation must hold every period.",
+        "Incorrect. The accounting equation must hold every period."
+      ],
+      "remember": "Out of balance, out of bounds."
+    },
+    {
+      "id": "FIN-131",
+      "topic": "Liquidity",
+      "difficulty": 1,
+      "q": "Current assets are $180m and current liabilities are $120m. What is the current ratio?",
+      "options": [
+        "1.50x",
+        "-8.50x",
+        "11.50x",
+        "26.50x"
+      ],
+      "answer": 0,
+      "why": "Current ratio = 180/120 = 1.50x.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Current assets divided by current liabilities.",
+        "Current assets divided by current liabilities.",
+        "Current assets divided by current liabilities."
+      ],
+      "remember": "Current over current."
+    },
+    {
+      "id": "FIN-132",
+      "topic": "Break-even",
+      "difficulty": 2,
+      "q": "Fixed costs $600k, price $50 per unit, variable cost $30 per unit. Break-even units are:",
+      "options": [
+        "22,500 units",
+        "37,500 units",
+        "48,000 units",
+        "30,000 units"
+      ],
+      "answer": 3,
+      "why": "Break-even = $600,000/($50-$30) = 30,000 units.",
+      "whyWrong": [
+        "Convert fixed costs from $k to $, then divide by price minus variable cost.",
+        "Convert fixed costs from $k to $, then divide by price minus variable cost.",
+        "Convert fixed costs from $k to $, then divide by price minus variable cost.",
+        "This is the correct answer."
+      ],
+      "remember": "Fixed over contribution per unit."
+    },
+    {
+      "id": "FIN-133",
+      "topic": "Credit",
+      "difficulty": 1,
+      "q": "Interest coverage below 1.0x means EBIT is:",
+      "options": [
+        "Greater than revenue",
+        "Equal to cash",
+        "Less than interest expense",
+        "Free of risk"
+      ],
+      "answer": 2,
+      "why": "Coverage = EBIT/interest.",
+      "whyWrong": [
+        "Incorrect. Coverage = EBIT/interest.",
+        "Incorrect. Coverage = EBIT/interest.",
+        "This is the correct answer.",
+        "Incorrect. Coverage = EBIT/interest."
+      ],
+      "remember": "Below one, EBIT does not cover interest."
+    },
+    {
+      "id": "FIN-134",
+      "topic": "Margins",
+      "difficulty": 1,
+      "q": "Revenue is $1000m and net income is $130m. What is net margin?",
+      "options": [
+        "9.8%",
+        "13.0%",
+        "16.2%",
+        "20.8%"
+      ],
+      "answer": 1,
+      "why": "Net margin = 130/1000 = 13.0%.",
+      "whyWrong": [
+        "Net income over revenue.",
+        "This is the correct answer.",
+        "Net income over revenue.",
+        "Net income over revenue."
+      ],
+      "remember": "Net margin is the final slice."
+    },
+    {
+      "id": "FIN-135",
+      "topic": "EPS",
+      "difficulty": 2,
+      "q": "Net income $200m, preferred dividends $0m, shares 80m. What is EPS?",
+      "options": [
+        "$2.50",
+        "$-7.50",
+        "$12.50",
+        "$27.50"
+      ],
+      "answer": 0,
+      "why": "EPS = (200-0)/80 = $2.50.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Subtract preferred dividends before dividing by shares.",
+        "Subtract preferred dividends before dividing by shares.",
+        "Subtract preferred dividends before dividing by shares."
+      ],
+      "remember": "Earnings for common over shares."
+    },
+    {
+      "id": "FIN-136",
+      "topic": "DCF",
+      "difficulty": 3,
+      "q": "Unlevered free cash flow belongs to:",
+      "options": [
+        "Equity holders only",
+        "Lenders only",
+        "The tax authority",
+        "Both debt and equity providers"
+      ],
+      "answer": 3,
+      "why": "Unlevered FCF is before financing payments.",
+      "whyWrong": [
+        "Incorrect. Unlevered FCF is before financing payments.",
+        "Incorrect. Unlevered FCF is before financing payments.",
+        "Incorrect. Unlevered FCF is before financing payments.",
+        "This is the correct answer."
+      ],
+      "remember": "Unlevered = all capital."
+    },
+    {
+      "id": "FIN-137",
+      "topic": "Margins",
+      "difficulty": 1,
+      "q": "Revenue is $80m and gross profit is $28m. What is gross margin?",
+      "options": [
+        "26.2%",
+        "43.8%",
+        "35.0%",
+        "56.0%"
+      ],
+      "answer": 2,
+      "why": "Gross margin = 28/80 = 35.0%.",
+      "whyWrong": [
+        "Divide gross profit by revenue, not by COGS.",
+        "Divide gross profit by revenue, not by COGS.",
+        "This is the correct answer.",
+        "Divide gross profit by revenue, not by COGS."
+      ],
+      "remember": "Margin = profit / revenue."
+    },
+    {
+      "id": "FIN-138",
+      "topic": "Enterprise value",
+      "difficulty": 1,
+      "q": "Market cap $1200m, debt $450m, cash $150m. Simplified EV is:",
+      "options": [
+        "$1,125m",
+        "$1,500m",
+        "$1,875m",
+        "$2,400m"
+      ],
+      "answer": 1,
+      "why": "EV = 1200 + 450 - 150 = $1500m.",
+      "whyWrong": [
+        "EV = market cap + debt - cash.",
+        "This is the correct answer.",
+        "EV = market cap + debt - cash.",
+        "EV = market cap + debt - cash."
+      ],
+      "remember": "Add debt, subtract cash."
+    },
+    {
+      "id": "FIN-139",
+      "topic": "NPV/IRR",
+      "difficulty": 2,
+      "q": "IRR can mislead when cash flows:",
+      "options": [
+        "Change sign more than once",
+        "Are all discounted",
+        "Occur annually",
+        "Are positive after investment"
+      ],
+      "answer": 0,
+      "why": "Multiple sign changes can produce multiple IRRs.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Multiple sign changes can produce multiple IRRs.",
+        "Incorrect. Multiple sign changes can produce multiple IRRs.",
+        "Incorrect. Multiple sign changes can produce multiple IRRs."
+      ],
+      "remember": "Sign flips, IRR trips."
+    },
+    {
+      "id": "FIN-140",
+      "topic": "Ratios",
+      "difficulty": 3,
+      "q": "Return on invested capital should be compared with:",
+      "options": [
+        "Revenue growth only",
+        "Share price",
+        "Dividend yield only",
+        "WACC to judge value creation"
+      ],
+      "answer": 3,
+      "why": "ROIC above WACC suggests value creation.",
+      "whyWrong": [
+        "Incorrect. ROIC above WACC suggests value creation.",
+        "Incorrect. ROIC above WACC suggests value creation.",
+        "Incorrect. ROIC above WACC suggests value creation.",
+        "This is the correct answer."
+      ],
+      "remember": "ROIC vs WACC is the contest."
+    },
+    {
+      "id": "FIN-141",
+      "topic": "Terminal value",
+      "difficulty": 3,
+      "q": "Final-year FCF is $50m, terminal growth 2%, WACC 10%. What is Gordon terminal value at end of final year?",
+      "options": [
+        "$478.1m",
+        "$796.9m",
+        "$637.5m",
+        "$1,020.0m"
+      ],
+      "answer": 2,
+      "why": "TV = 50 x 1.02/(0.10-0.02) = $637.5m.",
+      "whyWrong": [
+        "Numerator is next-year FCF; denominator is WACC minus g.",
+        "Numerator is next-year FCF; denominator is WACC minus g.",
+        "This is the correct answer.",
+        "Numerator is next-year FCF; denominator is WACC minus g."
+      ],
+      "remember": "Grow FCF once, divide by WACC-g."
+    },
+    {
+      "id": "FIN-142",
+      "topic": "Forecasting",
+      "difficulty": 1,
+      "q": "The strongest revenue forecast usually starts from:",
+      "options": [
+        "Last year's net income only",
+        "Volume and price drivers",
+        "The desired valuation",
+        "A fixed growth rate with no source"
+      ],
+      "answer": 1,
+      "why": "Driver-based forecasts can be challenged and sensitised.",
+      "whyWrong": [
+        "Incorrect. Driver-based forecasts can be challenged and sensitised.",
+        "This is the correct answer.",
+        "Incorrect. Driver-based forecasts can be challenged and sensitised.",
+        "Incorrect. Driver-based forecasts can be challenged and sensitised."
+      ],
+      "remember": "Drivers before totals."
+    },
+    {
+      "id": "FIN-143",
+      "topic": "Debt",
+      "difficulty": 2,
+      "q": "Senior secured debt generally has:",
+      "options": [
+        "Priority claim on specified collateral",
+        "Last claim in liquidation",
+        "Equity voting rights",
+        "No covenants ever"
+      ],
+      "answer": 0,
+      "why": "Security and seniority determine recovery priority.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Security and seniority determine recovery priority.",
+        "Incorrect. Security and seniority determine recovery priority.",
+        "Incorrect. Security and seniority determine recovery priority."
+      ],
+      "remember": "Senior secured, first in line."
+    },
+    {
+      "id": "FIN-144",
+      "topic": "WACC",
+      "difficulty": 2,
+      "q": "Capital structure is 50% equity at 13% cost and 50% debt at 6% after-tax cost. What is WACC?",
+      "options": [
+        "7.1%",
+        "11.9%",
+        "15.2%",
+        "9.5%"
+      ],
+      "answer": 3,
+      "why": "WACC = 0.5 x 13% + 0.5 x 6% = 9.5%.",
+      "whyWrong": [
+        "Weight equity and after-tax debt costs by their shares.",
+        "Weight equity and after-tax debt costs by their shares.",
+        "Weight equity and after-tax debt costs by their shares.",
+        "This is the correct answer."
+      ],
+      "remember": "Weight each cost."
+    },
+    {
+      "id": "FIN-145",
+      "topic": "Cash flow",
+      "difficulty": 3,
+      "q": "Capital expenditure is normally classified as:",
+      "options": [
+        "Operating inflow",
+        "Financing outflow",
+        "Investing cash outflow",
+        "Revenue"
+      ],
+      "answer": 2,
+      "why": "Buying long-lived assets is investing activity.",
+      "whyWrong": [
+        "Incorrect. Buying long-lived assets is investing activity.",
+        "Incorrect. Buying long-lived assets is investing activity.",
+        "This is the correct answer.",
+        "Incorrect. Buying long-lived assets is investing activity."
+      ],
+      "remember": "Capex = investing."
+    },
+    {
+      "id": "FIN-146",
+      "topic": "WACC",
+      "difficulty": 1,
+      "q": "A project riskier than the firm should generally use:",
+      "options": [
+        "The same rate always",
+        "A higher discount rate than firm WACC",
+        "Zero discounting",
+        "Cost of debt only"
+      ],
+      "answer": 1,
+      "why": "Discount rate must match cash-flow risk.",
+      "whyWrong": [
+        "Incorrect. Discount rate must match cash-flow risk.",
+        "This is the correct answer.",
+        "Incorrect. Discount rate must match cash-flow risk.",
+        "Incorrect. Discount rate must match cash-flow risk."
+      ],
+      "remember": "Riskier cash, higher rate."
+    },
+    {
+      "id": "FIN-147",
+      "topic": "CAPM",
+      "difficulty": 2,
+      "q": "Risk-free rate is 3%, beta is 0.8 and equity risk premium is 6%. What is cost of equity under CAPM?",
+      "options": [
+        "7.8%",
+        "5.9%",
+        "9.8%",
+        "12.5%"
+      ],
+      "answer": 0,
+      "why": "Cost of equity = 3 + 0.8 x 6 = 7.8%.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Multiply beta by the equity risk premium, then add Rf.",
+        "Multiply beta by the equity risk premium, then add Rf.",
+        "Multiply beta by the equity risk premium, then add Rf."
+      ],
+      "remember": "Rf + beta x ERP."
+    },
+    {
+      "id": "FIN-148",
+      "topic": "Income statement",
+      "difficulty": 2,
+      "q": "A company can report positive net income yet negative operating cash flow if:",
+      "options": [
+        "It pays no tax ever",
+        "Revenue is recognised in cash only",
+        "Depreciation is illegal",
+        "Receivables and inventory grow faster than profit"
+      ],
+      "answer": 3,
+      "why": "Working-capital growth can absorb more cash than profit provides.",
+      "whyWrong": [
+        "Incorrect. Working-capital growth can absorb more cash than profit provides.",
+        "Incorrect. Working-capital growth can absorb more cash than profit provides.",
+        "Incorrect. Working-capital growth can absorb more cash than profit provides.",
+        "This is the correct answer."
+      ],
+      "remember": "Profit up, cash trapped."
+    },
+    {
+      "id": "FIN-149",
+      "topic": "Income statement",
+      "difficulty": 3,
+      "q": "Operating leverage is high when:",
+      "options": [
+        "All costs are variable",
+        "Revenue is fixed",
+        "Fixed costs are a large share of total costs",
+        "Debt is zero"
+      ],
+      "answer": 2,
+      "why": "Fixed costs magnify profit swings with volume.",
+      "whyWrong": [
+        "Incorrect. Fixed costs magnify profit swings with volume.",
+        "Incorrect. Fixed costs magnify profit swings with volume.",
+        "This is the correct answer.",
+        "Incorrect. Fixed costs magnify profit swings with volume."
+      ],
+      "remember": "Fixed costs, swinging profit."
+    },
+    {
+      "id": "FIN-150",
+      "topic": "NPV",
+      "difficulty": 3,
+      "q": "A project costs $50m today and returns a single $73.21m in 3 years. At a 10% discount rate, what is NPV?",
+      "options": [
+        "$3.8m",
+        "$5.0m",
+        "$6.3m",
+        "$8.0m"
+      ],
+      "answer": 1,
+      "why": "NPV = -50 + 73.21/1.10^3 = $5.0m.",
+      "whyWrong": [
+        "NPV subtracts today's cost from discounted inflows.",
+        "This is the correct answer.",
+        "NPV subtracts today's cost from discounted inflows.",
+        "NPV subtracts today's cost from discounted inflows."
+      ],
+      "remember": "Discount first, then subtract cost."
+    }
+  ]
+}

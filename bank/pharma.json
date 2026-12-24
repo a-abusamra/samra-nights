@@ -1,0 +1,3316 @@
+{
+  "pack": "pharma",
+  "title": "Samra Pharma — PharmD Licensing-Type Practice Bank",
+  "exam": "PharmD licensing-type pharmacy practice (original questions)",
+  "disclaimer": "Original practice questions written for Samra Nights. Not affiliated with, endorsed by, or copied from any licensing body or real exam. Drug guidance changes: verify dosing, warnings and monitoring against current local formularies, labels and guidelines before clinical use.",
+  "lessons": [
+    {
+      "title": "Pharmacokinetics: ADME",
+      "plain": "What the body does to the drug: absorption, distribution, metabolism, excretion.",
+      "points": [
+        "Bioavailability is the fraction reaching systemic circulation unchanged.",
+        "First-pass metabolism can greatly reduce oral bioavailability.",
+        "Volume of distribution links amount in body to plasma concentration.",
+        "Clearance determines maintenance dose rate.",
+        "Half-life depends on both Vd and clearance."
+      ],
+      "example": "Loading dose uses Vd; maintenance dose uses clearance.",
+      "remember": "Loading fills the tank; maintenance replaces the leak."
+    },
+    {
+      "title": "Pharmacodynamics and safety margin",
+      "plain": "What the drug does to the body, through receptors and dose-response.",
+      "points": [
+        "Agonists activate receptors; antagonists block them.",
+        "Partial agonists have lower maximal effect than full agonists.",
+        "Therapeutic index compares toxic and effective doses.",
+        "Tolerance is reduced response over time; tachyphylaxis is rapid.",
+        "Narrow-therapeutic-index drugs need closer monitoring."
+      ],
+      "example": "Digoxin, lithium, warfarin and phenytoin demand respect and monitoring.",
+      "remember": "Narrow index, narrow margin for error."
+    },
+    {
+      "title": "Dose calculations and renal function",
+      "plain": "Check weight, units, renal function and the indication before dispensing.",
+      "points": [
+        "mg/kg dose = weight in kg x dose per kg.",
+        "Cockcroft-Gault estimates creatinine clearance.",
+        "BMI = kg / height in metres squared.",
+        "Mosteller BSA = square root of (height cm x weight kg / 3600).",
+        "Always sanity-check units: mg vs mcg errors kill."
+      ],
+      "example": "70 kg x 5 mg/kg = 350 mg.",
+      "remember": "Units first, arithmetic second, patient third-check always."
+    },
+    {
+      "title": "Cardiovascular essentials",
+      "plain": "Blood pressure, heart failure and lipids: know class effects and monitoring.",
+      "points": [
+        "ACE inhibitors can cause cough and angioedema; avoid in pregnancy.",
+        "Amlodipine commonly causes ankle oedema.",
+        "Loop diuretics can lower potassium and magnesium.",
+        "Statins can cause muscle symptoms; check interactions.",
+        "Beta-blockers can mask hypoglycaemia warning signs."
+      ],
+      "example": "New cough after lisinopril: think bradykinin.",
+      "remember": "Class effect first, then the individual drug's quirks."
+    },
+    {
+      "title": "Anticoagulants and antiplatelets",
+      "plain": "Prevent clots, respect bleeding risk and reversal options.",
+      "points": [
+        "Warfarin effect is monitored with INR and reversed with vitamin K.",
+        "Apixaban and rivaroxaban inhibit factor Xa.",
+        "Heparin can cause HIT; protamine reverses heparin.",
+        "Clopidogrel blocks P2Y12 and needs CYP2C19 activation.",
+        "NSAIDs plus anticoagulants raise bleeding risk."
+      ],
+      "example": "Falling platelets on heparin: think HIT, stop and escalate.",
+      "remember": "Every antithrombotic question is a bleeding question too."
+    },
+    {
+      "title": "Diabetes, thyroid and endocrine",
+      "plain": "Match the drug to hypoglycaemia risk, weight, organs and adherence.",
+      "points": [
+        "Metformin: GI upset, B12 deficiency, lactic acidosis risk in severe illness/renal impairment.",
+        "Sulfonylureas can cause hypoglycaemia and weight gain.",
+        "SGLT2 inhibitors increase genital mycotic infection risk.",
+        "GLP-1 agonists commonly cause nausea; counsel on pancreatitis symptoms.",
+        "Levothyroxine: empty stomach, separate iron and calcium."
+      ],
+      "example": "Levothyroxine plus iron at breakfast is a classic absorption trap.",
+      "remember": "Hypoglycaemia risk separates diabetes classes fast."
+    },
+    {
+      "title": "Antibiotics and stewardship",
+      "plain": "Right drug, right site, right dose, shortest effective course.",
+      "points": [
+        "Beta-lactams inhibit cell-wall synthesis.",
+        "Vancomycin needs AUC-guided monitoring and slow infusion.",
+        "Aminoglycosides: nephrotoxicity and ototoxicity.",
+        "Fluoroquinolones: tendon, QT, CNS effects and cation chelation.",
+        "Daptomycin is inactivated by surfactant: not for pneumonia."
+      ],
+      "example": "MRSA pneumonia rules daptomycin out.",
+      "remember": "Site of infection can eliminate an otherwise active drug."
+    },
+    {
+      "title": "Respiratory and gastrointestinal",
+      "plain": "Inhaler technique and timing often matter as much as drug choice.",
+      "points": [
+        "Inhaled corticosteroids: rinse mouth to prevent thrush.",
+        "Albuterol/salbutamol: tremor, tachycardia, hypokalaemia.",
+        "Tiotropium: dry mouth and urinary retention risk.",
+        "Montelukast carries a neuropsychiatric boxed warning.",
+        "PPIs work best before a meal; long-term risks include low magnesium and B12."
+      ],
+      "example": "Spacer plus rinse turns an inhaler into therapy.",
+      "remember": "Technique is a dose."
+    },
+    {
+      "title": "CNS, psychiatry and pain",
+      "plain": "Sedation, serotonin, seizures and dependence dominate safety checks.",
+      "points": [
+        "SSRIs plus tramadol or linezolid can precipitate serotonin syndrome.",
+        "Clozapine requires neutrophil monitoring for agranulocytosis.",
+        "Lithium has a narrow index; NSAIDs and thiazides raise levels.",
+        "Valproate is highly teratogenic.",
+        "Naloxone reverses opioid overdose; watch for re-sedation."
+      ],
+      "example": "Fever, clonus and agitation after a serotonergic change: act fast.",
+      "remember": "New confusion on a CNS drug is an adverse effect until proven otherwise."
+    },
+    {
+      "title": "Interactions and adverse effects",
+      "plain": "Most harm is predictable: enzymes, transporters, additive effects.",
+      "points": [
+        "Rifampin is a potent enzyme inducer.",
+        "Grapefruit inhibits intestinal CYP3A4.",
+        "St John's wort induces metabolism of many drugs.",
+        "Additive QT prolongation raises torsades risk.",
+        "Anticholinergic burden hits older adults hardest."
+      ],
+      "example": "Rifampin can make contraceptives, warfarin and transplant drugs fail.",
+      "remember": "Inducer lowers levels; inhibitor raises levels."
+    },
+    {
+      "title": "Special populations and counselling",
+      "plain": "Pregnancy, age, kidneys, liver and adherence change the right answer.",
+      "points": [
+        "Avoid ACE inhibitors/ARBs, statins generally, valproate and isotretinoin in pregnancy unless specialist-directed.",
+        "Live vaccines are generally avoided in pregnancy and severe immunosuppression.",
+        "Older adults: start low, watch anticholinergics and falls.",
+        "Renal impairment reduces clearance of many drugs.",
+        "Counsel on storage, missed doses and when to seek help."
+      ],
+      "example": "Isotretinoin demands strict pregnancy prevention.",
+      "remember": "The patient in front of you edits the guideline."
+    },
+    {
+      "title": "Emergencies, antidotes and monitoring",
+      "plain": "Recognise the toxidrome, give the antidote, monitor the organ.",
+      "points": [
+        "Anaphylaxis: intramuscular epinephrine/adrenaline first.",
+        "Acetaminophen/paracetamol overdose: N-acetylcysteine.",
+        "Opioid overdose: naloxone.",
+        "Benzodiazepine reversal with flumazenil can precipitate seizures in dependence.",
+        "Digoxin toxicity: stop drug, correct potassium, consider digoxin Fab."
+      ],
+      "example": "Airway, breathing, circulation, then the specific antidote.",
+      "remember": "Antidote plus monitoring, never antidote alone."
+    }
+  ],
+  "questions": [
+    {
+      "id": "PHA-001",
+      "topic": "Pharmacokinetics",
+      "difficulty": 1,
+      "q": "First-pass metabolism most directly reduces:",
+      "options": [
+        "Renal clearance",
+        "Receptor affinity",
+        "Oral bioavailability",
+        "Volume of distribution only"
+      ],
+      "answer": 2,
+      "why": "Drug metabolised in gut/liver before systemic circulation lowers bioavailability.",
+      "whyWrong": [
+        "Incorrect. Drug metabolised in gut/liver before systemic circulation lowers bioavailability.",
+        "Incorrect. Drug metabolised in gut/liver before systemic circulation lowers bioavailability.",
+        "This is the correct answer.",
+        "Incorrect. Drug metabolised in gut/liver before systemic circulation lowers bioavailability."
+      ],
+      "remember": "First pass, less reaches circulation."
+    },
+    {
+      "id": "PHA-002",
+      "topic": "Respiratory",
+      "difficulty": 2,
+      "q": "After inhaled corticosteroid use, patients should:",
+      "options": [
+        "Hold breath for 5 minutes",
+        "Rinse mouth to reduce oral thrush",
+        "Take a beta-blocker",
+        "Avoid spacers always"
+      ],
+      "answer": 1,
+      "why": "Rinsing removes steroid residue from oropharynx.",
+      "whyWrong": [
+        "Incorrect. Rinsing removes steroid residue from oropharynx.",
+        "This is the correct answer.",
+        "Incorrect. Rinsing removes steroid residue from oropharynx.",
+        "Incorrect. Rinsing removes steroid residue from oropharynx."
+      ],
+      "remember": "Rinse after steroid inhaler."
+    },
+    {
+      "id": "PHA-003",
+      "topic": "Diabetes",
+      "difficulty": 3,
+      "q": "Empagliflozin/dapagliflozin counselling before surgery/acute illness includes risk of:",
+      "options": [
+        "Euglycaemic ketoacidosis",
+        "Severe hypoglycaemia alone",
+        "Lactic acidosis as hallmark",
+        "Hyperkalaemia only"
+      ],
+      "answer": 0,
+      "why": "SGLT2 inhibitors can cause ketoacidosis even without high glucose; sick-day rules matter.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. SGLT2 inhibitors can cause ketoacidosis even without high glucose; sick-day rules matter.",
+        "Incorrect. SGLT2 inhibitors can cause ketoacidosis even without high glucose; sick-day rules matter.",
+        "Incorrect. SGLT2 inhibitors can cause ketoacidosis even without high glucose; sick-day rules matter."
+      ],
+      "remember": "SGLT2 sick day: ketoacidosis can hide."
+    },
+    {
+      "id": "PHA-004",
+      "topic": "Antibiotic calculation",
+      "difficulty": 1,
+      "q": "Vancomycin ordered 20 mg/kg IV for 60 kg (before rounding/monitoring). Dose is:",
+      "options": [
+        "900 mg",
+        "1,500 mg",
+        "1,920 mg",
+        "1,200 mg"
+      ],
+      "answer": 3,
+      "why": "Dose = 20x60 = 1200 mg.",
+      "whyWrong": [
+        "Multiply dose per kg by weight.",
+        "Multiply dose per kg by weight.",
+        "Multiply dose per kg by weight.",
+        "This is the correct answer."
+      ],
+      "remember": "mg/kg times kg."
+    },
+    {
+      "id": "PHA-005",
+      "topic": "Antibiotics",
+      "difficulty": 1,
+      "q": "Macrolides such as clarithromycin commonly prolong:",
+      "options": [
+        "INR directly",
+        "Half-life of all drugs",
+        "QT interval",
+        "Gastric emptying"
+      ],
+      "answer": 2,
+      "why": "Macrolides can prolong QT and inhibit CYP3A4 (clarithro/erythro).",
+      "whyWrong": [
+        "Incorrect. Macrolides can prolong QT and inhibit CYP3A4 (clarithro/erythro).",
+        "Incorrect. Macrolides can prolong QT and inhibit CYP3A4 (clarithro/erythro).",
+        "This is the correct answer.",
+        "Incorrect. Macrolides can prolong QT and inhibit CYP3A4 (clarithro/erythro)."
+      ],
+      "remember": "Macrolide: QT and CYP3A4."
+    },
+    {
+      "id": "PHA-006",
+      "topic": "Safety",
+      "difficulty": 2,
+      "q": "A look-alike/sound-alike error is best prevented by:",
+      "options": [
+        "Faster dispensing",
+        "Independent double-checks and clear labelling/storage separation",
+        "Removing labels",
+        "Memory alone"
+      ],
+      "answer": 1,
+      "why": "System defences beat vigilance alone.",
+      "whyWrong": [
+        "Incorrect. System defences beat vigilance alone.",
+        "This is the correct answer.",
+        "Incorrect. System defences beat vigilance alone.",
+        "Incorrect. System defences beat vigilance alone."
+      ],
+      "remember": "Systems catch what memory misses."
+    },
+    {
+      "id": "PHA-007",
+      "topic": "Body size",
+      "difficulty": 2,
+      "q": "Ideal body weight (woman): 5 ft 4 in. IBW is about:",
+      "options": [
+        "54.7 kg",
+        "41.0 kg",
+        "68.4 kg",
+        "87.5 kg"
+      ],
+      "answer": 0,
+      "why": "IBW = 45.5 + 2.3x4 = 54.7 kg.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Men start 50 kg, women 45.5 kg, plus 2.3 per inch.",
+        "Men start 50 kg, women 45.5 kg, plus 2.3 per inch.",
+        "Men start 50 kg, women 45.5 kg, plus 2.3 per inch."
+      ],
+      "remember": "Base plus 2.3 kg per inch over 5 ft."
+    },
+    {
+      "id": "PHA-008",
+      "topic": "Antibiotics",
+      "difficulty": 3,
+      "q": "Trimethoprim-sulfamethoxazole can cause:",
+      "options": [
+        "Hypokalaemia as hallmark",
+        "Tendon rupture",
+        "Orange tears",
+        "Hyperkalaemia and raised creatinine"
+      ],
+      "answer": 3,
+      "why": "Trimethoprim blocks epithelial sodium channels and creatinine secretion.",
+      "whyWrong": [
+        "Incorrect. Trimethoprim blocks epithelial sodium channels and creatinine secretion.",
+        "Incorrect. Trimethoprim blocks epithelial sodium channels and creatinine secretion.",
+        "Incorrect. Trimethoprim blocks epithelial sodium channels and creatinine secretion.",
+        "This is the correct answer."
+      ],
+      "remember": "TMP-SMX raises K and creatinine."
+    },
+    {
+      "id": "PHA-009",
+      "topic": "Pharmacogenomics",
+      "difficulty": 1,
+      "q": "HLA-B*57:01 screening before abacavir prevents:",
+      "options": [
+        "Nephrotoxicity",
+        "QT prolongation",
+        "Hypersensitivity reaction",
+        "Gout"
+      ],
+      "answer": 2,
+      "why": "Abacavir hypersensitivity is strongly HLA-B*57:01 associated.",
+      "whyWrong": [
+        "Incorrect. Abacavir hypersensitivity is strongly HLA-B*57:01 associated.",
+        "Incorrect. Abacavir hypersensitivity is strongly HLA-B*57:01 associated.",
+        "This is the correct answer.",
+        "Incorrect. Abacavir hypersensitivity is strongly HLA-B*57:01 associated."
+      ],
+      "remember": "Abacavir: B*57:01."
+    },
+    {
+      "id": "PHA-010",
+      "topic": "Infusion",
+      "difficulty": 2,
+      "q": "Heparin infusion ordered 900 units/hr, bag concentration 50 units/mL. Pump rate is:",
+      "options": [
+        "14 mL/hr",
+        "18 mL/hr",
+        "22 mL/hr",
+        "29 mL/hr"
+      ],
+      "answer": 1,
+      "why": "Rate = 900/50 = 18 mL/hr.",
+      "whyWrong": [
+        "Divide ordered units/hr by concentration.",
+        "This is the correct answer.",
+        "Divide ordered units/hr by concentration.",
+        "Divide ordered units/hr by concentration."
+      ],
+      "remember": "Units/hr over units/mL."
+    },
+    {
+      "id": "PHA-011",
+      "topic": "Antibiotics",
+      "difficulty": 2,
+      "q": "Vancomycin infusion too rapidly can cause:",
+      "options": [
+        "Red man syndrome (flushing/pruritus)",
+        "Tendon rupture",
+        "Gingival hyperplasia",
+        "Orange urine as main effect"
+      ],
+      "answer": 0,
+      "why": "Rapid infusion releases histamine; slow the infusion.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Rapid infusion releases histamine; slow the infusion.",
+        "Incorrect. Rapid infusion releases histamine; slow the infusion.",
+        "Incorrect. Rapid infusion releases histamine; slow the infusion."
+      ],
+      "remember": "Slow vancomycin, avoid red man."
+    },
+    {
+      "id": "PHA-012",
+      "topic": "Emergency",
+      "difficulty": 3,
+      "q": "First-line treatment for anaphylaxis is:",
+      "options": [
+        "Oral antihistamine",
+        "IV corticosteroid alone",
+        "Inhaled albuterol only",
+        "Intramuscular epinephrine/adrenaline"
+      ],
+      "answer": 3,
+      "why": "IM adrenaline is lifesaving and should not be delayed.",
+      "whyWrong": [
+        "Incorrect. IM adrenaline is lifesaving and should not be delayed.",
+        "Incorrect. IM adrenaline is lifesaving and should not be delayed.",
+        "Incorrect. IM adrenaline is lifesaving and should not be delayed.",
+        "This is the correct answer."
+      ],
+      "remember": "Anaphylaxis: IM adrenaline first."
+    },
+    {
+      "id": "PHA-013",
+      "topic": "Insulin calculation",
+      "difficulty": 2,
+      "q": "Correction insulin: glucose 320 mg/dL, target 140, correction factor 60 mg/dL per unit. Correction dose is:",
+      "options": [
+        "-7 units",
+        "13 units",
+        "3 units",
+        "28 units"
+      ],
+      "answer": 2,
+      "why": "Units = (320-140)/60 = 3 units.",
+      "whyWrong": [
+        "Subtract target, divide by correction factor.",
+        "Subtract target, divide by correction factor.",
+        "This is the correct answer.",
+        "Subtract target, divide by correction factor."
+      ],
+      "remember": "Excess glucose over correction factor."
+    },
+    {
+      "id": "PHA-014",
+      "topic": "Endocrine",
+      "difficulty": 1,
+      "q": "Methimazole/carbimazole serious adverse effect requiring urgent review is:",
+      "options": [
+        "Ankle oedema",
+        "Agranulocytosis (fever/sore throat)",
+        "Dry cough",
+        "Hyperkalaemia"
+      ],
+      "answer": 1,
+      "why": "Antithyroid drugs can cause agranulocytosis; sore throat/fever is a red flag.",
+      "whyWrong": [
+        "Incorrect. Antithyroid drugs can cause agranulocytosis; sore throat/fever is a red flag.",
+        "This is the correct answer.",
+        "Incorrect. Antithyroid drugs can cause agranulocytosis; sore throat/fever is a red flag.",
+        "Incorrect. Antithyroid drugs can cause agranulocytosis; sore throat/fever is a red flag."
+      ],
+      "remember": "Sore throat on methimazole: check neutrophils."
+    },
+    {
+      "id": "PHA-015",
+      "topic": "TB/HIV",
+      "difficulty": 2,
+      "q": "Isoniazid peripheral neuropathy is prevented with:",
+      "options": [
+        "Pyridoxine (vitamin B6)",
+        "Vitamin K",
+        "Folate only",
+        "Calcium"
+      ],
+      "answer": 0,
+      "why": "Isoniazid depletes pyridoxine, especially in at-risk patients.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Isoniazid depletes pyridoxine, especially in at-risk patients.",
+        "Incorrect. Isoniazid depletes pyridoxine, especially in at-risk patients.",
+        "Incorrect. Isoniazid depletes pyridoxine, especially in at-risk patients."
+      ],
+      "remember": "INH needs B6."
+    },
+    {
+      "id": "PHA-016",
+      "topic": "Pharmacokinetics",
+      "difficulty": 1,
+      "q": "Half-life 36 hours. Approx time to steady state (5 half-lives) is:",
+      "options": [
+        "135 hours",
+        "225 hours",
+        "288 hours",
+        "180 hours"
+      ],
+      "answer": 3,
+      "why": "5 x 36 = 180 hours.",
+      "whyWrong": [
+        "Multiply half-life by five.",
+        "Multiply half-life by five.",
+        "Multiply half-life by five.",
+        "This is the correct answer."
+      ],
+      "remember": "Five half-lives to steady state."
+    },
+    {
+      "id": "PHA-017",
+      "topic": "Diabetes",
+      "difficulty": 3,
+      "q": "GLP-1 receptor agonists commonly cause:",
+      "options": [
+        "Hypokalaemia",
+        "Dry cough",
+        "Nausea and reduced appetite",
+        "Photosensitivity"
+      ],
+      "answer": 2,
+      "why": "Delayed gastric emptying and central effects cause GI symptoms.",
+      "whyWrong": [
+        "Incorrect. Delayed gastric emptying and central effects cause GI symptoms.",
+        "Incorrect. Delayed gastric emptying and central effects cause GI symptoms.",
+        "This is the correct answer.",
+        "Incorrect. Delayed gastric emptying and central effects cause GI symptoms."
+      ],
+      "remember": "GLP-1: nausea first."
+    },
+    {
+      "id": "PHA-018",
+      "topic": "Men's/Women's health",
+      "difficulty": 1,
+      "q": "PDE5 inhibitors must not be combined with:",
+      "options": [
+        "Statins",
+        "Nitrates, due to severe hypotension",
+        "Metformin",
+        "Aspirin always"
+      ],
+      "answer": 1,
+      "why": "Combined vasodilation can crash blood pressure.",
+      "whyWrong": [
+        "Incorrect. Combined vasodilation can crash blood pressure.",
+        "This is the correct answer.",
+        "Incorrect. Combined vasodilation can crash blood pressure.",
+        "Incorrect. Combined vasodilation can crash blood pressure."
+      ],
+      "remember": "PDE5 plus nitrate: dangerous drop."
+    },
+    {
+      "id": "PHA-019",
+      "topic": "Pharmacokinetics",
+      "difficulty": 3,
+      "q": "Loading dose: Vd 0.5 L/kg, weight 80 kg, target 20 mg/L, IV (F=1). Loading dose is:",
+      "options": [
+        "800 mg",
+        "600 mg",
+        "1,000 mg",
+        "1,280 mg"
+      ],
+      "answer": 0,
+      "why": "LD = Vd x weight x target = 0.5x80x20 = 800 mg.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Multiply Vd (total litres) by target concentration.",
+        "Multiply Vd (total litres) by target concentration.",
+        "Multiply Vd (total litres) by target concentration."
+      ],
+      "remember": "Loading = Vd x target."
+    },
+    {
+      "id": "PHA-020",
+      "topic": "Anticoagulation",
+      "difficulty": 2,
+      "q": "Apixaban dose reduction for atrial fibrillation requires meeting how many of: age 80+, weight 60 kg or less, creatinine 1.5 mg/dL or more?",
+      "options": [
+        "Any one criterion",
+        "All three criteria",
+        "None; dose never reduces",
+        "At least two criteria"
+      ],
+      "answer": 3,
+      "why": "Standard apixaban AF reduction needs 2 of 3 criteria.",
+      "whyWrong": [
+        "Incorrect. Standard apixaban AF reduction needs 2 of 3 criteria.",
+        "Incorrect. Standard apixaban AF reduction needs 2 of 3 criteria.",
+        "Incorrect. Standard apixaban AF reduction needs 2 of 3 criteria.",
+        "This is the correct answer."
+      ],
+      "remember": "Apixaban: two of three."
+    },
+    {
+      "id": "PHA-021",
+      "topic": "Special populations",
+      "difficulty": 3,
+      "q": "Anticholinergic burden in older adults increases:",
+      "options": [
+        "Hypoglycaemia only",
+        "Tendon rupture",
+        "Confusion, dry mouth, constipation and falls",
+        "Hyperthyroidism"
+      ],
+      "answer": 2,
+      "why": "Ageing brain/bladder/gut are sensitive to anticholinergics.",
+      "whyWrong": [
+        "Incorrect. Ageing brain/bladder/gut are sensitive to anticholinergics.",
+        "Incorrect. Ageing brain/bladder/gut are sensitive to anticholinergics.",
+        "This is the correct answer.",
+        "Incorrect. Ageing brain/bladder/gut are sensitive to anticholinergics."
+      ],
+      "remember": "Anticholinergic: confused, dry, constipated."
+    },
+    {
+      "id": "PHA-022",
+      "topic": "Lipid calculation",
+      "difficulty": 2,
+      "q": "Friedewald (TG below 400): total cholesterol 200, HDL 60, triglycerides 100 mg/dL. LDL is:",
+      "options": [
+        "90 mg/dL",
+        "120 mg/dL",
+        "150 mg/dL",
+        "192 mg/dL"
+      ],
+      "answer": 1,
+      "why": "LDL = 200 - 60 - 100/5 = 120 mg/dL.",
+      "whyWrong": [
+        "Divide triglycerides by 5.",
+        "This is the correct answer.",
+        "Divide triglycerides by 5.",
+        "Divide triglycerides by 5."
+      ],
+      "remember": "TC - HDL - TG/5."
+    },
+    {
+      "id": "PHA-023",
+      "topic": "Anticoagulation",
+      "difficulty": 1,
+      "q": "Apixaban and rivaroxaban directly inhibit:",
+      "options": [
+        "Factor Xa",
+        "Thrombin only",
+        "Vitamin K epoxide reductase",
+        "P2Y12"
+      ],
+      "answer": 0,
+      "why": "They are direct factor Xa inhibitors.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. They are direct factor Xa inhibitors.",
+        "Incorrect. They are direct factor Xa inhibitors.",
+        "Incorrect. They are direct factor Xa inhibitors."
+      ],
+      "remember": "-xaban = Xa block."
+    },
+    {
+      "id": "PHA-024",
+      "topic": "Interactions",
+      "difficulty": 2,
+      "q": "Grapefruit juice mainly inhibits:",
+      "options": [
+        "Renal excretion",
+        "CYP2C19 activation of clopidogrel only",
+        "Vitamin K",
+        "Intestinal CYP3A4, raising some drug levels"
+      ],
+      "answer": 3,
+      "why": "Furanocoumarins irreversibly inhibit gut CYP3A4.",
+      "whyWrong": [
+        "Incorrect. Furanocoumarins irreversibly inhibit gut CYP3A4.",
+        "Incorrect. Furanocoumarins irreversibly inhibit gut CYP3A4.",
+        "Incorrect. Furanocoumarins irreversibly inhibit gut CYP3A4.",
+        "This is the correct answer."
+      ],
+      "remember": "Grapefruit raises CYP3A4 substrates."
+    },
+    {
+      "id": "PHA-025",
+      "topic": "Electrolytes",
+      "difficulty": 2,
+      "q": "Na 145, Cl 110, bicarbonate 20 mmol/L. Anion gap is:",
+      "options": [
+        "11 mmol/L",
+        "19 mmol/L",
+        "15 mmol/L",
+        "24 mmol/L"
+      ],
+      "answer": 2,
+      "why": "Anion gap = 145 - (110+20) = 15.",
+      "whyWrong": [
+        "Subtract chloride and bicarbonate from sodium.",
+        "Subtract chloride and bicarbonate from sodium.",
+        "This is the correct answer.",
+        "Subtract chloride and bicarbonate from sodium."
+      ],
+      "remember": "Na minus (Cl + bicarbonate)."
+    },
+    {
+      "id": "PHA-026",
+      "topic": "Anticoagulation",
+      "difficulty": 3,
+      "q": "Warfarin anticoagulation is monitored with:",
+      "options": [
+        "aPTT as routine outpatient test",
+        "INR",
+        "Platelet count only",
+        "Anti-Xa for all patients"
+      ],
+      "answer": 1,
+      "why": "INR standardises prothrombin time for warfarin.",
+      "whyWrong": [
+        "Incorrect. INR standardises prothrombin time for warfarin.",
+        "This is the correct answer.",
+        "Incorrect. INR standardises prothrombin time for warfarin.",
+        "Incorrect. INR standardises prothrombin time for warfarin."
+      ],
+      "remember": "Warfarin = INR."
+    },
+    {
+      "id": "PHA-027",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 1,
+      "q": "Phenytoin is tricky because its kinetics are:",
+      "options": [
+        "Nonlinear/saturable at therapeutic doses",
+        "Always first-order",
+        "Zero-order at all doses from birth",
+        "Independent of albumin"
+      ],
+      "answer": 0,
+      "why": "Small dose increases can cause large level rises.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Small dose increases can cause large level rises.",
+        "Incorrect. Small dose increases can cause large level rises.",
+        "Incorrect. Small dose increases can cause large level rises."
+      ],
+      "remember": "Phenytoin: small change, big jump."
+    },
+    {
+      "id": "PHA-028",
+      "topic": "Dilution",
+      "difficulty": 2,
+      "q": "Using C1V1=C2V2: stock 50 mg/mL, target 10 mg/mL, final volume 250 mL. Stock volume needed is:",
+      "options": [
+        "38 mL",
+        "62 mL",
+        "80 mL",
+        "50 mL"
+      ],
+      "answer": 3,
+      "why": "V1 = 10x250/50 = 50 mL.",
+      "whyWrong": [
+        "Solve for V1 = C2V2/C1.",
+        "Solve for V1 = C2V2/C1.",
+        "Solve for V1 = C2V2/C1.",
+        "This is the correct answer."
+      ],
+      "remember": "C1V1 = C2V2."
+    },
+    {
+      "id": "PHA-029",
+      "topic": "Cardiovascular",
+      "difficulty": 2,
+      "q": "Beta-blockers can mask which hypoglycaemia warning sign?",
+      "options": [
+        "Sweating in all cases",
+        "Confusion",
+        "Tremor and palpitations",
+        "Hunger always"
+      ],
+      "answer": 2,
+      "why": "Adrenergic warning signs are blunted.",
+      "whyWrong": [
+        "Incorrect. Adrenergic warning signs are blunted.",
+        "Incorrect. Adrenergic warning signs are blunted.",
+        "This is the correct answer.",
+        "Incorrect. Adrenergic warning signs are blunted."
+      ],
+      "remember": "Beta-blockade masks the shakes."
+    },
+    {
+      "id": "PHA-030",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 3,
+      "q": "Clozapine monitoring is required mainly for:",
+      "options": [
+        "Hyperkalaemia",
+        "Severe neutropenia/agranulocytosis",
+        "Tendon rupture",
+        "Renal stones"
+      ],
+      "answer": 1,
+      "why": "Clozapine can cause life-threatening neutropenia.",
+      "whyWrong": [
+        "Incorrect. Clozapine can cause life-threatening neutropenia.",
+        "This is the correct answer.",
+        "Incorrect. Clozapine can cause life-threatening neutropenia.",
+        "Incorrect. Clozapine can cause life-threatening neutropenia."
+      ],
+      "remember": "Clozapine counts neutrophils."
+    },
+    {
+      "id": "PHA-031",
+      "topic": "Infusion",
+      "difficulty": 2,
+      "q": "Infusion rate 125 mL/hr, drop factor 20 gtt/mL. Drip rate is about:",
+      "options": [
+        "42 gtt/min",
+        "31 gtt/min",
+        "52 gtt/min",
+        "67 gtt/min"
+      ],
+      "answer": 0,
+      "why": "gtt/min = 125x20/60 = 42.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Convert hours to minutes by dividing by 60.",
+        "Convert hours to minutes by dividing by 60.",
+        "Convert hours to minutes by dividing by 60."
+      ],
+      "remember": "mL/hr x drop factor / 60."
+    },
+    {
+      "id": "PHA-032",
+      "topic": "Cardiovascular",
+      "difficulty": 1,
+      "q": "Verapamil commonly causes:",
+      "options": [
+        "Ankle oedema only",
+        "Tremor",
+        "Hyperthyroidism",
+        "Constipation"
+      ],
+      "answer": 3,
+      "why": "Verapamil's GI smooth-muscle effect causes constipation.",
+      "whyWrong": [
+        "Incorrect. Verapamil's GI smooth-muscle effect causes constipation.",
+        "Incorrect. Verapamil's GI smooth-muscle effect causes constipation.",
+        "Incorrect. Verapamil's GI smooth-muscle effect causes constipation.",
+        "This is the correct answer."
+      ],
+      "remember": "Verapamil constipates."
+    },
+    {
+      "id": "PHA-033",
+      "topic": "Pain",
+      "difficulty": 2,
+      "q": "The 'triple whammy' renal risk combines NSAID with:",
+      "options": [
+        "Statin plus aspirin",
+        "PPI plus clopidogrel",
+        "ACE inhibitor/ARB plus diuretic",
+        "Metformin plus insulin"
+      ],
+      "answer": 2,
+      "why": "Combined haemodynamic renal insults raise AKI risk.",
+      "whyWrong": [
+        "Incorrect. Combined haemodynamic renal insults raise AKI risk.",
+        "Incorrect. Combined haemodynamic renal insults raise AKI risk.",
+        "This is the correct answer.",
+        "Incorrect. Combined haemodynamic renal insults raise AKI risk."
+      ],
+      "remember": "NSAID + RAAS blocker + diuretic."
+    },
+    {
+      "id": "PHA-034",
+      "topic": "Body size",
+      "difficulty": 1,
+      "q": "Weight 70 kg, height 1.75 m. BMI is:",
+      "options": [
+        "17.1 kg/m²",
+        "22.9 kg/m²",
+        "28.6 kg/m²",
+        "36.6 kg/m²"
+      ],
+      "answer": 1,
+      "why": "BMI = 70/1.75² = 22.9 kg/m².",
+      "whyWrong": [
+        "Square height in metres first.",
+        "This is the correct answer.",
+        "Square height in metres first.",
+        "Square height in metres first."
+      ],
+      "remember": "kg over metres squared."
+    },
+    {
+      "id": "PHA-035",
+      "topic": "Pharmacodynamics",
+      "difficulty": 3,
+      "q": "Tachyphylaxis means:",
+      "options": [
+        "Rapidly diminishing response to repeated doses",
+        "Slow tolerance over years",
+        "Allergic reaction",
+        "Increased absorption"
+      ],
+      "answer": 0,
+      "why": "Tachyphylaxis is rapid tolerance.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Tachyphylaxis is rapid tolerance.",
+        "Incorrect. Tachyphylaxis is rapid tolerance.",
+        "Incorrect. Tachyphylaxis is rapid tolerance."
+      ],
+      "remember": "Tachy = rapid fade."
+    },
+    {
+      "id": "PHA-036",
+      "topic": "GI",
+      "difficulty": 1,
+      "q": "Long-term PPI therapy can contribute to low:",
+      "options": [
+        "Sodium only",
+        "Potassium only",
+        "Calcium excess",
+        "Magnesium and vitamin B12"
+      ],
+      "answer": 3,
+      "why": "Reduced acid impairs magnesium/B12 absorption.",
+      "whyWrong": [
+        "Incorrect. Reduced acid impairs magnesium/B12 absorption.",
+        "Incorrect. Reduced acid impairs magnesium/B12 absorption.",
+        "Incorrect. Reduced acid impairs magnesium/B12 absorption.",
+        "This is the correct answer."
+      ],
+      "remember": "Long PPI: check Mg and B12."
+    },
+    {
+      "id": "PHA-037",
+      "topic": "Dose calculation",
+      "difficulty": 1,
+      "q": "A drug is ordered at 7.5 mg/kg for a 80 kg patient. Single dose is:",
+      "options": [
+        "450 mg",
+        "750 mg",
+        "600 mg",
+        "960 mg"
+      ],
+      "answer": 2,
+      "why": "Dose = 80 x 7.5 = 600 mg.",
+      "whyWrong": [
+        "Multiply weight by dose per kg.",
+        "Multiply weight by dose per kg.",
+        "This is the correct answer.",
+        "Multiply weight by dose per kg."
+      ],
+      "remember": "kg times mg/kg."
+    },
+    {
+      "id": "PHA-038",
+      "topic": "Pharmacokinetics",
+      "difficulty": 2,
+      "q": "A loading dose is primarily determined by:",
+      "options": [
+        "Clearance only",
+        "Volume of distribution and target concentration",
+        "Half-life only",
+        "Protein binding only"
+      ],
+      "answer": 1,
+      "why": "Loading dose fills Vd to reach target concentration.",
+      "whyWrong": [
+        "Incorrect. Loading dose fills Vd to reach target concentration.",
+        "This is the correct answer.",
+        "Incorrect. Loading dose fills Vd to reach target concentration.",
+        "Incorrect. Loading dose fills Vd to reach target concentration."
+      ],
+      "remember": "Loading fills Vd."
+    },
+    {
+      "id": "PHA-039",
+      "topic": "Respiratory",
+      "difficulty": 3,
+      "q": "Albuterol/salbutamol adverse effects include:",
+      "options": [
+        "Tremor, tachycardia and hypokalaemia",
+        "Bradycardia and sedation",
+        "Constipation",
+        "Hyperkalaemia as hallmark"
+      ],
+      "answer": 0,
+      "why": "Beta-2 stimulation causes tremor and intracellular K shift.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Beta-2 stimulation causes tremor and intracellular K shift.",
+        "Incorrect. Beta-2 stimulation causes tremor and intracellular K shift.",
+        "Incorrect. Beta-2 stimulation causes tremor and intracellular K shift."
+      ],
+      "remember": "Albuterol shakes and shifts K."
+    },
+    {
+      "id": "PHA-040",
+      "topic": "Antibiotics",
+      "difficulty": 1,
+      "q": "Ceftriaxone caution in neonates relates to:",
+      "options": [
+        "Tendon rupture",
+        "Ototoxicity only",
+        "Orange urine",
+        "Bilirubin displacement and calcium precipitation"
+      ],
+      "answer": 3,
+      "why": "Ceftriaxone can displace bilirubin and precipitate with calcium in neonates.",
+      "whyWrong": [
+        "Incorrect. Ceftriaxone can displace bilirubin and precipitate with calcium in neonates.",
+        "Incorrect. Ceftriaxone can displace bilirubin and precipitate with calcium in neonates.",
+        "Incorrect. Ceftriaxone can displace bilirubin and precipitate with calcium in neonates.",
+        "This is the correct answer."
+      ],
+      "remember": "Neonate ceftriaxone caution."
+    },
+    {
+      "id": "PHA-041",
+      "topic": "Renal calculation",
+      "difficulty": 1,
+      "q": "Usual dose 500 mg, renal adjustment ordered at 50% of usual. Adjusted dose is:",
+      "options": [
+        "188 mg",
+        "312 mg",
+        "250 mg",
+        "400 mg"
+      ],
+      "answer": 2,
+      "why": "Adjusted = 500 x 50% = 250 mg.",
+      "whyWrong": [
+        "Multiply usual dose by the adjustment fraction.",
+        "Multiply usual dose by the adjustment fraction.",
+        "This is the correct answer.",
+        "Multiply usual dose by the adjustment fraction."
+      ],
+      "remember": "Apply the ordered percentage."
+    },
+    {
+      "id": "PHA-042",
+      "topic": "Antifungal/Antiviral",
+      "difficulty": 2,
+      "q": "Azole antifungals commonly interact by inhibiting:",
+      "options": [
+        "Renal excretion only",
+        "CYP enzymes, raising levels of many drugs",
+        "Platelet COX-1",
+        "Vitamin K synthesis"
+      ],
+      "answer": 1,
+      "why": "Azoles are CYP inhibitors with QT and liver effects.",
+      "whyWrong": [
+        "Incorrect. Azoles are CYP inhibitors with QT and liver effects.",
+        "This is the correct answer.",
+        "Incorrect. Azoles are CYP inhibitors with QT and liver effects.",
+        "Incorrect. Azoles are CYP inhibitors with QT and liver effects."
+      ],
+      "remember": "Azoles raise other drugs."
+    },
+    {
+      "id": "PHA-043",
+      "topic": "Renal",
+      "difficulty": 3,
+      "q": "Which drug commonly needs dose reduction as renal function falls?",
+      "options": [
+        "Gabapentin",
+        "Amlodipine in all cases",
+        "Warfarin by formula only",
+        "Inhaled albuterol"
+      ],
+      "answer": 0,
+      "why": "Gabapentin is renally cleared unchanged.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Gabapentin is renally cleared unchanged.",
+        "Incorrect. Gabapentin is renally cleared unchanged.",
+        "Incorrect. Gabapentin is renally cleared unchanged."
+      ],
+      "remember": "Gabapentin follows kidneys."
+    },
+    {
+      "id": "PHA-044",
+      "topic": "Body size",
+      "difficulty": 2,
+      "q": "Adjusted body weight: IBW 70 kg, actual 100 kg, factor 0.4. Adjusted weight is:",
+      "options": [
+        "62 kg",
+        "102 kg",
+        "131 kg",
+        "82 kg"
+      ],
+      "answer": 3,
+      "why": "AdjBW = 70 + 0.4x(100-70) = 82 kg.",
+      "whyWrong": [
+        "Add 40% of excess weight to IBW.",
+        "Add 40% of excess weight to IBW.",
+        "Add 40% of excess weight to IBW.",
+        "This is the correct answer."
+      ],
+      "remember": "IBW + 0.4 x excess."
+    },
+    {
+      "id": "PHA-045",
+      "topic": "Antibiotics",
+      "difficulty": 1,
+      "q": "Metronidazole counselling classically includes avoiding:",
+      "options": [
+        "Dairy",
+        "Sunlight only",
+        "Alcohol during and shortly after therapy",
+        "Grapefruit only"
+      ],
+      "answer": 2,
+      "why": "Alcohol with metronidazole can cause a disulfiram-like reaction (label warning).",
+      "whyWrong": [
+        "Incorrect. Alcohol with metronidazole can cause a disulfiram-like reaction (label warning).",
+        "Incorrect. Alcohol with metronidazole can cause a disulfiram-like reaction (label warning).",
+        "This is the correct answer.",
+        "Incorrect. Alcohol with metronidazole can cause a disulfiram-like reaction (label warning)."
+      ],
+      "remember": "Metronidazole: no alcohol."
+    },
+    {
+      "id": "PHA-046",
+      "topic": "Pharmacogenomics",
+      "difficulty": 2,
+      "q": "G6PD deficiency increases haemolysis risk with:",
+      "options": [
+        "Metformin",
+        "Primaquine and rasburicase",
+        "Levothyroxine",
+        "Amlodipine"
+      ],
+      "answer": 1,
+      "why": "Oxidant drugs haemolyse G6PD-deficient red cells.",
+      "whyWrong": [
+        "Incorrect. Oxidant drugs haemolyse G6PD-deficient red cells.",
+        "This is the correct answer.",
+        "Incorrect. Oxidant drugs haemolyse G6PD-deficient red cells.",
+        "Incorrect. Oxidant drugs haemolyse G6PD-deficient red cells."
+      ],
+      "remember": "G6PD: oxidants haemolyse."
+    },
+    {
+      "id": "PHA-047",
+      "topic": "Infusion",
+      "difficulty": 3,
+      "q": "Dopamine 5 mcg/kg/min, weight 70 kg, concentration 1600 mcg/mL. Rate is about:",
+      "options": [
+        "13.1 mL/hr",
+        "9.8 mL/hr",
+        "16.4 mL/hr",
+        "21.0 mL/hr"
+      ],
+      "answer": 0,
+      "why": "Rate = 5x70x60/1600 = 13.1 mL/hr.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Convert minutes to hours with x60.",
+        "Convert minutes to hours with x60.",
+        "Convert minutes to hours with x60."
+      ],
+      "remember": "mcg/kg/min x kg x 60 / mcg/mL."
+    },
+    {
+      "id": "PHA-048",
+      "topic": "Antibiotics",
+      "difficulty": 3,
+      "q": "Aminoglycosides require monitoring for:",
+      "options": [
+        "Hepatotoxicity only",
+        "Hyperkalaemia only",
+        "Photosensitivity",
+        "Nephrotoxicity and ototoxicity"
+      ],
+      "answer": 3,
+      "why": "Gentamicin/tobramycin injure kidney and inner ear.",
+      "whyWrong": [
+        "Incorrect. Gentamicin/tobramycin injure kidney and inner ear.",
+        "Incorrect. Gentamicin/tobramycin injure kidney and inner ear.",
+        "Incorrect. Gentamicin/tobramycin injure kidney and inner ear.",
+        "This is the correct answer."
+      ],
+      "remember": "Aminoglycoside: kidney and ear."
+    },
+    {
+      "id": "PHA-049",
+      "topic": "Emergency",
+      "difficulty": 1,
+      "q": "Digoxin-specific Fab fragments are used for:",
+      "options": [
+        "Warfarin reversal",
+        "Heparin reversal",
+        "Life-threatening digoxin toxicity",
+        "Opioid overdose"
+      ],
+      "answer": 2,
+      "why": "Fab binds digoxin in severe toxicity.",
+      "whyWrong": [
+        "Incorrect. Fab binds digoxin in severe toxicity.",
+        "Incorrect. Fab binds digoxin in severe toxicity.",
+        "This is the correct answer.",
+        "Incorrect. Fab binds digoxin in severe toxicity."
+      ],
+      "remember": "Fab for severe digoxin toxicity."
+    },
+    {
+      "id": "PHA-050",
+      "topic": "Safety calculation",
+      "difficulty": 1,
+      "q": "Acetaminophen/paracetamol 325 mg per tablet, 2 tablets per dose, 3 doses/day. Total daily dose is:",
+      "options": [
+        "1,462 mg/day",
+        "1,950 mg/day",
+        "2,438 mg/day",
+        "3,120 mg/day"
+      ],
+      "answer": 1,
+      "why": "Total = 325x2x3 = 1950 mg/day.",
+      "whyWrong": [
+        "mg per tablet x tablets x doses per day.",
+        "This is the correct answer.",
+        "mg per tablet x tablets x doses per day.",
+        "mg per tablet x tablets x doses per day."
+      ],
+      "remember": "Multiply all sources and doses."
+    },
+    {
+      "id": "PHA-051",
+      "topic": "Endocrine",
+      "difficulty": 2,
+      "q": "Bisphosphonate counselling includes:",
+      "options": [
+        "Take upright with plain water and remain upright",
+        "Take with milk at bedtime",
+        "Crush and mix with food",
+        "Lie flat after dosing"
+      ],
+      "answer": 0,
+      "why": "Oesophagitis prevention requires upright dosing with water.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Oesophagitis prevention requires upright dosing with water.",
+        "Incorrect. Oesophagitis prevention requires upright dosing with water.",
+        "Incorrect. Oesophagitis prevention requires upright dosing with water."
+      ],
+      "remember": "Upright, water, wait."
+    },
+    {
+      "id": "PHA-052",
+      "topic": "TB/HIV",
+      "difficulty": 3,
+      "q": "Rifampin commonly turns body fluids:",
+      "options": [
+        "Blue",
+        "Green",
+        "Black",
+        "Orange-red"
+      ],
+      "answer": 3,
+      "why": "Rifampin discolours urine, tears and sweat.",
+      "whyWrong": [
+        "Incorrect. Rifampin discolours urine, tears and sweat.",
+        "Incorrect. Rifampin discolours urine, tears and sweat.",
+        "Incorrect. Rifampin discolours urine, tears and sweat.",
+        "This is the correct answer."
+      ],
+      "remember": "Rifampin paints fluids orange."
+    },
+    {
+      "id": "PHA-053",
+      "topic": "Dispensing",
+      "difficulty": 1,
+      "q": "Dose 1000 mg, tablets 500 mg, 3 times daily for 10 days. Tablets to dispense:",
+      "options": [
+        "45 tablets",
+        "75 tablets",
+        "60 tablets",
+        "96 tablets"
+      ],
+      "answer": 2,
+      "why": "Per dose 2 tabs x 3/day x 10 days = 60.",
+      "whyWrong": [
+        "Tablets per dose x frequency x days.",
+        "Tablets per dose x frequency x days.",
+        "This is the correct answer.",
+        "Tablets per dose x frequency x days."
+      ],
+      "remember": "Per dose, per day, per course."
+    },
+    {
+      "id": "PHA-054",
+      "topic": "Diabetes",
+      "difficulty": 1,
+      "q": "Insulin glargine is best described as:",
+      "options": [
+        "Rapid-acting mealtime insulin",
+        "Long-acting basal insulin",
+        "Oral insulin",
+        "Short-acting regular insulin"
+      ],
+      "answer": 1,
+      "why": "Glargine provides relatively peakless basal coverage.",
+      "whyWrong": [
+        "Incorrect. Glargine provides relatively peakless basal coverage.",
+        "This is the correct answer.",
+        "Incorrect. Glargine provides relatively peakless basal coverage.",
+        "Incorrect. Glargine provides relatively peakless basal coverage."
+      ],
+      "remember": "Glargine = basal."
+    },
+    {
+      "id": "PHA-055",
+      "topic": "Men's/Women's health",
+      "difficulty": 2,
+      "q": "Combined oral contraceptives are generally avoided with:",
+      "options": [
+        "Migraine with aura, due to stroke risk",
+        "Acne",
+        "Iron deficiency",
+        "Hypothyroidism treated"
+      ],
+      "answer": 0,
+      "why": "Migraine with aura plus estrogen raises ischaemic stroke risk.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Migraine with aura plus estrogen raises ischaemic stroke risk.",
+        "Incorrect. Migraine with aura plus estrogen raises ischaemic stroke risk.",
+        "Incorrect. Migraine with aura plus estrogen raises ischaemic stroke risk."
+      ],
+      "remember": "Aura plus estrogen: avoid."
+    },
+    {
+      "id": "PHA-056",
+      "topic": "Pharmacokinetics",
+      "difficulty": 3,
+      "q": "Maintenance infusion: clearance 2.5 L/hr, target steady-state 20 mg/L. Infusion rate is:",
+      "options": [
+        "38 mg/hr",
+        "62 mg/hr",
+        "80 mg/hr",
+        "50 mg/hr"
+      ],
+      "answer": 3,
+      "why": "Rate = Cl x Css = 2.5x20 = 50 mg/hr.",
+      "whyWrong": [
+        "Clearance times target concentration.",
+        "Clearance times target concentration.",
+        "Clearance times target concentration.",
+        "This is the correct answer."
+      ],
+      "remember": "Maintenance rate = clearance x target."
+    },
+    {
+      "id": "PHA-057",
+      "topic": "Diabetes",
+      "difficulty": 3,
+      "q": "Metformin is most associated with deficiency of:",
+      "options": [
+        "Vitamin D",
+        "Folate only",
+        "Vitamin B12",
+        "Iron only"
+      ],
+      "answer": 2,
+      "why": "Long-term metformin reduces B12 absorption.",
+      "whyWrong": [
+        "Incorrect. Long-term metformin reduces B12 absorption.",
+        "Incorrect. Long-term metformin reduces B12 absorption.",
+        "This is the correct answer.",
+        "Incorrect. Long-term metformin reduces B12 absorption."
+      ],
+      "remember": "Metformin and B12."
+    },
+    {
+      "id": "PHA-058",
+      "topic": "Special populations",
+      "difficulty": 1,
+      "q": "Isotretinoin requires strict pregnancy prevention because it is:",
+      "options": [
+        "Nephrotoxic only",
+        "Highly teratogenic",
+        "A live vaccine",
+        "An anticoagulant"
+      ],
+      "answer": 1,
+      "why": "Retinoid embryopathy risk is severe.",
+      "whyWrong": [
+        "Incorrect. Retinoid embryopathy risk is severe.",
+        "This is the correct answer.",
+        "Incorrect. Retinoid embryopathy risk is severe.",
+        "Incorrect. Retinoid embryopathy risk is severe."
+      ],
+      "remember": "Isotretinoin: pregnancy prevention mandatory."
+    },
+    {
+      "id": "PHA-059",
+      "topic": "Haematology",
+      "difficulty": 2,
+      "q": "WBC 12,000/µL, segmented neutrophils 70%, bands 10%. Absolute neutrophil count is:",
+      "options": [
+        "9,600 /µL",
+        "7,200 /µL",
+        "12,000 /µL",
+        "15,360 /µL"
+      ],
+      "answer": 0,
+      "why": "ANC = 12000 x (70+10)% = 9600/µL.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Add segs and bands, then multiply by WBC.",
+        "Add segs and bands, then multiply by WBC.",
+        "Add segs and bands, then multiply by WBC."
+      ],
+      "remember": "WBC times neutrophil fraction."
+    },
+    {
+      "id": "PHA-060",
+      "topic": "Anticoagulation",
+      "difficulty": 2,
+      "q": "Dabigatran directly inhibits:",
+      "options": [
+        "Factor Xa",
+        "Platelet COX-1",
+        "Aldosterone",
+        "Thrombin (factor IIa)"
+      ],
+      "answer": 3,
+      "why": "Dabigatran is a direct thrombin inhibitor.",
+      "whyWrong": [
+        "Incorrect. Dabigatran is a direct thrombin inhibitor.",
+        "Incorrect. Dabigatran is a direct thrombin inhibitor.",
+        "Incorrect. Dabigatran is a direct thrombin inhibitor.",
+        "This is the correct answer."
+      ],
+      "remember": "Dabigatran hits thrombin."
+    },
+    {
+      "id": "PHA-061",
+      "topic": "Interactions",
+      "difficulty": 3,
+      "q": "St John's wort can cause transplant rejection by:",
+      "options": [
+        "Blocking absorption of water",
+        "Raising potassium",
+        "Inducing metabolism of immunosuppressants",
+        "Inhibiting platelets only"
+      ],
+      "answer": 2,
+      "why": "Enzyme/transporter induction lowers ciclosporin/tacrolimus levels.",
+      "whyWrong": [
+        "Incorrect. Enzyme/transporter induction lowers ciclosporin/tacrolimus levels.",
+        "Incorrect. Enzyme/transporter induction lowers ciclosporin/tacrolimus levels.",
+        "This is the correct answer.",
+        "Incorrect. Enzyme/transporter induction lowers ciclosporin/tacrolimus levels."
+      ],
+      "remember": "St John's wort lowers levels."
+    },
+    {
+      "id": "PHA-062",
+      "topic": "Electrolytes",
+      "difficulty": 2,
+      "q": "Measured calcium 7.6 mg/dL, albumin 2.5 g/dL. Corrected calcium is:",
+      "options": [
+        "6.6 mg/dL",
+        "8.8 mg/dL",
+        "11.0 mg/dL",
+        "14.1 mg/dL"
+      ],
+      "answer": 1,
+      "why": "Corrected Ca = 7.6 + 0.8x(4.0-2.5) = 8.8 mg/dL.",
+      "whyWrong": [
+        "Correct calcium for albumin.",
+        "This is the correct answer.",
+        "Correct calcium for albumin.",
+        "Correct calcium for albumin."
+      ],
+      "remember": "Add 0.8 for each 1 g/dL albumin below 4."
+    },
+    {
+      "id": "PHA-063",
+      "topic": "Anticoagulation",
+      "difficulty": 1,
+      "q": "Vitamin K is the antidote strategy for:",
+      "options": [
+        "Warfarin excess",
+        "Heparin excess",
+        "Apixaban only",
+        "Aspirin"
+      ],
+      "answer": 0,
+      "why": "Vitamin K restores clotting-factor synthesis impaired by warfarin.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Vitamin K restores clotting-factor synthesis impaired by warfarin.",
+        "Incorrect. Vitamin K restores clotting-factor synthesis impaired by warfarin.",
+        "Incorrect. Vitamin K restores clotting-factor synthesis impaired by warfarin."
+      ],
+      "remember": "Vitamin K for warfarin."
+    },
+    {
+      "id": "PHA-064",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 2,
+      "q": "Flumazenil can be dangerous in benzodiazepine-dependent patients because it may precipitate:",
+      "options": [
+        "Hypoglycaemia",
+        "Hyperkalaemia",
+        "Serotonin syndrome",
+        "Seizures"
+      ],
+      "answer": 3,
+      "why": "Abrupt antagonism can trigger withdrawal seizures.",
+      "whyWrong": [
+        "Incorrect. Abrupt antagonism can trigger withdrawal seizures.",
+        "Incorrect. Abrupt antagonism can trigger withdrawal seizures.",
+        "Incorrect. Abrupt antagonism can trigger withdrawal seizures.",
+        "This is the correct answer."
+      ],
+      "remember": "Flumazenil can seize."
+    },
+    {
+      "id": "PHA-065",
+      "topic": "Percentage strength",
+      "difficulty": 2,
+      "q": "A 2% w/v solution: how many grams of solute in 1000 mL?",
+      "options": [
+        "15 g",
+        "25 g",
+        "20 g",
+        "32 g"
+      ],
+      "answer": 2,
+      "why": "2% w/v = 2 g/100 mL; in 1000 mL = 20 g.",
+      "whyWrong": [
+        "Scale grams per 100 mL to the volume.",
+        "Scale grams per 100 mL to the volume.",
+        "This is the correct answer.",
+        "Scale grams per 100 mL to the volume."
+      ],
+      "remember": "% w/v is grams per 100 mL."
+    },
+    {
+      "id": "PHA-066",
+      "topic": "Cardiovascular",
+      "difficulty": 3,
+      "q": "Digoxin toxicity risk rises with:",
+      "options": [
+        "Hyperkalaemia as the classic sensitiser",
+        "Hypokalaemia",
+        "High magnesium",
+        "Young age alone"
+      ],
+      "answer": 1,
+      "why": "Low potassium increases myocardial digoxin binding/sensitivity.",
+      "whyWrong": [
+        "Incorrect. Low potassium increases myocardial digoxin binding/sensitivity.",
+        "This is the correct answer.",
+        "Incorrect. Low potassium increases myocardial digoxin binding/sensitivity.",
+        "Incorrect. Low potassium increases myocardial digoxin binding/sensitivity."
+      ],
+      "remember": "Low K, digoxin danger."
+    },
+    {
+      "id": "PHA-067",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 1,
+      "q": "Lithium levels are raised by:",
+      "options": [
+        "NSAIDs and thiazide diuretics",
+        "High sodium intake reliably lowering need for monitoring",
+        "Caffeine cessation never matters",
+        "Loop diuretics always safely"
+      ],
+      "answer": 0,
+      "why": "Reduced renal lithium clearance raises toxicity risk.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Reduced renal lithium clearance raises toxicity risk.",
+        "Incorrect. Reduced renal lithium clearance raises toxicity risk.",
+        "Incorrect. Reduced renal lithium clearance raises toxicity risk."
+      ],
+      "remember": "NSAID/thiazide raise lithium."
+    },
+    {
+      "id": "PHA-068",
+      "topic": "Infusion",
+      "difficulty": 2,
+      "q": "Infusion rate 100 mL/hr, drop factor 10 gtt/mL. Drip rate is about:",
+      "options": [
+        "12 gtt/min",
+        "21 gtt/min",
+        "27 gtt/min",
+        "17 gtt/min"
+      ],
+      "answer": 3,
+      "why": "gtt/min = 100x10/60 = 17.",
+      "whyWrong": [
+        "Convert hours to minutes by dividing by 60.",
+        "Convert hours to minutes by dividing by 60.",
+        "Convert hours to minutes by dividing by 60.",
+        "This is the correct answer."
+      ],
+      "remember": "mL/hr x drop factor / 60."
+    },
+    {
+      "id": "PHA-069",
+      "topic": "Cardiovascular",
+      "difficulty": 2,
+      "q": "Furosemide can cause all of the following except:",
+      "options": [
+        "Hypokalaemia",
+        "Hypomagnesaemia",
+        "Hyperkalaemia as its typical electrolyte effect",
+        "Ototoxicity at high doses"
+      ],
+      "answer": 2,
+      "why": "Loop diuretics waste potassium and magnesium.",
+      "whyWrong": [
+        "Incorrect. Loop diuretics waste potassium and magnesium.",
+        "Incorrect. Loop diuretics waste potassium and magnesium.",
+        "This is the correct answer.",
+        "Incorrect. Loop diuretics waste potassium and magnesium."
+      ],
+      "remember": "Loops lose K and Mg."
+    },
+    {
+      "id": "PHA-070",
+      "topic": "Pain",
+      "difficulty": 3,
+      "q": "Opioid-induced constipation differs from other opioid effects because tolerance:",
+      "options": [
+        "Develops rapidly and completely",
+        "Develops poorly to constipation",
+        "Makes laxatives unnecessary",
+        "Only occurs IV"
+      ],
+      "answer": 1,
+      "why": "Bowel regimen should continue while opioids continue.",
+      "whyWrong": [
+        "Incorrect. Bowel regimen should continue while opioids continue.",
+        "This is the correct answer.",
+        "Incorrect. Bowel regimen should continue while opioids continue.",
+        "Incorrect. Bowel regimen should continue while opioids continue."
+      ],
+      "remember": "Constipation does not tolerate."
+    },
+    {
+      "id": "PHA-071",
+      "topic": "Body size",
+      "difficulty": 1,
+      "q": "Weight 55 kg, height 1.6 m. BMI is:",
+      "options": [
+        "21.5 kg/m²",
+        "16.1 kg/m²",
+        "26.9 kg/m²",
+        "34.4 kg/m²"
+      ],
+      "answer": 0,
+      "why": "BMI = 55/1.6² = 21.5 kg/m².",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Square height in metres first.",
+        "Square height in metres first.",
+        "Square height in metres first."
+      ],
+      "remember": "kg over metres squared."
+    },
+    {
+      "id": "PHA-072",
+      "topic": "Cardiovascular",
+      "difficulty": 1,
+      "q": "Dry cough and angioedema with lisinopril are linked to increased:",
+      "options": [
+        "Aldosterone",
+        "Dopamine",
+        "Histamine release from mast cells only",
+        "Bradykinin"
+      ],
+      "answer": 3,
+      "why": "ACE inhibition reduces bradykinin breakdown.",
+      "whyWrong": [
+        "Incorrect. ACE inhibition reduces bradykinin breakdown.",
+        "Incorrect. ACE inhibition reduces bradykinin breakdown.",
+        "Incorrect. ACE inhibition reduces bradykinin breakdown.",
+        "This is the correct answer."
+      ],
+      "remember": "ACE cough = bradykinin."
+    },
+    {
+      "id": "PHA-073",
+      "topic": "GI",
+      "difficulty": 2,
+      "q": "Ondansetron safety concerns include:",
+      "options": [
+        "Tendon rupture",
+        "Ototoxicity",
+        "QT prolongation and serotonin syndrome in combinations",
+        "Gingival hyperplasia"
+      ],
+      "answer": 2,
+      "why": "5-HT3 antagonists prolong QT; serotonergic combos add risk.",
+      "whyWrong": [
+        "Incorrect. 5-HT3 antagonists prolong QT; serotonergic combos add risk.",
+        "Incorrect. 5-HT3 antagonists prolong QT; serotonergic combos add risk.",
+        "This is the correct answer.",
+        "Incorrect. 5-HT3 antagonists prolong QT; serotonergic combos add risk."
+      ],
+      "remember": "Ondansetron: QT check."
+    },
+    {
+      "id": "PHA-074",
+      "topic": "Dose calculation",
+      "difficulty": 2,
+      "q": "Total daily dose is 10 mg/kg/day for 70 kg, divided into 2 equal doses. Each dose is:",
+      "options": [
+        "262 mg",
+        "350 mg",
+        "438 mg",
+        "560 mg"
+      ],
+      "answer": 1,
+      "why": "Daily = 70x10=700 mg; /2 = 350 mg.",
+      "whyWrong": [
+        "Calculate daily dose before dividing.",
+        "This is the correct answer.",
+        "Calculate daily dose before dividing.",
+        "Calculate daily dose before dividing."
+      ],
+      "remember": "Daily first, then divide."
+    },
+    {
+      "id": "PHA-075",
+      "topic": "Pharmacokinetics",
+      "difficulty": 3,
+      "q": "Maintenance dose rate at steady state is primarily determined by:",
+      "options": [
+        "Clearance and target concentration",
+        "Volume of distribution only",
+        "Absorption rate only",
+        "Tablet size"
+      ],
+      "answer": 0,
+      "why": "Input must replace clearance losses at target concentration.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Input must replace clearance losses at target concentration.",
+        "Incorrect. Input must replace clearance losses at target concentration.",
+        "Incorrect. Input must replace clearance losses at target concentration."
+      ],
+      "remember": "Maintenance replaces clearance."
+    },
+    {
+      "id": "PHA-076",
+      "topic": "Respiratory",
+      "difficulty": 1,
+      "q": "Tiotropium can worsen:",
+      "options": [
+        "Hypoglycaemia",
+        "Gout",
+        "Photosensitivity",
+        "Urinary retention and dry mouth"
+      ],
+      "answer": 3,
+      "why": "Anticholinergic effects dry secretions and impair bladder emptying.",
+      "whyWrong": [
+        "Incorrect. Anticholinergic effects dry secretions and impair bladder emptying.",
+        "Incorrect. Anticholinergic effects dry secretions and impair bladder emptying.",
+        "Incorrect. Anticholinergic effects dry secretions and impair bladder emptying.",
+        "This is the correct answer."
+      ],
+      "remember": "Tiotropium dries and retains."
+    },
+    {
+      "id": "PHA-077",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 2,
+      "q": "Gabapentinoids increase risk when combined with opioids of:",
+      "options": [
+        "Serotonin syndrome only",
+        "HIT",
+        "Sedation and respiratory depression",
+        "Gout"
+      ],
+      "answer": 2,
+      "why": "Additive CNS/respiratory depression can be fatal.",
+      "whyWrong": [
+        "Incorrect. Additive CNS/respiratory depression can be fatal.",
+        "Incorrect. Additive CNS/respiratory depression can be fatal.",
+        "This is the correct answer.",
+        "Incorrect. Additive CNS/respiratory depression can be fatal."
+      ],
+      "remember": "Gabapentinoid plus opioid: breathing risk."
+    },
+    {
+      "id": "PHA-078",
+      "topic": "Renal calculation",
+      "difficulty": 1,
+      "q": "Usual dose 250 mg, renal adjustment ordered at 50% of usual. Adjusted dose is:",
+      "options": [
+        "94 mg",
+        "125 mg",
+        "156 mg",
+        "200 mg"
+      ],
+      "answer": 1,
+      "why": "Adjusted = 250 x 50% = 125 mg.",
+      "whyWrong": [
+        "Multiply usual dose by the adjustment fraction.",
+        "This is the correct answer.",
+        "Multiply usual dose by the adjustment fraction.",
+        "Multiply usual dose by the adjustment fraction."
+      ],
+      "remember": "Apply the ordered percentage."
+    },
+    {
+      "id": "PHA-079",
+      "topic": "Antifungal/Antiviral",
+      "difficulty": 3,
+      "q": "Acyclovir renal injury is reduced by:",
+      "options": [
+        "Adequate hydration and renal dose adjustment",
+        "Rapid IV push",
+        "Taking with iron",
+        "Avoiding all fluids"
+      ],
+      "answer": 0,
+      "why": "Crystal nephropathy risk falls with hydration and correct dosing.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Crystal nephropathy risk falls with hydration and correct dosing.",
+        "Incorrect. Crystal nephropathy risk falls with hydration and correct dosing.",
+        "Incorrect. Crystal nephropathy risk falls with hydration and correct dosing."
+      ],
+      "remember": "Acyclovir: hydrate and renal-dose."
+    },
+    {
+      "id": "PHA-080",
+      "topic": "Hepatic",
+      "difficulty": 1,
+      "q": "Acetaminophen/paracetamol maximum dose should be reduced/cautioned in:",
+      "options": [
+        "Healthy adults always to zero",
+        "Renal stones",
+        "Asthma",
+        "Low body weight, malnutrition or liver disease"
+      ],
+      "answer": 3,
+      "why": "Glutathione depletion/liver disease raises toxicity risk.",
+      "whyWrong": [
+        "Incorrect. Glutathione depletion/liver disease raises toxicity risk.",
+        "Incorrect. Glutathione depletion/liver disease raises toxicity risk.",
+        "Incorrect. Glutathione depletion/liver disease raises toxicity risk.",
+        "This is the correct answer."
+      ],
+      "remember": "Low weight/liver: lower paracetamol ceiling."
+    },
+    {
+      "id": "PHA-081",
+      "topic": "Body size",
+      "difficulty": 2,
+      "q": "Adjusted body weight: IBW 65 kg, actual 85 kg, factor 0.4. Adjusted weight is:",
+      "options": [
+        "55 kg",
+        "91 kg",
+        "73 kg",
+        "117 kg"
+      ],
+      "answer": 2,
+      "why": "AdjBW = 65 + 0.4x(85-65) = 73 kg.",
+      "whyWrong": [
+        "Add 40% of excess weight to IBW.",
+        "Add 40% of excess weight to IBW.",
+        "This is the correct answer.",
+        "Add 40% of excess weight to IBW."
+      ],
+      "remember": "IBW + 0.4 x excess."
+    },
+    {
+      "id": "PHA-082",
+      "topic": "Antibiotics",
+      "difficulty": 2,
+      "q": "Daptomycin must not be used for pneumonia because it is:",
+      "options": [
+        "Not active against Gram-positives",
+        "Inactivated by pulmonary surfactant",
+        "Only oral",
+        "Always nephrotoxic"
+      ],
+      "answer": 1,
+      "why": "Surfactant inactivates daptomycin in alveoli.",
+      "whyWrong": [
+        "Incorrect. Surfactant inactivates daptomycin in alveoli.",
+        "This is the correct answer.",
+        "Incorrect. Surfactant inactivates daptomycin in alveoli.",
+        "Incorrect. Surfactant inactivates daptomycin in alveoli."
+      ],
+      "remember": "Daptomycin fails in lungs."
+    },
+    {
+      "id": "PHA-083",
+      "topic": "Counselling",
+      "difficulty": 3,
+      "q": "A spacer with a metered-dose inhaler mainly improves:",
+      "options": [
+        "Lung deposition and reduces oropharyngeal deposition",
+        "Drug potency chemically",
+        "Half-life",
+        "Renal clearance"
+      ],
+      "answer": 0,
+      "why": "Spacer slows plume and improves coordination.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Spacer slows plume and improves coordination.",
+        "Incorrect. Spacer slows plume and improves coordination.",
+        "Incorrect. Spacer slows plume and improves coordination."
+      ],
+      "remember": "Spacer: more lung, less mouth."
+    },
+    {
+      "id": "PHA-084",
+      "topic": "Infusion",
+      "difficulty": 3,
+      "q": "Dopamine 3 mcg/kg/min, weight 80 kg, concentration 800 mcg/mL. Rate is about:",
+      "options": [
+        "13.5 mL/hr",
+        "22.5 mL/hr",
+        "28.8 mL/hr",
+        "18.0 mL/hr"
+      ],
+      "answer": 3,
+      "why": "Rate = 3x80x60/800 = 18.0 mL/hr.",
+      "whyWrong": [
+        "Convert minutes to hours with x60.",
+        "Convert minutes to hours with x60.",
+        "Convert minutes to hours with x60.",
+        "This is the correct answer."
+      ],
+      "remember": "mcg/kg/min x kg x 60 / mcg/mL."
+    },
+    {
+      "id": "PHA-085",
+      "topic": "Antibiotics",
+      "difficulty": 1,
+      "q": "Fluoroquinolones carry warnings for:",
+      "options": [
+        "Only rash",
+        "Only hypoglycaemia",
+        "Tendon rupture, QT prolongation and CNS effects",
+        "Only constipation"
+      ],
+      "answer": 2,
+      "why": "Class warnings include tendon, aortic, CNS and QT effects.",
+      "whyWrong": [
+        "Incorrect. Class warnings include tendon, aortic, CNS and QT effects.",
+        "Incorrect. Class warnings include tendon, aortic, CNS and QT effects.",
+        "This is the correct answer.",
+        "Incorrect. Class warnings include tendon, aortic, CNS and QT effects."
+      ],
+      "remember": "Fluoroquinolone: tendon, QT, CNS."
+    },
+    {
+      "id": "PHA-086",
+      "topic": "Monitoring",
+      "difficulty": 2,
+      "q": "Vancomycin monitoring in serious MRSA infection is preferably:",
+      "options": [
+        "Peak only",
+        "AUC-guided",
+        "No monitoring",
+        "INR"
+      ],
+      "answer": 1,
+      "why": "AUC24/MIC guided dosing balances efficacy and nephrotoxicity.",
+      "whyWrong": [
+        "Incorrect. AUC24/MIC guided dosing balances efficacy and nephrotoxicity.",
+        "This is the correct answer.",
+        "Incorrect. AUC24/MIC guided dosing balances efficacy and nephrotoxicity.",
+        "Incorrect. AUC24/MIC guided dosing balances efficacy and nephrotoxicity."
+      ],
+      "remember": "Vancomycin by AUC."
+    },
+    {
+      "id": "PHA-087",
+      "topic": "Opioid conversion",
+      "difficulty": 2,
+      "q": "Using the stated conversion factor 1.5, oxycodone 20 mg equals oral morphine equivalent of:",
+      "options": [
+        "30 mg",
+        "22 mg",
+        "38 mg",
+        "48 mg"
+      ],
+      "answer": 0,
+      "why": "MME = 20 x 1.5 = 30 mg morphine equivalent.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Multiply oxycodone mg by the stated 1.5 factor.",
+        "Multiply oxycodone mg by the stated 1.5 factor.",
+        "Multiply oxycodone mg by the stated 1.5 factor."
+      ],
+      "remember": "Use the factor given in the question."
+    },
+    {
+      "id": "PHA-088",
+      "topic": "Endocrine",
+      "difficulty": 3,
+      "q": "Allopurinol hypersensitivity risk is higher in carriers of:",
+      "options": [
+        "CYP2C19 poor metabolism",
+        "G6PD deficiency only",
+        "HLA-B*57:01 as the classic allopurinol marker",
+        "HLA-B*58:01"
+      ],
+      "answer": 3,
+      "why": "HLA-B*58:01 is associated with allopurinol severe cutaneous reactions.",
+      "whyWrong": [
+        "Incorrect. HLA-B*58:01 is associated with allopurinol severe cutaneous reactions.",
+        "Incorrect. HLA-B*58:01 is associated with allopurinol severe cutaneous reactions.",
+        "Incorrect. HLA-B*58:01 is associated with allopurinol severe cutaneous reactions.",
+        "This is the correct answer."
+      ],
+      "remember": "Allopurinol: B*58:01."
+    },
+    {
+      "id": "PHA-089",
+      "topic": "TB/HIV",
+      "difficulty": 1,
+      "q": "Ethambutol toxicity monitoring focuses on:",
+      "options": [
+        "Hearing",
+        "Thyroid",
+        "Visual acuity and colour vision",
+        "Platelets"
+      ],
+      "answer": 2,
+      "why": "Ethambutol can cause optic neuritis.",
+      "whyWrong": [
+        "Incorrect. Ethambutol can cause optic neuritis.",
+        "Incorrect. Ethambutol can cause optic neuritis.",
+        "This is the correct answer.",
+        "Incorrect. Ethambutol can cause optic neuritis."
+      ],
+      "remember": "Ethambutol: eyes."
+    },
+    {
+      "id": "PHA-090",
+      "topic": "Dispensing",
+      "difficulty": 1,
+      "q": "Quantity 60 tablets, taking 2 per day. Days supply is:",
+      "options": [
+        "22 days",
+        "30 days",
+        "38 days",
+        "48 days"
+      ],
+      "answer": 1,
+      "why": "Days supply = 60/2 = 30 days.",
+      "whyWrong": [
+        "Divide quantity by tablets per day.",
+        "This is the correct answer.",
+        "Divide quantity by tablets per day.",
+        "Divide quantity by tablets per day."
+      ],
+      "remember": "Quantity over daily use."
+    },
+    {
+      "id": "PHA-091",
+      "topic": "Diabetes",
+      "difficulty": 2,
+      "q": "A patient unconscious from hypoglycaemia who cannot swallow should receive:",
+      "options": [
+        "Glucagon (or IV dextrose where available) and emergency help",
+        "Oral juice forced",
+        "Extra insulin",
+        "Metformin"
+      ],
+      "answer": 0,
+      "why": "Unsafe swallow means parenteral rescue, not oral fluids.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Unsafe swallow means parenteral rescue, not oral fluids.",
+        "Incorrect. Unsafe swallow means parenteral rescue, not oral fluids.",
+        "Incorrect. Unsafe swallow means parenteral rescue, not oral fluids."
+      ],
+      "remember": "Cannot swallow: glucagon/IV glucose."
+    },
+    {
+      "id": "PHA-092",
+      "topic": "Immunology/Rheumatology",
+      "difficulty": 3,
+      "q": "Methotrexate for rheumatoid arthritis is taken:",
+      "options": [
+        "Daily at same dose",
+        "Only when pain flares",
+        "Intravenously at home",
+        "Once weekly, with folate supplementation as directed"
+      ],
+      "answer": 3,
+      "why": "Daily methotrexate errors can be fatal; weekly is key.",
+      "whyWrong": [
+        "Incorrect. Daily methotrexate errors can be fatal; weekly is key.",
+        "Incorrect. Daily methotrexate errors can be fatal; weekly is key.",
+        "Incorrect. Daily methotrexate errors can be fatal; weekly is key.",
+        "This is the correct answer."
+      ],
+      "remember": "Methotrexate weekly, never daily for RA."
+    },
+    {
+      "id": "PHA-093",
+      "topic": "Pharmacokinetics",
+      "difficulty": 2,
+      "q": "Half-life is 6 hours. Elimination rate constant k = 0.693/t½ is about:",
+      "options": [
+        "-9.884 /hr",
+        "10.116 /hr",
+        "0.115 /hr",
+        "25.116 /hr"
+      ],
+      "answer": 2,
+      "why": "k = 0.693/6 = 0.115/hr.",
+      "whyWrong": [
+        "Divide 0.693 by half-life in hours.",
+        "Divide 0.693 by half-life in hours.",
+        "This is the correct answer.",
+        "Divide 0.693 by half-life in hours."
+      ],
+      "remember": "k = 0.693 / half-life."
+    },
+    {
+      "id": "PHA-094",
+      "topic": "Diabetes",
+      "difficulty": 1,
+      "q": "Sulfonylureas mainly risk:",
+      "options": [
+        "Genital mycotic infection",
+        "Hypoglycaemia and weight gain",
+        "Lactic acidosis as class hallmark",
+        "Thyroiditis"
+      ],
+      "answer": 1,
+      "why": "Insulin secretion regardless of meals can cause hypoglycaemia.",
+      "whyWrong": [
+        "Incorrect. Insulin secretion regardless of meals can cause hypoglycaemia.",
+        "This is the correct answer.",
+        "Incorrect. Insulin secretion regardless of meals can cause hypoglycaemia.",
+        "Incorrect. Insulin secretion regardless of meals can cause hypoglycaemia."
+      ],
+      "remember": "Sulfonylurea: lows and weight."
+    },
+    {
+      "id": "PHA-095",
+      "topic": "Men's/Women's health",
+      "difficulty": 2,
+      "q": "Finasteride lowers measured PSA by roughly:",
+      "options": [
+        "About half after sustained use",
+        "90%",
+        "No effect",
+        "It raises PSA"
+      ],
+      "answer": 0,
+      "why": "Interpret PSA knowing finasteride suppresses it.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Interpret PSA knowing finasteride suppresses it.",
+        "Incorrect. Interpret PSA knowing finasteride suppresses it.",
+        "Incorrect. Interpret PSA knowing finasteride suppresses it."
+      ],
+      "remember": "Finasteride halves PSA."
+    },
+    {
+      "id": "PHA-096",
+      "topic": "Osmolality",
+      "difficulty": 3,
+      "q": "Calculated serum osmolality: Na 140, glucose 90 mg/dL, BUN 14 mg/dL. Approx:",
+      "options": [
+        "218 mOsm/kg",
+        "362 mOsm/kg",
+        "464 mOsm/kg",
+        "290 mOsm/kg"
+      ],
+      "answer": 3,
+      "why": "Osm = 2x140 + 90/18 + 14/2.8 = 290 mOsm/kg.",
+      "whyWrong": [
+        "Double sodium; divide glucose by 18 and BUN by 2.8.",
+        "Double sodium; divide glucose by 18 and BUN by 2.8.",
+        "Double sodium; divide glucose by 18 and BUN by 2.8.",
+        "This is the correct answer."
+      ],
+      "remember": "2Na + glucose/18 + BUN/2.8."
+    },
+    {
+      "id": "PHA-097",
+      "topic": "Anticoagulation",
+      "difficulty": 3,
+      "q": "Clopidogrel requires activation mainly by:",
+      "options": [
+        "CYP3A4 only",
+        "Renal excretion unchanged",
+        "CYP2C19",
+        "Vitamin K"
+      ],
+      "answer": 2,
+      "why": "CYP2C19 loss-of-function reduces clopidogrel activation.",
+      "whyWrong": [
+        "Incorrect. CYP2C19 loss-of-function reduces clopidogrel activation.",
+        "Incorrect. CYP2C19 loss-of-function reduces clopidogrel activation.",
+        "This is the correct answer.",
+        "Incorrect. CYP2C19 loss-of-function reduces clopidogrel activation."
+      ],
+      "remember": "Clopidogrel needs 2C19."
+    },
+    {
+      "id": "PHA-098",
+      "topic": "Interactions",
+      "difficulty": 1,
+      "q": "Combining QT-prolonging drugs increases risk of:",
+      "options": [
+        "Serotonin syndrome only",
+        "Torsades de pointes",
+        "HIT",
+        "Gout"
+      ],
+      "answer": 1,
+      "why": "Additive QT prolongation can trigger torsades.",
+      "whyWrong": [
+        "Incorrect. Additive QT prolongation can trigger torsades.",
+        "This is the correct answer.",
+        "Incorrect. Additive QT prolongation can trigger torsades.",
+        "Incorrect. Additive QT prolongation can trigger torsades."
+      ],
+      "remember": "QT plus QT: torsades risk."
+    },
+    {
+      "id": "PHA-099",
+      "topic": "Diabetes calculation",
+      "difficulty": 2,
+      "q": "Estimated average glucose for A1C 8% using eAG = 28.7xA1C - 46.7 is about:",
+      "options": [
+        "183 mg/dL",
+        "137 mg/dL",
+        "229 mg/dL",
+        "293 mg/dL"
+      ],
+      "answer": 0,
+      "why": "eAG = 28.7x8 - 46.7 = 183 mg/dL.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Apply the eAG formula as given.",
+        "Apply the eAG formula as given.",
+        "Apply the eAG formula as given."
+      ],
+      "remember": "28.7 x A1C - 46.7."
+    },
+    {
+      "id": "PHA-100",
+      "topic": "Anticoagulation",
+      "difficulty": 2,
+      "q": "Protamine reverses:",
+      "options": [
+        "Warfarin",
+        "Clopidogrel",
+        "Dabigatran best",
+        "Heparin"
+      ],
+      "answer": 3,
+      "why": "Protamine binds and neutralises heparin.",
+      "whyWrong": [
+        "Incorrect. Protamine binds and neutralises heparin.",
+        "Incorrect. Protamine binds and neutralises heparin.",
+        "Incorrect. Protamine binds and neutralises heparin.",
+        "This is the correct answer."
+      ],
+      "remember": "Protamine-heparin pair."
+    },
+    {
+      "id": "PHA-101",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 3,
+      "q": "Antipsychotic neuroleptic malignant syndrome features:",
+      "options": [
+        "Clonus and diarrhoea as hallmark",
+        "Pinpoint pupils",
+        "Rigidity, fever, autonomic instability and raised CK",
+        "Ankle oedema"
+      ],
+      "answer": 2,
+      "why": "Dopamine blockade can cause NMS; stop drug and escalate urgently.",
+      "whyWrong": [
+        "Incorrect. Dopamine blockade can cause NMS; stop drug and escalate urgently.",
+        "Incorrect. Dopamine blockade can cause NMS; stop drug and escalate urgently.",
+        "This is the correct answer.",
+        "Incorrect. Dopamine blockade can cause NMS; stop drug and escalate urgently."
+      ],
+      "remember": "Rigid, hot, unstable: NMS."
+    },
+    {
+      "id": "PHA-102",
+      "topic": "Ratio strength",
+      "difficulty": 3,
+      "q": "A 1:10000 w/v solution: how many mg in 20 mL?",
+      "options": [
+        "-8 mg",
+        "2 mg",
+        "12 mg",
+        "27 mg"
+      ],
+      "answer": 1,
+      "why": "1:10000 = 1 g/10000 mL = 0.10 mg/mL; x20 mL = 2 mg.",
+      "whyWrong": [
+        "Convert ratio to mg/mL first.",
+        "This is the correct answer.",
+        "Convert ratio to mg/mL first.",
+        "Convert ratio to mg/mL first."
+      ],
+      "remember": "1:X means 1 g in X mL."
+    },
+    {
+      "id": "PHA-103",
+      "topic": "Cardiovascular",
+      "difficulty": 1,
+      "q": "Amiodarone requires monitoring of:",
+      "options": [
+        "Thyroid, liver, lung and eyes",
+        "Only blood glucose",
+        "Only potassium",
+        "Hearing only"
+      ],
+      "answer": 0,
+      "why": "Amiodarone has multi-organ toxicity and very long half-life.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Amiodarone has multi-organ toxicity and very long half-life.",
+        "Incorrect. Amiodarone has multi-organ toxicity and very long half-life.",
+        "Incorrect. Amiodarone has multi-organ toxicity and very long half-life."
+      ],
+      "remember": "Amiodarone: thyroid, liver, lung, eye."
+    },
+    {
+      "id": "PHA-104",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 2,
+      "q": "Valproate in pregnancy is associated with:",
+      "options": [
+        "No fetal risk",
+        "Only macrosomia",
+        "Cleft palate as sole concern",
+        "Neural tube defects and neurodevelopmental harm"
+      ],
+      "answer": 3,
+      "why": "Valproate is highly teratogenic and tightly restricted.",
+      "whyWrong": [
+        "Incorrect. Valproate is highly teratogenic and tightly restricted.",
+        "Incorrect. Valproate is highly teratogenic and tightly restricted.",
+        "Incorrect. Valproate is highly teratogenic and tightly restricted.",
+        "This is the correct answer."
+      ],
+      "remember": "Valproate: avoid in pregnancy."
+    },
+    {
+      "id": "PHA-105",
+      "topic": "Concentration",
+      "difficulty": 1,
+      "q": "1000 mg dissolved in 500 mL. Concentration is:",
+      "options": [
+        "-8.0 mg/mL",
+        "12.0 mg/mL",
+        "2.0 mg/mL",
+        "27.0 mg/mL"
+      ],
+      "answer": 2,
+      "why": "Concentration = 1000/500 = 2.0 mg/mL.",
+      "whyWrong": [
+        "Divide mg by mL.",
+        "Divide mg by mL.",
+        "This is the correct answer.",
+        "Divide mg by mL."
+      ],
+      "remember": "Amount over volume."
+    },
+    {
+      "id": "PHA-106",
+      "topic": "Cardiovascular",
+      "difficulty": 3,
+      "q": "Thiazide diuretics can precipitate:",
+      "options": [
+        "Hypoglycaemia as main effect",
+        "Gout via hyperuricaemia",
+        "Bradycardia",
+        "Bronchospasm"
+      ],
+      "answer": 1,
+      "why": "Thiazides raise uric acid and can trigger gout.",
+      "whyWrong": [
+        "Incorrect. Thiazides raise uric acid and can trigger gout.",
+        "This is the correct answer.",
+        "Incorrect. Thiazides raise uric acid and can trigger gout.",
+        "Incorrect. Thiazides raise uric acid and can trigger gout."
+      ],
+      "remember": "Thiazide, urate, gout."
+    },
+    {
+      "id": "PHA-107",
+      "topic": "Pain",
+      "difficulty": 1,
+      "q": "Naloxone use requires monitoring because:",
+      "options": [
+        "Opioid effect may return as naloxone wears off",
+        "Naloxone lasts longer than all opioids",
+        "It causes dependence instantly",
+        "It reverses benzodiazepines"
+      ],
+      "answer": 0,
+      "why": "Naloxone half-life may be shorter than the opioid's.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Naloxone half-life may be shorter than the opioid's.",
+        "Incorrect. Naloxone half-life may be shorter than the opioid's.",
+        "Incorrect. Naloxone half-life may be shorter than the opioid's."
+      ],
+      "remember": "Naloxone fades; watch re-sedation."
+    },
+    {
+      "id": "PHA-108",
+      "topic": "Body size",
+      "difficulty": 2,
+      "q": "Mosteller BSA: height 160 cm, weight 60 kg. BSA is about:",
+      "options": [
+        "-8.37 m²",
+        "11.63 m²",
+        "26.63 m²",
+        "1.63 m²"
+      ],
+      "answer": 3,
+      "why": "BSA = sqrt(160x60/3600) = 1.63 m².",
+      "whyWrong": [
+        "Height in cm, weight in kg, divide by 3600, square root.",
+        "Height in cm, weight in kg, divide by 3600, square root.",
+        "Height in cm, weight in kg, divide by 3600, square root.",
+        "This is the correct answer."
+      ],
+      "remember": "Mosteller: sqrt(cm x kg / 3600)."
+    },
+    {
+      "id": "PHA-109",
+      "topic": "Cardiovascular",
+      "difficulty": 2,
+      "q": "Which antihypertensive class must be avoided in pregnancy due to fetal toxicity?",
+      "options": [
+        "Methyldopa",
+        "Labetalol",
+        "ACE inhibitors (and ARBs)",
+        "Extended-release nifedipine"
+      ],
+      "answer": 2,
+      "why": "Renin-angiotensin blockers are fetotoxic.",
+      "whyWrong": [
+        "Incorrect. Renin-angiotensin blockers are fetotoxic.",
+        "Incorrect. Renin-angiotensin blockers are fetotoxic.",
+        "This is the correct answer.",
+        "Incorrect. Renin-angiotensin blockers are fetotoxic."
+      ],
+      "remember": "No ACE/ARB in pregnancy."
+    },
+    {
+      "id": "PHA-110",
+      "topic": "Pain",
+      "difficulty": 3,
+      "q": "Acetaminophen/paracetamol overdose antidote is:",
+      "options": [
+        "Naloxone",
+        "N-acetylcysteine",
+        "Flumazenil",
+        "Protamine"
+      ],
+      "answer": 1,
+      "why": "NAC replenishes glutathione and prevents liver injury.",
+      "whyWrong": [
+        "Incorrect. NAC replenishes glutathione and prevents liver injury.",
+        "This is the correct answer.",
+        "Incorrect. NAC replenishes glutathione and prevents liver injury.",
+        "Incorrect. NAC replenishes glutathione and prevents liver injury."
+      ],
+      "remember": "Paracetamol: NAC."
+    },
+    {
+      "id": "PHA-111",
+      "topic": "Renal calculation",
+      "difficulty": 3,
+      "q": "Cockcroft-Gault: 60-year-old man, 70 kg, serum creatinine 1.0 mg/dL. Estimated CrCl is about:",
+      "options": [
+        "78 mL/min",
+        "58 mL/min",
+        "97 mL/min",
+        "124 mL/min"
+      ],
+      "answer": 0,
+      "why": "CrCl = (140-60)x70/(72x1.0) = 78 mL/min.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Use Cockcroft-Gault; apply 0.85 for women.",
+        "Use Cockcroft-Gault; apply 0.85 for women.",
+        "Use Cockcroft-Gault; apply 0.85 for women."
+      ],
+      "remember": "(140-age) x weight / (72 x Scr)."
+    },
+    {
+      "id": "PHA-112",
+      "topic": "Pharmacokinetics",
+      "difficulty": 1,
+      "q": "Time to steady state is roughly:",
+      "options": [
+        "One half-life",
+        "24 hours for all drugs",
+        "Ten doses always",
+        "4-5 half-lives"
+      ],
+      "answer": 3,
+      "why": "Accumulation approaches steady state over 4-5 half-lives.",
+      "whyWrong": [
+        "Incorrect. Accumulation approaches steady state over 4-5 half-lives.",
+        "Incorrect. Accumulation approaches steady state over 4-5 half-lives.",
+        "Incorrect. Accumulation approaches steady state over 4-5 half-lives.",
+        "This is the correct answer."
+      ],
+      "remember": "Four to five half-lives."
+    },
+    {
+      "id": "PHA-113",
+      "topic": "Respiratory",
+      "difficulty": 2,
+      "q": "Montelukast carries a boxed warning for:",
+      "options": [
+        "Tendon rupture",
+        "Agranulocytosis",
+        "Serious neuropsychiatric events",
+        "Lactic acidosis"
+      ],
+      "answer": 2,
+      "why": "Mood/behaviour changes require counselling and review.",
+      "whyWrong": [
+        "Incorrect. Mood/behaviour changes require counselling and review.",
+        "Incorrect. Mood/behaviour changes require counselling and review.",
+        "This is the correct answer.",
+        "Incorrect. Mood/behaviour changes require counselling and review."
+      ],
+      "remember": "Montelukast: mind the mood."
+    },
+    {
+      "id": "PHA-114",
+      "topic": "Interactions",
+      "difficulty": 3,
+      "q": "Omeprazole can reduce activation of:",
+      "options": [
+        "Aspirin via COX",
+        "Clopidogrel via CYP2C19 inhibition",
+        "Warfarin via vitamin K",
+        "Heparin via protamine"
+      ],
+      "answer": 1,
+      "why": "CYP2C19 inhibition may reduce clopidogrel active metabolite.",
+      "whyWrong": [
+        "Incorrect. CYP2C19 inhibition may reduce clopidogrel active metabolite.",
+        "This is the correct answer.",
+        "Incorrect. CYP2C19 inhibition may reduce clopidogrel active metabolite.",
+        "Incorrect. CYP2C19 inhibition may reduce clopidogrel active metabolite."
+      ],
+      "remember": "Omeprazole-clopidogrel 2C19 clash."
+    },
+    {
+      "id": "PHA-115",
+      "topic": "Antifungal/Antiviral",
+      "difficulty": 1,
+      "q": "Oseltamivir inhibits influenza:",
+      "options": [
+        "Neuraminidase",
+        "Reverse transcriptase",
+        "Protease",
+        "DNA polymerase"
+      ],
+      "answer": 0,
+      "why": "Neuraminidase inhibition prevents viral release.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Neuraminidase inhibition prevents viral release.",
+        "Incorrect. Neuraminidase inhibition prevents viral release.",
+        "Incorrect. Neuraminidase inhibition prevents viral release."
+      ],
+      "remember": "Oseltamivir blocks neuraminidase."
+    },
+    {
+      "id": "PHA-116",
+      "topic": "Cardiovascular",
+      "difficulty": 2,
+      "q": "Sacubitril/valsartan must not be combined with an ACE inhibitor because of:",
+      "options": [
+        "Hypoglycaemia",
+        "Tendon rupture",
+        "QT prolongation only",
+        "Angioedema risk; washout required"
+      ],
+      "answer": 3,
+      "why": "Neprilysin plus ACE inhibition raises bradykinin/angioedema risk.",
+      "whyWrong": [
+        "Incorrect. Neprilysin plus ACE inhibition raises bradykinin/angioedema risk.",
+        "Incorrect. Neprilysin plus ACE inhibition raises bradykinin/angioedema risk.",
+        "Incorrect. Neprilysin plus ACE inhibition raises bradykinin/angioedema risk.",
+        "This is the correct answer."
+      ],
+      "remember": "Sacubitril plus ACE: angioedema."
+    },
+    {
+      "id": "PHA-117",
+      "topic": "Anticoagulation calculation",
+      "difficulty": 1,
+      "q": "Enoxaparin treatment ordered 1 mg/kg subcutaneously every 12 hours for 90 kg. Each dose is:",
+      "options": [
+        "68 mg",
+        "112 mg",
+        "90 mg",
+        "144 mg"
+      ],
+      "answer": 2,
+      "why": "Dose = 1 x 90 = 90 mg every 12 hours.",
+      "whyWrong": [
+        "Multiply the ordered 1 mg/kg by weight.",
+        "Multiply the ordered 1 mg/kg by weight.",
+        "This is the correct answer.",
+        "Multiply the ordered 1 mg/kg by weight."
+      ],
+      "remember": "Ordered mg/kg times kg."
+    },
+    {
+      "id": "PHA-118",
+      "topic": "Antibiotics",
+      "difficulty": 3,
+      "q": "Oral vancomycin is used for C. difficile because it:",
+      "options": [
+        "Treats MRSA bacteraemia",
+        "Acts locally in the colon with minimal systemic absorption",
+        "Is converted to IV vancomycin",
+        "Sterilises blood"
+      ],
+      "answer": 1,
+      "why": "Oral vancomycin stays in the gut lumen.",
+      "whyWrong": [
+        "Incorrect. Oral vancomycin stays in the gut lumen.",
+        "This is the correct answer.",
+        "Incorrect. Oral vancomycin stays in the gut lumen.",
+        "Incorrect. Oral vancomycin stays in the gut lumen."
+      ],
+      "remember": "Oral vanco for colon, IV for blood."
+    },
+    {
+      "id": "PHA-119",
+      "topic": "Counselling",
+      "difficulty": 1,
+      "q": "Insulin should generally not be:",
+      "options": [
+        "Frozen or exposed to excessive heat",
+        "Refrigerated unopened per label",
+        "Checked for expiry",
+        "Rotated across injection sites"
+      ],
+      "answer": 0,
+      "why": "Freezing/heat degrades insulin.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Freezing/heat degrades insulin.",
+        "Incorrect. Freezing/heat degrades insulin.",
+        "Incorrect. Freezing/heat degrades insulin."
+      ],
+      "remember": "Insulin hates freezing and heat."
+    },
+    {
+      "id": "PHA-120",
+      "topic": "Paediatric calculation",
+      "difficulty": 3,
+      "q": "BSA-based child dose: adult dose 250 mg, child BSA 0.69 m². Child dose approx (adult x BSA/1.73) is:",
+      "options": [
+        "75 mg",
+        "125 mg",
+        "160 mg",
+        "100 mg"
+      ],
+      "answer": 3,
+      "why": "Dose = 250x0.69/1.73 = 100 mg.",
+      "whyWrong": [
+        "Scale adult dose by BSA/1.73.",
+        "Scale adult dose by BSA/1.73.",
+        "Scale adult dose by BSA/1.73.",
+        "This is the correct answer."
+      ],
+      "remember": "Child BSA over 1.73."
+    },
+    {
+      "id": "PHA-121",
+      "topic": "Antibiotics",
+      "difficulty": 2,
+      "q": "Tetracyclines absorption is reduced by:",
+      "options": [
+        "Water",
+        "Food always improves absorption",
+        "Calcium, iron and antacids (chelation)",
+        "Vitamin C"
+      ],
+      "answer": 2,
+      "why": "Divalent/trivalent cations chelate tetracyclines.",
+      "whyWrong": [
+        "Incorrect. Divalent/trivalent cations chelate tetracyclines.",
+        "Incorrect. Divalent/trivalent cations chelate tetracyclines.",
+        "This is the correct answer.",
+        "Incorrect. Divalent/trivalent cations chelate tetracyclines."
+      ],
+      "remember": "Cations chelate tetracyclines."
+    },
+    {
+      "id": "PHA-122",
+      "topic": "Monitoring",
+      "difficulty": 3,
+      "q": "Aminoglycoside once-daily dosing monitoring often uses:",
+      "options": [
+        "INR",
+        "Timed level/nomogram and renal function",
+        "TSH",
+        "A1C"
+      ],
+      "answer": 1,
+      "why": "Levels plus creatinine detect accumulation/toxicity.",
+      "whyWrong": [
+        "Incorrect. Levels plus creatinine detect accumulation/toxicity.",
+        "This is the correct answer.",
+        "Incorrect. Levels plus creatinine detect accumulation/toxicity.",
+        "Incorrect. Levels plus creatinine detect accumulation/toxicity."
+      ],
+      "remember": "Aminoglycoside: level and kidney."
+    },
+    {
+      "id": "PHA-123",
+      "topic": "Opioid conversion",
+      "difficulty": 2,
+      "q": "Using the stated conversion factor 1.5, oxycodone 10 mg equals oral morphine equivalent of:",
+      "options": [
+        "15 mg",
+        "11 mg",
+        "19 mg",
+        "24 mg"
+      ],
+      "answer": 0,
+      "why": "MME = 10 x 1.5 = 15 mg morphine equivalent.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Multiply oxycodone mg by the stated 1.5 factor.",
+        "Multiply oxycodone mg by the stated 1.5 factor.",
+        "Multiply oxycodone mg by the stated 1.5 factor."
+      ],
+      "remember": "Use the factor given in the question."
+    },
+    {
+      "id": "PHA-124",
+      "topic": "Antibiotics",
+      "difficulty": 1,
+      "q": "Beta-lactam antibiotics kill bacteria by inhibiting:",
+      "options": [
+        "Protein synthesis",
+        "DNA gyrase",
+        "Folate synthesis",
+        "Cell-wall synthesis"
+      ],
+      "answer": 3,
+      "why": "Penicillins/cephalosporins target penicillin-binding proteins.",
+      "whyWrong": [
+        "Incorrect. Penicillins/cephalosporins target penicillin-binding proteins.",
+        "Incorrect. Penicillins/cephalosporins target penicillin-binding proteins.",
+        "Incorrect. Penicillins/cephalosporins target penicillin-binding proteins.",
+        "This is the correct answer."
+      ],
+      "remember": "Beta-lactams break walls."
+    },
+    {
+      "id": "PHA-125",
+      "topic": "TB/HIV",
+      "difficulty": 2,
+      "q": "Integrase inhibitors such as dolutegravir absorption is reduced by:",
+      "options": [
+        "Water",
+        "Food always",
+        "Polyvalent cations (calcium, iron, antacids)",
+        "Vitamin B12"
+      ],
+      "answer": 2,
+      "why": "Chelation reduces integrase inhibitor absorption; separate timing.",
+      "whyWrong": [
+        "Incorrect. Chelation reduces integrase inhibitor absorption; separate timing.",
+        "Incorrect. Chelation reduces integrase inhibitor absorption; separate timing.",
+        "This is the correct answer.",
+        "Incorrect. Chelation reduces integrase inhibitor absorption; separate timing."
+      ],
+      "remember": "Cations chelate dolutegravir."
+    },
+    {
+      "id": "PHA-126",
+      "topic": "Dispensing",
+      "difficulty": 1,
+      "q": "Quantity 28 tablets, taking 1 per day. Days supply is:",
+      "options": [
+        "21 days",
+        "28 days",
+        "35 days",
+        "45 days"
+      ],
+      "answer": 1,
+      "why": "Days supply = 28/1 = 28 days.",
+      "whyWrong": [
+        "Divide quantity by tablets per day.",
+        "This is the correct answer.",
+        "Divide quantity by tablets per day.",
+        "Divide quantity by tablets per day."
+      ],
+      "remember": "Quantity over daily use."
+    },
+    {
+      "id": "PHA-127",
+      "topic": "Endocrine",
+      "difficulty": 3,
+      "q": "Levothyroxine absorption is reduced by taking it with:",
+      "options": [
+        "Iron or calcium supplements",
+        "Water",
+        "An empty stomach",
+        "Morning dosing"
+      ],
+      "answer": 0,
+      "why": "Iron/calcium bind levothyroxine in the gut.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Iron/calcium bind levothyroxine in the gut.",
+        "Incorrect. Iron/calcium bind levothyroxine in the gut.",
+        "Incorrect. Iron/calcium bind levothyroxine in the gut."
+      ],
+      "remember": "Separate thyroid from iron/calcium."
+    },
+    {
+      "id": "PHA-128",
+      "topic": "Immunology/Rheumatology",
+      "difficulty": 1,
+      "q": "Methotrexate plus trimethoprim increases risk of:",
+      "options": [
+        "Tendon rupture",
+        "Serotonin syndrome",
+        "Hyperkalaemia only",
+        "Myelosuppression via antifolate effects"
+      ],
+      "answer": 3,
+      "why": "Additive folate antagonism harms marrow.",
+      "whyWrong": [
+        "Incorrect. Additive folate antagonism harms marrow.",
+        "Incorrect. Additive folate antagonism harms marrow.",
+        "Incorrect. Additive folate antagonism harms marrow.",
+        "This is the correct answer."
+      ],
+      "remember": "Two antifolates: marrow danger."
+    },
+    {
+      "id": "PHA-129",
+      "topic": "Pharmacokinetics",
+      "difficulty": 2,
+      "q": "Half-life is 24 hours. Elimination rate constant k = 0.693/t½ is about:",
+      "options": [
+        "-9.971 /hr",
+        "10.029 /hr",
+        "0.029 /hr",
+        "25.029 /hr"
+      ],
+      "answer": 2,
+      "why": "k = 0.693/24 = 0.029/hr.",
+      "whyWrong": [
+        "Divide 0.693 by half-life in hours.",
+        "Divide 0.693 by half-life in hours.",
+        "This is the correct answer.",
+        "Divide 0.693 by half-life in hours."
+      ],
+      "remember": "k = 0.693 / half-life."
+    },
+    {
+      "id": "PHA-130",
+      "topic": "Diabetes",
+      "difficulty": 2,
+      "q": "SGLT2 inhibitors increase risk of:",
+      "options": [
+        "Severe hypoglycaemia alone",
+        "Genital mycotic infections",
+        "Gingival hyperplasia",
+        "Ototoxicity"
+      ],
+      "answer": 1,
+      "why": "Glucosuria predisposes to genital fungal infection.",
+      "whyWrong": [
+        "Incorrect. Glucosuria predisposes to genital fungal infection.",
+        "This is the correct answer.",
+        "Incorrect. Glucosuria predisposes to genital fungal infection.",
+        "Incorrect. Glucosuria predisposes to genital fungal infection."
+      ],
+      "remember": "Sugar in urine, fungal risk."
+    },
+    {
+      "id": "PHA-131",
+      "topic": "Men's/Women's health",
+      "difficulty": 3,
+      "q": "Tamsulosin can cause:",
+      "options": [
+        "Orthostatic hypotension and floppy iris in cataract surgery",
+        "Hyperkalaemia",
+        "Dry cough",
+        "Tendon rupture"
+      ],
+      "answer": 0,
+      "why": "Alpha blockade affects vessels and iris dilator muscle.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Alpha blockade affects vessels and iris dilator muscle.",
+        "Incorrect. Alpha blockade affects vessels and iris dilator muscle.",
+        "Incorrect. Alpha blockade affects vessels and iris dilator muscle."
+      ],
+      "remember": "Tamsulosin: stand slowly, tell eye surgeon."
+    },
+    {
+      "id": "PHA-132",
+      "topic": "Pharmacokinetics",
+      "difficulty": 3,
+      "q": "Loading dose: Vd 0.7 L/kg, weight 70 kg, target 15 mg/L, IV (F=1). Loading dose is:",
+      "options": [
+        "551 mg",
+        "919 mg",
+        "1,176 mg",
+        "735 mg"
+      ],
+      "answer": 3,
+      "why": "LD = Vd x weight x target = 0.7x70x15 = 735 mg.",
+      "whyWrong": [
+        "Multiply Vd (total litres) by target concentration.",
+        "Multiply Vd (total litres) by target concentration.",
+        "Multiply Vd (total litres) by target concentration.",
+        "This is the correct answer."
+      ],
+      "remember": "Loading = Vd x target."
+    },
+    {
+      "id": "PHA-133",
+      "topic": "Anticoagulation",
+      "difficulty": 1,
+      "q": "Aspirin irreversibly inhibits:",
+      "options": [
+        "P2Y12",
+        "Factor Xa",
+        "Platelet COX-1",
+        "Thrombin"
+      ],
+      "answer": 2,
+      "why": "Aspirin acetylates COX-1 for the platelet's life.",
+      "whyWrong": [
+        "Incorrect. Aspirin acetylates COX-1 for the platelet's life.",
+        "Incorrect. Aspirin acetylates COX-1 for the platelet's life.",
+        "This is the correct answer.",
+        "Incorrect. Aspirin acetylates COX-1 for the platelet's life."
+      ],
+      "remember": "Aspirin: irreversible COX-1."
+    },
+    {
+      "id": "PHA-134",
+      "topic": "Special populations",
+      "difficulty": 2,
+      "q": "Live vaccines are generally avoided in:",
+      "options": [
+        "Healthy adults",
+        "Pregnancy and severe immunosuppression",
+        "People with egg allergy in all cases",
+        "Older adults always"
+      ],
+      "answer": 1,
+      "why": "Live organisms can harm fetus/immunocompromised host.",
+      "whyWrong": [
+        "Incorrect. Live organisms can harm fetus/immunocompromised host.",
+        "This is the correct answer.",
+        "Incorrect. Live organisms can harm fetus/immunocompromised host.",
+        "Incorrect. Live organisms can harm fetus/immunocompromised host."
+      ],
+      "remember": "Live vaccine: not pregnant, not severely immunosuppressed."
+    },
+    {
+      "id": "PHA-135",
+      "topic": "Lipid calculation",
+      "difficulty": 2,
+      "q": "Friedewald (TG below 400): total cholesterol 220, HDL 50, triglycerides 150 mg/dL. LDL is:",
+      "options": [
+        "140 mg/dL",
+        "105 mg/dL",
+        "175 mg/dL",
+        "224 mg/dL"
+      ],
+      "answer": 0,
+      "why": "LDL = 220 - 50 - 150/5 = 140 mg/dL.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Divide triglycerides by 5.",
+        "Divide triglycerides by 5.",
+        "Divide triglycerides by 5."
+      ],
+      "remember": "TC - HDL - TG/5."
+    },
+    {
+      "id": "PHA-136",
+      "topic": "Anticoagulation",
+      "difficulty": 3,
+      "q": "Heparin-induced thrombocytopenia (HIT) is paradoxically associated with:",
+      "options": [
+        "Only bleeding",
+        "Hyperkalaemia",
+        "Renal stones",
+        "Thrombosis"
+      ],
+      "answer": 3,
+      "why": "HIT antibodies activate platelets and cause clots despite low count.",
+      "whyWrong": [
+        "Incorrect. HIT antibodies activate platelets and cause clots despite low count.",
+        "Incorrect. HIT antibodies activate platelets and cause clots despite low count.",
+        "Incorrect. HIT antibodies activate platelets and cause clots despite low count.",
+        "This is the correct answer."
+      ],
+      "remember": "Low platelets, more clots: HIT."
+    },
+    {
+      "id": "PHA-137",
+      "topic": "Interactions",
+      "difficulty": 1,
+      "q": "Rifampin/rifampicin is a potent:",
+      "options": [
+        "CYP inhibitor that raises all levels",
+        "Antacid",
+        "Enzyme inducer that lowers many drug levels",
+        "Platelet inhibitor"
+      ],
+      "answer": 2,
+      "why": "Rifampin induces CYP and transporters.",
+      "whyWrong": [
+        "Incorrect. Rifampin induces CYP and transporters.",
+        "Incorrect. Rifampin induces CYP and transporters.",
+        "This is the correct answer.",
+        "Incorrect. Rifampin induces CYP and transporters."
+      ],
+      "remember": "Rifampin reduces levels."
+    },
+    {
+      "id": "PHA-138",
+      "topic": "Electrolytes",
+      "difficulty": 2,
+      "q": "Na 140, Cl 105, bicarbonate 24 mmol/L. Anion gap is:",
+      "options": [
+        "8 mmol/L",
+        "11 mmol/L",
+        "14 mmol/L",
+        "18 mmol/L"
+      ],
+      "answer": 1,
+      "why": "Anion gap = 140 - (105+24) = 11.",
+      "whyWrong": [
+        "Subtract chloride and bicarbonate from sodium.",
+        "This is the correct answer.",
+        "Subtract chloride and bicarbonate from sodium.",
+        "Subtract chloride and bicarbonate from sodium."
+      ],
+      "remember": "Na minus (Cl + bicarbonate)."
+    },
+    {
+      "id": "PHA-139",
+      "topic": "Cardiovascular",
+      "difficulty": 2,
+      "q": "Statin counselling should include reporting:",
+      "options": [
+        "Unexplained muscle pain, tenderness or weakness",
+        "Dry cough",
+        "Ankle swelling",
+        "Metallic taste"
+      ],
+      "answer": 0,
+      "why": "Muscle symptoms may signal statin-associated muscle injury.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Muscle symptoms may signal statin-associated muscle injury.",
+        "Incorrect. Muscle symptoms may signal statin-associated muscle injury.",
+        "Incorrect. Muscle symptoms may signal statin-associated muscle injury."
+      ],
+      "remember": "Statin muscle pain: report it."
+    },
+    {
+      "id": "PHA-140",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 3,
+      "q": "Carbamazepine induces its own metabolism, called:",
+      "options": [
+        "First-pass effect",
+        "Tachyphylaxis",
+        "Enterohepatic recycling",
+        "Autoinduction"
+      ],
+      "answer": 3,
+      "why": "Enzyme induction lowers carbamazepine levels over weeks.",
+      "whyWrong": [
+        "Incorrect. Enzyme induction lowers carbamazepine levels over weeks.",
+        "Incorrect. Enzyme induction lowers carbamazepine levels over weeks.",
+        "Incorrect. Enzyme induction lowers carbamazepine levels over weeks.",
+        "This is the correct answer."
+      ],
+      "remember": "Carbamazepine induces itself."
+    },
+    {
+      "id": "PHA-141",
+      "topic": "Dilution",
+      "difficulty": 2,
+      "q": "Using C1V1=C2V2: stock 10 mg/mL, target 2 mg/mL, final volume 500 mL. Stock volume needed is:",
+      "options": [
+        "75 mL",
+        "125 mL",
+        "100 mL",
+        "160 mL"
+      ],
+      "answer": 2,
+      "why": "V1 = 2x500/10 = 100 mL.",
+      "whyWrong": [
+        "Solve for V1 = C2V2/C1.",
+        "Solve for V1 = C2V2/C1.",
+        "This is the correct answer.",
+        "Solve for V1 = C2V2/C1."
+      ],
+      "remember": "C1V1 = C2V2."
+    },
+    {
+      "id": "PHA-142",
+      "topic": "Cardiovascular",
+      "difficulty": 1,
+      "q": "Spironolactone commonly causes:",
+      "options": [
+        "Hypokalaemia",
+        "Hyperkalaemia and gynaecomastia",
+        "Dry cough",
+        "Photosensitivity"
+      ],
+      "answer": 1,
+      "why": "Aldosterone antagonism retains potassium; antiandrogen effects occur.",
+      "whyWrong": [
+        "Incorrect. Aldosterone antagonism retains potassium; antiandrogen effects occur.",
+        "This is the correct answer.",
+        "Incorrect. Aldosterone antagonism retains potassium; antiandrogen effects occur.",
+        "Incorrect. Aldosterone antagonism retains potassium; antiandrogen effects occur."
+      ],
+      "remember": "Spironolactone spares K."
+    },
+    {
+      "id": "PHA-143",
+      "topic": "CNS/Psychiatry",
+      "difficulty": 2,
+      "q": "Serotonin syndrome features include:",
+      "options": [
+        "Agitation, fever, clonus and hyperreflexia",
+        "Bradycardia and pinpoint pupils as hallmark",
+        "Dry skin and urinary retention only",
+        "Gingival hyperplasia"
+      ],
+      "answer": 0,
+      "why": "Excess serotonergic activity causes neuromuscular and autonomic hyperactivity.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Incorrect. Excess serotonergic activity causes neuromuscular and autonomic hyperactivity.",
+        "Incorrect. Excess serotonergic activity causes neuromuscular and autonomic hyperactivity.",
+        "Incorrect. Excess serotonergic activity causes neuromuscular and autonomic hyperactivity."
+      ],
+      "remember": "Clonus plus fever: serotonin syndrome."
+    },
+    {
+      "id": "PHA-144",
+      "topic": "Infusion",
+      "difficulty": 1,
+      "q": "Infuse 500 mL over 4 hours. Rate is:",
+      "options": [
+        "94 mL/hr",
+        "156 mL/hr",
+        "200 mL/hr",
+        "125 mL/hr"
+      ],
+      "answer": 3,
+      "why": "Rate = 500/4 = 125 mL/hr.",
+      "whyWrong": [
+        "Divide total volume by hours.",
+        "Divide total volume by hours.",
+        "Divide total volume by hours.",
+        "This is the correct answer."
+      ],
+      "remember": "Volume over time."
+    },
+    {
+      "id": "PHA-145",
+      "topic": "Cardiovascular",
+      "difficulty": 3,
+      "q": "Amlodipine commonly causes:",
+      "options": [
+        "Dry cough",
+        "Gingival hyperplasia as main effect",
+        "Ankle oedema",
+        "Hypokalaemia"
+      ],
+      "answer": 2,
+      "why": "Dihydropyridine vasodilation causes dose-related oedema.",
+      "whyWrong": [
+        "Incorrect. Dihydropyridine vasodilation causes dose-related oedema.",
+        "Incorrect. Dihydropyridine vasodilation causes dose-related oedema.",
+        "This is the correct answer.",
+        "Incorrect. Dihydropyridine vasodilation causes dose-related oedema."
+      ],
+      "remember": "Amlodipine ankles."
+    },
+    {
+      "id": "PHA-146",
+      "topic": "Pain",
+      "difficulty": 1,
+      "q": "NSAIDs increase risk of:",
+      "options": [
+        "Hypoglycaemia only",
+        "GI bleeding, renal injury and cardiovascular events",
+        "Thyroid storm",
+        "Ototoxicity"
+      ],
+      "answer": 1,
+      "why": "COX inhibition affects gut, kidney and prostacyclin balance.",
+      "whyWrong": [
+        "Incorrect. COX inhibition affects gut, kidney and prostacyclin balance.",
+        "This is the correct answer.",
+        "Incorrect. COX inhibition affects gut, kidney and prostacyclin balance.",
+        "Incorrect. COX inhibition affects gut, kidney and prostacyclin balance."
+      ],
+      "remember": "NSAID: gut, kidney, heart."
+    },
+    {
+      "id": "PHA-147",
+      "topic": "Renal calculation",
+      "difficulty": 3,
+      "q": "Cockcroft-Gault: 50-year-old man, 80 kg, serum creatinine 0.8 mg/dL. Estimated CrCl is about:",
+      "options": [
+        "125 mL/min",
+        "94 mL/min",
+        "156 mL/min",
+        "200 mL/min"
+      ],
+      "answer": 0,
+      "why": "CrCl = (140-50)x80/(72x0.8) = 125 mL/min.",
+      "whyWrong": [
+        "This is the correct answer.",
+        "Use Cockcroft-Gault; apply 0.85 for women.",
+        "Use Cockcroft-Gault; apply 0.85 for women.",
+        "Use Cockcroft-Gault; apply 0.85 for women."
+      ],
+      "remember": "(140-age) x weight / (72 x Scr)."
+    },
+    {
+      "id": "PHA-148",
+      "topic": "Pharmacodynamics",
+      "difficulty": 2,
+      "q": "A partial agonist differs from a full agonist because it has:",
+      "options": [
+        "No receptor binding",
+        "Higher maximal effect",
+        "Irreversible binding always",
+        "Lower maximal effect"
+      ],
+      "answer": 3,
+      "why": "Partial agonists activate receptors with submaximal efficacy.",
+      "whyWrong": [
+        "Incorrect. Partial agonists activate receptors with submaximal efficacy.",
+        "Incorrect. Partial agonists activate receptors with submaximal efficacy.",
+        "Incorrect. Partial agonists activate receptors with submaximal efficacy.",
+        "This is the correct answer."
+      ],
+      "remember": "Partial = lower ceiling."
+    },
+    {
+      "id": "PHA-149",
+      "topic": "GI",
+      "difficulty": 3,
+      "q": "Proton pump inhibitors are most effective when taken:",
+      "options": [
+        "With antacid at bedtime only",
+        "After a large meal always",
+        "Before a meal",
+        "Only when pain is severe"
+      ],
+      "answer": 2,
+      "why": "PPIs block activated proton pumps stimulated by meals.",
+      "whyWrong": [
+        "Incorrect. PPIs block activated proton pumps stimulated by meals.",
+        "Incorrect. PPIs block activated proton pumps stimulated by meals.",
+        "This is the correct answer.",
+        "Incorrect. PPIs block activated proton pumps stimulated by meals."
+      ],
+      "remember": "PPI before food."
+    },
+    {
+      "id": "PHA-150",
+      "topic": "Dose calculation",
+      "difficulty": 1,
+      "q": "A drug is ordered at 5 mg/kg for a 70 kg patient. Single dose is:",
+      "options": [
+        "262 mg",
+        "350 mg",
+        "438 mg",
+        "560 mg"
+      ],
+      "answer": 1,
+      "why": "Dose = 70 x 5 = 350 mg.",
+      "whyWrong": [
+        "Multiply weight by dose per kg.",
+        "This is the correct answer.",
+        "Multiply weight by dose per kg.",
+        "Multiply weight by dose per kg."
+      ],
+      "remember": "kg times mg/kg."
+    }
+  ]
+}

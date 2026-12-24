@@ -1,0 +1,1666 @@
+{
+  "pack": "public-health",
+  "title": "Saudi Public Health",
+  "exam": "Saudi Public Health — Samra Exam Bank",
+  "disclaimer": "Original educational questions for learning only. Not an official exam or Saudi Ministry of Health guidance. Verify current national schedules, regulations and official guidance before acting.",
+  "lessons": [
+    {
+      "title": "Public health in Saudi Arabia",
+      "plain": "Public health protects whole populations through prevention, policy, surveillance and equitable services.",
+      "points": [
+        "Focus on populations, not only individual patients",
+        "Prevention spans primordial to quaternary levels",
+        "Saudi Vision 2030 emphasises prevention and quality of life",
+        "Primary care is the front door for prevention",
+        "Equity means extra effort where need is greatest"
+      ],
+      "example": "A district targets diabetes screening where prevalence and missed appointments are highest.",
+      "remember": "Treat the patient; protect the population."
+    },
+    {
+      "title": "Epidemiology essentials",
+      "plain": "Epidemiology counts health events, compares groups and tests explanations.",
+      "points": [
+        "Incidence = new cases; prevalence = existing cases",
+        "Rates need a population and time period",
+        "Bias and confounding can fake associations",
+        "Study design must match the question",
+        "Absolute risk matters alongside relative risk"
+      ],
+      "example": "New diabetes cases per year guide prevention; total cases guide clinic capacity.",
+      "remember": "New = incidence, all = prevalence."
+    },
+    {
+      "title": "Surveillance and outbreak response",
+      "plain": "Surveillance detects unusual patterns early so control can start fast.",
+      "points": [
+        "Define cases clearly and consistently",
+        "Report promptly through official channels",
+        "Analyse by time, place and person",
+        "Control source, transmission and susceptible hosts",
+        "Communicate risk honestly and update often"
+      ],
+      "example": "A cluster of food poisoning triggers traceback, inspection and public advice.",
+      "remember": "Detect early, act on time-place-person."
+    },
+    {
+      "title": "Immunisation",
+      "plain": "Vaccines protect individuals and, at high coverage, whole communities.",
+      "points": [
+        "Follow the national schedule and catch-up guidance",
+        "Herd protection depends on coverage and disease",
+        "Cold chain protects vaccine potency",
+        "Record doses accurately and recall defaulters",
+        "Address hesitancy with listening and clear facts"
+      ],
+      "example": "A school-entry check finds missed doses and offers catch-up clinics.",
+      "remember": "Coverage plus cold chain plus records."
+    },
+    {
+      "title": "Communicable disease control",
+      "plain": "Control breaks the chain of infection at its weakest link.",
+      "points": [
+        "Know reservoir, route and incubation period",
+        "Isolation separates cases; quarantine restricts exposed people",
+        "Hand hygiene, ventilation and safe water cut transmission",
+        "Contact tracing finds and protects exposed people",
+        "Antimicrobial stewardship slows resistance"
+      ],
+      "example": "TB control combines diagnosis, treatment support, contact evaluation and infection control.",
+      "remember": "Break one link, stop the chain."
+    },
+    {
+      "title": "Non-communicable diseases",
+      "plain": "Heart disease, diabetes, cancer and lung disease are largely preventable and manageable early.",
+      "points": [
+        "Tobacco, diet, inactivity, obesity and alcohol drive risk",
+        "Screening must link to treatment and follow-up",
+        "Control blood pressure, lipids and glucose",
+        "Use registers and recall for chronic care",
+        "Taxes, labelling and smoke-free rules shift environments"
+      ],
+      "example": "A primary-care register recalls uncontrolled hypertensive patients monthly.",
+      "remember": "Find risk early, control it continuously."
+    },
+    {
+      "title": "Maternal, child and adolescent health",
+      "plain": "Healthy starts shape lifelong health.",
+      "points": [
+        "Antenatal care screens mother and baby risks",
+        "Skilled birth and postnatal care save lives",
+        "Breastfeeding, nutrition and immunisation protect infants",
+        "Growth and development monitoring catch delay early",
+        "Adolescents need mental health, safety and healthy habits"
+      ],
+      "example": "A child missing milestones is referred early rather than watched indefinitely.",
+      "remember": "Early help changes trajectories."
+    },
+    {
+      "title": "Environmental and occupational health",
+      "plain": "Air, water, heat, food and workplaces shape health every day.",
+      "points": [
+        "Safe water and sanitation prevent enteric disease",
+        "Heat illness prevention needs shade, fluids and rest",
+        "Air pollution harms lungs and heart",
+        "Workplace hazards need elimination before PPE",
+        "Food safety spans farm to fork"
+      ],
+      "example": "Outdoor workers get scheduled shade and water breaks during extreme heat.",
+      "remember": "Control the hazard at source first."
+    },
+    {
+      "title": "Nutrition and physical activity",
+      "plain": "Environments make healthy choices easy or hard.",
+      "points": [
+        "Limit salt, sugar, unhealthy fats and ultra-processed foods",
+        "Promote fruit, vegetables, whole grains and water",
+        "Build activity into transport, school and work",
+        "Protect children from unhealthy food marketing",
+        "Counsel with goals people can actually keep"
+      ],
+      "example": "A workplace canteen makes water free and puts salads first.",
+      "remember": "Make the healthy choice the easy choice."
+    },
+    {
+      "title": "Health promotion and behaviour change",
+      "plain": "Information alone rarely changes behaviour; support and environments do.",
+      "points": [
+        "Segment audiences and co-design messages",
+        "Use trusted messengers and plain language",
+        "Set specific, achievable goals with feedback",
+        "Combine education, policy and services",
+        "Evaluate reach, behaviour and equity"
+      ],
+      "example": "A quit-smoking campaign pairs media with free cessation clinics.",
+      "remember": "Message plus service plus environment."
+    },
+    {
+      "title": "Emergency preparedness and One Health",
+      "plain": "Health emergencies cross sectors, species and borders.",
+      "points": [
+        "Prepare plans, stockpiles, surge staffing and exercises",
+        "Risk communication must be fast and trusted",
+        "One Health links human, animal and environmental health",
+        "Mass gatherings need crowd, heat and disease planning",
+        "After-action reviews turn crises into capability"
+      ],
+      "example": "A Hajj health plan integrates heat, crowd, infection and hospital surge planning.",
+      "remember": "Prepare together, respond as one system."
+    },
+    {
+      "title": "Health systems, equity and evaluation",
+      "plain": "Strong public health needs financing, workforce, data and accountability.",
+      "points": [
+        "Universal coverage means access without financial hardship",
+        "Primary care coordinates prevention and chronic care",
+        "Workforce planning covers epidemiology to health promotion",
+        "Evaluate outcomes, cost-effectiveness and equity",
+        "Publish data and learn from variation"
+      ],
+      "example": "Two regions with equal budgets but different outcomes trigger a learning review.",
+      "remember": "Fund prevention, measure equity."
+    }
+  ],
+  "questions": [
+    {
+      "id": "public-health-001",
+      "topic": "Saudi Public Health",
+      "difficulty": "medium",
+      "q": "Which best describes public health's main focus?",
+      "options": [
+        "Selling medicines",
+        "Treating one patient at a time only",
+        "Protecting and improving health of whole populations",
+        "Building hospitals only"
+      ],
+      "answer": 2,
+      "why": "Public health acts at population level through prevention and policy.",
+      "remember": "Population first."
+    },
+    {
+      "id": "public-health-002",
+      "topic": "Saudi Public Health",
+      "difficulty": "easy",
+      "q": "Primary prevention aims to:",
+      "options": [
+        "Avoid over-treatment",
+        "Detect disease early",
+        "Reduce disability after disease",
+        "Stop disease occurring in the first place"
+      ],
+      "answer": 3,
+      "why": "Vaccination and tobacco control are primary prevention.",
+      "remember": "Primary = prevent occurrence."
+    },
+    {
+      "id": "public-health-003",
+      "topic": "Saudi Public Health",
+      "difficulty": "medium",
+      "q": "Secondary prevention is exemplified by:",
+      "options": [
+        "Screening for hypertension and treating early",
+        "Rehabilitation after stroke",
+        "Banning unnecessary tests",
+        "Building gyms"
+      ],
+      "answer": 0,
+      "why": "Screening finds disease early when treatment helps more.",
+      "remember": "Secondary = early detection."
+    },
+    {
+      "id": "public-health-004",
+      "topic": "Saudi Public Health",
+      "difficulty": "hard",
+      "q": "Tertiary prevention focuses on:",
+      "options": [
+        "Preventing risk factors",
+        "Limiting disability and complications of established disease",
+        "Vaccinating infants",
+        "Screening healthy people"
+      ],
+      "answer": 1,
+      "why": "Rehabilitation and complication prevention are tertiary.",
+      "remember": "Tertiary = reduce impact."
+    },
+    {
+      "id": "public-health-005",
+      "topic": "Saudi Public Health",
+      "difficulty": "hard",
+      "q": "Quaternary prevention protects patients from:",
+      "options": [
+        "Over-medicalisation and unnecessary interventions",
+        "All medicines",
+        "Screening that is evidence-based",
+        "Vaccines"
+      ],
+      "answer": 0,
+      "why": "It avoids harm from excessive or inappropriate care.",
+      "remember": "More care is not always better care."
+    },
+    {
+      "id": "public-health-006",
+      "topic": "Saudi Public Health",
+      "difficulty": "medium",
+      "q": "Health equity means:",
+      "options": [
+        "Fair opportunity for health, with extra support where need is greater",
+        "Identical services regardless of need",
+        "Equal spending per building",
+        "Ignoring geography"
+      ],
+      "answer": 0,
+      "why": "Equity is fairness by need, not sameness.",
+      "remember": "Equal is not always equitable."
+    },
+    {
+      "id": "public-health-007",
+      "topic": "Saudi Public Health",
+      "difficulty": "medium",
+      "q": "Vision 2030 health transformation emphasises:",
+      "options": [
+        "Less data",
+        "No private sector role",
+        "Prevention, primary care, quality and financial sustainability",
+        "Hospital beds only"
+      ],
+      "answer": 2,
+      "why": "Saudi reform shifts toward prevention and value.",
+      "remember": "Prevention is a national priority."
+    },
+    {
+      "id": "public-health-008",
+      "topic": "Saudi Public Health",
+      "difficulty": "easy",
+      "q": "A social determinant of health is:",
+      "options": [
+        "Blood type only",
+        "Doctor's handwriting",
+        "Hospital logo",
+        "Education, income, housing or working conditions"
+      ],
+      "answer": 3,
+      "why": "Living conditions shape health chances.",
+      "remember": "Health starts where people live."
+    },
+    {
+      "id": "public-health-009",
+      "topic": "Saudi Public Health",
+      "difficulty": "hard",
+      "q": "A city builds shaded walkways and safe crossings. This is mainly:",
+      "options": [
+        "Outbreak control",
+        "Clinical audit",
+        "Primordial/primary prevention through environment design",
+        "Tertiary care"
+      ],
+      "answer": 2,
+      "why": "Environments prevent risk factors emerging.",
+      "remember": "Design health into places."
+    },
+    {
+      "id": "public-health-010",
+      "topic": "Saudi Public Health",
+      "difficulty": "medium",
+      "q": "Universal health coverage means people can access needed services:",
+      "options": [
+        "Only if they pay cash",
+        "Without financial hardship",
+        "Only in major cities",
+        "Only in emergencies"
+      ],
+      "answer": 1,
+      "why": "Coverage combines access, quality and financial protection.",
+      "remember": "Access without hardship."
+    },
+    {
+      "id": "public-health-011",
+      "topic": "Epidemiology",
+      "difficulty": "easy",
+      "q": "Incidence measures:",
+      "options": [
+        "All existing cases",
+        "Deaths only",
+        "Hospital beds",
+        "New cases in a population over a period"
+      ],
+      "answer": 3,
+      "why": "Incidence tracks occurrence of new disease.",
+      "remember": "Incidence = new."
+    },
+    {
+      "id": "public-health-012",
+      "topic": "Epidemiology",
+      "difficulty": "easy",
+      "q": "Prevalence measures:",
+      "options": [
+        "Risk of death",
+        "New cases only",
+        "All existing cases at a point or period",
+        "Vaccine coverage"
+      ],
+      "answer": 2,
+      "why": "Prevalence reflects disease burden.",
+      "remember": "Prevalence = all existing."
+    },
+    {
+      "id": "public-health-013",
+      "topic": "Epidemiology",
+      "difficulty": "medium",
+      "q": "Prevalence rises while incidence falls. A likely explanation is:",
+      "options": [
+        "Reporting stopped",
+        "Population vanished",
+        "Disease is spreading faster",
+        "People live longer with the disease"
+      ],
+      "answer": 3,
+      "why": "Better survival increases prevalence.",
+      "remember": "Longer life, higher prevalence."
+    },
+    {
+      "id": "public-health-014",
+      "topic": "Epidemiology",
+      "difficulty": "hard",
+      "q": "Confounding occurs when:",
+      "options": [
+        "Sample is large",
+        "Outcome is rare",
+        "Data are electronic",
+        "A third factor distorts the exposure-outcome association"
+      ],
+      "answer": 3,
+      "why": "Confounders are linked to both exposure and outcome.",
+      "remember": "Third factor, false link."
+    },
+    {
+      "id": "public-health-015",
+      "topic": "Epidemiology",
+      "difficulty": "medium",
+      "q": "A cohort study is best to:",
+      "options": [
+        "Ask cases to recall past exposure only",
+        "Follow exposed and unexposed groups forward to outcomes",
+        "Test a vaccine in one day",
+        "Count beds"
+      ],
+      "answer": 1,
+      "why": "Cohorts establish temporality and incidence.",
+      "remember": "Cohort = forward in time."
+    },
+    {
+      "id": "public-health-016",
+      "topic": "Epidemiology",
+      "difficulty": "medium",
+      "q": "A case-control study is efficient for:",
+      "options": [
+        "Rare diseases, comparing past exposures of cases and controls",
+        "Replacing surveillance",
+        "Measuring prevalence directly",
+        "Common outcomes needing incidence"
+      ],
+      "answer": 0,
+      "why": "Case-control starts from outcome and looks back.",
+      "remember": "Rare disease, look back."
+    },
+    {
+      "id": "public-health-017",
+      "topic": "Epidemiology",
+      "difficulty": "hard",
+      "q": "Relative risk of 2 with baseline risk 1 in 100,000 means:",
+      "options": [
+        "Half the population will be affected",
+        "No action ever needed",
+        "Risk is 200% of population",
+        "Risk doubles but absolute increase remains small"
+      ],
+      "answer": 3,
+      "why": "Absolute risk grounds relative claims.",
+      "remember": "Relative excites; absolute decides."
+    },
+    {
+      "id": "public-health-018",
+      "topic": "Epidemiology",
+      "difficulty": "medium",
+      "q": "Selection bias threatens a study when:",
+      "options": [
+        "Funding is public",
+        "Results are negative",
+        "Participants differ systematically from the target population",
+        "Questionnaire is long"
+      ],
+      "answer": 2,
+      "why": "Unrepresentative samples distort estimates.",
+      "remember": "Who got in shapes results."
+    },
+    {
+      "id": "public-health-019",
+      "topic": "Epidemiology",
+      "difficulty": "hard",
+      "q": "Sensitivity of a screening test is:",
+      "options": [
+        "Proportion of true cases correctly detected",
+        "Proportion of healthy correctly cleared",
+        "Cost per test",
+        "Proportion of positives who are truly ill"
+      ],
+      "answer": 0,
+      "why": "Sensitivity = true positives among diseased.",
+      "remember": "Sensitivity catches cases."
+    },
+    {
+      "id": "public-health-020",
+      "topic": "Epidemiology",
+      "difficulty": "hard",
+      "q": "Specificity is:",
+      "options": [
+        "Coverage rate",
+        "Proportion of cases detected",
+        "Proportion of healthy people correctly testing negative",
+        "Predictive value"
+      ],
+      "answer": 2,
+      "why": "Specificity limits false positives.",
+      "remember": "Specificity clears the healthy."
+    },
+    {
+      "id": "public-health-021",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "medium",
+      "q": "The first analytical step in an outbreak is usually to:",
+      "options": [
+        "Close all schools",
+        "Blame a restaurant publicly",
+        "Confirm diagnosis and define a case definition",
+        "Stop reporting"
+      ],
+      "answer": 2,
+      "why": "Consistent case definition enables counting and comparison.",
+      "remember": "Define before you count."
+    },
+    {
+      "id": "public-health-022",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "easy",
+      "q": "Outbreak data are classically analysed by:",
+      "options": [
+        "Age only",
+        "Colour, size and price",
+        "Hospital only",
+        "Time, place and person"
+      ],
+      "answer": 3,
+      "why": "Time-place-person reveals patterns and sources.",
+      "remember": "Time, place, person."
+    },
+    {
+      "id": "public-health-023",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "medium",
+      "q": "An epidemic curve with a sharp single peak suggests:",
+      "options": [
+        "Common-source exposure over a short period",
+        "Chronic disease",
+        "No outbreak",
+        "Person-to-person spread only"
+      ],
+      "answer": 0,
+      "why": "Point-source outbreaks spike then fall.",
+      "remember": "Sharp peak, common source."
+    },
+    {
+      "id": "public-health-024",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "hard",
+      "q": "Successive waves in an epidemic curve suggest:",
+      "options": [
+        "Single meal exposure",
+        "Seasonal allergy",
+        "Data entry error only",
+        "Propagated person-to-person transmission"
+      ],
+      "answer": 3,
+      "why": "Generations of cases create waves.",
+      "remember": "Waves mean spread."
+    },
+    {
+      "id": "public-health-025",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "medium",
+      "q": "Isolation differs from quarantine because isolation:",
+      "options": [
+        "Separates people who are ill/infectious",
+        "Restricts exposed people who may become ill",
+        "Applies to animals only",
+        "Is voluntary always"
+      ],
+      "answer": 0,
+      "why": "Quarantine is for exposed, not yet ill, people.",
+      "remember": "Isolate ill; quarantine exposed."
+    },
+    {
+      "id": "public-health-026",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "medium",
+      "q": "Contact tracing mainly aims to:",
+      "options": [
+        "Find exposed people early for testing, monitoring and protection",
+        "Punish contacts",
+        "Replace vaccination",
+        "Count hospital beds"
+      ],
+      "answer": 0,
+      "why": "Early contact action breaks transmission chains.",
+      "remember": "Find contacts before they spread."
+    },
+    {
+      "id": "public-health-027",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "hard",
+      "q": "Surveillance sensitivity is low when:",
+      "options": [
+        "Many true cases are missed or unreported",
+        "Reports arrive fast",
+        "Laboratories confirm cases",
+        "Case definition is clear"
+      ],
+      "answer": 0,
+      "why": "Missed cases blind response.",
+      "remember": "Missed cases, blind system."
+    },
+    {
+      "id": "public-health-028",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "medium",
+      "q": "Risk communication during an outbreak should:",
+      "options": [
+        "Wait for perfect certainty",
+        "Use jargon only",
+        "Be prompt, honest about uncertainty and give clear actions",
+        "Reassure falsely"
+      ],
+      "answer": 2,
+      "why": "Trust depends on speed, honesty and usefulness.",
+      "remember": "Fast, honest, actionable."
+    },
+    {
+      "id": "public-health-029",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "easy",
+      "q": "A notifiable disease system exists to:",
+      "options": [
+        "Trigger rapid public-health action and monitoring",
+        "Collect names for marketing",
+        "Rank hospitals",
+        "Replace clinical care"
+      ],
+      "answer": 0,
+      "why": "Notification enables control measures.",
+      "remember": "Report to act."
+    },
+    {
+      "id": "public-health-030",
+      "topic": "Surveillance & Outbreaks",
+      "difficulty": "hard",
+      "q": "Attack rate is calculated as:",
+      "options": [
+        "Deaths divided by population",
+        "Cases among exposed divided by total exposed",
+        "Positives divided by tests only",
+        "Cases divided by hospital beds"
+      ],
+      "answer": 1,
+      "why": "Attack rate measures risk in an exposed group.",
+      "remember": "Cases over exposed."
+    },
+    {
+      "id": "public-health-031",
+      "topic": "Immunisation",
+      "difficulty": "medium",
+      "q": "Herd protection works when:",
+      "options": [
+        "Enough people are immune to slow transmission to the vulnerable",
+        "Only adults are vaccinated",
+        "Vaccines are stored warm",
+        "Everyone gets ill once"
+      ],
+      "answer": 0,
+      "why": "High coverage protects those who cannot be vaccinated.",
+      "remember": "Coverage protects community."
+    },
+    {
+      "id": "public-health-032",
+      "topic": "Immunisation",
+      "difficulty": "easy",
+      "q": "The cold chain exists to:",
+      "options": [
+        "Keep vaccines potent through controlled temperature storage and transport",
+        "Speed injections",
+        "Freeze all medicines",
+        "Cool clinic waiting rooms"
+      ],
+      "answer": 0,
+      "why": "Temperature excursions can destroy potency.",
+      "remember": "Cold chain, potent vaccine."
+    },
+    {
+      "id": "public-health-033",
+      "topic": "Immunisation",
+      "difficulty": "medium",
+      "q": "A child missed scheduled doses. Best approach?",
+      "options": [
+        "Skip records",
+        "Catch up according to national guidance without restarting unnecessarily",
+        "Restart every series from zero always",
+        "Wait until adulthood"
+      ],
+      "answer": 1,
+      "why": "Catch-up schedules restore protection efficiently.",
+      "remember": "Catch up, do not restart blindly."
+    },
+    {
+      "id": "public-health-034",
+      "topic": "Immunisation",
+      "difficulty": "hard",
+      "q": "Vaccine hesitancy is best addressed by:",
+      "options": [
+        "Hiding side-effect information",
+        "Mocking parents",
+        "Listening, addressing specific concerns and offering trusted information",
+        "Forcing without explanation"
+      ],
+      "answer": 2,
+      "why": "Respectful dialogue builds trust.",
+      "remember": "Listen first, then inform."
+    },
+    {
+      "id": "public-health-035",
+      "topic": "Communicable Disease",
+      "difficulty": "medium",
+      "q": "Hand hygiene most directly interrupts:",
+      "options": [
+        "Airborne spread over long distance only",
+        "Genetic disease",
+        "Heat illness",
+        "Contact transmission of many infections"
+      ],
+      "answer": 3,
+      "why": "Hands carry pathogens between people and surfaces.",
+      "remember": "Clean hands break chains."
+    },
+    {
+      "id": "public-health-036",
+      "topic": "Communicable Disease",
+      "difficulty": "hard",
+      "q": "Antimicrobial resistance grows mainly through:",
+      "options": [
+        "Overuse and misuse of antimicrobials in humans, animals and agriculture",
+        "Vaccination",
+        "Safe water",
+        "Hand washing"
+      ],
+      "answer": 0,
+      "why": "Selection pressure drives resistance.",
+      "remember": "Use antibiotics wisely."
+    },
+    {
+      "id": "public-health-037",
+      "topic": "Communicable Disease",
+      "difficulty": "medium",
+      "q": "TB control depends heavily on:",
+      "options": [
+        "Vitamins alone",
+        "Early diagnosis, complete treatment and contact evaluation",
+        "Closing clinics",
+        "Isolating patients for years"
+      ],
+      "answer": 1,
+      "why": "Treatment completion cures and prevents transmission and resistance.",
+      "remember": "Diagnose, treat fully, trace contacts."
+    },
+    {
+      "id": "public-health-038",
+      "topic": "Communicable Disease",
+      "difficulty": "easy",
+      "q": "Safe water and sanitation chiefly prevent:",
+      "options": [
+        "Diarrhoeal and enteric diseases",
+        "Diabetes",
+        "Asthma only",
+        "Road injuries"
+      ],
+      "answer": 0,
+      "why": "Water, sanitation and hygiene block faecal-oral spread.",
+      "remember": "WASH stops gut infections."
+    },
+    {
+      "id": "public-health-039",
+      "topic": "Communicable Disease",
+      "difficulty": "hard",
+      "q": "A disease with high R0 generally needs:",
+      "options": [
+        "Lower coverage",
+        "No vaccination",
+        "Less surveillance",
+        "Higher immunity coverage to stop sustained spread"
+      ],
+      "answer": 3,
+      "why": "More transmissible diseases need higher thresholds.",
+      "remember": "Higher R0, higher bar."
+    },
+    {
+      "id": "public-health-040",
+      "topic": "Communicable Disease",
+      "difficulty": "medium",
+      "q": "Ventilation in crowded indoor spaces helps reduce:",
+      "options": [
+        "Sunburn",
+        "Food poisoning from toxins",
+        "Airborne respiratory infection risk",
+        "Water contamination"
+      ],
+      "answer": 2,
+      "why": "Diluting indoor air lowers pathogen concentration.",
+      "remember": "Fresh air dilutes risk."
+    },
+    {
+      "id": "public-health-041",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "easy",
+      "q": "Which is a leading modifiable risk factor for cardiovascular disease?",
+      "options": [
+        "Blood group",
+        "Tobacco smoking",
+        "Eye colour",
+        "Height"
+      ],
+      "answer": 1,
+      "why": "Smoking, hypertension, lipids, diabetes and inactivity drive risk.",
+      "remember": "Modifiable means changeable."
+    },
+    {
+      "id": "public-health-042",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "medium",
+      "q": "Hypertension is called a silent killer because it:",
+      "options": [
+        "Cannot be measured",
+        "Often has no symptoms while damaging organs",
+        "Resolves without treatment always",
+        "Only affects athletes"
+      ],
+      "answer": 1,
+      "why": "Silent risk needs routine measurement.",
+      "remember": "Measure it; do not wait for symptoms."
+    },
+    {
+      "id": "public-health-043",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "medium",
+      "q": "Diabetes prevention in high-risk adults is strengthened by:",
+      "options": [
+        "Sugar drinks",
+        "Advice alone with no support",
+        "Skipping glucose testing",
+        "Weight management, activity and dietary change with follow-up"
+      ],
+      "answer": 3,
+      "why": "Lifestyle programmes delay or prevent type 2 diabetes.",
+      "remember": "Move, eat well, follow up."
+    },
+    {
+      "id": "public-health-044",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "hard",
+      "q": "Screening for cancer is worthwhile only when:",
+      "options": [
+        "Everyone demands it",
+        "It is expensive",
+        "A test exists",
+        "Early treatment improves outcomes and harms are acceptable"
+      ],
+      "answer": 3,
+      "why": "Screening needs proven benefit outweighing harm.",
+      "remember": "Test exists is not enough."
+    },
+    {
+      "id": "public-health-045",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "medium",
+      "q": "A chronic-disease register helps clinics to:",
+      "options": [
+        "Count buildings",
+        "Recall, monitor and proactively manage patients",
+        "Replace consultations",
+        "Hide uncontrolled cases"
+      ],
+      "answer": 1,
+      "why": "Registers turn reactive care into planned care.",
+      "remember": "Register, recall, review."
+    },
+    {
+      "id": "public-health-046",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "hard",
+      "q": "Salt reduction at population level mainly lowers:",
+      "options": [
+        "Dental caries only",
+        "Blood pressure and cardiovascular events",
+        "Vaccine coverage",
+        "Road deaths"
+      ],
+      "answer": 1,
+      "why": "Small average BP shifts prevent many events.",
+      "remember": "Less salt, lower pressure."
+    },
+    {
+      "id": "public-health-047",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "easy",
+      "q": "Tobacco taxes reduce smoking by:",
+      "options": [
+        "Improving taste",
+        "Making tobacco less affordable, especially for youth",
+        "Hiding health warnings",
+        "Increasing advertising"
+      ],
+      "answer": 1,
+      "why": "Price is a powerful tobacco-control lever.",
+      "remember": "Price up, smoking down."
+    },
+    {
+      "id": "public-health-048",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "medium",
+      "q": "Obesity prevention requires:",
+      "options": [
+        "Willpower lectures only",
+        "Food, activity, school, work and marketing environments plus individual support",
+        "Ignoring sleep",
+        "Crash diets for children"
+      ],
+      "answer": 1,
+      "why": "Obesity is environmentally driven.",
+      "remember": "Environments drive weight."
+    },
+    {
+      "id": "public-health-049",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "hard",
+      "q": "A screening programme finds disease but treatment waiting lists are years long. Ethical problem?",
+      "options": [
+        "No problem at all",
+        "Patients should pay privately",
+        "Detection without timely care creates anxiety and inequity",
+        "Too much prevention"
+      ],
+      "answer": 2,
+      "why": "Screening must link to accessible treatment.",
+      "remember": "No screen without a pathway."
+    },
+    {
+      "id": "public-health-050",
+      "topic": "Non-Communicable Diseases",
+      "difficulty": "medium",
+      "q": "Physical inactivity increases risk of:",
+      "options": [
+        "Heart disease, diabetes, some cancers and depression",
+        "Only muscle soreness",
+        "Nothing if weight is normal",
+        "Infectious disease only"
+      ],
+      "answer": 0,
+      "why": "Activity protects body and mind.",
+      "remember": "Movement is medicine."
+    },
+    {
+      "id": "public-health-051",
+      "topic": "Maternal & Child Health",
+      "difficulty": "medium",
+      "q": "Antenatal care mainly aims to:",
+      "options": [
+        "Guarantee a caesarean",
+        "Avoid all tests",
+        "Replace nutrition",
+        "Detect and manage risks to mother and baby early"
+      ],
+      "answer": 3,
+      "why": "Early risk detection improves outcomes.",
+      "remember": "Antenatal = early risk control."
+    },
+    {
+      "id": "public-health-052",
+      "topic": "Maternal & Child Health",
+      "difficulty": "easy",
+      "q": "Exclusive breastfeeding is generally recommended for about:",
+      "options": [
+        "The first 6 months of life",
+        "First 6 years",
+        "First 6 days",
+        "Never"
+      ],
+      "answer": 0,
+      "why": "WHO guidance supports exclusive breastfeeding for 6 months.",
+      "remember": "Six months exclusive."
+    },
+    {
+      "id": "public-health-053",
+      "topic": "Maternal & Child Health",
+      "difficulty": "medium",
+      "q": "Growth monitoring is useful when it:",
+      "options": [
+        "Triggers assessment and support when growth falters",
+        "Only records weight",
+        "Replaces immunisation",
+        "Shames parents"
+      ],
+      "answer": 0,
+      "why": "Trends matter more than single measurements.",
+      "remember": "Watch the trend, act early."
+    },
+    {
+      "id": "public-health-054",
+      "topic": "Maternal & Child Health",
+      "difficulty": "hard",
+      "q": "A toddler misses language milestones. Best public-health response?",
+      "options": [
+        "Reassure without follow-up",
+        "Blame screen time only",
+        "Wait until school age always",
+        "Early developmental assessment and intervention referral"
+      ],
+      "answer": 3,
+      "why": "Early intervention improves developmental outcomes.",
+      "remember": "Early help, better trajectory."
+    },
+    {
+      "id": "public-health-055",
+      "topic": "Maternal & Child Health",
+      "difficulty": "medium",
+      "q": "Adolescent health services should address:",
+      "options": [
+        "Mental health, nutrition, safety, substance use and sexual health appropriately",
+        "Only acne",
+        "Nothing until adulthood",
+        "Only sports injuries"
+      ],
+      "answer": 0,
+      "why": "Adolescence sets lifelong patterns.",
+      "remember": "Adolescence is a prevention window."
+    },
+    {
+      "id": "public-health-056",
+      "topic": "Maternal & Child Health",
+      "difficulty": "hard",
+      "q": "Maternal deaths are reviewed to:",
+      "options": [
+        "Hide statistics",
+        "Learn system failures and prevent recurrence without blame",
+        "Rank individual midwives publicly",
+        "Punish families"
+      ],
+      "answer": 1,
+      "why": "Confidential enquiry drives system learning.",
+      "remember": "Review to prevent, not punish."
+    },
+    {
+      "id": "public-health-057",
+      "topic": "Maternal & Child Health",
+      "difficulty": "easy",
+      "q": "Folic acid before and early in pregnancy reduces:",
+      "options": [
+        "Preterm birth to zero",
+        "Neural tube defects",
+        "Gestational diabetes always",
+        "All infections"
+      ],
+      "answer": 1,
+      "why": "Periconception folate prevents neural tube defects.",
+      "remember": "Folate before conception."
+    },
+    {
+      "id": "public-health-058",
+      "topic": "Maternal & Child Health",
+      "difficulty": "medium",
+      "q": "Postnatal care checks mother and baby for:",
+      "options": [
+        "Bleeding, infection, feeding, mood and newborn danger signs",
+        "School readiness",
+        "Dental braces",
+        "Driving fitness"
+      ],
+      "answer": 0,
+      "why": "Early postnatal period carries high risk.",
+      "remember": "First days matter most."
+    },
+    {
+      "id": "public-health-059",
+      "topic": "Maternal & Child Health",
+      "difficulty": "hard",
+      "q": "Stunting in children reflects:",
+      "options": [
+        "Chronic undernutrition and repeated infection over time",
+        "One missed meal",
+        "Too much exercise",
+        "Genetics only"
+      ],
+      "answer": 0,
+      "why": "Stunting signals long-term deprivation.",
+      "remember": "Stunting = chronic, not acute."
+    },
+    {
+      "id": "public-health-060",
+      "topic": "Maternal & Child Health",
+      "difficulty": "medium",
+      "q": "School health programmes can combine:",
+      "options": [
+        "Immunisation checks, vision, nutrition, activity and mental-health promotion",
+        "Exams only",
+        "No parent involvement",
+        "Punishment for illness"
+      ],
+      "answer": 0,
+      "why": "Schools are powerful prevention settings.",
+      "remember": "Healthy school, healthy child."
+    },
+    {
+      "id": "public-health-061",
+      "topic": "Environmental Health",
+      "difficulty": "medium",
+      "q": "Heat illness prevention for outdoor workers requires:",
+      "options": [
+        "Shade, water, rest breaks and acclimatisation",
+        "Energy drinks only",
+        "Working through midday heat",
+        "Heavy clothing"
+      ],
+      "answer": 0,
+      "why": "Heat controls prevent collapse and death.",
+      "remember": "Shade, water, rest."
+    },
+    {
+      "id": "public-health-062",
+      "topic": "Environmental Health",
+      "difficulty": "easy",
+      "q": "Air pollution most directly worsens:",
+      "options": [
+        "Broken bones",
+        "Dental cavities",
+        "Myopia only",
+        "Asthma and cardiovascular disease"
+      ],
+      "answer": 3,
+      "why": "Particles and gases harm lungs and heart.",
+      "remember": "Dirty air, sick lungs and heart."
+    },
+    {
+      "id": "public-health-063",
+      "topic": "Occupational Health",
+      "difficulty": "hard",
+      "q": "Hierarchy of controls puts which first?",
+      "options": [
+        "PPE",
+        "Warning signs",
+        "Training alone",
+        "Eliminating or substituting the hazard"
+      ],
+      "answer": 3,
+      "why": "Source control beats personal protection.",
+      "remember": "Eliminate before PPE."
+    },
+    {
+      "id": "public-health-064",
+      "topic": "Occupational Health",
+      "difficulty": "medium",
+      "q": "Noise-induced hearing loss is prevented by:",
+      "options": [
+        "Reducing noise at source, limiting exposure and hearing protection",
+        "Ear drops",
+        "Shouting louder",
+        "Ignoring ringing ears"
+      ],
+      "answer": 0,
+      "why": "Noise damage is permanent but preventable.",
+      "remember": "Quiet the source."
+    },
+    {
+      "id": "public-health-065",
+      "topic": "Environmental Health",
+      "difficulty": "medium",
+      "q": "Food safety at home includes:",
+      "options": [
+        "Thawing meat on the counter all day",
+        "Reusing raw-meat boards for salad",
+        "Taste-testing spoiled food",
+        "Clean, separate, cook thoroughly and chill promptly"
+      ],
+      "answer": 3,
+      "why": "Four steps prevent food poisoning.",
+      "remember": "Clean, separate, cook, chill."
+    },
+    {
+      "id": "public-health-066",
+      "topic": "Nutrition",
+      "difficulty": "easy",
+      "q": "Sugar-sweetened drinks contribute to:",
+      "options": [
+        "Lower blood pressure",
+        "Obesity, diabetes and dental caries",
+        "Strong bones",
+        "Better hydration than water"
+      ],
+      "answer": 1,
+      "why": "Liquid sugar adds calories without satiety.",
+      "remember": "Drink water first."
+    },
+    {
+      "id": "public-health-067",
+      "topic": "Nutrition",
+      "difficulty": "medium",
+      "q": "Front-of-pack labels help consumers by:",
+      "options": [
+        "Hiding ingredients",
+        "Making salt, sugar and fat content easier to compare",
+        "Increasing portion size",
+        "Replacing dietary advice entirely"
+      ],
+      "answer": 1,
+      "why": "Clear labels support healthier choices.",
+      "remember": "Label it plainly."
+    },
+    {
+      "id": "public-health-068",
+      "topic": "Nutrition",
+      "difficulty": "hard",
+      "q": "A nutrition campaign raises knowledge but diets do not change. Likely missing lever?",
+      "options": [
+        "Affordable healthy options and supportive environments",
+        "More slogans",
+        "Louder adverts",
+        "Blaming families"
+      ],
+      "answer": 0,
+      "why": "Knowledge without access rarely changes behaviour.",
+      "remember": "Access beats awareness alone."
+    },
+    {
+      "id": "public-health-069",
+      "topic": "Environmental Health",
+      "difficulty": "hard",
+      "q": "Vector control for mosquito-borne disease includes:",
+      "options": [
+        "Removing breeding sites, targeted larviciding and personal protection",
+        "Ignoring stagnant water",
+        "Antibiotics for mosquitoes",
+        "Draining drinking water"
+      ],
+      "answer": 0,
+      "why": "Integrated vector management cuts transmission.",
+      "remember": "No breeding sites, fewer vectors."
+    },
+    {
+      "id": "public-health-070",
+      "topic": "Occupational Health",
+      "difficulty": "medium",
+      "q": "Ergonomic risk is reduced by:",
+      "options": [
+        "Forcing faster repetitive work",
+        "Ignoring pain reports",
+        "Removing breaks",
+        "Fitting tasks, tools and workstations to people"
+      ],
+      "answer": 3,
+      "why": "Good design prevents musculoskeletal injury.",
+      "remember": "Fit work to the worker."
+    },
+    {
+      "id": "public-health-071",
+      "topic": "Health Promotion",
+      "difficulty": "medium",
+      "q": "Behaviour-change programmes work best when they:",
+      "options": [
+        "Combine motivation, skills, support and enabling environments",
+        "Only give leaflets",
+        "Use one message for everyone",
+        "Shame people"
+      ],
+      "answer": 0,
+      "why": "Capability, opportunity and motivation all matter.",
+      "remember": "Motivate, enable, support."
+    },
+    {
+      "id": "public-health-072",
+      "topic": "Health Promotion",
+      "difficulty": "easy",
+      "q": "A trusted messenger matters because:",
+      "options": [
+        "People act more on advice from sources they trust",
+        "Posters need famous faces",
+        "Celebrities are always accurate",
+        "Doctors are never trusted"
+      ],
+      "answer": 0,
+      "why": "Trust drives uptake.",
+      "remember": "Trust carries the message."
+    },
+    {
+      "id": "public-health-073",
+      "topic": "Health Promotion",
+      "difficulty": "hard",
+      "q": "A campaign reaches mostly wealthy, healthy people and widens gaps. This is:",
+      "options": [
+        "Health equity",
+        "Surveillance bias only",
+        "Intervention-generated inequality",
+        "A success by reach alone"
+      ],
+      "answer": 2,
+      "why": "Reach must be judged by who benefits.",
+      "remember": "Who benefits decides equity."
+    },
+    {
+      "id": "public-health-074",
+      "topic": "Health Promotion",
+      "difficulty": "medium",
+      "q": "Smoke-free public places protect:",
+      "options": [
+        "Indoor air quality harm",
+        "Non-smokers from secondhand smoke and help smokers quit",
+        "Tobacco sales",
+        "Children's lungs less"
+      ],
+      "answer": 1,
+      "why": "Smoke-free laws cut exposure and heart attacks.",
+      "remember": "Smoke-free protects everyone."
+    },
+    {
+      "id": "public-health-075",
+      "topic": "Health Promotion",
+      "difficulty": "medium",
+      "q": "Road injury prevention combines:",
+      "options": [
+        "Faster ambulances only",
+        "Blaming pedestrians",
+        "Speed control, seatbelts, safe roads, enforcement and trauma care",
+        "Driver lectures only"
+      ],
+      "answer": 2,
+      "why": "Safe systems prevent deaths.",
+      "remember": "Safe roads, safe speeds, safe vehicles."
+    },
+    {
+      "id": "public-health-076",
+      "topic": "Health Promotion",
+      "difficulty": "hard",
+      "q": "Mental-health promotion in schools should:",
+      "options": [
+        "Ignore bullying",
+        "Build coping, belonging and early help-seeking without stigma",
+        "Replace clinical care for severe illness",
+        "Label children publicly"
+      ],
+      "answer": 1,
+      "why": "Promotion plus early support prevents escalation.",
+      "remember": "Belonging protects minds."
+    },
+    {
+      "id": "public-health-077",
+      "topic": "Health Promotion",
+      "difficulty": "easy",
+      "q": "Plain-language health messages:",
+      "options": [
+        "Insult educated readers",
+        "Are only for children",
+        "Increase understanding across literacy levels",
+        "Remove accuracy"
+      ],
+      "answer": 2,
+      "why": "Clarity is equity.",
+      "remember": "Plain words reach further."
+    },
+    {
+      "id": "public-health-078",
+      "topic": "Health Promotion",
+      "difficulty": "medium",
+      "q": "Community engagement improves programmes by:",
+      "options": [
+        "Replacing evidence",
+        "Revealing barriers and building ownership and trust",
+        "Avoiding evaluation",
+        "Slowing everything permanently"
+      ],
+      "answer": 1,
+      "why": "Co-design improves fit and uptake.",
+      "remember": "With communities, not at them."
+    },
+    {
+      "id": "public-health-079",
+      "topic": "Health Promotion",
+      "difficulty": "hard",
+      "q": "Evaluating a campaign only by impressions is weak because:",
+      "options": [
+        "Reach is irrelevant",
+        "Exposure does not prove behaviour or health change",
+        "Impressions are expensive",
+        "Media never works"
+      ],
+      "answer": 1,
+      "why": "Outcomes matter beyond visibility.",
+      "remember": "Seen is not changed."
+    },
+    {
+      "id": "public-health-080",
+      "topic": "Health Promotion",
+      "difficulty": "medium",
+      "q": "Dental caries prevention includes:",
+      "options": [
+        "Sugary drinks at bedtime",
+        "Fluoride, reduced sugar frequency and regular dental care",
+        "Brushing once weekly",
+        "Ignoring baby teeth"
+      ],
+      "answer": 1,
+      "why": "Fluoride and sugar control prevent decay.",
+      "remember": "Fluoride plus less sugar."
+    },
+    {
+      "id": "public-health-081",
+      "topic": "Emergency & One Health",
+      "difficulty": "medium",
+      "q": "One Health recognises links between:",
+      "options": [
+        "Human, animal and environmental health",
+        "Hospitals and hotels",
+        "Schools and sports only",
+        "Diet and fashion"
+      ],
+      "answer": 0,
+      "why": "Zoonoses and resistance cross sectors.",
+      "remember": "One system, shared health."
+    },
+    {
+      "id": "public-health-082",
+      "topic": "Emergency & One Health",
+      "difficulty": "hard",
+      "q": "Mass-gathering health planning must integrate:",
+      "options": [
+        "Fireworks",
+        "Crowd safety, heat, infection control, food/water and surge care",
+        "Ticket sales only",
+        "Social media"
+      ],
+      "answer": 1,
+      "why": "Large gatherings concentrate multiple risks.",
+      "remember": "Plan crowd, heat, disease, surge."
+    },
+    {
+      "id": "public-health-083",
+      "topic": "Emergency & One Health",
+      "difficulty": "medium",
+      "q": "A tabletop exercise is used to:",
+      "options": [
+        "Test plans, roles and decisions before a real emergency",
+        "Avoid writing plans",
+        "Replace all real drills forever",
+        "Entertain staff"
+      ],
+      "answer": 0,
+      "why": "Exercises expose gaps safely.",
+      "remember": "Rehearse before reality."
+    },
+    {
+      "id": "public-health-084",
+      "topic": "Emergency & One Health",
+      "difficulty": "easy",
+      "q": "Surge capacity means ability to:",
+      "options": [
+        "Hire without training",
+        "Cancel emergency care",
+        "Build permanent empty hospitals",
+        "Expand care rapidly during unusual demand"
+      ],
+      "answer": 3,
+      "why": "Surge combines staff, space, supplies and systems.",
+      "remember": "Staff, space, supplies, systems."
+    },
+    {
+      "id": "public-health-085",
+      "topic": "Health Systems",
+      "difficulty": "medium",
+      "q": "Primary care strengthens public health by:",
+      "options": [
+        "Prevention, early detection, continuity and coordination",
+        "Avoiding referrals",
+        "Treating only emergencies",
+        "Replacing hospitals entirely"
+      ],
+      "answer": 0,
+      "why": "Strong primary care improves outcomes and equity.",
+      "remember": "Primary care is the foundation."
+    },
+    {
+      "id": "public-health-086",
+      "topic": "Health Systems",
+      "difficulty": "hard",
+      "q": "Cost-effectiveness analysis compares:",
+      "options": [
+        "Largest building",
+        "Cheapest option always",
+        "Health gain per cost across interventions",
+        "Most popular programme"
+      ],
+      "answer": 2,
+      "why": "Value means outcomes for resources used.",
+      "remember": "Health gain per riyal."
+    },
+    {
+      "id": "public-health-087",
+      "topic": "Health Systems",
+      "difficulty": "medium",
+      "q": "Health workforce planning must consider:",
+      "options": [
+        "Training without posts",
+        "Headcount only",
+        "Capital city only",
+        "Numbers, skills, distribution, retention and future demand"
+      ],
+      "answer": 3,
+      "why": "Distribution and retention decide access.",
+      "remember": "Right skills, right places."
+    },
+    {
+      "id": "public-health-088",
+      "topic": "Health Systems",
+      "difficulty": "hard",
+      "q": "Two regions spend equally; one has far worse outcomes. Best next step?",
+      "options": [
+        "Cut the worse region's budget immediately",
+        "Investigate need, quality, access and efficiency differences before reallocating",
+        "Copy spending blindly",
+        "Ignore variation"
+      ],
+      "answer": 1,
+      "why": "Variation is a prompt to learn, not punish.",
+      "remember": "Variation invites inquiry."
+    },
+    {
+      "id": "public-health-089",
+      "topic": "Emergency & One Health",
+      "difficulty": "hard",
+      "q": "After an emergency, an after-action review should:",
+      "options": [
+        "Archive and forget",
+        "Capture lessons, assign fixes and track completion",
+        "Blame individuals publicly",
+        "Only celebrate success"
+      ],
+      "answer": 1,
+      "why": "Learning must convert to capability.",
+      "remember": "Review, fix, track."
+    },
+    {
+      "id": "public-health-090",
+      "topic": "Health Systems",
+      "difficulty": "medium",
+      "q": "Digital surveillance improves response when:",
+      "options": [
+        "Data are timely, complete and actually used for decisions",
+        "Data are never shared",
+        "Reporting burden crushes clinics",
+        "Dashboards are decorative"
+      ],
+      "answer": 0,
+      "why": "Technology value lies in action.",
+      "remember": "Data must trigger action."
+    },
+    {
+      "id": "public-health-091",
+      "topic": "Integrated Public Health",
+      "difficulty": "hard",
+      "q": "Diabetes prevalence rises fastest in a low-income district with few clinics. Priority action?",
+      "options": [
+        "Blame residents' choices",
+        "Target primary-care capacity, screening and healthy-food access there",
+        "Build a prestige hospital elsewhere",
+        "Run a national poster campaign only"
+      ],
+      "answer": 1,
+      "why": "Equity targeting addresses need and access together.",
+      "remember": "Greatest need, first effort."
+    },
+    {
+      "id": "public-health-092",
+      "topic": "Integrated Public Health",
+      "difficulty": "medium",
+      "q": "A rumour claims vaccines cause infertility and uptake falls. Response should:",
+      "options": [
+        "Engage trusted voices, correct clearly and make vaccination easy",
+        "Repeat the rumour louder",
+        "Punish hesitant parents",
+        "Ignore it"
+      ],
+      "answer": 0,
+      "why": "Misinformation needs trust plus access.",
+      "remember": "Correct, reassure, enable."
+    },
+    {
+      "id": "public-health-093",
+      "topic": "Integrated Public Health",
+      "difficulty": "hard",
+      "q": "Heatwave warnings are issued but outdoor workers still collapse. Missing element likely:",
+      "options": [
+        "More warning colours",
+        "Enforced rest/shade/water and employer accountability",
+        "Worker blame",
+        "Longer warnings"
+      ],
+      "answer": 1,
+      "why": "Warnings without controls do not protect.",
+      "remember": "Warning plus workplace control."
+    },
+    {
+      "id": "public-health-094",
+      "topic": "Integrated Public Health",
+      "difficulty": "medium",
+      "q": "Schoolchildren's sugary-drink intake is high. Strongest package?",
+      "options": [
+        "Vending machines with brighter labels",
+        "One assembly talk",
+        "Water access, sales restrictions, education and parent engagement",
+        "Punishing children"
+      ],
+      "answer": 2,
+      "why": "Multi-component school policies work best.",
+      "remember": "Change the school environment."
+    },
+    {
+      "id": "public-health-095",
+      "topic": "Integrated Public Health",
+      "difficulty": "hard",
+      "q": "A new screening test is accurate but follow-up treatment is unavailable locally. Ethical launch requires:",
+      "options": [
+        "Screening everyone immediately",
+        "Building the care pathway first or phasing with referral capacity",
+        "Hiding results",
+        "Charging patients for follow-up travel"
+      ],
+      "answer": 1,
+      "why": "Detection without care harms trust.",
+      "remember": "Pathway before programme."
+    },
+    {
+      "id": "public-health-096",
+      "topic": "Integrated Public Health",
+      "difficulty": "medium",
+      "q": "Food-poisoning cases share one caterer. Immediate actions include:",
+      "options": [
+        "Case interviews, food traceback, inspection and control of implicated food",
+        "Deleting complaints",
+        "Closing all restaurants in the city",
+        "Waiting a month"
+      ],
+      "answer": 0,
+      "why": "Source control stops further cases.",
+      "remember": "Trace, inspect, control."
+    },
+    {
+      "id": "public-health-097",
+      "topic": "Integrated Public Health",
+      "difficulty": "hard",
+      "q": "Smoking falls overall but rises among youth using new nicotine products. Policy should:",
+      "options": [
+        "Ignore youth data",
+        "Celebrate adult trend only",
+        "Regulate marketing, flavours, sales and price while offering cessation support",
+        "Ban cessation services"
+      ],
+      "answer": 2,
+      "why": "Industry shifts require adaptive regulation.",
+      "remember": "Follow the risk as it moves."
+    },
+    {
+      "id": "public-health-098",
+      "topic": "Integrated Public Health",
+      "difficulty": "medium",
+      "q": "A clinic's hypertension control is poor despite many visits. Review should check:",
+      "options": [
+        "Doctor age",
+        "Medication access, adherence support, measurement quality and follow-up intervals",
+        "Waiting-room décor",
+        "Visit count only"
+      ],
+      "answer": 1,
+      "why": "Visits do not equal control.",
+      "remember": "Control, not contact, is the outcome."
+    },
+    {
+      "id": "public-health-099",
+      "topic": "Integrated Public Health",
+      "difficulty": "hard",
+      "q": "Data show road deaths concentrated on one highway at night. Best response?",
+      "options": [
+        "Engineering, lighting, speed enforcement and emergency-care review together",
+        "Closing the road permanently without alternatives",
+        "More billboards",
+        "Driver-blame campaign only"
+      ],
+      "answer": 0,
+      "why": "Safe-system analysis targets place and time patterns.",
+      "remember": "Fix the system at the hotspot."
+    },
+    {
+      "id": "public-health-100",
+      "topic": "Integrated Public Health",
+      "difficulty": "medium",
+      "q": "The strongest sign a public-health programme is working is:",
+      "options": [
+        "Positive press alone",
+        "Many meetings",
+        "Improved health outcomes with narrowing equity gaps",
+        "High spending"
+      ],
+      "answer": 2,
+      "why": "Outcomes and equity define success.",
+      "remember": "Better health, fairer health."
+    }
+  ]
+}

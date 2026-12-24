@@ -1,0 +1,1666 @@
+{
+  "pack": "philosophy",
+  "title": "Philosophy",
+  "exam": "Samra Nights Exam: Philosophy",
+  "disclaimer": "Original educational material introducing classic philosophy concepts and arguments in plain words. Thinkers are summarised for learning; read primary sources for full nuance.",
+  "lessons": [
+    {
+      "title": "Logic and arguments",
+      "plain": "An argument gives reasons for a claim; good reasons actually support it.",
+      "points": [
+        "Premises are the reasons; the conclusion is the claim they support.",
+        "A valid argument is one where true premises guarantee a true conclusion.",
+        "A sound argument is valid and has actually true premises.",
+        "Fallacies look persuasive but fail to support their conclusion.",
+        "Attacking the person instead of the argument is the ad hominem fallacy."
+      ],
+      "example": "All cats are mammals; Whiskers is a cat; therefore Whiskers is a mammal.",
+      "remember": "Validity is about structure; soundness adds true premises."
+    },
+    {
+      "title": "Knowledge and scepticism",
+      "plain": "Knowing is more than believing: it needs truth and good grounds.",
+      "points": [
+        "A common model: knowledge is justified true belief.",
+        "Lucky guesses can be true without counting as knowledge.",
+        "Scepticism asks whether our grounds are ever strong enough.",
+        "Descartes doubted everything he could to find a firm foundation.",
+        "His one certainty: thinking itself proves a thinker exists."
+      ],
+      "example": "Guessing the coin landed heads, correctly, is not knowing it did.",
+      "remember": "Truth plus justification beats lucky belief."
+    },
+    {
+      "title": "Ethics of consequences",
+      "plain": "Consequentialism judges actions by the outcomes they produce.",
+      "points": [
+        "Utilitarianism aims at the greatest overall well-being.",
+        "Bentham and Mill are its classic founders.",
+        "Counting everyone equally is a core utilitarian commitment.",
+        "Critics ask whether rights can be sacrificed for total happiness.",
+        "Rule utilitarianism judges rules, not single acts, by outcomes."
+      ],
+      "example": "Lying to protect someone from harm may be defended by its consequences.",
+      "remember": "Consequentialism asks: what happens if I do this?"
+    },
+    {
+      "title": "Duty and virtue",
+      "plain": "Some ethics judge the act itself, or the character behind it, not just results.",
+      "points": [
+        "Kant held that duty and intention matter, not only outcomes.",
+        "His categorical imperative tests rules you could will for everyone.",
+        "Treating people as ends, never merely as means, is Kantian.",
+        "Aristotle centred virtue: habits that build excellent character.",
+        "Courage sits between cowardice and recklessness in his account."
+      ],
+      "example": "Keeping a promise when breaking it would profit you shows duty at work.",
+      "remember": "Duty judges the act; virtue judges the character."
+    },
+    {
+      "title": "Free will and responsibility",
+      "plain": "Are we authors of our choices, or links in a causal chain?",
+      "points": [
+        "Determinism says every event follows from prior causes.",
+        "Libertarian free will claims some choices are truly up to us.",
+        "Compatibilism says freedom and determinism can coexist.",
+        "Moral responsibility usually requires some control over action.",
+        "Randomness alone would not create meaningful freedom either."
+      ],
+      "example": "Choosing tea freely feels different from being forced to drink it.",
+      "remember": "Freedom needs control, not mere randomness."
+    },
+    {
+      "title": "Mind and consciousness",
+      "plain": "How does brain activity relate to inner experience?",
+      "points": [
+        "Dualism separates mind and body into two kinds of thing.",
+        "Physicalism holds that mental states are brain states.",
+        "Qualia are the felt qualities of experience, like redness.",
+        "The hard problem asks why processing feels like anything at all.",
+        "Functionalism defines mental states by their roles, not material."
+      ],
+      "example": "Knowing every fact about colour vision may still miss seeing red.",
+      "remember": "The hard problem is experience itself."
+    },
+    {
+      "title": "Identity and self",
+      "plain": "What makes you the same person across a lifetime of change?",
+      "points": [
+        "Bodily continuity ties identity to the same living body.",
+        "Memory theories tie identity to connected memories.",
+        "Locke linked personal identity to consciousness and memory.",
+        "Gradual replacement puzzles test where identity breaks.",
+        "Narrative views see the self as a story we construct."
+      ],
+      "example": "You are the child in old photos, though every cell has changed.",
+      "remember": "Identity survives change; theories dispute how."
+    },
+    {
+      "title": "Existence, faith, and meaning",
+      "plain": "Philosophers examine arguments about ultimate reality with care and respect.",
+      "points": [
+        "Cosmological arguments reason from existence to a first cause.",
+        "Design arguments reason from order and purpose in nature.",
+        "The problem of evil asks how suffering fits a perfect creator.",
+        "Pascal wagered that belief is the rational bet under uncertainty.",
+        "Faith and reason are debated as partners, rivals, or separate domains."
+      ],
+      "example": "Asking why anything exists at all starts cosmological reasoning.",
+      "remember": "Ultimate questions get arguments, not slogans."
+    },
+    {
+      "title": "Political philosophy",
+      "plain": "What makes power legitimate, and what do citizens owe each other?",
+      "points": [
+        "Social contract theories ground authority in agreement.",
+        "Hobbes favoured strong authority to escape chaos.",
+        "Locke defended natural rights and limited government.",
+        "Rawls asked what rules people would choose behind a veil of ignorance.",
+        "Mill defended liberty until it harms others."
+      ],
+      "example": "Choosing tax rules without knowing your income is Rawls test.",
+      "remember": "Legitimacy needs justification to the governed."
+    },
+    {
+      "title": "Aesthetics",
+      "plain": "Aesthetics studies beauty, art, and taste: what moves us and why.",
+      "points": [
+        "Kant saw beauty as pleasure without personal interest.",
+        "Hume argued taste can be refined by practiced critics.",
+        "Expression theories say art communicates feeling.",
+        "Formalism locates art value in form and structure.",
+        "Whether beauty is objective or subjective remains contested."
+      ],
+      "example": "Two viewers, one painting, opposite verdicts: whose taste counts?",
+      "remember": "Aesthetics asks what beauty is, not just what we like."
+    },
+    {
+      "title": "Existentialism and the absurd",
+      "plain": "If life has no given script, we must write meaning ourselves.",
+      "points": [
+        "Sartre held that existence precedes essence.",
+        "We are, in his phrase, condemned to be free.",
+        "Bad faith is denying your own freedom and responsibility.",
+        "Camus pictured Sisyphus finding meaning in defiant effort.",
+        "The absurd is the clash between our need for meaning and silence."
+      ],
+      "example": "Choosing a career with no cosmic guarantee is existential freedom.",
+      "remember": "No script given; meaning is made."
+    },
+    {
+      "title": "Language, science, and truth",
+      "plain": "How words mean, and how theories earn belief, shape every other debate.",
+      "points": [
+        "Correspondence truth matches statements to facts.",
+        "Coherence truth fits statements into a consistent system.",
+        "Popper said science advances by falsifiable conjectures.",
+        "Kuhn described paradigm shifts in scientific revolutions.",
+        "Wittgenstein tied word meaning to use in language games."
+      ],
+      "example": "A theory that no evidence could refute is, for Popper, unscientific.",
+      "remember": "Meaning is use; science is testable."
+    }
+  ],
+  "questions": [
+    {
+      "id": "philosophy-001",
+      "topic": "Logic and arguments",
+      "difficulty": "easy",
+      "q": "In an argument, the premises are?",
+      "options": [
+        "The reasons given",
+        "The conclusion",
+        "The audience",
+        "The topic"
+      ],
+      "answer": 0,
+      "why": "Premises support the conclusion.",
+      "remember": "Premises are the reasons."
+    },
+    {
+      "id": "philosophy-002",
+      "topic": "Logic and arguments",
+      "difficulty": "easy",
+      "q": "A valid argument guarantees what?",
+      "options": [
+        "Premises are true",
+        "If premises are true, the conclusion is true",
+        "Conclusion is popular",
+        "Nobody disagrees"
+      ],
+      "answer": 1,
+      "why": "Validity is about the logical link.",
+      "remember": "Validity links premises to conclusion."
+    },
+    {
+      "id": "philosophy-003",
+      "topic": "Logic and arguments",
+      "difficulty": "medium",
+      "q": "A sound argument must be valid and have?",
+      "options": [
+        "Long premises",
+        "Famous supporters",
+        "True premises",
+        "Emotional force"
+      ],
+      "answer": 2,
+      "why": "Soundness adds actual truth to validity.",
+      "remember": "Valid plus true equals sound."
+    },
+    {
+      "id": "philosophy-004",
+      "topic": "Logic and arguments",
+      "difficulty": "medium",
+      "q": "Attacking the speaker instead of their argument is?",
+      "options": [
+        "Modus ponens",
+        "A syllogism",
+        "Induction",
+        "Ad hominem"
+      ],
+      "answer": 3,
+      "why": "It targets the person, not the reasoning.",
+      "remember": "Person attacked, argument untouched."
+    },
+    {
+      "id": "philosophy-005",
+      "topic": "Logic and arguments",
+      "difficulty": "hard",
+      "q": "All roses are flowers; this is a flower; so it is a rose. This is?",
+      "options": [
+        "Invalid: the conclusion does not follow",
+        "Valid and sound",
+        "A tautology",
+        "Inductive proof"
+      ],
+      "answer": 0,
+      "why": "Being a flower does not make it a rose.",
+      "remember": "Shared category is not identity."
+    },
+    {
+      "id": "philosophy-006",
+      "topic": "Logic and arguments",
+      "difficulty": "easy",
+      "q": "A fallacy is?",
+      "options": [
+        "A true premise",
+        "A reasoning error that can seem persuasive",
+        "A long argument",
+        "A question"
+      ],
+      "answer": 1,
+      "why": "Fallacies fail while looking convincing.",
+      "remember": "Fallacies persuade without proving."
+    },
+    {
+      "id": "philosophy-007",
+      "topic": "Logic and arguments",
+      "difficulty": "medium",
+      "q": "Circular reasoning fails because?",
+      "options": [
+        "It is too short",
+        "It uses examples",
+        "It assumes what it tries to prove",
+        "It has a conclusion"
+      ],
+      "answer": 2,
+      "why": "The conclusion hides inside the premises.",
+      "remember": "Circles prove nothing."
+    },
+    {
+      "id": "philosophy-008",
+      "topic": "Logic and arguments",
+      "difficulty": "hard",
+      "q": "If it rains, the pitch is wet. The pitch is wet. Therefore it rained. This is?",
+      "options": [
+        "Valid modus ponens",
+        "Sound",
+        "A definition",
+        "Invalid: affirming the consequent"
+      ],
+      "answer": 3,
+      "why": "Wet pitches have other causes.",
+      "remember": "Effect does not prove one cause."
+    },
+    {
+      "id": "philosophy-009",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "easy",
+      "q": "Justified true belief models what?",
+      "options": [
+        "Knowledge",
+        "Luck",
+        "Opinion polls",
+        "Memory loss"
+      ],
+      "answer": 0,
+      "why": "Truth plus justification is the classic model.",
+      "remember": "Knowledge needs truth and grounds."
+    },
+    {
+      "id": "philosophy-010",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "easy",
+      "q": "A lucky correct guess is not knowledge because it lacks?",
+      "options": [
+        "Confidence",
+        "Justification",
+        "Speed",
+        "An audience"
+      ],
+      "answer": 1,
+      "why": "Grounds matter, not just getting it right.",
+      "remember": "Luck is not knowledge."
+    },
+    {
+      "id": "philosophy-011",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "medium",
+      "q": "Descartes method of doubt aimed to?",
+      "options": [
+        "Prove everything false",
+        "Avoid thinking",
+        "Find beliefs that cannot be doubted",
+        "Win arguments"
+      ],
+      "answer": 2,
+      "why": "He sought a firm foundation for knowledge.",
+      "remember": "Doubt to find certainty."
+    },
+    {
+      "id": "philosophy-012",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "medium",
+      "q": "I think, therefore I am establishes at minimum?",
+      "options": [
+        "The external world",
+        "Other minds",
+        "Mathematical truth",
+        "A thinker exists while thinking"
+      ],
+      "answer": 3,
+      "why": "Thinking itself certifies the thinker.",
+      "remember": "Thinking proves a thinker."
+    },
+    {
+      "id": "philosophy-013",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "hard",
+      "q": "Gettier cases challenge justified true belief by showing?",
+      "options": [
+        "Justified true belief can still be luck",
+        "Belief is impossible",
+        "Truth is relative",
+        "Justification is useless"
+      ],
+      "answer": 0,
+      "why": "Luck can sneak between justification and truth.",
+      "remember": "Gettier adds the luck problem."
+    },
+    {
+      "id": "philosophy-014",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "easy",
+      "q": "Scepticism in philosophy means?",
+      "options": [
+        "Believing nothing matters",
+        "Questioning whether knowledge claims are grounded",
+        "Mocking others",
+        "Refusing to read"
+      ],
+      "answer": 1,
+      "why": "It tests the strength of our grounds.",
+      "remember": "Scepticism tests grounds."
+    },
+    {
+      "id": "philosophy-015",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "medium",
+      "q": "Empiricism holds knowledge comes mainly from?",
+      "options": [
+        "Pure reason alone",
+        "Tradition",
+        "Experience and the senses",
+        "Dreams"
+      ],
+      "answer": 2,
+      "why": "Empiricists start from observation.",
+      "remember": "Experience is the empiricist source."
+    },
+    {
+      "id": "philosophy-016",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "hard",
+      "q": "Rationalism differs from empiricism by emphasising?",
+      "options": [
+        "Feelings over facts",
+        "Authority",
+        "Chance",
+        "Reason as a source of knowledge"
+      ],
+      "answer": 3,
+      "why": "Rationalists trust innate or deductive reason.",
+      "remember": "Reason first for rationalists."
+    },
+    {
+      "id": "philosophy-017",
+      "topic": "Ethics of consequences",
+      "difficulty": "easy",
+      "q": "Utilitarianism judges actions by?",
+      "options": [
+        "Overall well-being produced",
+        "Intentions only",
+        "Rules of etiquette",
+        "Wealth created"
+      ],
+      "answer": 0,
+      "why": "Outcomes for all affected count.",
+      "remember": "Count the consequences for everyone."
+    },
+    {
+      "id": "philosophy-018",
+      "topic": "Ethics of consequences",
+      "difficulty": "easy",
+      "q": "Bentham and Mill are associated with?",
+      "options": [
+        "Dualism",
+        "Utilitarianism",
+        "Existentialism",
+        "Formalism"
+      ],
+      "answer": 1,
+      "why": "They founded classical utilitarian thought.",
+      "remember": "Bentham and Mill, utility duo."
+    },
+    {
+      "id": "philosophy-019",
+      "topic": "Ethics of consequences",
+      "difficulty": "medium",
+      "q": "A common criticism of act utilitarianism is?",
+      "options": [
+        "It ignores consequences",
+        "It counts nobody",
+        "It may sacrifice individual rights for total happiness",
+        "It bans pleasure"
+      ],
+      "answer": 2,
+      "why": "Aggregation can override the individual.",
+      "remember": "Totals can trample rights."
+    },
+    {
+      "id": "philosophy-020",
+      "topic": "Ethics of consequences",
+      "difficulty": "medium",
+      "q": "Rule utilitarianism evaluates?",
+      "options": [
+        "Single acts only",
+        "Intentions only",
+        "Customs blindly",
+        "Rules by their general consequences"
+      ],
+      "answer": 3,
+      "why": "It asks which rules maximise well-being.",
+      "remember": "Judge the rule, not just the act."
+    },
+    {
+      "id": "philosophy-021",
+      "topic": "Ethics of consequences",
+      "difficulty": "hard",
+      "q": "Saving five by diverting harm to one is the classic?",
+      "options": [
+        "Trolley problem",
+        "Veil of ignorance",
+        "Hard problem",
+        "Language game"
+      ],
+      "answer": 0,
+      "why": "It tests consequentialist versus duty intuitions.",
+      "remember": "Trolley tests counting lives."
+    },
+    {
+      "id": "philosophy-022",
+      "topic": "Ethics of consequences",
+      "difficulty": "easy",
+      "q": "Consequentialism broadly says right actions are those that?",
+      "options": [
+        "Follow tradition",
+        "Produce the best outcomes",
+        "Feel comfortable",
+        "Are legal"
+      ],
+      "answer": 1,
+      "why": "Results define rightness.",
+      "remember": "Outcomes define right."
+    },
+    {
+      "id": "philosophy-023",
+      "topic": "Ethics of consequences",
+      "difficulty": "medium",
+      "q": "Mill higher pleasures argument claims?",
+      "options": [
+        "All pleasures are identical",
+        "Pleasure is evil",
+        "Some pleasures are qualitatively better",
+        "Only pain matters"
+      ],
+      "answer": 2,
+      "why": "Intellectual pleasures outrank merely sensual ones.",
+      "remember": "Quality of pleasure counts."
+    },
+    {
+      "id": "philosophy-024",
+      "topic": "Ethics of consequences",
+      "difficulty": "hard",
+      "q": "If lying prevents serious harm, a utilitarian will likely?",
+      "options": [
+        "Forbid it absolutely",
+        "Ignore the harm",
+        "Ask the liar age",
+        "Permit or require the lie"
+      ],
+      "answer": 3,
+      "why": "Consequences outweigh a blanket rule.",
+      "remember": "Harm prevented can justify lying."
+    },
+    {
+      "id": "philosophy-025",
+      "topic": "Duty and virtue",
+      "difficulty": "easy",
+      "q": "Kant ethics emphasises?",
+      "options": [
+        "Duty and intention",
+        "Outcomes only",
+        "Wealth",
+        "Custom"
+      ],
+      "answer": 0,
+      "why": "Right action flows from duty, not results.",
+      "remember": "Kant: duty first."
+    },
+    {
+      "id": "philosophy-026",
+      "topic": "Duty and virtue",
+      "difficulty": "medium",
+      "q": "The categorical imperative tests whether your rule could be?",
+      "options": [
+        "Profitable",
+        "A universal law for everyone",
+        "Popular",
+        "Secret"
+      ],
+      "answer": 1,
+      "why": "Act only on maxims fit for all.",
+      "remember": "Universalise your maxim."
+    },
+    {
+      "id": "philosophy-027",
+      "topic": "Duty and virtue",
+      "difficulty": "medium",
+      "q": "Treating people as ends means?",
+      "options": [
+        "Ignoring people",
+        "Paying everyone",
+        "Respecting their own purposes, not using them merely as tools",
+        "Avoiding promises"
+      ],
+      "answer": 2,
+      "why": "Persons have dignity beyond usefulness.",
+      "remember": "People are ends, not tools."
+    },
+    {
+      "id": "philosophy-028",
+      "topic": "Duty and virtue",
+      "difficulty": "easy",
+      "q": "Aristotle ethics centres on?",
+      "options": [
+        "Consequences only",
+        "Divine command",
+        "Contracts",
+        "Virtue and character"
+      ],
+      "answer": 3,
+      "why": "Excellent habits make a flourishing life.",
+      "remember": "Character is Aristotle focus."
+    },
+    {
+      "id": "philosophy-029",
+      "topic": "Duty and virtue",
+      "difficulty": "hard",
+      "q": "Aristotle courage is the mean between?",
+      "options": [
+        "Cowardice and recklessness",
+        "Anger and calm",
+        "Wealth and poverty",
+        "Speech and silence"
+      ],
+      "answer": 0,
+      "why": "Virtue balances excess and deficiency.",
+      "remember": "Courage balances fear and daring."
+    },
+    {
+      "id": "philosophy-030",
+      "topic": "Duty and virtue",
+      "difficulty": "medium",
+      "q": "A Kantian would keep a promise mainly because?",
+      "options": [
+        "It always profits",
+        "Promise-keeping is a duty",
+        "Friends insist",
+        "It is fashionable"
+      ],
+      "answer": 1,
+      "why": "Duty binds regardless of payoff.",
+      "remember": "Duty binds without payoff."
+    },
+    {
+      "id": "philosophy-031",
+      "topic": "Duty and virtue",
+      "difficulty": "hard",
+      "q": "Virtue ethics asks first which question?",
+      "options": [
+        "What maximises pleasure?",
+        "What is legal?",
+        "What kind of person should I be?",
+        "What do others expect?"
+      ],
+      "answer": 2,
+      "why": "Character precedes act evaluation.",
+      "remember": "Be first, then do."
+    },
+    {
+      "id": "philosophy-032",
+      "topic": "Duty and virtue",
+      "difficulty": "easy",
+      "q": "Eudaimonia in Aristotle means?",
+      "options": [
+        "Pleasure only",
+        "Fame",
+        "Wealth",
+        "Flourishing or living well"
+      ],
+      "answer": 3,
+      "why": "It is the goal of a virtuous life.",
+      "remember": "Eudaimonia is flourishing."
+    },
+    {
+      "id": "philosophy-033",
+      "topic": "Free will and responsibility",
+      "difficulty": "easy",
+      "q": "Determinism claims?",
+      "options": [
+        "Every event follows from prior causes",
+        "Choices are random",
+        "Nothing causes anything",
+        "Only minds cause events"
+      ],
+      "answer": 0,
+      "why": "Causes fully fix what happens.",
+      "remember": "Determinism: causes fix outcomes."
+    },
+    {
+      "id": "philosophy-034",
+      "topic": "Free will and responsibility",
+      "difficulty": "medium",
+      "q": "Compatibilism holds that?",
+      "options": [
+        "Freedom is impossible",
+        "Freedom and determinism can coexist",
+        "Determinism is false",
+        "Responsibility is meaningless"
+      ],
+      "answer": 1,
+      "why": "Freedom means acting on your own desires uncoerced.",
+      "remember": "Compatible: free yet caused."
+    },
+    {
+      "id": "philosophy-035",
+      "topic": "Free will and responsibility",
+      "difficulty": "medium",
+      "q": "Why does pure randomness not give meaningful freedom?",
+      "options": [
+        "Randomness is too slow",
+        "Control needs dice",
+        "Random acts are not under your control",
+        "Freedom requires chaos"
+      ],
+      "answer": 2,
+      "why": "Authorship needs control, not chance.",
+      "remember": "Control, not chance, is freedom."
+    },
+    {
+      "id": "philosophy-036",
+      "topic": "Free will and responsibility",
+      "difficulty": "easy",
+      "q": "Moral responsibility usually requires?",
+      "options": [
+        "Perfect knowledge",
+        "Wealth",
+        "An audience",
+        "Some control over the action"
+      ],
+      "answer": 3,
+      "why": "Blame tracks what was up to you.",
+      "remember": "Responsibility needs control."
+    },
+    {
+      "id": "philosophy-037",
+      "topic": "Free will and responsibility",
+      "difficulty": "hard",
+      "q": "Libertarian free will (philosophical) claims?",
+      "options": [
+        "Some choices are not fully determined by prior causes",
+        "Taxes should vanish",
+        "All choices are illusions",
+        "Causes do not exist"
+      ],
+      "answer": 0,
+      "why": "It defends genuine alternative possibilities.",
+      "remember": "Libertarian: real alternatives exist."
+    },
+    {
+      "id": "philosophy-038",
+      "topic": "Free will and responsibility",
+      "difficulty": "medium",
+      "q": "Being physically forced to act removes responsibility because?",
+      "options": [
+        "Force is unpleasant",
+        "The act was not under your control",
+        "Witnesses exist",
+        "It was quick"
+      ],
+      "answer": 1,
+      "why": "Coercion breaks the link to your will.",
+      "remember": "Force breaks authorship."
+    },
+    {
+      "id": "philosophy-039",
+      "topic": "Free will and responsibility",
+      "difficulty": "hard",
+      "q": "Frankfurt cases try to show responsibility can exist?",
+      "options": [
+        "Only with randomness",
+        "Never",
+        "Even without alternative possibilities",
+        "Only in dreams"
+      ],
+      "answer": 2,
+      "why": "They separate responsibility from ability to do otherwise.",
+      "remember": "Frankfurt: responsibility without alternatives."
+    },
+    {
+      "id": "philosophy-040",
+      "topic": "Free will and responsibility",
+      "difficulty": "easy",
+      "q": "Addiction complicates responsibility because it?",
+      "options": [
+        "Removes all causes",
+        "Makes acts random",
+        "Increases knowledge",
+        "Weakens control over choices"
+      ],
+      "answer": 3,
+      "why": "Impaired control muddies blame.",
+      "remember": "Weakened control, complicated blame."
+    },
+    {
+      "id": "philosophy-041",
+      "topic": "Mind and consciousness",
+      "difficulty": "easy",
+      "q": "Dualism separates?",
+      "options": [
+        "Mind and body",
+        "Logic and maths",
+        "Art and science",
+        "Self and others"
+      ],
+      "answer": 0,
+      "why": "Two kinds of substance or property.",
+      "remember": "Dualism: two kinds."
+    },
+    {
+      "id": "philosophy-042",
+      "topic": "Mind and consciousness",
+      "difficulty": "medium",
+      "q": "Physicalism holds mental states are?",
+      "options": [
+        "Souls",
+        "Brain states or physical processes",
+        "Illusions only",
+        "Words"
+      ],
+      "answer": 1,
+      "why": "Mind is part of the physical world.",
+      "remember": "Physicalism: mind is physical."
+    },
+    {
+      "id": "philosophy-043",
+      "topic": "Mind and consciousness",
+      "difficulty": "medium",
+      "q": "Qualia are?",
+      "options": [
+        "Brain scans",
+        "Arguments",
+        "The felt qualities of experience",
+        "Habits"
+      ],
+      "answer": 2,
+      "why": "What red looks like from inside.",
+      "remember": "Qualia are felt qualities."
+    },
+    {
+      "id": "philosophy-044",
+      "topic": "Mind and consciousness",
+      "difficulty": "hard",
+      "q": "The hard problem of consciousness asks?",
+      "options": [
+        "How neurons fire",
+        "Where memory sits",
+        "How eyes focus",
+        "Why physical processing feels like anything"
+      ],
+      "answer": 3,
+      "why": "Subjective experience is the puzzle.",
+      "remember": "Why experience exists at all."
+    },
+    {
+      "id": "philosophy-045",
+      "topic": "Mind and consciousness",
+      "difficulty": "easy",
+      "q": "Functionalism defines mental states by?",
+      "options": [
+        "Their causal roles",
+        "Their material only",
+        "Their colour",
+        "Their age"
+      ],
+      "answer": 0,
+      "why": "Pain is whatever plays the pain role.",
+      "remember": "Role defines the state."
+    },
+    {
+      "id": "philosophy-046",
+      "topic": "Mind and consciousness",
+      "difficulty": "hard",
+      "q": "Mary the colour scientist thought experiment suggests?",
+      "options": [
+        "Colour is unreal",
+        "Physical facts may miss experiential knowledge",
+        "Science is useless",
+        "Memory is false"
+      ],
+      "answer": 1,
+      "why": "Seeing red teaches something new.",
+      "remember": "Mary learns by seeing."
+    },
+    {
+      "id": "philosophy-047",
+      "topic": "Mind and consciousness",
+      "difficulty": "medium",
+      "q": "The Turing test assesses?",
+      "options": [
+        "Brain size",
+        "Memory speed",
+        "Whether machine conversation mimics human replies",
+        "Emotional depth directly"
+      ],
+      "answer": 2,
+      "why": "Imitation is its criterion.",
+      "remember": "Turing tests imitation."
+    },
+    {
+      "id": "philosophy-048",
+      "topic": "Mind and consciousness",
+      "difficulty": "easy",
+      "q": "Behaviourism explains mind through?",
+      "options": [
+        "Inner souls",
+        "Dreams only",
+        "Genetics alone",
+        "Observable behaviour and dispositions"
+      ],
+      "answer": 3,
+      "why": "It brackets inner states for public behaviour.",
+      "remember": "Behaviour is the evidence."
+    },
+    {
+      "id": "philosophy-049",
+      "topic": "Identity and self",
+      "difficulty": "easy",
+      "q": "Bodily continuity ties identity to?",
+      "options": [
+        "The same living body over time",
+        "Memories only",
+        "Name",
+        "Clothing"
+      ],
+      "answer": 0,
+      "why": "Same body, same person.",
+      "remember": "Body anchors identity."
+    },
+    {
+      "id": "philosophy-050",
+      "topic": "Identity and self",
+      "difficulty": "medium",
+      "q": "Locke tied personal identity to?",
+      "options": [
+        "Blood type",
+        "Consciousness and memory",
+        "Birthplace",
+        "Wealth"
+      ],
+      "answer": 1,
+      "why": "Memory connects past and present self.",
+      "remember": "Locke: memory makes the person."
+    },
+    {
+      "id": "philosophy-051",
+      "topic": "Identity and self",
+      "difficulty": "medium",
+      "q": "The ship of Theseus puzzle asks?",
+      "options": [
+        "How ships sail",
+        "Who owns ships",
+        "When replaced parts make a new thing",
+        "Why wood floats"
+      ],
+      "answer": 2,
+      "why": "Gradual replacement tests identity.",
+      "remember": "Replace parts, keep identity?"
+    },
+    {
+      "id": "philosophy-052",
+      "topic": "Identity and self",
+      "difficulty": "hard",
+      "q": "If your memories were copied into another body, memory theory suggests?",
+      "options": [
+        "Identity is unchanged certainly",
+        "Bodies never matter",
+        "Copying is impossible to discuss",
+        "You might survive in that body"
+      ],
+      "answer": 3,
+      "why": "Psychological continuity would transfer.",
+      "remember": "Memory theory follows the mind."
+    },
+    {
+      "id": "philosophy-053",
+      "topic": "Identity and self",
+      "difficulty": "easy",
+      "q": "Narrative identity views the self as?",
+      "options": [
+        "A story we construct about our lives",
+        "A fixed soul only",
+        "A body part",
+        "A legal document"
+      ],
+      "answer": 0,
+      "why": "We author who we are over time.",
+      "remember": "Self as story."
+    },
+    {
+      "id": "philosophy-054",
+      "topic": "Identity and self",
+      "difficulty": "hard",
+      "q": "Gradual neuron replacement puzzles test?",
+      "options": [
+        "Surgery speed",
+        "Where mind and identity break down",
+        "Memory of names",
+        "Dream content"
+      ],
+      "answer": 1,
+      "why": "Slow swaps blur person boundaries.",
+      "remember": "Gradual swaps blur boundaries."
+    },
+    {
+      "id": "philosophy-055",
+      "topic": "Identity and self",
+      "difficulty": "medium",
+      "q": "Amnesia challenges memory theory because?",
+      "options": [
+        "Bodies vanish",
+        "Names change",
+        "Identity seems to persist despite lost memories",
+        "Time stops"
+      ],
+      "answer": 2,
+      "why": "We still treat the person as themselves.",
+      "remember": "Identity outlives memory gaps."
+    },
+    {
+      "id": "philosophy-056",
+      "topic": "Identity and self",
+      "difficulty": "easy",
+      "q": "You remain you despite cell turnover mainly puzzling because?",
+      "options": [
+        "Cells never change",
+        "Photos lie",
+        "Age is fake",
+        "Material changes while identity persists"
+      ],
+      "answer": 3,
+      "why": "Continuity is not sameness of stuff.",
+      "remember": "Same person, new material."
+    },
+    {
+      "id": "philosophy-057",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "easy",
+      "q": "Cosmological arguments reason from?",
+      "options": [
+        "Existence of the universe to a first cause",
+        "Beauty to taste",
+        "Language to meaning",
+        "Dreams to reality"
+      ],
+      "answer": 0,
+      "why": "Why anything exists is the starting point.",
+      "remember": "From existence to first cause."
+    },
+    {
+      "id": "philosophy-058",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "medium",
+      "q": "Design arguments point to?",
+      "options": [
+        "Randomness only",
+        "Order and purpose in nature",
+        "Human laws",
+        "Art history"
+      ],
+      "answer": 1,
+      "why": "Apparent design suggests a designer.",
+      "remember": "Order suggests design."
+    },
+    {
+      "id": "philosophy-059",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "medium",
+      "q": "The problem of evil asks how suffering fits with?",
+      "options": [
+        "Human freedom only",
+        "Natural selection",
+        "A perfectly good and powerful creator",
+        "Moral relativism"
+      ],
+      "answer": 2,
+      "why": "It is a classic tension examined respectfully.",
+      "remember": "Suffering versus perfection."
+    },
+    {
+      "id": "philosophy-060",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "hard",
+      "q": "Pascal wager argues belief is rational because?",
+      "options": [
+        "Proof is complete",
+        "Doubt is illegal",
+        "Reason forbids faith",
+        "Potential gain outweighs potential loss under uncertainty"
+      ],
+      "answer": 3,
+      "why": "It is a decision-theoretic argument.",
+      "remember": "Wager on asymmetric stakes."
+    },
+    {
+      "id": "philosophy-061",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "easy",
+      "q": "First cause means?",
+      "options": [
+        "An uncaused origin of causal chains",
+        "The first human",
+        "A primary school",
+        "Initial weather"
+      ],
+      "answer": 0,
+      "why": "Chains of causes need a starting point, it claims.",
+      "remember": "First cause starts the chain."
+    },
+    {
+      "id": "philosophy-062",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "hard",
+      "q": "A common reply to design arguments is?",
+      "options": [
+        "Order is invisible",
+        "Natural processes can produce apparent design",
+        "Nature is simple",
+        "Eyes do not work"
+      ],
+      "answer": 1,
+      "why": "Evolution explains adaptation without intent.",
+      "remember": "Adaptation without intent."
+    },
+    {
+      "id": "philosophy-063",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "medium",
+      "q": "Faith and reason debates ask whether they are?",
+      "options": [
+        "Identical always",
+        "Both useless",
+        "Partners, rivals, or separate domains",
+        "Only for scholars"
+      ],
+      "answer": 2,
+      "why": "Their relationship is the question.",
+      "remember": "Partners or rivals?"
+    },
+    {
+      "id": "philosophy-064",
+      "topic": "Existence, faith, and meaning",
+      "difficulty": "easy",
+      "q": "Asking why anything exists at all is a question of?",
+      "options": [
+        "Aesthetics",
+        "Logic notation",
+        "Ethics of diet",
+        "Metaphysics"
+      ],
+      "answer": 3,
+      "why": "Ultimate reality is metaphysics territory.",
+      "remember": "Why anything: metaphysics."
+    },
+    {
+      "id": "philosophy-065",
+      "topic": "Political philosophy",
+      "difficulty": "easy",
+      "q": "Social contract theory grounds authority in?",
+      "options": [
+        "Agreement among citizens",
+        "Force alone",
+        "Birth",
+        "Wealth"
+      ],
+      "answer": 0,
+      "why": "Legitimacy comes from consent, explicit or hypothetical.",
+      "remember": "Authority from agreement."
+    },
+    {
+      "id": "philosophy-066",
+      "topic": "Political philosophy",
+      "difficulty": "medium",
+      "q": "Hobbes favoured strong authority mainly to?",
+      "options": [
+        "Maximise art",
+        "Escape chaos and insecurity",
+        "Abolish laws",
+        "Empower merchants only"
+      ],
+      "answer": 1,
+      "why": "Order beats the war of all against all.",
+      "remember": "Hobbes: order over chaos."
+    },
+    {
+      "id": "philosophy-067",
+      "topic": "Political philosophy",
+      "difficulty": "medium",
+      "q": "Locke defended?",
+      "options": [
+        "Absolute monarchy",
+        "No property rights",
+        "Natural rights and limited government",
+        "Censorship"
+      ],
+      "answer": 2,
+      "why": "Rights precede and limit the state.",
+      "remember": "Locke limits power by rights."
+    },
+    {
+      "id": "philosophy-068",
+      "topic": "Political philosophy",
+      "difficulty": "hard",
+      "q": "Rawls veil of ignorance asks you to choose rules?",
+      "options": [
+        "Knowing you are richest",
+        "After seeing outcomes",
+        "By lottery only",
+        "Without knowing your place in society"
+      ],
+      "answer": 3,
+      "why": "Ignorance of position ensures fairness.",
+      "remember": "Choose blind to your place."
+    },
+    {
+      "id": "philosophy-069",
+      "topic": "Political philosophy",
+      "difficulty": "easy",
+      "q": "Mill harm principle permits liberty until?",
+      "options": [
+        "It harms others",
+        "It offends anyone",
+        "It is unpopular",
+        "It is new"
+      ],
+      "answer": 0,
+      "why": "Harm to others is the limit.",
+      "remember": "Liberty ends at harm."
+    },
+    {
+      "id": "philosophy-070",
+      "topic": "Political philosophy",
+      "difficulty": "hard",
+      "q": "Rawls difference principle permits inequality only if?",
+      "options": [
+        "It enriches rulers",
+        "It benefits the least advantaged",
+        "It is traditional",
+        "It is hidden"
+      ],
+      "answer": 1,
+      "why": "Inequality must lift the worst off.",
+      "remember": "Inequality must help the least."
+    },
+    {
+      "id": "philosophy-071",
+      "topic": "Political philosophy",
+      "difficulty": "medium",
+      "q": "Legitimacy of government concerns?",
+      "options": [
+        "Its flag design",
+        "Its age",
+        "Why citizens should accept its authority",
+        "Its army size"
+      ],
+      "answer": 2,
+      "why": "Power needs justification.",
+      "remember": "Power needs justification."
+    },
+    {
+      "id": "philosophy-072",
+      "topic": "Political philosophy",
+      "difficulty": "easy",
+      "q": "Democracy literally means rule by?",
+      "options": [
+        "The wealthy",
+        "The wise",
+        "The army",
+        "The people"
+      ],
+      "answer": 3,
+      "why": "Demos plus kratos: people power.",
+      "remember": "Democracy is people rule."
+    },
+    {
+      "id": "philosophy-073",
+      "topic": "Aesthetics",
+      "difficulty": "easy",
+      "q": "Aesthetics studies?",
+      "options": [
+        "Beauty, art, and taste",
+        "Morality only",
+        "Logic",
+        "Politics"
+      ],
+      "answer": 0,
+      "why": "It asks what moves us and why.",
+      "remember": "Aesthetics: beauty and art."
+    },
+    {
+      "id": "philosophy-074",
+      "topic": "Aesthetics",
+      "difficulty": "medium",
+      "q": "Kant saw beauty as pleasure that is?",
+      "options": [
+        "Useful for profit",
+        "Disinterested, without personal stake",
+        "Purely sensual",
+        "Decided by price"
+      ],
+      "answer": 1,
+      "why": "We admire without wanting to possess.",
+      "remember": "Beauty without appetite."
+    },
+    {
+      "id": "philosophy-075",
+      "topic": "Aesthetics",
+      "difficulty": "medium",
+      "q": "Hume thought taste improves through?",
+      "options": [
+        "Wealth",
+        "Age alone",
+        "Practice, comparison, and refined critics",
+        "Following crowds"
+      ],
+      "answer": 2,
+      "why": "Delicacy of taste can be cultivated.",
+      "remember": "Taste is trainable."
+    },
+    {
+      "id": "philosophy-076",
+      "topic": "Aesthetics",
+      "difficulty": "hard",
+      "q": "Formalism locates artistic value in?",
+      "options": [
+        "Artist biography",
+        "Price",
+        "Message only",
+        "Form and structure"
+      ],
+      "answer": 3,
+      "why": "Arrangement of elements matters most.",
+      "remember": "Form carries the value."
+    },
+    {
+      "id": "philosophy-077",
+      "topic": "Aesthetics",
+      "difficulty": "easy",
+      "q": "Expression theory says art primarily?",
+      "options": [
+        "Communicates feeling",
+        "Copies objects exactly",
+        "Sells products",
+        "Teaches maths"
+      ],
+      "answer": 0,
+      "why": "Emotion is the content conveyed.",
+      "remember": "Art expresses feeling."
+    },
+    {
+      "id": "philosophy-078",
+      "topic": "Aesthetics",
+      "difficulty": "hard",
+      "q": "Beauty is in the eye of the beholder expresses?",
+      "options": [
+        "Objectivism",
+        "Subjectivism about beauty",
+        "Formalism",
+        "Dualism"
+      ],
+      "answer": 1,
+      "why": "Taste verdicts reflect the viewer.",
+      "remember": "Beholder subjectivism."
+    },
+    {
+      "id": "philosophy-079",
+      "topic": "Aesthetics",
+      "difficulty": "medium",
+      "q": "The sublime differs from the beautiful by involving?",
+      "options": [
+        "Smallness",
+        "Usefulness",
+        "Awe at vastness or power",
+        "Symmetry only"
+      ],
+      "answer": 2,
+      "why": "Mountains overwhelm; gardens please.",
+      "remember": "Sublime overwhelms, beautiful pleases."
+    },
+    {
+      "id": "philosophy-080",
+      "topic": "Aesthetics",
+      "difficulty": "easy",
+      "q": "Imitation theory defines art as?",
+      "options": [
+        "Expressing emotion",
+        "Pure form",
+        "Random noise",
+        "Copying or representing reality"
+      ],
+      "answer": 3,
+      "why": "Mimesis is representation.",
+      "remember": "Art as imitation."
+    },
+    {
+      "id": "philosophy-081",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "easy",
+      "q": "Existence precedes essence means?",
+      "options": [
+        "We exist first, then define ourselves",
+        "Essence is fixed at birth",
+        "Nothing exists",
+        "Meaning is given"
+      ],
+      "answer": 0,
+      "why": "No preset nature dictates who we become.",
+      "remember": "Exist first, define later."
+    },
+    {
+      "id": "philosophy-082",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "medium",
+      "q": "Sartre bad faith is?",
+      "options": [
+        "Lying to strangers only",
+        "Denying your freedom and responsibility",
+        "Religious doubt",
+        "Poor memory"
+      ],
+      "answer": 1,
+      "why": "It flees the burden of choice.",
+      "remember": "Bad faith flees freedom."
+    },
+    {
+      "id": "philosophy-083",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "medium",
+      "q": "Condemned to be free captures?",
+      "options": [
+        "Freedom is illegal",
+        "Choices are forced by others",
+        "We cannot escape choosing",
+        "Prison philosophy"
+      ],
+      "answer": 2,
+      "why": "Even not choosing is a choice.",
+      "remember": "No escape from choice."
+    },
+    {
+      "id": "philosophy-084",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "hard",
+      "q": "Camus absurd arises from clash between?",
+      "options": [
+        "Two armies",
+        "Art and science",
+        "Past and future",
+        "Our demand for meaning and a silent universe"
+      ],
+      "answer": 3,
+      "why": "Meaning-seekers meet indifference.",
+      "remember": "Demand meets silence."
+    },
+    {
+      "id": "philosophy-085",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "easy",
+      "q": "Sisyphus in Camus symbolises?",
+      "options": [
+        "Finding meaning in defiant effort",
+        "Winning easily",
+        "Avoiding work",
+        "Wealth"
+      ],
+      "answer": 0,
+      "why": "He pushes on, owning his fate.",
+      "remember": "Defiance creates meaning."
+    },
+    {
+      "id": "philosophy-086",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "hard",
+      "q": "Existential authenticity means?",
+      "options": [
+        "Copying others",
+        "Owning your choices as your own",
+        "Avoiding decisions",
+        "Seeking fame"
+      ],
+      "answer": 1,
+      "why": "You author your values honestly.",
+      "remember": "Own your choices."
+    },
+    {
+      "id": "philosophy-087",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "medium",
+      "q": "Existentialism stresses individual?",
+      "options": [
+        "Obedience",
+        "Tradition",
+        "Freedom and responsibility",
+        "Determinism"
+      ],
+      "answer": 2,
+      "why": "The self is a project.",
+      "remember": "Freedom with responsibility."
+    },
+    {
+      "id": "philosophy-088",
+      "topic": "Existentialism and the absurd",
+      "difficulty": "easy",
+      "q": "If no script is given, meaning must be?",
+      "options": [
+        "Found in wealth",
+        "Ignored",
+        "Bought",
+        "Created by us"
+      ],
+      "answer": 3,
+      "why": "We make meaning through commitment.",
+      "remember": "Meaning is made."
+    },
+    {
+      "id": "philosophy-089",
+      "topic": "Language, science, and truth",
+      "difficulty": "easy",
+      "q": "Correspondence theory says truth is?",
+      "options": [
+        "Statements matching facts",
+        "Statements fitting together",
+        "Popular belief",
+        "Useful belief"
+      ],
+      "answer": 0,
+      "why": "Truth mirrors reality.",
+      "remember": "Truth matches facts."
+    },
+    {
+      "id": "philosophy-090",
+      "topic": "Language, science, and truth",
+      "difficulty": "medium",
+      "q": "Coherence theory says truth is?",
+      "options": [
+        "Matching facts directly",
+        "Fitting into a consistent system of beliefs",
+        "Winning debates",
+        "Being ancient"
+      ],
+      "answer": 1,
+      "why": "Consistency is the test.",
+      "remember": "Truth as coherence."
+    },
+    {
+      "id": "philosophy-091",
+      "topic": "Language, science, and truth",
+      "difficulty": "medium",
+      "q": "Popper falsifiability requires scientific theories to?",
+      "options": [
+        "Be proven forever",
+        "Avoid predictions",
+        "Risk refutation by evidence",
+        "Use mathematics only"
+      ],
+      "answer": 2,
+      "why": "Testable risk makes science.",
+      "remember": "Science must risk refutation."
+    },
+    {
+      "id": "philosophy-092",
+      "topic": "Language, science, and truth",
+      "difficulty": "hard",
+      "q": "Kuhn paradigm shifts describe?",
+      "options": [
+        "Slow data entry",
+        "New telescopes",
+        "Funding changes",
+        "Revolutions replacing scientific frameworks"
+      ],
+      "answer": 3,
+      "why": "Normal science breaks and reforms.",
+      "remember": "Paradigms replace paradigms."
+    },
+    {
+      "id": "philosophy-093",
+      "topic": "Language, science, and truth",
+      "difficulty": "easy",
+      "q": "Wittgenstein tied meaning to?",
+      "options": [
+        "Use in language games",
+        "Dictionary size",
+        "Speaker wealth",
+        "Word length"
+      ],
+      "answer": 0,
+      "why": "Meaning lives in practice.",
+      "remember": "Meaning is use."
+    },
+    {
+      "id": "philosophy-094",
+      "topic": "Language, science, and truth",
+      "difficulty": "hard",
+      "q": "A theory compatible with every outcome is, for Popper?",
+      "options": [
+        "Perfect science",
+        "Unscientific, because unfalsifiable",
+        "Proven",
+        "Mathematical"
+      ],
+      "answer": 1,
+      "why": "No risk, no science.",
+      "remember": "Unfalsifiable is unscientific."
+    },
+    {
+      "id": "philosophy-095",
+      "topic": "Language, science, and truth",
+      "difficulty": "medium",
+      "q": "Induction reasons from?",
+      "options": [
+        "Definitions to conclusions",
+        "Authority to belief",
+        "Observed cases to general claims",
+        "Dreams to facts"
+      ],
+      "answer": 2,
+      "why": "Generalising from samples.",
+      "remember": "Cases to general rule."
+    },
+    {
+      "id": "philosophy-096",
+      "topic": "Language, science, and truth",
+      "difficulty": "easy",
+      "q": "Hume problem of induction questions?",
+      "options": [
+        "Whether maths works",
+        "How language began",
+        "What beauty is",
+        "Why past patterns guarantee future ones"
+      ],
+      "answer": 3,
+      "why": "The future need not resemble the past.",
+      "remember": "Past does not guarantee future."
+    },
+    {
+      "id": "philosophy-097",
+      "topic": "Logic and arguments",
+      "difficulty": "hard",
+      "q": "Either the butler or the cook did it; not the cook; so the butler. This form is?",
+      "options": [
+        "Disjunctive syllogism",
+        "Affirming the consequent",
+        "Ad hominem",
+        "Circular reasoning"
+      ],
+      "answer": 0,
+      "why": "Eliminating one option leaves the other.",
+      "remember": "Eliminate one, keep the other."
+    },
+    {
+      "id": "philosophy-098",
+      "topic": "Knowledge and scepticism",
+      "difficulty": "hard",
+      "q": "Brain-in-a-vat scenarios challenge knowledge by?",
+      "options": [
+        "Proving brains exist",
+        "Showing experience could be identical while beliefs are false",
+        "Testing memory",
+        "Explaining dreams"
+      ],
+      "answer": 1,
+      "why": "Indistinguishable illusion undermines certainty.",
+      "remember": "Same experience, false world."
+    },
+    {
+      "id": "philosophy-099",
+      "topic": "Ethics of consequences",
+      "difficulty": "hard",
+      "q": "Demandingness objection says utilitarianism?",
+      "options": [
+        "Requires nothing",
+        "Ignores happiness",
+        "Requires too much sacrifice from individuals",
+        "Bans charity"
+      ],
+      "answer": 2,
+      "why": "It may demand giving until marginal equality.",
+      "remember": "Utility demands a lot."
+    },
+    {
+      "id": "philosophy-100",
+      "topic": "Duty and virtue",
+      "difficulty": "hard",
+      "q": "Kant perfect duties differ from imperfect duties by?",
+      "options": [
+        "Being easier",
+        "Applying to rulers only",
+        "Concerning wealth",
+        "Allowing no exceptions versus allowing latitude"
+      ],
+      "answer": 3,
+      "why": "Perfect duties bind strictly.",
+      "remember": "Perfect duties allow no exceptions."
+    }
+  ]
+}

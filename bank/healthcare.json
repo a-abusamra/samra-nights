@@ -1,0 +1,1666 @@
+{
+  "pack": "healthcare",
+  "title": "Healthcare Management",
+  "exam": "Healthcare Management — Samra Exam Bank",
+  "disclaimer": "Original educational questions for learning only. Not an official exam, accreditation, or clinical guidance. Verify current Saudi regulations and organisational policy before acting.",
+  "lessons": [
+    {
+      "title": "Strategy that fits the patient",
+      "plain": "Strategy is choosing who you serve, what value you create, and what you will not do.",
+      "points": [
+        "Start with population need, not buildings",
+        "Define the value proposition in outcomes and access",
+        "Scan competitors, payers, regulation and workforce",
+        "Translate goals into funded initiatives with owners",
+        "Review strategy when demand or policy shifts"
+      ],
+      "example": "A hospital adds evening clinics after data show working patients miss daytime appointments.",
+      "remember": "Strategy = need + choice + funded action."
+    },
+    {
+      "title": "Governance and accountability",
+      "plain": "Governance separates oversight from day-to-day management and makes decisions traceable.",
+      "points": [
+        "Board sets direction, risk appetite and oversight",
+        "Executives deliver within delegated authority",
+        "Committees review quality, finance, audit and risk",
+        "Conflicts of interest are declared and managed",
+        "Minutes record decisions, owners and deadlines"
+      ],
+      "example": "A quality committee tracks harm trends and asks management for a dated corrective plan.",
+      "remember": "Oversight asks; management acts; both document."
+    },
+    {
+      "title": "Quality and patient safety",
+      "plain": "Safe care is designed into systems, not left to individual vigilance.",
+      "points": [
+        "Report incidents without blame, investigate systems",
+        "Use root-cause analysis for serious harm",
+        "Standardise high-risk processes with checklists",
+        "Measure harm, near misses and process compliance",
+        "Close the loop: action, owner, re-measurement"
+      ],
+      "example": "A medication near-miss leads to barcode checks and look-alike packaging separation.",
+      "remember": "Blame people less; fix the system more."
+    },
+    {
+      "title": "Operations and patient flow",
+      "plain": "Flow improves when demand, capacity and bottlenecks are managed as one system.",
+      "points": [
+        "Map the pathway from referral to discharge",
+        "Find the constraint before adding resources",
+        "Match staffing to predictable demand patterns",
+        "Reduce waiting, rework and unnecessary handoffs",
+        "Use daily huddles and visible flow metrics"
+      ],
+      "example": "Discharge delays fall when pharmacy, transport and ward rounds are sequenced earlier.",
+      "remember": "The bottleneck sets the speed of the whole pathway."
+    },
+    {
+      "title": "Finance without losing the mission",
+      "plain": "Financial sustainability protects access, quality and future investment.",
+      "points": [
+        "Know cost per case, clinic and service line",
+        "Separate fixed, variable and step costs",
+        "Budget with volume, price and case-mix assumptions",
+        "Watch cash flow, receivables and capital needs",
+        "Never cut safety-critical staffing to hit a target"
+      ],
+      "example": "A service with high revenue but high agency costs may still lose money per case.",
+      "remember": "Margin matters only if quality and access survive."
+    },
+    {
+      "title": "People, staffing and culture",
+      "plain": "Workforce planning aligns skills, numbers and culture with patient demand.",
+      "points": [
+        "Forecast demand by skill, not headcount alone",
+        "Credential, privilege and appraise clinicians fairly",
+        "Design rotas for safety, rest and continuity",
+        "Develop leaders and succession pipelines",
+        "Measure turnover, vacancy, absence and engagement"
+      ],
+      "example": "A clinic cuts waiting by adding a pharmacist-led review, not another doctor session.",
+      "remember": "Right person, right skill, right time."
+    },
+    {
+      "title": "Digital health and data",
+      "plain": "Technology helps only when workflow, data quality and adoption are managed.",
+      "points": [
+        "Start with the clinical problem, not the tool",
+        "Govern data definitions, quality and access",
+        "Protect privacy, consent and cybersecurity",
+        "Train users and redesign workflow together",
+        "Evaluate outcomes, burden and unintended effects"
+      ],
+      "example": "An alert that fires too often is ignored, so thresholds and ownership are redesigned.",
+      "remember": "No adoption, no benefit — however good the software."
+    },
+    {
+      "title": "Supply chain and facilities",
+      "plain": "Reliable supplies and safe facilities are clinical enablers, not back-office extras.",
+      "points": [
+        "Segment items by clinical criticality and spend",
+        "Set par levels and reorder points for essentials",
+        "Qualify suppliers and plan substitutes",
+        "Maintain preventive maintenance and asset registers",
+        "Track stock-outs, waste, expiry and downtime"
+      ],
+      "example": "A theatre list is protected by a buffer stock of critical implants and a named substitute.",
+      "remember": "A stock-out is a patient-safety event."
+    },
+    {
+      "title": "Risk, ethics and compliance",
+      "plain": "Good management anticipates harm, respects rights and follows the rules.",
+      "points": [
+        "Maintain a live risk register with owners",
+        "Assess likelihood, impact and control strength",
+        "Protect confidentiality and informed consent",
+        "Handle complaints transparently and learn",
+        "Audit compliance; do not rely on attestation"
+      ],
+      "example": "A new AI triage tool gets ethics, privacy and safety review before go-live.",
+      "remember": "If it is not owned and dated, it is not controlled."
+    },
+    {
+      "title": "Access, experience and equity",
+      "plain": "Access is timely, affordable, understandable and fair — not just an open door.",
+      "points": [
+        "Measure waits by urgency and patient group",
+        "Offer booking channels that suit different users",
+        "Use interpreters and accessible formats",
+        "Design complaints and feedback into improvement",
+        "Check who is not reaching the service"
+      ],
+      "example": "Referral data show one district waits longer, so outreach clinics are placed there.",
+      "remember": "Average access can hide unequal access."
+    },
+    {
+      "title": "Project and change management",
+      "plain": "Change succeeds when benefits, stakeholders and adoption are managed explicitly.",
+      "points": [
+        "Define scope, benefits, cost and success measures",
+        "Map stakeholders and their concerns early",
+        "Pilot small, learn fast, then scale",
+        "Train, support and communicate through go-live",
+        "Track benefits after delivery, not just milestones"
+      ],
+      "example": "A new referral system pilots in two clinics before hospital-wide rollout.",
+      "remember": "Delivered on time is not the same as adopted and useful."
+    },
+    {
+      "title": "Performance measurement",
+      "plain": "Measures should drive learning and improvement, not gaming or fear.",
+      "points": [
+        "Balance outcome, process, experience and cost",
+        "Define numerator, denominator and exclusions",
+        "Use run charts before reacting to one point",
+        "Risk-adjust when comparing unlike populations",
+        "Pair targets with audit and qualitative insight"
+      ],
+      "example": "Readmission rates are reviewed with case mix and discharge-process data, not alone.",
+      "remember": "One number never tells the whole story."
+    }
+  ],
+  "questions": [
+    {
+      "id": "healthcare-001",
+      "topic": "Strategy",
+      "difficulty": "medium",
+      "q": "A hospital can fund one expansion. Referral data show long waits for diabetes care and low use of a prestige screening service. Best first step?",
+      "options": [
+        "Split funds equally to avoid conflict",
+        "Fund screening because it raises profile",
+        "Wait for a competitor to move first",
+        "Fund diabetes capacity tied to measured need and outcomes"
+      ],
+      "answer": 3,
+      "why": "Strategy follows population need and value, not prestige.",
+      "remember": "Need before prestige."
+    },
+    {
+      "id": "healthcare-002",
+      "topic": "Strategy",
+      "difficulty": "hard",
+      "q": "Which statement is a real strategy rather than a goal?",
+      "options": [
+        "Improve quality and satisfaction",
+        "Grow revenue by 10%",
+        "Serve complex chronic patients through integrated clinics and stop duplicating low-volume services",
+        "Be the best hospital in the region"
+      ],
+      "answer": 2,
+      "why": "Strategy makes choices about who, how and what to stop.",
+      "remember": "Choice plus trade-off = strategy."
+    },
+    {
+      "id": "healthcare-003",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "q": "A board member owns a company bidding for a hospital contract. What should happen first?",
+      "options": [
+        "Let them vote if they promise fairness",
+        "Ask them to negotiate a discount",
+        "Hide it to avoid embarrassment",
+        "Declare the conflict and exclude them from that decision"
+      ],
+      "answer": 3,
+      "why": "Declared conflicts and recusal protect decision integrity.",
+      "remember": "Declare, recuse, record."
+    },
+    {
+      "id": "healthcare-004",
+      "topic": "Governance",
+      "difficulty": "easy",
+      "q": "What is the board's main role versus executives?",
+      "options": [
+        "Run daily ward rotas",
+        "Approve every purchase order",
+        "Set direction and oversee risk and performance",
+        "Treat complex patients"
+      ],
+      "answer": 2,
+      "why": "Boards govern; executives manage.",
+      "remember": "Governance oversees, management delivers."
+    },
+    {
+      "id": "healthcare-005",
+      "topic": "Strategy",
+      "difficulty": "hard",
+      "q": "A service has high demand, poor outcomes and chronic staffing gaps. The most defensible option is to:",
+      "options": [
+        "Expand it unchanged",
+        "Market it harder",
+        "Cut its quality monitoring",
+        "Redesign or consolidate it with a safety and access plan"
+      ],
+      "answer": 3,
+      "why": "Growth without safety or staffing multiplies harm.",
+      "remember": "Do not scale an unsafe model."
+    },
+    {
+      "id": "healthcare-006",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "q": "Why record dissent and rationale in board minutes?",
+      "options": [
+        "To embarrass dissenters",
+        "To avoid future review",
+        "To replace financial audit",
+        "To show decisions were considered and accountable"
+      ],
+      "answer": 3,
+      "why": "Minutes create a traceable governance record.",
+      "remember": "If it mattered, minute it."
+    },
+    {
+      "id": "healthcare-007",
+      "topic": "Strategy",
+      "difficulty": "medium",
+      "q": "A SWOT analysis is weak if it:",
+      "options": [
+        "Links findings to choices",
+        "Uses patient and market data",
+        "Lists generic strengths with no evidence or actions",
+        "Names owners and dates"
+      ],
+      "answer": 2,
+      "why": "SWOT must be evidenced and converted into decisions.",
+      "remember": "Analysis without action is decoration."
+    },
+    {
+      "id": "healthcare-008",
+      "topic": "Governance",
+      "difficulty": "hard",
+      "q": "Management reports green finance but rising harm and complaints. The board should:",
+      "options": [
+        "Celebrate and close the item",
+        "Wait a year for trends",
+        "Challenge the imbalance and require a quality recovery plan",
+        "Ask finance to present longer"
+      ],
+      "answer": 2,
+      "why": "Boards must balance finance with quality and risk.",
+      "remember": "Green money, red harm = red board."
+    },
+    {
+      "id": "healthcare-009",
+      "topic": "Strategy",
+      "difficulty": "easy",
+      "q": "Market segmentation in healthcare means:",
+      "options": [
+        "Grouping patients by need, behaviour or access barriers",
+        "Ignoring rural patients",
+        "Charging everyone differently without rules",
+        "Copying competitors' adverts"
+      ],
+      "answer": 0,
+      "why": "Segmentation helps tailor services to different needs.",
+      "remember": "Different needs, different design."
+    },
+    {
+      "id": "healthcare-010",
+      "topic": "Governance",
+      "difficulty": "medium",
+      "q": "Delegated authority limits exist mainly to:",
+      "options": [
+        "Remove board oversight",
+        "Let managers spend without limits",
+        "Match decision size to accountability and control risk",
+        "Slow every decision"
+      ],
+      "answer": 2,
+      "why": "Authority thresholds keep risk proportionate.",
+      "remember": "Bigger risk, higher approval."
+    },
+    {
+      "id": "healthcare-011",
+      "topic": "Quality & Safety",
+      "difficulty": "medium",
+      "q": "After a serious medication error, the best investigation focus is:",
+      "options": [
+        "Deleting the incident report",
+        "Finding one person to punish",
+        "Asking staff to be more careful",
+        "System factors that allowed the error to reach the patient"
+      ],
+      "answer": 3,
+      "why": "Root-cause analysis targets latent system failures.",
+      "remember": "Fix systems, support people."
+    },
+    {
+      "id": "healthcare-012",
+      "topic": "Quality & Safety",
+      "difficulty": "easy",
+      "q": "A near miss should be:",
+      "options": [
+        "Counted as a success only",
+        "Hidden from managers",
+        "Ignored because nobody was hurt",
+        "Reported and learned from before harm occurs"
+      ],
+      "answer": 3,
+      "why": "Near misses are free lessons.",
+      "remember": "Near miss today, harm tomorrow."
+    },
+    {
+      "id": "healthcare-013",
+      "topic": "Quality & Safety",
+      "difficulty": "hard",
+      "q": "Checklists reduce harm mainly by:",
+      "options": [
+        "Slowing emergency care deliberately",
+        "Replacing clinical judgement",
+        "Standardising critical steps and prompting team communication",
+        "Adding paperwork for audit"
+      ],
+      "answer": 2,
+      "why": "Checklists catch omissions and flatten hierarchy.",
+      "remember": "Standardise the critical, judge the rest."
+    },
+    {
+      "id": "healthcare-014",
+      "topic": "Quality & Safety",
+      "difficulty": "medium",
+      "q": "Which is a balancing measure when reducing length of stay?",
+      "options": [
+        "Discharge count alone",
+        "Staff overtime only",
+        "Bed occupancy alone",
+        "Readmissions and patient experience"
+      ],
+      "answer": 3,
+      "why": "Faster discharge must not increase harm or returns.",
+      "remember": "Every gain needs a guardrail."
+    },
+    {
+      "id": "healthcare-015",
+      "topic": "Quality & Safety",
+      "difficulty": "medium",
+      "q": "Hand-hygiene compliance rises during audits then falls. Best response?",
+      "options": [
+        "Redesign cues, feedback and accountability into daily workflow",
+        "Audit more secretly forever",
+        "Stop measuring",
+        "Punish the lowest ward publicly"
+      ],
+      "answer": 0,
+      "why": "Sustained change needs workflow design and feedback.",
+      "remember": "Audits observe; systems sustain."
+    },
+    {
+      "id": "healthcare-016",
+      "topic": "Quality & Safety",
+      "difficulty": "hard",
+      "q": "A run chart shows one bad month after 11 stable months. First action?",
+      "options": [
+        "Ignore all future data",
+        "Check data quality and special causes before redesigning everything",
+        "Change the target",
+        "Fire the service lead"
+      ],
+      "answer": 1,
+      "why": "One point may be variation or a special cause; investigate first.",
+      "remember": "Do not tamper with stable systems."
+    },
+    {
+      "id": "healthcare-017",
+      "topic": "Quality & Safety",
+      "difficulty": "easy",
+      "q": "Patient identification before medication requires:",
+      "options": [
+        "Room number only",
+        "Checking after administration",
+        "Asking a relative only",
+        "At least two identifiers checked against the prescription"
+      ],
+      "answer": 3,
+      "why": "Two identifiers prevent wrong-patient errors.",
+      "remember": "Two identifiers, every time."
+    },
+    {
+      "id": "healthcare-018",
+      "topic": "Quality & Safety",
+      "difficulty": "medium",
+      "q": "A safety culture is strongest when staff:",
+      "options": [
+        "Never report incidents",
+        "Hide errors to protect the team",
+        "Speak up early and see action without blame",
+        "Only managers raise concerns"
+      ],
+      "answer": 2,
+      "why": "Psychological safety enables early warning.",
+      "remember": "Speaking up must be safe."
+    },
+    {
+      "id": "healthcare-019",
+      "topic": "Quality & Safety",
+      "difficulty": "hard",
+      "q": "Mortality is higher in one unit treating sicker patients. Fair comparison needs:",
+      "options": [
+        "Excluding deaths from data",
+        "Closing the unit immediately",
+        "Raw league tables only",
+        "Risk adjustment and case review"
+      ],
+      "answer": 3,
+      "why": "Case mix confounds raw outcome comparisons.",
+      "remember": "Compare like with like."
+    },
+    {
+      "id": "healthcare-020",
+      "topic": "Quality & Safety",
+      "difficulty": "medium",
+      "q": "Closing the loop after an incident means:",
+      "options": [
+        "Action implemented, owned and re-measured for effect",
+        "Sending an email reminder",
+        "Filing the report",
+        "Blaming agency staff"
+      ],
+      "answer": 0,
+      "why": "Learning is complete only when change is verified.",
+      "remember": "Action plus re-measurement."
+    },
+    {
+      "id": "healthcare-021",
+      "topic": "Operations",
+      "difficulty": "medium",
+      "q": "Emergency waits rise while inpatient beds are full of patients awaiting discharge paperwork. The constraint is likely:",
+      "options": [
+        "Discharge flow, not emergency staffing alone",
+        "Clinic signage",
+        "Patient appetite",
+        "Ambulance colour"
+      ],
+      "answer": 0,
+      "why": "Bottlenecks often sit downstream.",
+      "remember": "Find the constraint first."
+    },
+    {
+      "id": "healthcare-022",
+      "topic": "Operations",
+      "difficulty": "easy",
+      "q": "Triage prioritises patients by:",
+      "options": [
+        "Clinical urgency and risk",
+        "Who complains loudest",
+        "Ability to pay",
+        "Arrival order only"
+      ],
+      "answer": 0,
+      "why": "Triage allocates scarce attention by need.",
+      "remember": "Urgency beats order."
+    },
+    {
+      "id": "healthcare-023",
+      "topic": "Operations",
+      "difficulty": "hard",
+      "q": "Adding doctors to a clinic did not cut waits because rooms are saturated. This shows:",
+      "options": [
+        "Doctors are unnecessary",
+        "Patients should arrive earlier",
+        "Waits are unavoidable",
+        "Capacity is set by the scarcest linked resource"
+      ],
+      "answer": 3,
+      "why": "System capacity is limited by the bottleneck resource.",
+      "remember": "More of one input cannot beat the bottleneck."
+    },
+    {
+      "id": "healthcare-024",
+      "topic": "Operations",
+      "difficulty": "medium",
+      "q": "Demand-capacity planning should use:",
+      "options": [
+        "Hope",
+        "Average demand with no peaks",
+        "Predictable patterns by day, season and referral source",
+        "Last year's budget only"
+      ],
+      "answer": 2,
+      "why": "Peaks and patterns drive staffing needs.",
+      "remember": "Plan for patterns, not averages."
+    },
+    {
+      "id": "healthcare-025",
+      "topic": "Operations",
+      "difficulty": "medium",
+      "q": "Which reduces handoff risk most?",
+      "options": [
+        "Handover in a corridor",
+        "Structured handover with read-back for critical items",
+        "Longer free-text notes",
+        "Assuming the next team knows"
+      ],
+      "answer": 1,
+      "why": "Structure and read-back reduce omission.",
+      "remember": "Structure, summarise, read back."
+    },
+    {
+      "id": "healthcare-026",
+      "topic": "Operations",
+      "difficulty": "hard",
+      "q": "A clinic overbooks to fill no-shows but waits explode when all attend. The trade-off is:",
+      "options": [
+        "Quality versus honesty",
+        "Cost versus parking",
+        "Utilisation versus waiting and staff overload",
+        "Access versus ethics only"
+      ],
+      "answer": 2,
+      "why": "Overbooking must balance fill rate against delay risk.",
+      "remember": "Full diaries can mean failed flow."
+    },
+    {
+      "id": "healthcare-027",
+      "topic": "Operations",
+      "difficulty": "easy",
+      "q": "Lean waste in healthcare includes:",
+      "options": [
+        "Consent discussions",
+        "Hand hygiene",
+        "Clinical assessment",
+        "Waiting, rework, unnecessary movement and duplicate tests"
+      ],
+      "answer": 3,
+      "why": "Lean removes non-value-adding activity.",
+      "remember": "Remove waste, not care."
+    },
+    {
+      "id": "healthcare-028",
+      "topic": "Operations",
+      "difficulty": "medium",
+      "q": "Daily flow huddles work best when they:",
+      "options": [
+        "Become hour-long lectures",
+        "Exclude bed management",
+        "Review today's risks, capacity and named actions briefly",
+        "Only discuss last month"
+      ],
+      "answer": 2,
+      "why": "Huddles align action for the day ahead.",
+      "remember": "Short, visual, owned."
+    },
+    {
+      "id": "healthcare-029",
+      "topic": "Operations",
+      "difficulty": "hard",
+      "q": "Elective surgery cancellations spike on Mondays after weekend emergency admissions. Best lever?",
+      "options": [
+        "Add Monday meetings",
+        "Cancel electives permanently",
+        "Protect elective capacity or smooth scheduling across the week",
+        "Blame surgeons"
+      ],
+      "answer": 2,
+      "why": "Scheduling must separate predictable emergency and elective streams.",
+      "remember": "Protect planned care from predictable surges."
+    },
+    {
+      "id": "healthcare-030",
+      "topic": "Operations",
+      "difficulty": "medium",
+      "q": "A pathway map is most useful to reveal:",
+      "options": [
+        "Delays, handoffs, duplication and decision points",
+        "Staff home addresses",
+        "Competitor prices only",
+        "Building paint choices"
+      ],
+      "answer": 0,
+      "why": "Mapping exposes where flow breaks.",
+      "remember": "Map before you fix."
+    },
+    {
+      "id": "healthcare-031",
+      "topic": "Finance",
+      "difficulty": "medium",
+      "q": "A clinic earns high revenue but loses money after agency staffing and consumables. Managers should examine:",
+      "options": [
+        "Social media reach",
+        "Contribution per case after variable costs",
+        "Building age",
+        "Revenue alone"
+      ],
+      "answer": 1,
+      "why": "Profitability needs full cost per activity.",
+      "remember": "Revenue is not margin."
+    },
+    {
+      "id": "healthcare-032",
+      "topic": "Finance",
+      "difficulty": "easy",
+      "q": "Fixed costs are those that:",
+      "options": [
+        "Do not change with small volume changes in the short term",
+        "Include only medicines",
+        "Are always wasteful",
+        "Vanish when one patient cancels"
+      ],
+      "answer": 0,
+      "why": "Rent and salaried core staff are typically fixed short-term.",
+      "remember": "Fixed stays; variable moves."
+    },
+    {
+      "id": "healthcare-033",
+      "topic": "Finance",
+      "difficulty": "hard",
+      "q": "Volume rises 20% but profit falls. A likely cause is:",
+      "options": [
+        "Step costs, overtime and lower-margin case mix",
+        "Too many satisfied patients",
+        "Lower waiting times",
+        "Better documentation"
+      ],
+      "answer": 0,
+      "why": "Growth can trigger extra shifts and dilute margin.",
+      "remember": "Growth is not automatically profit."
+    },
+    {
+      "id": "healthcare-034",
+      "topic": "Finance",
+      "difficulty": "medium",
+      "q": "Cash-flow risk can exist in a profitable hospital because:",
+      "options": [
+        "Profit equals cash",
+        "Budgets prevent delays",
+        "Payers pay late while wages and suppliers are due now",
+        "Banks ignore receivables"
+      ],
+      "answer": 2,
+      "why": "Timing gaps create liquidity risk.",
+      "remember": "Profit on paper, cash in reality."
+    },
+    {
+      "id": "healthcare-035",
+      "topic": "Finance",
+      "difficulty": "medium",
+      "q": "Break-even volume rises when:",
+      "options": [
+        "Contribution per case rises",
+        "Fixed costs fall",
+        "Fixed costs increase or contribution per case falls",
+        "Prices rise with same costs"
+      ],
+      "answer": 2,
+      "why": "Break-even = fixed costs divided by contribution.",
+      "remember": "Higher fixed cost, higher hurdle."
+    },
+    {
+      "id": "healthcare-036",
+      "topic": "Finance",
+      "difficulty": "hard",
+      "q": "Cutting nurse staffing to meet a monthly target while harm and agency use rise is:",
+      "options": [
+        "Sound efficiency",
+        "Required by accounting",
+        "Always quality-neutral",
+        "False economy that shifts cost and risk"
+      ],
+      "answer": 3,
+      "why": "Short-term savings can create larger clinical and financial costs.",
+      "remember": "Cheap today, costly tomorrow."
+    },
+    {
+      "id": "healthcare-037",
+      "topic": "Finance",
+      "difficulty": "easy",
+      "q": "A budget variance should trigger:",
+      "options": [
+        "Automatic punishment",
+        "Explanation of volume, price, mix and efficiency causes",
+        "Ignoring it if small once",
+        "Rewriting history"
+      ],
+      "answer": 1,
+      "why": "Variance analysis separates causes before action.",
+      "remember": "Explain before you blame."
+    },
+    {
+      "id": "healthcare-038",
+      "topic": "Finance",
+      "difficulty": "medium",
+      "q": "Capital appraisal should include:",
+      "options": [
+        "Whole-life cost, maintenance, staffing and benefits",
+        "Vendor enthusiasm",
+        "Purchase price only",
+        "First-year cost only"
+      ],
+      "answer": 0,
+      "why": "Total cost of ownership decides value.",
+      "remember": "Buy the lifecycle, not the sticker."
+    },
+    {
+      "id": "healthcare-039",
+      "topic": "Finance",
+      "difficulty": "hard",
+      "q": "Two projects have equal return; one frees beds and cuts harm, the other only cuts admin time. Prefer:",
+      "options": [
+        "The admin one always",
+        "The one with broader patient and system benefit, if risks are comparable",
+        "The one with a nicer presentation",
+        "Neither"
+      ],
+      "answer": 1,
+      "why": "Value includes outcomes, capacity and risk, not cash alone.",
+      "remember": "Value is wider than cash."
+    },
+    {
+      "id": "healthcare-040",
+      "topic": "Finance",
+      "difficulty": "medium",
+      "q": "Cost per weighted case helps compare:",
+      "options": [
+        "Building size",
+        "Raw spending only",
+        "Patient satisfaction only",
+        "Efficiency after adjusting for case complexity"
+      ],
+      "answer": 3,
+      "why": "Weighted activity adjusts for complexity.",
+      "remember": "Adjust before comparing cost."
+    },
+    {
+      "id": "healthcare-041",
+      "topic": "People",
+      "difficulty": "medium",
+      "q": "Vacancy rate is low but burnout and turnover are high. The workforce problem is likely:",
+      "options": [
+        "Overstaffing",
+        "Too much training",
+        "Workload, culture or rota design, not headcount alone",
+        "Excess rest"
+      ],
+      "answer": 2,
+      "why": "Retention signals reveal job-design problems.",
+      "remember": "Filled posts can still be failing people."
+    },
+    {
+      "id": "healthcare-042",
+      "topic": "People",
+      "difficulty": "easy",
+      "q": "Credentialing verifies a clinician's:",
+      "options": [
+        "Social following",
+        "Parking permit",
+        "Qualifications, competence and scope of practice",
+        "Preferred shift only"
+      ],
+      "answer": 2,
+      "why": "Credentialing protects patients and the organisation.",
+      "remember": "Verify before privilege."
+    },
+    {
+      "id": "healthcare-043",
+      "topic": "People",
+      "difficulty": "hard",
+      "q": "A star surgeon repeatedly bullies theatre staff but brings revenue. Leadership should:",
+      "options": [
+        "Wait for retirement",
+        "Protect them unconditionally",
+        "Move victims silently",
+        "Address behaviour through fair process despite revenue"
+      ],
+      "answer": 3,
+      "why": "Culture and safety outrank individual revenue.",
+      "remember": "No revenue buys bullying."
+    },
+    {
+      "id": "healthcare-044",
+      "topic": "People",
+      "difficulty": "medium",
+      "q": "Succession planning matters most for:",
+      "options": [
+        "Temporary interns",
+        "Critical roles where one departure stops the service",
+        "Only the chief executive",
+        "Every social event"
+      ],
+      "answer": 1,
+      "why": "Single points of failure need ready successors.",
+      "remember": "No critical role, one person deep."
+    },
+    {
+      "id": "healthcare-045",
+      "topic": "People",
+      "difficulty": "medium",
+      "q": "Safe rostering must balance:",
+      "options": [
+        "Cost only",
+        "Coverage, rest, skill mix and continuity",
+        "Maximum hours",
+        "Senior preferences only"
+      ],
+      "answer": 1,
+      "why": "Fatigue and skill gaps create safety risk.",
+      "remember": "Coverage without rest is unsafe."
+    },
+    {
+      "id": "healthcare-046",
+      "topic": "People",
+      "difficulty": "hard",
+      "q": "Training completion is 100% but practice is unchanged. Evaluation should check:",
+      "options": [
+        "Certificates only",
+        "Behaviour and patient outcomes, not attendance",
+        "Trainer satisfaction only",
+        "More e-learning automatically"
+      ],
+      "answer": 1,
+      "why": "Learning value shows in practice change.",
+      "remember": "Attendance is not competence."
+    },
+    {
+      "id": "healthcare-047",
+      "topic": "People",
+      "difficulty": "easy",
+      "q": "A good appraisal conversation focuses on:",
+      "options": [
+        "Pay gossip",
+        "Rumours",
+        "Only past mistakes",
+        "Goals, feedback, development and support"
+      ],
+      "answer": 3,
+      "why": "Appraisal should be developmental and evidence-based.",
+      "remember": "Feedback plus a future plan."
+    },
+    {
+      "id": "healthcare-048",
+      "topic": "People",
+      "difficulty": "medium",
+      "q": "Agency staffing is best used to:",
+      "options": [
+        "Replace workforce planning",
+        "Avoid training staff",
+        "Cover unpredictable gaps while fixing root causes",
+        "Fill permanent posts forever"
+      ],
+      "answer": 2,
+      "why": "Agency use should be a bridge, not a model.",
+      "remember": "Bridge, not foundation."
+    },
+    {
+      "id": "healthcare-049",
+      "topic": "People",
+      "difficulty": "hard",
+      "q": "Two departments blame each other for delays. A manager should first:",
+      "options": [
+        "Add a form",
+        "Bring shared data and map the joint pathway",
+        "Pick the louder side",
+        "Separate them further"
+      ],
+      "answer": 1,
+      "why": "Shared facts defuse blame and reveal system causes.",
+      "remember": "Shared data before shared blame."
+    },
+    {
+      "id": "healthcare-050",
+      "topic": "People",
+      "difficulty": "medium",
+      "q": "Engagement surveys are useful only if:",
+      "options": [
+        "Scores are hidden",
+        "Only positives are shared",
+        "They replace conversations",
+        "Results lead to visible action and feedback"
+      ],
+      "answer": 3,
+      "why": "Trust depends on acting on feedback.",
+      "remember": "Ask, act, report back."
+    },
+    {
+      "id": "healthcare-051",
+      "topic": "Digital & Data",
+      "difficulty": "medium",
+      "q": "An electronic alert fires 200 times a day and is mostly overridden. Best fix?",
+      "options": [
+        "Add more alerts",
+        "Make it louder",
+        "Punish overrides",
+        "Review thresholds, relevance and ownership with users"
+      ],
+      "answer": 3,
+      "why": "Alert fatigue destroys safety value.",
+      "remember": "Fewer, smarter alerts."
+    },
+    {
+      "id": "healthcare-052",
+      "topic": "Digital & Data",
+      "difficulty": "easy",
+      "q": "Data governance mainly ensures data are:",
+      "options": [
+        "Stored forever without rules",
+        "Never audited",
+        "Shared with everyone",
+        "Defined, accurate, secure and used appropriately"
+      ],
+      "answer": 3,
+      "why": "Governance protects quality and trust.",
+      "remember": "Define, protect, use well."
+    },
+    {
+      "id": "healthcare-053",
+      "topic": "Digital & Data",
+      "difficulty": "hard",
+      "q": "A predictive model performs well overall but poorly for older patients. Deployment should:",
+      "options": [
+        "Pause or constrain use until bias and safety are addressed",
+        "Blame older patients",
+        "Hide subgroup results",
+        "Deploy because average accuracy is high"
+      ],
+      "answer": 0,
+      "why": "Subgroup harm invalidates average success.",
+      "remember": "Average accuracy can hide inequity."
+    },
+    {
+      "id": "healthcare-054",
+      "topic": "Digital & Data",
+      "difficulty": "medium",
+      "q": "Interoperability means systems can:",
+      "options": [
+        "Exchange and use information meaningfully across settings",
+        "Store PDFs only",
+        "Work offline forever",
+        "Use the same logo"
+      ],
+      "answer": 0,
+      "why": "Shared meaning matters, not just file transfer.",
+      "remember": "Exchange plus understanding."
+    },
+    {
+      "id": "healthcare-055",
+      "topic": "Digital & Data",
+      "difficulty": "medium",
+      "q": "Before a telehealth rollout, managers must check:",
+      "options": [
+        "Vendor stock price",
+        "Clinical suitability, access, privacy, workflow and escalation routes",
+        "Office décor",
+        "Camera colour"
+      ],
+      "answer": 1,
+      "why": "Telehealth needs clinical and equity safeguards.",
+      "remember": "Remote care still needs a safety net."
+    },
+    {
+      "id": "healthcare-056",
+      "topic": "Digital & Data",
+      "difficulty": "hard",
+      "q": "Dashboards show activity up, outcomes flat and staff burden rising. The digital programme should:",
+      "options": [
+        "Reassess value, workflow and measures before expanding",
+        "Remove outcome measures",
+        "Celebrate clicks",
+        "Buy more licences"
+      ],
+      "answer": 0,
+      "why": "Adoption without benefit is not success.",
+      "remember": "Use is not value."
+    },
+    {
+      "id": "healthcare-057",
+      "topic": "Digital & Data",
+      "difficulty": "easy",
+      "q": "Strong access control in health records means:",
+      "options": [
+        "Role-based access with audit trails",
+        "Shared passwords",
+        "Everyone sees everything",
+        "No login timeouts"
+      ],
+      "answer": 0,
+      "why": "Least-privilege access protects confidentiality.",
+      "remember": "Right access, logged access."
+    },
+    {
+      "id": "healthcare-058",
+      "topic": "Digital & Data",
+      "difficulty": "medium",
+      "q": "Poor data quality most directly causes:",
+      "options": [
+        "Better strategy",
+        "Faster audits",
+        "Happier patients automatically",
+        "Wrong decisions, unsafe care and misleading performance reports"
+      ],
+      "answer": 3,
+      "why": "Decisions inherit data defects.",
+      "remember": "Bad data, bad decisions."
+    },
+    {
+      "id": "healthcare-059",
+      "topic": "Digital & Data",
+      "difficulty": "hard",
+      "q": "Clinicians bypass a new system with paper workarounds. This signals:",
+      "options": [
+        "System perfection",
+        "Need for more passwords",
+        "Staff laziness only",
+        "Workflow misfit that must be understood, not merely punished"
+      ],
+      "answer": 3,
+      "why": "Workarounds reveal design failure.",
+      "remember": "Workarounds are data."
+    },
+    {
+      "id": "healthcare-060",
+      "topic": "Digital & Data",
+      "difficulty": "medium",
+      "q": "A data breach response must prioritise:",
+      "options": [
+        "Delete all records",
+        "Contain, assess harm, notify as required and learn",
+        "Blame patients",
+        "Hide it to protect reputation"
+      ],
+      "answer": 1,
+      "why": "Transparent, lawful response protects trust.",
+      "remember": "Contain, inform, learn."
+    },
+    {
+      "id": "healthcare-061",
+      "topic": "Supply & Facilities",
+      "difficulty": "medium",
+      "q": "Critical implants occasionally stock out. Best control?",
+      "options": [
+        "Order only when empty",
+        "Rely on memory",
+        "Ban implant surgery",
+        "Par levels, buffer stock, supplier alerts and approved substitutes"
+      ],
+      "answer": 3,
+      "why": "Critical items need resilient supply design.",
+      "remember": "Never run critical to zero."
+    },
+    {
+      "id": "healthcare-062",
+      "topic": "Supply & Facilities",
+      "difficulty": "easy",
+      "q": "Preventive maintenance aims to:",
+      "options": [
+        "Replace clinical checks",
+        "Increase downtime",
+        "Reduce breakdowns and safety risks before failure",
+        "Delay all repairs"
+      ],
+      "answer": 2,
+      "why": "Planned maintenance protects continuity.",
+      "remember": "Maintain before it fails."
+    },
+    {
+      "id": "healthcare-063",
+      "topic": "Supply & Facilities",
+      "difficulty": "hard",
+      "q": "Cheapest gloves tear often and increase exposure risk. Procurement should weigh:",
+      "options": [
+        "Unit price only",
+        "Box colour",
+        "Total cost, quality, safety and waste, not unit price alone",
+        "Supplier gifts"
+      ],
+      "answer": 2,
+      "why": "Value procurement includes failure cost.",
+      "remember": "Cheapest can cost most."
+    },
+    {
+      "id": "healthcare-064",
+      "topic": "Risk & Ethics",
+      "difficulty": "medium",
+      "q": "A risk register entry is weak if it lacks:",
+      "options": [
+        "Owner, controls, review date and residual risk",
+        "A scary title",
+        "A large font",
+        "Many adjectives"
+      ],
+      "answer": 0,
+      "why": "Unowned risks are unmanaged risks.",
+      "remember": "Owner, control, date."
+    },
+    {
+      "id": "healthcare-065",
+      "topic": "Risk & Ethics",
+      "difficulty": "easy",
+      "q": "Informed consent requires:",
+      "options": [
+        "No questions",
+        "Understanding benefits, risks, alternatives and the right to refuse",
+        "Family pressure",
+        "A signature only"
+      ],
+      "answer": 1,
+      "why": "Consent is a process, not a form.",
+      "remember": "Signature is not understanding."
+    },
+    {
+      "id": "healthcare-066",
+      "topic": "Risk & Ethics",
+      "difficulty": "hard",
+      "q": "A manager is asked to backdate a compliance record. Correct action?",
+      "options": [
+        "Ask a junior to do it",
+        "Backdate quietly",
+        "Refuse, record accurately and escalate through governance",
+        "Delete the record"
+      ],
+      "answer": 2,
+      "why": "Falsification destroys trust and legality.",
+      "remember": "Never backdate the truth."
+    },
+    {
+      "id": "healthcare-067",
+      "topic": "Risk & Ethics",
+      "difficulty": "medium",
+      "q": "Complaints data are most valuable when:",
+      "options": [
+        "Only counted monthly",
+        "Hidden from boards",
+        "Themes drive service redesign and feedback to complainants",
+        "Used to blame frontline staff"
+      ],
+      "answer": 2,
+      "why": "Complaints are free improvement intelligence.",
+      "remember": "Listen, theme, fix, reply."
+    },
+    {
+      "id": "healthcare-068",
+      "topic": "Supply & Facilities",
+      "difficulty": "medium",
+      "q": "Expired medicines found on a ward indicate failure in:",
+      "options": [
+        "Building design only",
+        "Patient demand",
+        "Prescribing only",
+        "Stock rotation, checks and accountability"
+      ],
+      "answer": 3,
+      "why": "Expiry control is a basic safety system.",
+      "remember": "First in, first out; check dates."
+    },
+    {
+      "id": "healthcare-069",
+      "topic": "Risk & Ethics",
+      "difficulty": "hard",
+      "q": "Business continuity planning for a hospital must cover:",
+      "options": [
+        "Power, water, IT, staffing, supplies and patient transfer triggers",
+        "Social media posts",
+        "Only fire drills",
+        "Cafeteria menus"
+      ],
+      "answer": 0,
+      "why": "Continuity spans all critical dependencies.",
+      "remember": "Plan for the dependencies."
+    },
+    {
+      "id": "healthcare-070",
+      "topic": "Risk & Ethics",
+      "difficulty": "medium",
+      "q": "Confidentiality can be breached by:",
+      "options": [
+        "Using secure records properly",
+        "Discussing identifiable patients in public areas or group chats",
+        "Role-based access",
+        "Audit trails"
+      ],
+      "answer": 1,
+      "why": "Informal sharing is a common breach route.",
+      "remember": "Private data, private channels."
+    },
+    {
+      "id": "healthcare-071",
+      "topic": "Access & Equity",
+      "difficulty": "medium",
+      "q": "Average wait is acceptable but one district waits twice as long. Management should:",
+      "options": [
+        "Blame the district",
+        "Report only the average",
+        "Close referrals",
+        "Investigate barriers and target capacity or outreach there"
+      ],
+      "answer": 3,
+      "why": "Equity requires disaggregated access data.",
+      "remember": "Averages hide inequity."
+    },
+    {
+      "id": "healthcare-072",
+      "topic": "Access & Equity",
+      "difficulty": "easy",
+      "q": "Health literacy-friendly communication uses:",
+      "options": [
+        "Jargon and long forms",
+        "Assumptions about reading ability",
+        "Plain language, teach-back and interpreter support",
+        "Small print only"
+      ],
+      "answer": 2,
+      "why": "Understanding is part of safe care.",
+      "remember": "Plain words, checked understanding."
+    },
+    {
+      "id": "healthcare-073",
+      "topic": "Access & Equity",
+      "difficulty": "hard",
+      "q": "Online-only booking speeds access for some but excludes older patients. Best design?",
+      "options": [
+        "Remove booking",
+        "Charge for phone booking",
+        "Keep assisted and phone routes alongside digital",
+        "Force everyone online"
+      ],
+      "answer": 2,
+      "why": "Digital efficiency must not create exclusion.",
+      "remember": "Digital plus assisted, always."
+    },
+    {
+      "id": "healthcare-074",
+      "topic": "Project & Change",
+      "difficulty": "medium",
+      "q": "A project delivered on time but unused by clinicians has failed on:",
+      "options": [
+        "Budget coding",
+        "Adoption and benefits realisation",
+        "Room booking",
+        "Milestone reporting"
+      ],
+      "answer": 1,
+      "why": "Benefits require use in practice.",
+      "remember": "Delivered is not adopted."
+    },
+    {
+      "id": "healthcare-075",
+      "topic": "Project & Change",
+      "difficulty": "easy",
+      "q": "A pilot is used to:",
+      "options": [
+        "Impress visitors",
+        "Test, learn and fix before wider rollout",
+        "Avoid evaluation",
+        "Delay forever"
+      ],
+      "answer": 1,
+      "why": "Pilots reduce scale-up risk.",
+      "remember": "Small test, honest learning."
+    },
+    {
+      "id": "healthcare-076",
+      "topic": "Project & Change",
+      "difficulty": "hard",
+      "q": "Stakeholders resist a change because night staff were never consulted. Recovery starts with:",
+      "options": [
+        "Labelling them difficult",
+        "Removing night shifts",
+        "Forcing go-live harder",
+        "Listening, co-designing fixes and revising the plan"
+      ],
+      "answer": 3,
+      "why": "Excluded users surface real design flaws.",
+      "remember": "Consult before you compel."
+    },
+    {
+      "id": "healthcare-077",
+      "topic": "Performance",
+      "difficulty": "medium",
+      "q": "A target is hit by reclassifying cases rather than improving care. This is:",
+      "options": [
+        "Innovation",
+        "Risk adjustment",
+        "Good management",
+        "Gaming that undermines measurement integrity"
+      ],
+      "answer": 3,
+      "why": "Targets must be audited against intent.",
+      "remember": "Hit the care, not the code."
+    },
+    {
+      "id": "healthcare-078",
+      "topic": "Performance",
+      "difficulty": "easy",
+      "q": "A balanced scorecard combines:",
+      "options": [
+        "Finance only",
+        "Activity only",
+        "Complaints only",
+        "Outcomes, process, experience, people and finance"
+      ],
+      "answer": 3,
+      "why": "Balance prevents single-metric distortion.",
+      "remember": "Balance the measures."
+    },
+    {
+      "id": "healthcare-079",
+      "topic": "Performance",
+      "difficulty": "hard",
+      "q": "Comparing surgeons' complication rates fairly requires:",
+      "options": [
+        "Case-mix adjustment, volume context and peer review",
+        "Ignoring patient complexity",
+        "Raw rankings in a newsletter",
+        "One month of data"
+      ],
+      "answer": 0,
+      "why": "Small numbers and case mix mislead.",
+      "remember": "Context before judgement."
+    },
+    {
+      "id": "healthcare-080",
+      "topic": "Project & Change",
+      "difficulty": "medium",
+      "q": "Benefits tracking after go-live should compare:",
+      "options": [
+        "Vendor promises",
+        "Actual outcomes and costs against the original case",
+        "Project team morale only",
+        "Only go-live attendance"
+      ],
+      "answer": 1,
+      "why": "Post-implementation review tests the business case.",
+      "remember": "Promise versus proof."
+    },
+    {
+      "id": "healthcare-081",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "Waits, harm and staff turnover rise together. The most likely managerial error is:",
+      "options": [
+        "Excess capacity",
+        "Treating each as separate instead of one system under strain",
+        "Over-communication",
+        "Too much listening"
+      ],
+      "answer": 1,
+      "why": "Linked symptoms suggest systemic causes.",
+      "remember": "Connected problems, system fix."
+    },
+    {
+      "id": "healthcare-082",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "A new service will improve access but needs scarce nurses from wards. Decision must weigh:",
+      "options": [
+        "Opportunity cost and safety across the whole hospital",
+        "Ward complaints only",
+        "New service enthusiasm only",
+        "Launch date only"
+      ],
+      "answer": 0,
+      "why": "Resources moved create effects elsewhere.",
+      "remember": "Every yes is a no somewhere."
+    },
+    {
+      "id": "healthcare-083",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "Patient experience scores rise while safety incidents rise. Leadership should:",
+      "options": [
+        "Investigate both; kindness does not cancel harm",
+        "Assume data are wrong",
+        "Report experience only",
+        "Stop incident reporting"
+      ],
+      "answer": 0,
+      "why": "Experience and safety are distinct dimensions.",
+      "remember": "Nice is not the same as safe."
+    },
+    {
+      "id": "healthcare-084",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "A donor offers equipment with no maintenance or staffing budget. Best response?",
+      "options": [
+        "Hide it in storage",
+        "Sell it quietly",
+        "Assess whole-life cost and decline or condition acceptance",
+        "Accept immediately for publicity"
+      ],
+      "answer": 2,
+      "why": "Unfunded assets become liabilities.",
+      "remember": "Free equipment can be expensive."
+    },
+    {
+      "id": "healthcare-085",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "Data show a clinic is efficient but excludes complex patients. Its performance is:",
+      "options": [
+        "A reason to exclude more",
+        "Proof complex care is wasteful",
+        "Misleading because selection bias flatters results",
+        "Excellent without question"
+      ],
+      "answer": 2,
+      "why": "Cream-skimming distorts efficiency.",
+      "remember": "Who is missing matters."
+    },
+    {
+      "id": "healthcare-086",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "During a surge, elective work continues unchanged and emergency care collapses. Planning failed to:",
+      "options": [
+        "Hire more managers",
+        "Blame patients for attending",
+        "Set escalation triggers and reprioritise capacity",
+        "Print posters"
+      ],
+      "answer": 2,
+      "why": "Surge plans need pre-agreed triggers.",
+      "remember": "Decide triggers before the surge."
+    },
+    {
+      "id": "healthcare-087",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "A quality improvement shows benefit in one ward with a charismatic lead. Scaling requires:",
+      "options": [
+        "Assuming identical results",
+        "Testing whether the method works without that person and in new contexts",
+        "Copying posters only",
+        "Mandating overnight"
+      ],
+      "answer": 1,
+      "why": "Context and leadership effects affect spread.",
+      "remember": "What works here may not travel unchanged."
+    },
+    {
+      "id": "healthcare-088",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "Managers want a single composite score for hospital quality. Main risk?",
+      "options": [
+        "Too much transparency",
+        "Boards asking questions",
+        "Staff understanding it",
+        "It hides trade-offs and weak components"
+      ],
+      "answer": 3,
+      "why": "Composites can mask serious failures.",
+      "remember": "One score can hide a red flag."
+    },
+    {
+      "id": "healthcare-089",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "A service meets its budget by delaying essential maintenance. This transfers risk to:",
+      "options": [
+        "Competitors",
+        "Only accountants",
+        "Future patients, staff and budgets",
+        "Nobody"
+      ],
+      "answer": 2,
+      "why": "Deferred maintenance is borrowed safety.",
+      "remember": "Deferred is not saved."
+    },
+    {
+      "id": "healthcare-090",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "The best first question in a performance review is:",
+      "options": [
+        "Why is finance not green?",
+        "What does the data show, for whom, and what changed?",
+        "Can we change the definition?",
+        "Who is to blame?"
+      ],
+      "answer": 1,
+      "why": "Curiosity and segmentation precede judgement.",
+      "remember": "Data, people, change — then judgement."
+    },
+    {
+      "id": "healthcare-091",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "Innovation funding should require:",
+      "options": [
+        "Permanent funding regardless of results",
+        "Problem definition, evaluation plan, equity check and stop criteria",
+        "No baseline",
+        "A fashionable technology"
+      ],
+      "answer": 1,
+      "why": "Innovation needs disciplined experimentation.",
+      "remember": "Pilot with a stop rule."
+    },
+    {
+      "id": "healthcare-092",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "A hospital's reputation campaign runs ahead of actual access. Risk is:",
+      "options": [
+        "Lower complaints",
+        "Better morale automatically",
+        "Too many patients",
+        "Trust loss when promise and experience diverge"
+      ],
+      "answer": 3,
+      "why": "Marketing must match operational reality.",
+      "remember": "Promise only what flow can deliver."
+    },
+    {
+      "id": "healthcare-093",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "When evidence is uncertain but delay is harmful, managers should:",
+      "options": [
+        "Hide uncertainty",
+        "Wait for perfect evidence",
+        "Act proportionately, monitor closely and revise as data arrive",
+        "Act irreversibly at full scale"
+      ],
+      "answer": 2,
+      "why": "Uncertainty calls for reversible, monitored action.",
+      "remember": "Act, watch, adapt."
+    },
+    {
+      "id": "healthcare-094",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "Which meeting is most likely wasteful?",
+      "options": [
+        "No agenda, no decisions, no owners, repeated weekly",
+        "Quality committee with data",
+        "Board with papers in advance",
+        "Daily flow huddle with actions"
+      ],
+      "answer": 0,
+      "why": "Meetings need purpose and decisions.",
+      "remember": "No decision, no meeting."
+    },
+    {
+      "id": "healthcare-095",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "A merger promises savings but cultures and IT systems clash. Due diligence must test:",
+      "options": [
+        "Integration cost, workforce impact, quality risk and realistic synergies",
+        "Office locations only",
+        "Press release wording",
+        "Logo design"
+      ],
+      "answer": 0,
+      "why": "Synergies fail without integration realism.",
+      "remember": "Savings on paper, friction in practice."
+    },
+    {
+      "id": "healthcare-096",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "Frontline staff propose a fix that is cheap and testable. Best managerial move?",
+      "options": [
+        "Reject because it came from below",
+        "Pilot it quickly with measures and feedback",
+        "Send it to a year-long committee",
+        "Implement everywhere untested"
+      ],
+      "answer": 1,
+      "why": "Small tests honour expertise and limit risk.",
+      "remember": "Test small, learn fast."
+    },
+    {
+      "id": "healthcare-097",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "A KPI improves after excluding the sickest patients from the denominator. Auditors should:",
+      "options": [
+        "Exclude more groups",
+        "Stop publishing",
+        "Congratulate the team",
+        "Challenge definition changes and restore transparent reporting"
+      ],
+      "answer": 3,
+      "why": "Denominator manipulation invalidates trends.",
+      "remember": "Watch the denominator."
+    },
+    {
+      "id": "healthcare-098",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "Sustainable improvement usually needs:",
+      "options": [
+        "A launch event",
+        "A single training day",
+        "Posters alone",
+        "Standard work, ownership, feedback and leadership attention over time"
+      ],
+      "answer": 3,
+      "why": "Improvement decays without system reinforcement.",
+      "remember": "Launch is the easy part."
+    },
+    {
+      "id": "healthcare-099",
+      "topic": "Integrated Management",
+      "difficulty": "hard",
+      "q": "Choosing between two safety investments, managers should compare:",
+      "options": [
+        "Which department shouts loudest",
+        "Vendor relationships",
+        "Harm prevented, reach, equity, cost and implementation risk",
+        "Which is more visible"
+      ],
+      "answer": 2,
+      "why": "Prioritisation needs explicit value criteria.",
+      "remember": "Compare harm prevented, not noise."
+    },
+    {
+      "id": "healthcare-100",
+      "topic": "Integrated Management",
+      "difficulty": "medium",
+      "q": "The strongest sign of a learning organisation is:",
+      "options": [
+        "Leaders never admit uncertainty",
+        "No incidents are reported",
+        "Policies never change",
+        "Errors and data routinely change practice across teams"
+      ],
+      "answer": 3,
+      "why": "Learning shows in changed behaviour.",
+      "remember": "Learning = practice changed."
+    }
+  ]
+}

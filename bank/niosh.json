@@ -1,0 +1,1666 @@
+{
+  "pack": "niosh",
+  "title": "NIOSH Occupational Safety",
+  "exam": "NIOSH Occupational Safety — Samra Exam",
+  "disclaimer": "Unofficial practice material only. This is not official NIOSH training, guidance, certification, or endorsement, and it does not replace your employer's procedures, applicable law, site rules, or review by a qualified occupational safety and health professional. Always follow the approved safe system of work for your workplace.",
+  "lessons": [
+    {
+      "title": "Safety culture and responsibility",
+      "plain": "Safety is a shared duty: leaders set conditions, supervisors check work, and every worker can stop and report unsafe work.",
+      "points": [
+        "No task is worth an injury.",
+        "Report hazards early, before someone is hurt.",
+        "Follow the agreed safe method, not shortcuts.",
+        "Look out for new and visiting workers.",
+        "Speak up respectfully when you see risk."
+      ],
+      "example": "A worker pauses a job when a guard is missing and tells the supervisor.",
+      "remember": "See it, say it, sort it."
+    },
+    {
+      "title": "Hazard identification",
+      "plain": "A hazard is anything with potential to cause harm; risk combines likelihood and severity.",
+      "points": [
+        "Look for physical, chemical, biological, and ergonomic hazards.",
+        "Consider who could be harmed and how.",
+        "Check normal work and unusual tasks like cleaning.",
+        "Re-check after changes to people, plant, or process.",
+        "Record hazards so they are not forgotten."
+      ],
+      "example": "A trailing cable across a walkway is a trip hazard.",
+      "remember": "Hazard is the source; risk is the chance and harm."
+    },
+    {
+      "title": "Risk assessment",
+      "plain": "Risk assessment decides what could go wrong, how bad it could be, and what controls are needed.",
+      "points": [
+        "Identify hazards and people at risk.",
+        "Judge likelihood and severity honestly.",
+        "Choose controls and assign owners.",
+        "Review after incidents or changes.",
+        "Keep assessments practical and current."
+      ],
+      "example": "Before roof work, the team assesses falls, weather, and access.",
+      "remember": "Assess before you start."
+    },
+    {
+      "title": "Hierarchy of controls",
+      "plain": "Controls work best when they remove the hazard rather than relying on behaviour or PPE.",
+      "points": [
+        "Elimination removes the hazard entirely.",
+        "Substitution swaps in something safer.",
+        "Engineering controls isolate people from harm.",
+        "Administrative controls use rules, training, and signs.",
+        "PPE is the last line, not the first."
+      ],
+      "example": "Ventilation that removes fumes beats relying on a mask alone.",
+      "remember": "Remove, replace, isolate, organise, protect."
+    },
+    {
+      "title": "PPE",
+      "plain": "Personal protective equipment protects only when it fits, is worn, and is maintained.",
+      "points": [
+        "Use PPE matched to the hazard.",
+        "Check fit and condition before use.",
+        "Clean and store PPE properly.",
+        "Replace damaged PPE; do not improvise.",
+        "PPE does not make an unsafe method safe."
+      ],
+      "example": "Safety glasses with a cracked lens should be replaced, not worn.",
+      "remember": "Fit it, check it, wear it."
+    },
+    {
+      "title": "Housekeeping, slips, trips, and falls",
+      "plain": "Clear walkways, dry floors, and tidy storage prevent many everyday injuries.",
+      "points": [
+        "Clean spills promptly and warn others.",
+        "Keep cables and hoses out of walkways.",
+        "Store materials so they cannot fall.",
+        "Use handrails on stairs.",
+        "Report damaged flooring or lighting."
+      ],
+      "example": "A wet floor sign stays until the floor is dry.",
+      "remember": "Clear floor, safe feet."
+    },
+    {
+      "title": "Manual handling and ergonomics",
+      "plain": "Plan lifts, use aids, and set up workstations to fit the person, not the other way round.",
+      "points": [
+        "Assess weight, grip, distance, and route before lifting.",
+        "Use trolleys and team lifts where needed.",
+        "Keep loads close and avoid twisting.",
+        "Adjust chair, screen, and keyboard height.",
+        "Take breaks and change posture during long tasks."
+      ],
+      "example": "A heavy box moves by trolley instead of one person straining.",
+      "remember": "Plan the lift before the lift."
+    },
+    {
+      "title": "Machinery, electricity, and energy isolation",
+      "plain": "Guards, safe systems, and isolation prevent contact with moving parts and stored energy.",
+      "points": [
+        "Never remove or bypass a machine guard.",
+        "Only trained, authorised people operate equipment.",
+        "Isolate and lock out energy before maintenance.",
+        "Treat damaged cables as live hazards.",
+        "Keep hands clear of moving parts."
+      ],
+      "example": "A machine is isolated and locked before a jam is cleared.",
+      "remember": "Guard on, energy off, hands clear."
+    },
+    {
+      "title": "Chemicals and hazardous substances",
+      "plain": "Know what you are using, read the label and safety data sheet, and store substances correctly.",
+      "points": [
+        "Labels identify hazards and precautions.",
+        "Safety data sheets explain handling and storage.",
+        "Never mix chemicals unless the procedure allows it.",
+        "Use ventilation and suitable PPE.",
+        "Keep containers closed and correctly labelled."
+      ],
+      "example": "An unlabelled bottle is treated as unknown and reported, not guessed.",
+      "remember": "Read the label before the lid."
+    },
+    {
+      "title": "Fire safety and emergency readiness",
+      "plain": "Prevention, clear exits, and calm evacuation protect people when fire or another emergency occurs.",
+      "points": [
+        "Keep exits and escape routes clear.",
+        "Know alarm points and assembly areas.",
+        "Do not use lifts during fire evacuation unless directed by the emergency plan.",
+        "Report faulty extinguishers or blocked routes.",
+        "Take part in drills seriously."
+      ],
+      "example": "During a drill, workers leave by the nearest safe exit and report at assembly.",
+      "remember": "Know your exit before you need it."
+    },
+    {
+      "title": "Working at height and confined spaces",
+      "plain": "Falls and confined-space atmospheres can kill quickly; both need planning, competence, and rescue arrangements.",
+      "points": [
+        "Avoid work at height where possible.",
+        "Use suitable access equipment, not improvised platforms.",
+        "Inspect ladders and harnesses before use.",
+        "Never enter a confined space without authorisation and controls.",
+        "Rescue must be planned before entry, not improvised."
+      ],
+      "example": "A permit, attendant, and rescue plan are in place before tank entry.",
+      "remember": "Plan the rescue before the risk."
+    },
+    {
+      "title": "Health, wellbeing, and incident learning",
+      "plain": "Work can affect health over time through noise, dust, heat, stress, and workload; reporting and learning prevent repeats.",
+      "points": [
+        "Report symptoms and exposures early.",
+        "Use controls for noise, dust, and heat.",
+        "Take rest, shade, and fluids in hot conditions as directed.",
+        "Manage workload and raise stress concerns early.",
+        "Near misses are free lessons; report them."
+      ],
+      "example": "A near miss with a falling tool leads to a barrier and a toolbox talk.",
+      "remember": "Report near misses; learn for free."
+    }
+  ],
+  "questions": [
+    {
+      "id": "niosh-001",
+      "topic": "Safety culture",
+      "difficulty": "easy",
+      "q": "What should you do if a task feels unsafe?",
+      "options": [
+        "Stop, move to safety, and report it",
+        "Finish quickly before anyone notices",
+        "Ask a new worker to do it",
+        "Ignore the feeling"
+      ],
+      "answer": 0,
+      "why": "Stopping and reporting prevents injury.",
+      "remember": "Stop, step back, speak up."
+    },
+    {
+      "id": "niosh-002",
+      "topic": "Safety culture",
+      "difficulty": "easy",
+      "q": "Who is responsible for workplace safety?",
+      "options": [
+        "Only the safety officer",
+        "Everyone, with leaders and supervisors setting and checking conditions",
+        "Only new workers",
+        "Only visitors"
+      ],
+      "answer": 1,
+      "why": "Safety is shared, not delegated to one person.",
+      "remember": "Safety is everyone's job."
+    },
+    {
+      "id": "niosh-003",
+      "topic": "Safety culture",
+      "difficulty": "medium",
+      "q": "A shortcut saves ten minutes but bypasses the safe method. You should:",
+      "options": [
+        "Take the shortcut quietly",
+        "Teach others the shortcut",
+        "Follow the safe method and raise the time pressure with your supervisor",
+        "Hide it from the supervisor"
+      ],
+      "answer": 2,
+      "why": "Shortcuts trade safety for speed.",
+      "remember": "No shortcut is worth an injury."
+    },
+    {
+      "id": "niosh-004",
+      "topic": "Safety culture",
+      "difficulty": "medium",
+      "q": "Why report a hazard even if nobody was hurt?",
+      "options": [
+        "To blame a colleague",
+        "To fill paperwork only",
+        "Reporting is pointless without injury",
+        "So it can be fixed before it injures someone"
+      ],
+      "answer": 3,
+      "why": "Early reporting prevents harm.",
+      "remember": "Report before, not after."
+    },
+    {
+      "id": "niosh-005",
+      "topic": "Safety culture",
+      "difficulty": "hard",
+      "q": "A supervisor pressures a team to skip a safety check to meet a deadline. The best response is to:",
+      "options": [
+        "Raise the risk, refuse the unsafe step, and escalate if needed",
+        "Skip it once",
+        "Skip it and falsify the record",
+        "Let the newest worker decide"
+      ],
+      "answer": 0,
+      "why": "Production pressure does not justify unsafe work.",
+      "remember": "Deadlines never outrank safety."
+    },
+    {
+      "id": "niosh-006",
+      "topic": "Safety culture",
+      "difficulty": "easy",
+      "q": "New workers need extra attention because they:",
+      "options": [
+        "Are always careless",
+        "May not yet know the hazards and safe methods",
+        "Need no training",
+        "Should work alone first"
+      ],
+      "answer": 1,
+      "why": "Unfamiliarity increases risk.",
+      "remember": "New person, extra guidance."
+    },
+    {
+      "id": "niosh-007",
+      "topic": "Safety culture",
+      "difficulty": "medium",
+      "q": "A good safety culture is shown when workers:",
+      "options": [
+        "Hide mistakes",
+        "Compete to work fastest",
+        "Report near misses without fear of blame",
+        "Never question methods"
+      ],
+      "answer": 2,
+      "why": "Blame-free reporting surfaces risk early.",
+      "remember": "Report without fear."
+    },
+    {
+      "id": "niosh-008",
+      "topic": "Safety culture",
+      "difficulty": "hard",
+      "q": "What makes a toolbox talk effective?",
+      "options": [
+        "It repeats a slogan only",
+        "It is held after the risky work",
+        "Nobody may speak",
+        "It covers today's specific hazards, controls, and questions"
+      ],
+      "answer": 3,
+      "why": "Relevant, two-way discussion changes behaviour.",
+      "remember": "Today's hazards, today's talk."
+    },
+    {
+      "id": "niosh-009",
+      "topic": "Hazard identification",
+      "difficulty": "easy",
+      "q": "A hazard is:",
+      "options": [
+        "Anything with potential to cause harm",
+        "Only a serious accident",
+        "A type of PPE",
+        "A safety poster"
+      ],
+      "answer": 0,
+      "why": "Hazards are sources of potential harm.",
+      "remember": "Hazard means potential harm."
+    },
+    {
+      "id": "niosh-010",
+      "topic": "Hazard identification",
+      "difficulty": "medium",
+      "q": "Risk is best judged by considering:",
+      "options": [
+        "Only how often it happens",
+        "Likelihood and severity of harm",
+        "Only cost of repair",
+        "Who is watching"
+      ],
+      "answer": 1,
+      "why": "Both chance and consequence matter.",
+      "remember": "Likelihood times severity."
+    },
+    {
+      "id": "niosh-011",
+      "topic": "Hazard identification",
+      "difficulty": "easy",
+      "q": "Which is a physical hazard?",
+      "options": [
+        "A training course",
+        "A safety sign",
+        "A trailing cable across a walkway",
+        "A rest break"
+      ],
+      "answer": 2,
+      "why": "Cables can cause trips and falls.",
+      "remember": "Cables trip feet."
+    },
+    {
+      "id": "niosh-012",
+      "topic": "Hazard identification",
+      "difficulty": "medium",
+      "q": "When should hazards be re-checked?",
+      "options": [
+        "Never once listed",
+        "Only after an injury",
+        "Once in a career",
+        "After changes to people, equipment, materials, or process"
+      ],
+      "answer": 3,
+      "why": "Change introduces new hazards.",
+      "remember": "Change means re-check."
+    },
+    {
+      "id": "niosh-013",
+      "topic": "Hazard identification",
+      "difficulty": "hard",
+      "q": "Cleaning and maintenance tasks often carry higher risk because they are:",
+      "options": [
+        "Non-routine and may expose hidden energy or substances",
+        "Always done by managers",
+        "Too easy to matter",
+        "Free of hazards"
+      ],
+      "answer": 0,
+      "why": "Unusual tasks break routine assumptions.",
+      "remember": "Non-routine needs extra care."
+    },
+    {
+      "id": "niosh-014",
+      "topic": "Hazard identification",
+      "difficulty": "medium",
+      "q": "Who should be considered in hazard identification?",
+      "options": [
+        "Only managers",
+        "Workers, visitors, contractors, and anyone affected",
+        "Only the person doing the task",
+        "Nobody until an accident"
+      ],
+      "answer": 1,
+      "why": "Harm can reach beyond the operator.",
+      "remember": "Think beyond the operator."
+    },
+    {
+      "id": "niosh-015",
+      "topic": "Hazard identification",
+      "difficulty": "easy",
+      "q": "A wet floor without a warning sign is:",
+      "options": [
+        "A cleaning success",
+        "Only a cosmetic issue",
+        "A slip hazard to report and control",
+        "Safe if you walk fast"
+      ],
+      "answer": 2,
+      "why": "Wet floors cause slips.",
+      "remember": "Wet floor, warn and dry."
+    },
+    {
+      "id": "niosh-016",
+      "topic": "Hazard identification",
+      "difficulty": "hard",
+      "q": "Why record identified hazards?",
+      "options": [
+        "To punish the finder",
+        "Records replace action",
+        "Only auditors care",
+        "So controls, owners, and review are not forgotten"
+      ],
+      "answer": 3,
+      "why": "Recording drives follow-through.",
+      "remember": "Written hazards get fixed."
+    },
+    {
+      "id": "niosh-017",
+      "topic": "Risk assessment",
+      "difficulty": "easy",
+      "q": "The first step in risk assessment is to:",
+      "options": [
+        "Identify hazards and who might be harmed",
+        "Buy PPE",
+        "Blame someone",
+        "Write the final report"
+      ],
+      "answer": 0,
+      "why": "You cannot control what you have not identified.",
+      "remember": "Identify first."
+    },
+    {
+      "id": "niosh-018",
+      "topic": "Risk assessment",
+      "difficulty": "medium",
+      "q": "A risk assessment should lead to:",
+      "options": [
+        "A folder nobody opens",
+        "Controls with owners and review dates",
+        "Higher risk acceptance",
+        "Fewer checks"
+      ],
+      "answer": 1,
+      "why": "Assessment without action changes nothing.",
+      "remember": "Assess, control, review."
+    },
+    {
+      "id": "niosh-019",
+      "topic": "Risk assessment",
+      "difficulty": "medium",
+      "q": "Severity means:",
+      "options": [
+        "How often it happens",
+        "How much equipment costs",
+        "How bad the harm could be",
+        "How long the shift is"
+      ],
+      "answer": 2,
+      "why": "Severity is consequence; likelihood is chance.",
+      "remember": "Severity is how bad."
+    },
+    {
+      "id": "niosh-020",
+      "topic": "Risk assessment",
+      "difficulty": "hard",
+      "q": "A low-likelihood event with catastrophic severity should be:",
+      "options": [
+        "Ignored because it is rare",
+        "Left to luck",
+        "Only discussed after it happens",
+        "Taken seriously and controlled, not dismissed"
+      ],
+      "answer": 3,
+      "why": "Rare but catastrophic still demands control.",
+      "remember": "Rare can still be ruinous."
+    },
+    {
+      "id": "niosh-021",
+      "topic": "Risk assessment",
+      "difficulty": "easy",
+      "q": "When should a risk assessment be reviewed?",
+      "options": [
+        "After an incident, near miss, or significant change",
+        "Never",
+        "Only when paper runs out",
+        "Every decade exactly"
+      ],
+      "answer": 0,
+      "why": "New information can invalidate old judgements.",
+      "remember": "Incident or change: review."
+    },
+    {
+      "id": "niosh-022",
+      "topic": "Risk assessment",
+      "difficulty": "medium",
+      "q": "A practical risk assessment is:",
+      "options": [
+        "Copied from another site unchanged",
+        "Focused on real work as it is actually done",
+        "Full of jargon nobody uses",
+        "Kept secret from workers"
+      ],
+      "answer": 1,
+      "why": "Real work differs from imagined work.",
+      "remember": "Assess real work."
+    },
+    {
+      "id": "niosh-023",
+      "topic": "Risk assessment",
+      "difficulty": "hard",
+      "q": "Workers doing the task should be involved in assessment because they:",
+      "options": [
+        "Must sign anything",
+        "Replace the need for controls",
+        "Know the practical hazards and workarounds",
+        "Are always at fault"
+      ],
+      "answer": 2,
+      "why": "Frontline knowledge improves accuracy.",
+      "remember": "Ask the people who do it."
+    },
+    {
+      "id": "niosh-024",
+      "topic": "Risk assessment",
+      "difficulty": "medium",
+      "q": "Residual risk means:",
+      "options": [
+        "Risk before any thought",
+        "A type of insurance",
+        "Risk that can be ignored",
+        "The risk remaining after controls are applied"
+      ],
+      "answer": 3,
+      "why": "Controls reduce, rarely erase, risk.",
+      "remember": "What remains after controls."
+    },
+    {
+      "id": "niosh-025",
+      "topic": "Hierarchy of controls",
+      "difficulty": "easy",
+      "q": "The strongest control in the hierarchy is:",
+      "options": [
+        "Eliminating the hazard",
+        "Wearing PPE",
+        "A warning sign",
+        "Training alone"
+      ],
+      "answer": 0,
+      "why": "Removal beats protection.",
+      "remember": "Eliminate first."
+    },
+    {
+      "id": "niosh-026",
+      "topic": "Hierarchy of controls",
+      "difficulty": "medium",
+      "q": "Substituting a safer chemical is an example of:",
+      "options": [
+        "Elimination of all work",
+        "Substitution",
+        "PPE",
+        "Administrative control only"
+      ],
+      "answer": 1,
+      "why": "Swapping to safer material reduces hazard at source.",
+      "remember": "Swap to safer."
+    },
+    {
+      "id": "niosh-027",
+      "topic": "Hierarchy of controls",
+      "difficulty": "medium",
+      "q": "Ventilation that removes fumes at source is:",
+      "options": [
+        "PPE",
+        "A poster",
+        "An engineering control",
+        "A disciplinary rule"
+      ],
+      "answer": 2,
+      "why": "Engineering isolates or removes exposure.",
+      "remember": "Engineer the hazard away."
+    },
+    {
+      "id": "niosh-028",
+      "topic": "Hierarchy of controls",
+      "difficulty": "hard",
+      "q": "Why is PPE the last line of defence?",
+      "options": [
+        "It is always the cheapest",
+        "It never works at all",
+        "It replaces training",
+        "It depends on fit and behaviour and does not remove the hazard"
+      ],
+      "answer": 3,
+      "why": "PPE failure leaves the person exposed.",
+      "remember": "PPE last, not first."
+    },
+    {
+      "id": "niosh-029",
+      "topic": "Hierarchy of controls",
+      "difficulty": "easy",
+      "q": "Warning signs and procedures are:",
+      "options": [
+        "Administrative controls",
+        "Elimination",
+        "Engineering controls",
+        "PPE"
+      ],
+      "answer": 0,
+      "why": "Rules and signs rely on people following them.",
+      "remember": "Signs rely on behaviour."
+    },
+    {
+      "id": "niosh-030",
+      "topic": "Hierarchy of controls",
+      "difficulty": "medium",
+      "q": "Guarding a moving blade is mainly:",
+      "options": [
+        "Substitution",
+        "An engineering control",
+        "A training course",
+        "PPE"
+      ],
+      "answer": 1,
+      "why": "Guards physically separate people from harm.",
+      "remember": "Guards separate people from harm."
+    },
+    {
+      "id": "niosh-031",
+      "topic": "Hierarchy of controls",
+      "difficulty": "hard",
+      "q": "A team relies only on gloves for a chemical that could be replaced by a safer one. The weakness is:",
+      "options": [
+        "Gloves are never allowed",
+        "Safer chemicals are always worse",
+        "They skipped stronger controls higher in the hierarchy",
+        "Training is unnecessary"
+      ],
+      "answer": 2,
+      "why": "Hierarchy order matters.",
+      "remember": "Climb the hierarchy first."
+    },
+    {
+      "id": "niosh-032",
+      "topic": "Hierarchy of controls",
+      "difficulty": "medium",
+      "q": "Combining several controls is often wise because:",
+      "options": [
+        "It looks impressive",
+        "One control always fails",
+        "Rules require decoration",
+        "If one fails, others still reduce risk"
+      ],
+      "answer": 3,
+      "why": "Layered defence is more resilient.",
+      "remember": "Layers catch failures."
+    },
+    {
+      "id": "niosh-033",
+      "topic": "PPE",
+      "difficulty": "easy",
+      "q": "PPE stands for:",
+      "options": [
+        "Personal protective equipment",
+        "Public protection exercise",
+        "Planned production estimate",
+        "Private parking enforcement"
+      ],
+      "answer": 0,
+      "why": "PPE is equipment worn for protection.",
+      "remember": "Personal protective equipment."
+    },
+    {
+      "id": "niosh-034",
+      "topic": "PPE",
+      "difficulty": "medium",
+      "q": "Before using PPE, you should:",
+      "options": [
+        "Share it without cleaning",
+        "Check it fits and is in good condition",
+        "Remove straps for comfort",
+        "Use any size available"
+      ],
+      "answer": 1,
+      "why": "Poor fit or damage reduces protection.",
+      "remember": "Fit and condition first."
+    },
+    {
+      "id": "niosh-035",
+      "topic": "PPE",
+      "difficulty": "medium",
+      "q": "Damaged safety glasses should be:",
+      "options": [
+        "Worn anyway",
+        "Taped and hidden",
+        "Replaced before work continues",
+        "Given to a visitor"
+      ],
+      "answer": 2,
+      "why": "Damaged PPE cannot be relied on.",
+      "remember": "Damaged means replaced."
+    },
+    {
+      "id": "niosh-036",
+      "topic": "PPE",
+      "difficulty": "hard",
+      "q": "Why does a respirator need a proper seal?",
+      "options": [
+        "It looks professional",
+        "Seals are decorative",
+        "Filters work without air",
+        "Leaks let contaminated air bypass the filter"
+      ],
+      "answer": 3,
+      "why": "Protection depends on air passing through the filter.",
+      "remember": "No seal, no protection."
+    },
+    {
+      "id": "niosh-037",
+      "topic": "PPE",
+      "difficulty": "easy",
+      "q": "Hearing protection is used where:",
+      "options": [
+        "Noise could damage hearing",
+        "Music is playing softly",
+        "Meetings are held",
+        "Lighting is bright"
+      ],
+      "answer": 0,
+      "why": "Noise exposure can cause permanent loss.",
+      "remember": "Protect ears from harmful noise."
+    },
+    {
+      "id": "niosh-038",
+      "topic": "PPE",
+      "difficulty": "medium",
+      "q": "PPE should be stored:",
+      "options": [
+        "On the floor",
+        "Clean, dry, and protected from damage",
+        "Mixed with chemicals",
+        "In direct contamination"
+      ],
+      "answer": 1,
+      "why": "Storage preserves function.",
+      "remember": "Clean, dry, protected."
+    },
+    {
+      "id": "niosh-039",
+      "topic": "PPE",
+      "difficulty": "hard",
+      "q": "Wearing PPE does not make an unsafe method safe because:",
+      "options": [
+        "PPE is illegal",
+        "Methods do not matter",
+        "The hazard remains and PPE can fail or be misused",
+        "Hazards disappear when watched"
+      ],
+      "answer": 2,
+      "why": "Controls above PPE still matter.",
+      "remember": "PPE is not permission."
+    },
+    {
+      "id": "niosh-040",
+      "topic": "PPE",
+      "difficulty": "medium",
+      "q": "Gloves for chemical work must be:",
+      "options": [
+        "Any gloves available",
+        "Worn loose and torn",
+        "Shared while wet inside",
+        "Matched to the chemical and task"
+      ],
+      "answer": 3,
+      "why": "Wrong material may degrade or let chemical through.",
+      "remember": "Match glove to chemical."
+    },
+    {
+      "id": "niosh-041",
+      "topic": "Housekeeping",
+      "difficulty": "easy",
+      "q": "A spill on a walkway should be:",
+      "options": [
+        "Cleaned promptly with others warned",
+        "Left to dry unmarked",
+        "Covered with paper and forgotten",
+        "Walked around quickly"
+      ],
+      "answer": 0,
+      "why": "Spills cause slips.",
+      "remember": "Clean it, warn others."
+    },
+    {
+      "id": "niosh-042",
+      "topic": "Housekeeping",
+      "difficulty": "medium",
+      "q": "Cables across walkways should be:",
+      "options": [
+        "Left as trip hazards",
+        "Routed away or protected and highlighted as the procedure requires",
+        "Hidden under mats without thought",
+        "Pulled tight at ankle height"
+      ],
+      "answer": 1,
+      "why": "Cable management prevents trips.",
+      "remember": "Route cables safely."
+    },
+    {
+      "id": "niosh-043",
+      "topic": "Housekeeping",
+      "difficulty": "easy",
+      "q": "Using handrails on stairs helps prevent:",
+      "options": [
+        "Noise exposure",
+        "Chemical burns",
+        "Falls",
+        "Eye injury"
+      ],
+      "answer": 2,
+      "why": "Handrails support balance.",
+      "remember": "Hand on rail."
+    },
+    {
+      "id": "niosh-044",
+      "topic": "Housekeeping",
+      "difficulty": "medium",
+      "q": "Materials stacked unstably create risk of:",
+      "options": [
+        "Better organisation",
+        "Improved lighting",
+        "Lower noise",
+        "Falling objects and blocked routes"
+      ],
+      "answer": 3,
+      "why": "Unstable storage falls and obstructs.",
+      "remember": "Stack stable, keep routes clear."
+    },
+    {
+      "id": "niosh-045",
+      "topic": "Housekeeping",
+      "difficulty": "hard",
+      "q": "Blocked emergency exits are serious because:",
+      "options": [
+        "People cannot escape quickly in an emergency",
+        "They look untidy",
+        "Deliveries slow down",
+        "Signs become invisible only"
+      ],
+      "answer": 0,
+      "why": "Escape routes must stay usable.",
+      "remember": "Exits clear, always."
+    },
+    {
+      "id": "niosh-046",
+      "topic": "Housekeeping",
+      "difficulty": "medium",
+      "q": "Good housekeeping mainly:",
+      "options": [
+        "Replaces risk assessment",
+        "Removes everyday hazards before they hurt someone",
+        "Is only about appearance",
+        "Matters only for visitors"
+      ],
+      "answer": 1,
+      "why": "Tidiness is hazard control.",
+      "remember": "Tidy is safe."
+    },
+    {
+      "id": "niosh-047",
+      "topic": "Housekeeping",
+      "difficulty": "easy",
+      "q": "Damaged flooring or lighting should be:",
+      "options": [
+        "Ignored",
+        "Covered and forgotten",
+        "Reported for repair and the area made safe",
+        "Used as a shortcut"
+      ],
+      "answer": 2,
+      "why": "Defects cause trips and falls.",
+      "remember": "Report defects early."
+    },
+    {
+      "id": "niosh-048",
+      "topic": "Housekeeping",
+      "difficulty": "hard",
+      "q": "Why keep waste and flammable materials controlled?",
+      "options": [
+        "Waste is always harmless",
+        "Flammables improve housekeeping",
+        "Bins are decorative",
+        "They can fuel fire and block escape or access"
+      ],
+      "answer": 3,
+      "why": "Waste management is fire prevention.",
+      "remember": "Control waste, control fire risk."
+    },
+    {
+      "id": "niosh-049",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "easy",
+      "q": "Before lifting a heavy load, first:",
+      "options": [
+        "Assess weight, grip, route, and whether an aid is needed",
+        "Lift quickly to get it over with",
+        "Twist while lifting",
+        "Hold it far from your body"
+      ],
+      "answer": 0,
+      "why": "Planning prevents strain.",
+      "remember": "Plan before you lift."
+    },
+    {
+      "id": "niosh-050",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "medium",
+      "q": "A trolley is preferred for heavy loads because it:",
+      "options": [
+        "Makes loads heavier",
+        "Reduces strain on the body",
+        "Removes the need to plan the route",
+        "Always fits through doors"
+      ],
+      "answer": 1,
+      "why": "Mechanical aids reduce manual effort.",
+      "remember": "Use aids, save backs."
+    },
+    {
+      "id": "niosh-051",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "medium",
+      "q": "When lifting, keeping the load close to the body:",
+      "options": [
+        "Increases twisting",
+        "Is only for athletes",
+        "Reduces strain compared with holding it at arm's length",
+        "Makes grip impossible"
+      ],
+      "answer": 2,
+      "why": "Leverage increases with distance.",
+      "remember": "Close load, less strain."
+    },
+    {
+      "id": "niosh-052",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "hard",
+      "q": "Twisting while carrying a load increases risk of:",
+      "options": [
+        "Better balance",
+        "Faster work safely",
+        "Improved grip",
+        "Back injury"
+      ],
+      "answer": 3,
+      "why": "Twisting under load stresses the spine.",
+      "remember": "Turn feet, not spine."
+    },
+    {
+      "id": "niosh-053",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "easy",
+      "q": "A workstation should be adjusted so that:",
+      "options": [
+        "Chair, screen, and keyboard suit the user's posture",
+        "Everyone uses identical settings",
+        "The screen is as low as possible",
+        "Feet dangle freely"
+      ],
+      "answer": 0,
+      "why": "Fit the workstation to the person.",
+      "remember": "Fit work to the person."
+    },
+    {
+      "id": "niosh-054",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "medium",
+      "q": "Regular breaks during screen work help:",
+      "options": [
+        "Waste the whole day",
+        "Reduce eye, neck, and posture strain",
+        "Replace good setup",
+        "Increase errors always"
+      ],
+      "answer": 1,
+      "why": "Movement and rest reduce strain.",
+      "remember": "Breaks protect posture."
+    },
+    {
+      "id": "niosh-055",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "hard",
+      "q": "Repetitive tasks without variation can lead to:",
+      "options": [
+        "Instant fitness",
+        "No health effects",
+        "Musculoskeletal strain over time",
+        "Better concentration always"
+      ],
+      "answer": 2,
+      "why": "Repetition overloads tissues.",
+      "remember": "Vary tasks, rest tissues."
+    },
+    {
+      "id": "niosh-056",
+      "topic": "Manual handling and ergonomics",
+      "difficulty": "medium",
+      "q": "A team lift requires:",
+      "options": [
+        "Each person lifting at different times",
+        "One person letting go suddenly",
+        "No agreed route",
+        "Communication and coordination before and during the lift"
+      ],
+      "answer": 3,
+      "why": "Coordination prevents uneven load and drops.",
+      "remember": "Team lift, one voice."
+    },
+    {
+      "id": "niosh-057",
+      "topic": "Machinery and energy",
+      "difficulty": "easy",
+      "q": "A machine guard should:",
+      "options": [
+        "Stay in place and never be bypassed",
+        "Be removed for speed",
+        "Be tied back during use",
+        "Be optional for experienced workers"
+      ],
+      "answer": 0,
+      "why": "Guards prevent contact with danger.",
+      "remember": "Guard on, always."
+    },
+    {
+      "id": "niosh-058",
+      "topic": "Machinery and energy",
+      "difficulty": "medium",
+      "q": "Only trained and authorised people should operate equipment because they:",
+      "options": [
+        "Are faster",
+        "Know its hazards, controls, and limits",
+        "Need no supervision ever",
+        "Can bypass guards"
+      ],
+      "answer": 1,
+      "why": "Competence reduces misuse.",
+      "remember": "Trained and authorised only."
+    },
+    {
+      "id": "niosh-059",
+      "topic": "Machinery and energy",
+      "difficulty": "hard",
+      "q": "Before clearing a machine jam, the safe approach is to:",
+      "options": [
+        "Reach in while it runs",
+        "Ask someone to hold the switch",
+        "Stop, isolate energy as required, and follow the procedure",
+        "Use a loose tool near moving parts"
+      ],
+      "answer": 2,
+      "why": "Stored and live energy can restart movement.",
+      "remember": "Isolate before you reach in."
+    },
+    {
+      "id": "niosh-060",
+      "topic": "Machinery and energy",
+      "difficulty": "medium",
+      "q": "Lockout/tagout mainly prevents:",
+      "options": [
+        "Normal production",
+        "Training",
+        "Cleaning floors",
+        "Unexpected start-up during maintenance"
+      ],
+      "answer": 3,
+      "why": "Locks and tags control energy sources.",
+      "remember": "Lock it, tag it, test it."
+    },
+    {
+      "id": "niosh-061",
+      "topic": "Machinery and energy",
+      "difficulty": "easy",
+      "q": "A damaged electrical cable should be:",
+      "options": [
+        "Taken out of use and reported",
+        "Taped and hidden",
+        "Used only in water",
+        "Pulled harder"
+      ],
+      "answer": 0,
+      "why": "Damage can expose live parts.",
+      "remember": "Damaged cable, out of use."
+    },
+    {
+      "id": "niosh-062",
+      "topic": "Machinery and energy",
+      "difficulty": "medium",
+      "q": "Stored energy can remain in:",
+      "options": [
+        "Only in batteries",
+        "Pressurised, raised, sprung, or heated systems after shutdown",
+        "Posters",
+        "Training rooms"
+      ],
+      "answer": 1,
+      "why": "Shutdown does not remove all energy.",
+      "remember": "Off does not mean safe."
+    },
+    {
+      "id": "niosh-063",
+      "topic": "Machinery and energy",
+      "difficulty": "hard",
+      "q": "Why test for absence of energy after isolation?",
+      "options": [
+        "To waste time",
+        "Testing replaces locks",
+        "To confirm the equipment truly cannot start or move",
+        "Energy returns when tested"
+      ],
+      "answer": 2,
+      "why": "Verification closes the loop.",
+      "remember": "Isolate, lock, verify."
+    },
+    {
+      "id": "niosh-064",
+      "topic": "Machinery and energy",
+      "difficulty": "medium",
+      "q": "Loose clothing and jewellery near rotating machinery are dangerous because they can:",
+      "options": [
+        "Improve grip",
+        "Cool the worker",
+        "Protect skin",
+        "Be caught and pull the wearer in"
+      ],
+      "answer": 3,
+      "why": "Entanglement happens fast.",
+      "remember": "Nothing loose near rotation."
+    },
+    {
+      "id": "niosh-065",
+      "topic": "Chemicals",
+      "difficulty": "easy",
+      "q": "Before using a chemical, read:",
+      "options": [
+        "Its label and safety data sheet as required",
+        "Only the brand name",
+        "A colleague's guess",
+        "The delivery note alone"
+      ],
+      "answer": 0,
+      "why": "Labels and data sheets state hazards and controls.",
+      "remember": "Label first, lid second."
+    },
+    {
+      "id": "niosh-066",
+      "topic": "Chemicals",
+      "difficulty": "medium",
+      "q": "A safety data sheet explains:",
+      "options": [
+        "Marketing claims",
+        "Hazards, handling, storage, and emergency information for a substance",
+        "Staff rotas",
+        "Building plans"
+      ],
+      "answer": 1,
+      "why": "Data sheets guide safe use.",
+      "remember": "Data sheet is the chemical manual."
+    },
+    {
+      "id": "niosh-067",
+      "topic": "Chemicals",
+      "difficulty": "medium",
+      "q": "An unlabelled container should be:",
+      "options": [
+        "Guessed by smell",
+        "Poured away casually",
+        "Treated as unknown, not used, and reported",
+        "Given a made-up label"
+      ],
+      "answer": 2,
+      "why": "Unknown contents cannot be handled safely.",
+      "remember": "Unknown means do not use."
+    },
+    {
+      "id": "niosh-068",
+      "topic": "Chemicals",
+      "difficulty": "hard",
+      "q": "Mixing chemicals without an approved procedure is dangerous because:",
+      "options": [
+        "Mixtures are always weaker",
+        "Labels stop working",
+        "It saves storage only",
+        "Reactions can release heat or harmful gases"
+      ],
+      "answer": 3,
+      "why": "Incompatible substances react unpredictably.",
+      "remember": "Never mix on guesswork."
+    },
+    {
+      "id": "niosh-069",
+      "topic": "Chemicals",
+      "difficulty": "easy",
+      "q": "Chemical containers should be kept:",
+      "options": [
+        "Closed, labelled, and stored as directed",
+        "Open for ventilation always",
+        "In food areas",
+        "Unlabelled for flexibility"
+      ],
+      "answer": 0,
+      "why": "Correct storage prevents leaks and confusion.",
+      "remember": "Closed, labelled, stored right."
+    },
+    {
+      "id": "niosh-070",
+      "topic": "Chemicals",
+      "difficulty": "medium",
+      "q": "Ventilation during chemical use helps by:",
+      "options": [
+        "Increasing fumes",
+        "Removing or diluting airborne exposure",
+        "Replacing labels",
+        "Making PPE unnecessary always"
+      ],
+      "answer": 1,
+      "why": "Airflow control reduces inhalation risk.",
+      "remember": "Ventilate the exposure away."
+    },
+    {
+      "id": "niosh-071",
+      "topic": "Chemicals",
+      "difficulty": "hard",
+      "q": "Why segregate incompatible chemicals in storage?",
+      "options": [
+        "To use more shelves",
+        "Segregation is only cosmetic",
+        "So leaks or spills do not cause dangerous reactions",
+        "Mixed storage is safer"
+      ],
+      "answer": 2,
+      "why": "Separation prevents reaction between substances.",
+      "remember": "Separate incompatibles."
+    },
+    {
+      "id": "niosh-072",
+      "topic": "Chemicals",
+      "difficulty": "medium",
+      "q": "Eating and drinking should be kept away from chemical work areas to avoid:",
+      "options": [
+        "Better taste",
+        "Faster breaks",
+        "Cleaner benches only",
+        "Ingesting contamination"
+      ],
+      "answer": 3,
+      "why": "Hand-to-mouth transfer spreads contamination.",
+      "remember": "No food where chemicals live."
+    },
+    {
+      "id": "niosh-073",
+      "topic": "Fire and emergencies",
+      "difficulty": "easy",
+      "q": "If you discover a fire, your first priorities are to:",
+      "options": [
+        "Raise the alarm and evacuate safely as the plan directs",
+        "Collect belongings",
+        "Use the lift",
+        "Hide until it passes"
+      ],
+      "answer": 0,
+      "why": "Early alarm and escape save lives.",
+      "remember": "Alarm, evacuate, assemble."
+    },
+    {
+      "id": "niosh-074",
+      "topic": "Fire and emergencies",
+      "difficulty": "medium",
+      "q": "Escape routes must be kept:",
+      "options": [
+        "Locked for security during work",
+        "Clear and usable at all times",
+        "Used for storage",
+        "Dark to save energy"
+      ],
+      "answer": 1,
+      "why": "Blocked routes trap people.",
+      "remember": "Clear routes save lives."
+    },
+    {
+      "id": "niosh-075",
+      "topic": "Fire and emergencies",
+      "difficulty": "medium",
+      "q": "Fire drills are held to:",
+      "options": [
+        "Waste working time",
+        "Test extinguishers on people",
+        "Practise evacuation and reveal problems in the plan",
+        "Replace alarms"
+      ],
+      "answer": 2,
+      "why": "Practice makes evacuation reliable.",
+      "remember": "Drills reveal weak points."
+    },
+    {
+      "id": "niosh-076",
+      "topic": "Fire and emergencies",
+      "difficulty": "hard",
+      "q": "You should only attempt to tackle a fire if:",
+      "options": [
+        "It is large and spreading",
+        "Smoke fills the room",
+        "You have no exit behind you",
+        "You are trained, it is safe, and escape remains available"
+      ],
+      "answer": 3,
+      "why": "Life safety outranks property.",
+      "remember": "Only if trained and safe."
+    },
+    {
+      "id": "niosh-077",
+      "topic": "Fire and emergencies",
+      "difficulty": "easy",
+      "q": "At the assembly point, you should:",
+      "options": [
+        "Report for roll call and stay until instructed",
+        "Leave immediately without telling anyone",
+        "Re-enter for belongings",
+        "Block access for responders"
+      ],
+      "answer": 0,
+      "why": "Roll call confirms everyone is out.",
+      "remember": "Assemble and be counted."
+    },
+    {
+      "id": "niosh-078",
+      "topic": "Fire and emergencies",
+      "difficulty": "medium",
+      "q": "A faulty fire extinguisher or alarm should be:",
+      "options": [
+        "Ignored until a fire",
+        "Reported promptly for repair or replacement",
+        "Hidden from inspectors",
+        "Used as a doorstop"
+      ],
+      "answer": 1,
+      "why": "Faulty equipment fails when needed.",
+      "remember": "Report faulty safety kit."
+    },
+    {
+      "id": "niosh-079",
+      "topic": "Fire and emergencies",
+      "difficulty": "hard",
+      "q": "Why avoid lifts during fire evacuation unless the plan directs otherwise?",
+      "options": [
+        "Lifts are always faster",
+        "Stairs are decorative",
+        "Lifts can fail, trap occupants, or open onto fire",
+        "Lifts remove smoke"
+      ],
+      "answer": 2,
+      "why": "Fire affects power and shafts.",
+      "remember": "Stairs, not lifts."
+    },
+    {
+      "id": "niosh-080",
+      "topic": "Fire and emergencies",
+      "difficulty": "medium",
+      "q": "Knowing two ways out where possible helps because:",
+      "options": [
+        "It doubles walking",
+        "Exits are interchangeable decorations",
+        "Alarms become unnecessary",
+        "One route may be blocked by fire or smoke"
+      ],
+      "answer": 3,
+      "why": "Alternative routes provide resilience.",
+      "remember": "Know your second exit."
+    },
+    {
+      "id": "niosh-081",
+      "topic": "Height and confined spaces",
+      "difficulty": "easy",
+      "q": "Work at height should first be:",
+      "options": [
+        "Avoided where the work can be done from the ground",
+        "Done from a chair",
+        "Rushed before weather changes",
+        "Given to untrained workers"
+      ],
+      "answer": 0,
+      "why": "Avoidance is the strongest control.",
+      "remember": "Ground level beats height."
+    },
+    {
+      "id": "niosh-082",
+      "topic": "Height and confined spaces",
+      "difficulty": "medium",
+      "q": "A ladder should be:",
+      "options": [
+        "Balanced on boxes",
+        "Suitable, inspected, stable, and used as directed",
+        "Used with damaged rungs",
+        "Leaned at any angle"
+      ],
+      "answer": 1,
+      "why": "Ladder misuse causes falls.",
+      "remember": "Inspect, stabilise, climb safely."
+    },
+    {
+      "id": "niosh-083",
+      "topic": "Height and confined spaces",
+      "difficulty": "hard",
+      "q": "A harness system needs:",
+      "options": [
+        "Only a belt",
+        "No training",
+        "Correct fit, suitable anchor, inspection, and a rescue plan",
+        "A longer lanyard always"
+      ],
+      "answer": 2,
+      "why": "Fall arrest without rescue leaves a suspended worker at risk.",
+      "remember": "Harness plus rescue plan."
+    },
+    {
+      "id": "niosh-084",
+      "topic": "Height and confined spaces",
+      "difficulty": "medium",
+      "q": "Improvised platforms such as stacked crates are:",
+      "options": [
+        "Clever and approved",
+        "Safer than scaffolds",
+        "Fine for short jobs",
+        "Unsafe substitutes for proper access equipment"
+      ],
+      "answer": 3,
+      "why": "Improvisation lacks stability and guarding.",
+      "remember": "Proper access, no improvisation."
+    },
+    {
+      "id": "niosh-085",
+      "topic": "Height and confined spaces",
+      "difficulty": "easy",
+      "q": "A confined space can be dangerous because of:",
+      "options": [
+        "Hazardous atmosphere, engulfment, or difficult escape",
+        "Too much fresh air",
+        "Bright lighting",
+        "Wide exits"
+      ],
+      "answer": 0,
+      "why": "Confined spaces trap hazards and people.",
+      "remember": "Confined means controlled entry."
+    },
+    {
+      "id": "niosh-086",
+      "topic": "Height and confined spaces",
+      "difficulty": "hard",
+      "q": "Before confined-space entry, essential controls include:",
+      "options": [
+        "Entering alone quickly",
+        "Authorisation, atmosphere checks as required, attendant, and rescue plan",
+        "Holding your breath",
+        "Removing all barriers"
+      ],
+      "answer": 1,
+      "why": "Entry without controls can be fatal.",
+      "remember": "Permit, attendant, rescue."
+    },
+    {
+      "id": "niosh-087",
+      "topic": "Height and confined spaces",
+      "difficulty": "medium",
+      "q": "If a colleague collapses in a confined space, you should:",
+      "options": [
+        "Enter immediately without equipment",
+        "Wait and say nothing",
+        "Raise the alarm and follow the rescue plan, not rush in unprotected",
+        "Close the entrance"
+      ],
+      "answer": 2,
+      "why": "Unprotected rescue creates second victims.",
+      "remember": "Rescue by plan, not impulse."
+    },
+    {
+      "id": "niosh-088",
+      "topic": "Height and confined spaces",
+      "difficulty": "hard",
+      "q": "Weather matters for height work because wind and rain can:",
+      "options": [
+        "Improve balance",
+        "Make ladders safer",
+        "Remove fall risk",
+        "Reduce stability, grip, and visibility"
+      ],
+      "answer": 3,
+      "why": "Conditions change risk quickly.",
+      "remember": "Weather changes the risk."
+    },
+    {
+      "id": "niosh-089",
+      "topic": "Health and incident learning",
+      "difficulty": "easy",
+      "q": "A near miss is:",
+      "options": [
+        "An event that could have caused harm but did not",
+        "A successful shortcut",
+        "Only a paperwork term",
+        "Proof the system is perfect"
+      ],
+      "answer": 0,
+      "why": "Near misses warn before injury.",
+      "remember": "Near miss, free lesson."
+    },
+    {
+      "id": "niosh-090",
+      "topic": "Health and incident learning",
+      "difficulty": "medium",
+      "q": "Reporting near misses helps organisations:",
+      "options": [
+        "Punish reporters",
+        "Fix causes before someone is injured",
+        "Hide trends",
+        "Avoid training"
+      ],
+      "answer": 1,
+      "why": "Learning prevents recurrence.",
+      "remember": "Report, learn, prevent."
+    },
+    {
+      "id": "niosh-091",
+      "topic": "Health and incident learning",
+      "difficulty": "medium",
+      "q": "Long-term noise exposure can cause:",
+      "options": [
+        "Improved hearing",
+        "Only temporary annoyance in all cases",
+        "Permanent hearing damage",
+        "Eye strain"
+      ],
+      "answer": 2,
+      "why": "Noise harm can be irreversible.",
+      "remember": "Noise damage is permanent."
+    },
+    {
+      "id": "niosh-092",
+      "topic": "Health and incident learning",
+      "difficulty": "hard",
+      "q": "Dust controls matter because repeated inhalation can:",
+      "options": [
+        "Strengthen lungs",
+        "Replace ventilation",
+        "Affect only clothing",
+        "Damage lungs over time"
+      ],
+      "answer": 3,
+      "why": "Respiratory harm builds gradually.",
+      "remember": "Control dust at source."
+    },
+    {
+      "id": "niosh-093",
+      "topic": "Health and incident learning",
+      "difficulty": "easy",
+      "q": "In hot conditions, workers should follow guidance on:",
+      "options": [
+        "Rest, shade, fluids, and recognising heat illness signs",
+        "Working faster at midday",
+        "Skipping breaks",
+        "Wearing extra layers always"
+      ],
+      "answer": 0,
+      "why": "Heat management prevents illness.",
+      "remember": "Rest, shade, fluids."
+    },
+    {
+      "id": "niosh-094",
+      "topic": "Health and incident learning",
+      "difficulty": "medium",
+      "q": "Raising workload or stress concerns early helps because:",
+      "options": [
+        "Stress improves accuracy always",
+        "Adjustments can prevent harm to health and safety",
+        "Concerns must be hidden",
+        "Only physical hazards count"
+      ],
+      "answer": 1,
+      "why": "Psychosocial risk is real risk.",
+      "remember": "Mind health is safety too."
+    },
+    {
+      "id": "niosh-095",
+      "topic": "Health and incident learning",
+      "difficulty": "hard",
+      "q": "An incident investigation should focus mainly on:",
+      "options": [
+        "Finding one person to punish",
+        "Closing the file quickly",
+        "Causes and system fixes, not only blaming an individual",
+        "Hiding findings"
+      ],
+      "answer": 2,
+      "why": "System causes recur until fixed.",
+      "remember": "Fix causes, not just blame."
+    },
+    {
+      "id": "niosh-096",
+      "topic": "Health and incident learning",
+      "difficulty": "medium",
+      "q": "Health surveillance, where provided, helps by:",
+      "options": [
+        "Replacing controls",
+        "Punishing sick workers",
+        "Avoiding reporting",
+        "Detecting early effects of exposure so action can be taken"
+      ],
+      "answer": 3,
+      "why": "Early detection limits harm.",
+      "remember": "Detect early, act early."
+    },
+    {
+      "id": "niosh-097",
+      "topic": "Safety culture",
+      "difficulty": "medium",
+      "q": "Contractors working on site should:",
+      "options": [
+        "Be briefed on hazards, rules, and emergency arrangements before starting",
+        "Start immediately without briefing",
+        "Follow only their own rules regardless of site",
+        "Avoid reporting hazards"
+      ],
+      "answer": 0,
+      "why": "Coordination prevents interface risks.",
+      "remember": "Brief before work begins."
+    },
+    {
+      "id": "niosh-098",
+      "topic": "Risk assessment",
+      "difficulty": "medium",
+      "q": "A permit to work is used to:",
+      "options": [
+        "Replace all training",
+        "Authorise and control high-risk work with specified precautions",
+        "Speed up routine tasks",
+        "Record holidays"
+      ],
+      "answer": 1,
+      "why": "Permits formalise controls for hazardous work.",
+      "remember": "Permit means planned precautions."
+    },
+    {
+      "id": "niosh-099",
+      "topic": "Hazard identification",
+      "difficulty": "medium",
+      "q": "Safety signs should be:",
+      "options": [
+        "Ignored by experienced workers",
+        "Removed when inconvenient",
+        "Understood, visible, and followed, not treated as decoration",
+        "Replaced by guesswork"
+      ],
+      "answer": 2,
+      "why": "Signs communicate hazards and required actions.",
+      "remember": "Read the sign, follow the sign."
+    },
+    {
+      "id": "niosh-100",
+      "topic": "Health and incident learning",
+      "difficulty": "medium",
+      "q": "Fatigue at work increases risk because it:",
+      "options": [
+        "Improves concentration",
+        "Removes the need for breaks",
+        "Makes hazards disappear",
+        "Slows reaction and impairs judgement"
+      ],
+      "answer": 3,
+      "why": "Tired workers make more errors.",
+      "remember": "Fatigue impairs judgement."
+    }
+  ]
+}
