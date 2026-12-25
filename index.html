@@ -5012,5 +5012,70 @@ var n=0;var iv=setInterval(function(){tick();if(++n>40)clearInterval(iv);},500);
 if(window.MutationObserver)new MutationObserver(function(){moveTeachExam();}).observe(document.body,{childList:true,subtree:false});
 })();
 </script>
+
+<style id="samra-appshell-css">
+/* App shell 2026-12-25. Rules: Hallmark floor (no eyebrow/tracked caps added,
+   overflow-x clip, focus-visible kept, reduced-motion kept, transform/opacity
+   only), design-defaults (one idea per screen, numbers beside meaning),
+   eyebrow audit (no label+heading+subtext formula, divider rows),
+   misclick audit (48px+ targets, one nav, confirm-leave kept).
+   Phone: no page scroll. Each view is its own screen; only lists scroll inside. */
+@media (max-width:640px){
+ html,body{height:100dvh!important;overflow:hidden!important;overflow-x:clip!important;overscroll-behavior:none}
+ body{position:fixed!important;inset:0;width:100%}
+ #dc-shell{height:100dvh!important;overflow:hidden!important;position:relative}
+ .dc-view{height:100dvh!important;max-height:100dvh!important;overflow-y:auto!important;overscroll-behavior:contain;
+   -webkit-overflow-scrolling:touch;scrollbar-width:none;
+   padding-bottom:calc(88px + env(safe-area-inset-bottom))!important;box-sizing:border-box}
+ .dc-view::-webkit-scrollbar{display:none}
+ /* Today fits one screen: guide, title, promise, Start, AbuWordle */
+ #dc-today{display:flex!important;flex-direction:column;justify-content:center;overflow-y:hidden!important;
+   padding-top:calc(8px + env(safe-area-inset-top))!important;gap:12px}
+ #dc-today[hidden]{display:none!important}
+ #dc-today-hero{transform:scale(.6);transform-origin:center bottom;margin:-34px 0 -30px}
+ #dc-today-heading{font-size:clamp(38px,11vw,48px)!important;line-height:1.02!important;margin:0!important}
+ .dc-byline{margin:0!important;font-size:14px!important}
+ .dc-today-promise{font-size:clamp(20px,5.6vw,24px)!important;margin:4px 0 0!important;line-height:1.15}
+ .dc-today-stations,.dc-home-zone-label{display:none!important}
+ .dc-today-topic{margin:2px 0 6px!important}
+ #dc-start-today{min-height:72px!important;width:100%}
+ #dc-abu-card{min-height:92px!important;width:100%}
+ .dc-home-zone,.dc-home-row{width:100%}
+ /* Station / game root: own screen, internal scroll only */
+ #root{height:100dvh!important;max-height:100dvh;overflow-y:auto!important;overscroll-behavior:contain;scrollbar-width:none}
+ #root::-webkit-scrollbar{display:none}
+ /* Teach / Exam panels: full screen sheet, internal scroll */
+ .st-panel{height:100dvh!important;max-height:100dvh!important;overflow-y:auto!important;overscroll-behavior:contain;
+   padding-bottom:calc(20px + env(safe-area-inset-bottom))!important;box-sizing:border-box}
+ /* One bottom nav, safe area, 56px targets */
+ #dc-nav{position:fixed!important;left:10px;right:10px;bottom:calc(8px + env(safe-area-inset-bottom));
+   height:64px!important;z-index:9999}
+ #dc-nav button{min-height:56px!important}
+ /* Library: divider rows already; compact so more fits, list scrolls inside */
+ #dc-topic-list>*{min-height:56px}
+ /* Settings clear of notch */
+ #dc-settings-btn{top:calc(8px + env(safe-area-inset-top))!important;min-width:48px;min-height:48px}
+}
+@media (prefers-reduced-motion:reduce){
+ #dc-today-hero{transform:scale(.6)}
+}
+</style>
+<script id="samra-appshell-js">
+(function(){
+ if(innerWidth>640)return;
+ /* Planet/constellation chips: 28px targets over hero = misclick + eyebrow
+    clutter on phone. Soul stays in starfield/guides; chips return on laptop. */
+ var names=/(VENUS|JUPITER|MARS|SATURN|NEPTUNE|ORION|CASSIOPEIA|URSA MAJOR|SCORPIUS|LYRA)/;
+ function sweep(){
+   document.querySelectorAll('button').forEach(function(b){
+     if(names.test((b.textContent||'').trim())){b.style.display='none';b.setAttribute('aria-hidden','true');b.tabIndex=-1;}
+   });
+   /* No page scroll ever: reset any stray window scroll */
+   if(scrollY)scrollTo(0,0);
+ }
+ sweep();setInterval(sweep,800);
+ addEventListener('scroll',function(){if(scrollY)scrollTo(0,0)},{passive:true});
+})();
+</script>
 </body>
 </html>
