@@ -5231,5 +5231,277 @@ if(window.MutationObserver){
 }
 })();
 </script>
+<style id="samra-iphone-fit-css">
+/* iPhone fit 2026-12-25. Audit vs Hallmark (no eyebrows/tracked caps added,
+   overflow-x clip, focus-visible, reduced-motion), Impeccable adapt/audit
+   (44pt targets, safe areas, one-screen Operate surfaces, verify rendered),
+   frontend-design (no label+heading+subtext formula, no card-per-row),
+   alive-game (soul kept: starfield/guides/animation; depth behind tap),
+   eyebrow audit (divider/compact rows, purposeful labels only).
+   Before: Library scroll 2249px, Teach 1664, Cast 1760, Abu 152, station
+   1467 total with Quit/header off-screen. Everything was ~1.3x iOS scale. */
+@media (max-width:640px){
+ /* iOS tab bar, not giant pill */
+ #dc-nav{width:auto!important;height:60px!important;border-radius:22px!important;padding:5px!important;left:12px!important;right:12px!important}
+ #dc-nav button{min-height:48px!important;font-size:12.5px!important;border-radius:16px!important;padding:6px 2px!important}
+ #dc-nav button[aria-current="page"]{border-radius:16px!important}
+ .dc-view{padding-left:16px!important;padding-right:16px!important;padding-top:calc(10px + env(safe-area-inset-top))!important;padding-bottom:calc(84px + env(safe-area-inset-bottom))!important}
+ .dc-page-head h1,#dc-library-heading,#dc-characters-heading{font-size:30px!important;line-height:1.1!important;margin:2px 0 4px!important}
+ .dc-page-head p{font-size:15px!important;line-height:1.35!important;margin:0 0 10px!important}
+ #dc-settings-btn{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important}
+ /* Today: iOS scale, balanced one screen */
+ #dc-today{gap:10px!important;justify-content:center!important}
+ #dc-today-hero{transform:scale(.52)!important;margin:-42px 0 -38px!important}
+ #dc-today-heading{font-size:clamp(34px,9.5vw,40px)!important}
+ .dc-today-promise{font-size:20px!important}
+ #dc-start-today{min-height:58px!important;font-size:18px!important;border-radius:18px!important}
+ #dc-abu-card{min-height:78px!important;border-radius:18px!important;padding:12px 16px!important}
+ /* Segmented control (iOS pattern) replaces group-heading scroll */
+ .sm-seg{display:flex;background:rgba(255,255,255,.08);border:1px solid rgba(174,246,207,.25);border-radius:12px;padding:3px;margin:0 0 12px}
+ .sm-seg button{flex:1;min-height:38px!important;border:0;border-radius:9px;background:transparent;color:#cfe3d6;font:600 15px system-ui;cursor:pointer}
+ .sm-seg button[aria-selected="true"]{background:#aef6cf;color:#07111f}
+ /* Library: compact grouped rows; interests = 2-col grid, all fit */
+ .lib-group,.st-group{display:none!important}
+ .lib-row{min-height:52px!important;padding:8px 12px!important;margin:0 0 6px!important;border-radius:14px!important;gap:8px!important}
+ .lib-row b{font-size:16px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .lib-row small{font-size:12.5px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .lib-pill{min-height:38px!important;padding:6px 12px!important;font-size:13px!important}
+ #dc-topic-list.sm-int{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ #dc-topic-list.sm-int .lib-row{flex-direction:column;align-items:stretch;min-height:86px!important;margin:0!important}
+ #dc-topic-list.sm-int .lib-row b{white-space:normal;font-size:15px!important}
+ #dc-topic-list.sm-int .lib-pill{align-self:flex-start}
+ /* Teach / Exam home: same */
+ #st-panel{padding:calc(12px + env(safe-area-inset-top)) 16px calc(88px + env(safe-area-inset-bottom))!important}
+ #st-panel .st-top h1{font-size:26px!important;margin:2px 0!important}
+ #st-panel .st-lede{font-size:14.5px!important;line-height:1.35!important;margin:0 0 10px!important}
+ #st-panel .st-row{min-height:50px!important;padding:7px 2px!important;gap:10px!important}
+ #st-panel .st-row b{font-size:16px!important}
+ #st-panel .st-row small{font-size:12.5px!important}
+ #st-panel .st-num{font-size:14px!important}
+ #st-panel .st-meta{font-size:13px!important}
+ #st-panel .st-wrap.sm-int{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+ #st-panel .st-wrap.sm-int>*:not(.st-row){grid-column:1/-1}
+ #st-panel .st-wrap.sm-int .st-row{flex-direction:column;align-items:flex-start;justify-content:center;border:1px solid rgba(174,246,207,.25);border-radius:14px;padding:10px 12px!important;min-height:74px!important;background:#101736}
+ #st-panel .st-wrap.sm-int .st-num{display:none}
+ /* Lesson / exam question: one screen */
+ #st-panel .st-q{font-size:19px!important;padding:12px 14px!important;margin:8px 0 10px!important}
+ #st-panel .st-opt{min-height:50px!important;padding:10px 12px!important;font-size:16px!important;margin-bottom:7px!important}
+ #st-panel .st-fb{font-size:15px!important;padding:11px 13px!important}
+ #st-panel .st-scene svg{max-height:168px!important}
+ #st-panel .st-step h2{font-size:22px!important}
+ #st-panel .st-point{min-height:50px!important;padding:10px 12px!important;font-size:15.5px!important}
+ #st-panel .st-nextbar{bottom:84px!important}
+ /* Cast: preview strip + 4-col grids, fits */
+ .dc-char-preview{gap:8px!important;margin:0 0 4px!important}
+ .dc-char-stage{padding:8px!important;border-radius:16px!important}
+ .dc-char-stage canvas{max-height:62px!important;width:auto!important}
+ .dc-char-stage b{font-size:16px!important}
+ .dc-char-stage span{font-size:12px!important}
+ .dc-char-quote{display:none!important}
+ .dc-char-heading{font-size:20px!important;margin:14px 0 2px!important}
+ .dc-char-note{font-size:13px!important;margin:0 0 8px!important}
+ #dc-cast-grid{grid-template-columns:repeat(4,1fr)!important;gap:8px!important}
+ .dc-cast-card{min-height:80px!important;padding:8px 4px!important;border-radius:14px!important;font-size:13px!important}
+ .dc-cast-card canvas{max-height:38px!important;width:auto!important}
+ .dc-cast-role{display:none!important}
+ .dc-char-note{display:none!important}
+ .dc-cast-mechanic{display:none!important}
+ #dc-species-grid{grid-template-columns:repeat(4,1fr)!important;gap:8px!important}
+ .dc-species-card{min-height:66px!important;padding:6px 4px!important;border-radius:14px!important;font-size:12.5px!important}
+ .dc-species-card canvas{max-height:38px!important;width:auto!important}
+ .dc-outfit-row,.dc-accessory-row{gap:8px!important}
+ .dc-outfit-row button,.dc-accessory-row button{min-height:42px!important;padding:8px 12px!important}
+ /* AbuWordle: board + keyboard fit, nav hidden (was over keyboard) */
+ body.sm-abu #dc-nav{display:none!important}
+ #dc-abuwordle{padding-bottom:calc(12px + env(safe-area-inset-bottom))!important}
+ #dc-abuwordle-heading{font-size:26px!important;margin:4px 0!important}
+ /* Station: whole run screen fits, header/Quit visible */
+ #root section{padding:8px 14px 14px!important}
+ #root .dc-station-head{min-height:44px}
+ #root .dc-station-timer{margin-top:4px!important}
+ #root .dc-station-route{height:42px!important;margin-top:6px!important}
+ #root article{padding:14px!important;margin-top:8px!important;border-radius:18px!important}
+ .sl-res{display:flex!important;flex-wrap:wrap;gap:4px 12px;font-size:13px!important}
+ .sl-msg{font-size:13px!important;margin:4px 0!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .sl-actions{display:flex!important;gap:8px}
+ .sl-actions button{flex:1;min-height:44px!important;font-size:13px!important;padding:8px!important}
+ /* Settings: compact grouped rows */
+ #dc-settings-panel{padding:16px!important}
+ #dc-settings-panel h2{font-size:22px!important}
+}
+@media (max-width:640px){
+ .aw-head{margin:0!important}
+ .aw-back{min-height:44px!important;margin:0 0 6px!important}
+ .aw-how{display:none!important}
+ .aw-clue{font-size:16px!important;margin:4px 0 2px!important}
+ .aw-meta{font-size:13px!important;margin:0 0 8px!important}
+ .aw-board{gap:5px!important}
+ .aw-row{gap:5px!important}
+ .aw-tile{width:48px!important;height:48px!important;font-size:22px!important}
+ [class*="aw-key"]{min-height:48px!important;height:48px!important}
+ #root .v10-scene{padding:10px 12px!important}
+ #root .v10-scene svg,#root .v10-scene canvas{max-height:64px!important}
+ #root article h1{font-size:20px!important;margin-top:8px!important}
+ #root article>p{font-size:17px!important;margin-top:4px!important}
+ #root .dc-whattodo{padding:8px 12px!important;font-size:14.5px!important;margin-top:8px!important}
+ #dc-settings-dialog{padding:0!important}
+}
+@media (max-width:640px){
+ #root .v10-scene svg{height:40px!important}
+ #root .v10-castline{font-size:13.5px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin:2px 0!important}
+ #root .v10-bars{margin:2px 0!important}
+ #root .v10-posture{display:grid!important;grid-template-columns:repeat(3,1fr);gap:6px;align-items:stretch}
+ #root .v10-posture span{grid-column:1/-1;font-size:11px!important}
+ #root .v10-posture button{min-height:44px!important;padding:6px 4px!important;font-size:12.5px!important;border-radius:12px!important}
+ #root .v13-sprite{height:48px!important;width:auto!important}
+ #root section>div.tile{display:none!important} /* guide tile repeats scene castline */
+}
+@media (max-width:640px){
+ .sl-actions{display:flex!important;flex-direction:row!important;gap:8px!important}
+ .sl-actions button{flex:1 1 0!important;width:auto!important;min-height:44px!important}
+ .sl-res{gap:2px 14px!important}
+ #root article>div:last-of-type{margin-top:8px!important}
+}
+@media (max-width:640px) and (max-height:760px){
+ #root .dc-station-route{display:none!important} /* loop route above repeats it */
+ #root .v10-scene svg{height:28px!important}
+ .sl-msg{display:none!important}
+ #dc-today-hero{transform:scale(.44)!important;margin:-52px 0 -46px!important}
+ .aw-tile{width:44px!important;height:44px!important}
+}
+@media (max-width:640px){
+ #root .dc-station-route{display:none!important}
+ .sl-msg{display:none!important}
+ .sl-res{font-size:12.5px!important}
+ #root .v10-castline{display:none!important}
+ #root .v10-posture span{display:none!important}
+ #root .v10-scene svg{height:34px!important}
+ #root article input{min-height:50px!important;font-size:17px!important}
+ #root article button{min-height:46px!important}
+}
+@media (max-width:640px){
+ .sl-res>*:last-child{display:none!important}
+ .sl-actions button{font-size:12px!important;padding:6px!important}
+ #root .v13-sprite{height:36px!important}
+ #root article{padding:12px!important}
+}
+@media (max-width:640px) and (max-height:760px){
+ #root article h1{display:none!important}
+ #root .dc-whattodo{display:none!important}
+ #root .v10-scene svg{display:none!important}
+}
+@media (max-width:640px){
+ .dc-settings-panel{padding:14px 16px!important;border-radius:22px!important}
+ .dc-settings-head{margin:0 0 6px!important}
+ .dc-control-row,.dc-slider-row{padding:9px 0!important;min-height:0!important}
+ .dc-control-copy b,.dc-control-copy strong{font-size:16px!important}
+ .dc-control-copy p,.dc-control-copy span{font-size:13px!important}
+ .dc-segmented{min-height:40px!important}
+ .dc-segmented button{min-height:38px!important;font-size:13.5px!important;padding:6px 8px!important}
+ .dc-settings-group{font-size:15px!important;margin:16px 0 2px!important;padding:0!important}
+ .dc-switch{min-height:32px!important;height:32px!important}
+ #root section{padding-bottom:8px!important}
+}
+@media (max-width:640px){
+ #dc-nav{transform:none!important;margin:0!important}
+ .dc-view{padding-bottom:calc(76px + env(safe-area-inset-bottom))!important}
+ #st-panel{padding-bottom:calc(80px + env(safe-area-inset-bottom))!important}
+}
+@media (max-width:640px){
+ #dc-topic-list.sm-int .lib-row{flex-direction:row;align-items:center;min-height:56px!important;padding:8px 10px!important}
+ #dc-topic-list.sm-int .lib-row small{display:none!important}
+ #dc-topic-list.sm-int .lib-pill{min-height:36px!important;padding:5px 10px!important}
+ #st-panel .st-wrap.sm-int .st-row{min-height:56px!important;padding:8px 10px!important;justify-content:center}
+ #st-panel .st-wrap.sm-int .st-row small{display:none!important}
+ #st-panel .st-wrap.sm-int .st-row b{font-size:15px!important}
+ .dc-page-head p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+}
+@media (max-width:640px){
+ #st-panel .st-wrap.sm-int .st-row{flex-direction:row;align-items:center;justify-content:space-between;min-height:52px!important}
+ #st-panel .st-note{font-size:12px!important;margin:8px 0 0!important}
+ .lib-row{min-height:50px!important;margin-bottom:5px!important}
+ .sm-seg{margin-bottom:10px!important}
+}
+@media (max-width:640px){#dc-topic-list{gap:0!important}.dc-shell-status:empty{display:none!important}}
+@media (max-width:640px){#dc-today-hero{transform:scale(.66)!important;margin:-30px 0 -26px!important}}
+</style>
+<script id="samra-iphone-fit-js">(function(){
+"use strict";
+if(innerWidth>640)return;
+function seg(onPick){
+ var s=document.createElement('div');s.className='sm-seg';s.setAttribute('role','tablist');
+ s.innerHTML='<button role="tab" aria-selected="true" data-g="study">Study &amp; work</button><button role="tab" aria-selected="false" data-g="int">Your interests</button>';
+ s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  s.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+  onPick(b.dataset.g)});
+ return s;
+}
+function tagGroups(container,rowSel,headSel){
+ var g='study';
+ container.querySelectorAll(rowSel+','+headSel).forEach(function(el){
+  if(el.matches(headSel)){if(/interest/i.test(el.textContent))g='int';return}
+  el.dataset.smGroup=g});
+}
+function applyFilter(container,rowSel,g){
+ container.querySelectorAll(rowSel).forEach(function(el){
+  el.style.display=(el.dataset.smGroup===g)?'':'none'});
+ container.classList.toggle('sm-int',g==='int');
+}
+/* Library */
+function library(){
+ var list=document.getElementById('dc-topic-list');
+ if(!list||list.dataset.smSeg||!list.querySelector('[data-lib-pack]'))return;
+ list.dataset.smSeg='1';
+ tagGroups(list,'.lib-row','.lib-group');
+ var s=seg(function(g){applyFilter(list,'.lib-row',g)});
+ list.parentNode.insertBefore(s,list);
+ applyFilter(list,'.lib-row','study');
+}
+/* Teach / Exam panel (re-renders: re-check on mutation) */
+function panel(){
+ var wrap=document.querySelector('#st-panel .st-wrap');
+ if(!wrap||wrap.querySelector('.sm-seg')||!wrap.querySelector('.st-group'))return;
+ tagGroups(wrap,'.st-row','.st-group');
+ var s=seg(function(g){applyFilter(wrap,'.st-row',g)});
+ var firstRow=wrap.querySelector('.st-row,.st-group');
+ wrap.insertBefore(s,firstRow);
+ applyFilter(wrap,'.st-row','study');
+}
+/* Hide bottom nav while AbuWordle open (keyboard owns bottom) */
+function abu(){
+ var a=document.getElementById('dc-abuwordle');
+ document.body.classList.toggle('sm-abu',!!(a&&!a.hidden));
+}
+var lastArt='';
+function stationTop(){var r=document.getElementById('root');if(!r||r.hidden)return;
+ var a=r.querySelector('article');if(!a)return;
+ var key=(r.querySelector('.dc-station-count')||{}).textContent||'';
+ if(key&&key!==lastArt){lastArt=key;r.scrollTop=0}}
+
+/* Cast: Sidekick | Animal | Style tabs, preview always visible */
+function cast(){
+ var view=document.getElementById('dc-characters');
+ if(!view||view.querySelector('.sm-seg')||!view.querySelector('.dc-cast-grid'))return;
+ var heads=[...view.querySelectorAll('.dc-char-heading')];
+ if(heads.length<3)return;
+ var groups=[[],[],[]];var gi=-1;
+ [...view.children].forEach(function(el){
+  if(el.classList.contains('dc-char-heading')){gi=Math.min(gi+1,2);el.style.display='none';return}
+  if(gi<0||el.classList.contains('dc-char-actions')||el.classList.contains('dc-shell-status'))return;
+  groups[gi].push(el)});
+ var s=document.createElement('div');s.className='sm-seg';s.setAttribute('role','tablist');
+ s.innerHTML='<button role="tab" aria-selected="true" data-g="0">Sidekick</button><button role="tab" aria-selected="false" data-g="1">Animal</button><button role="tab" aria-selected="false" data-g="2">Style</button>';
+ function pick(g){groups.forEach(function(gr,i){gr.forEach(function(el){el.style.display=i===g?'':'none'})})}
+ s.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+  s.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+  pick(+b.dataset.g)});
+ view.querySelector('.dc-char-preview').after(s);
+ pick(0);
+}
+function tick(){library();panel();abu();stationTop();cast()}
+tick();setInterval(tick,500);
+new MutationObserver(tick).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
+})();
+</script>
 </body>
 </html>
