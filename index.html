@@ -4436,8 +4436,324 @@ if (reduced){
  window.addEventListener('resize',heroState);heroState();setInterval(heroState,800);
 })();
 </script>
+<script id="samra-engine">
+/* Samra combo engine — clean underneath, soul untouched.
+   Pure state + catalogue. No DOM reads in the engine; the adapter at the
+   bottom is the only part that touches the page, and it renders with the
+   existing samra-loop-css classes so the template looks identical. */
+(function () {
+  "use strict";
+
+  /* ---------- Catalogue: single source for Library / Teach / Exam ---------- */
+  var PACKS = [
+    ["finance","Finance & FMVA","Mizan",150,12,"study"],
+    ["pharma","Pharma Clinical","Hakim",150,12,"study"],
+    ["healthcare","Healthcare Management","Hakim",100,12,"study"],
+    ["public-health","Saudi Public Health","Atlas",100,12,"study"],
+    ["spl","SPL Commercial","Saqr",100,12,"study"],
+    ["philosophy","Philosophy","Qalam",100,12,"study"],
+    ["ai","AI Agents","Jisr",100,12,"study"],
+    ["sci-fi-cinema","Sci-fi Cinema","Saqr",100,12,"interests"],
+    ["space","Space","Atlas",50,8,"interests"],
+    ["history","History","Qalam",50,8,"interests"],
+    ["gaming","Gaming","Jisr",50,8,"interests"],
+    ["cars","Cars","Mizan",50,8,"interests"],
+    ["watches","Watches","Mizan",50,8,"interests"],
+    ["music","Music","Qalam",50,8,"interests"],
+    ["pokemon-cards","Pokémon Cards","Suhail",50,8,"interests"],
+    ["nutrition","Nutrition","Hakim",50,8,"interests"],
+    ["workout","Working Out","Hakim",50,8,"interests"],
+    ["sports","Sports","Saqr",50,8,"interests"],
+    ["football","Football","Saqr",50,8,"interests"],
+    ["padel","Padel","Saqr",50,8,"interests"],
+    ["tennis","Tennis","Saqr",50,8,"interests"],
+    ["food","Food","Atlas",50,8,"interests"],
+    ["general-knowledge","General Knowledge","Suhail",50,8,"interests"]
+  ];
+  window.SamraCatalogue = {
+    packs: PACKS.map(function (p) {
+      return { id: p[0], title: p[1], guide: p[2], questions: p[3], lessons: p[4], shelf: p[5],
+               modes: ["learn", "test", "play"], bank: "bank/" + p[0] + ".json" };
+    }),
+    totals: function () {
+      return this.packs.reduce(function (a, p) {
+        a.packs++; a.questions += p.questions; a.lessons += p.lessons; return a;
+      }, { packs: 0, questions: 0, lessons: 0 });
+    }
+  };
+
+  /* ---------- Engine: pure reducer, testable without a page ---------- */
+  function fresh() {
+    return { brass: 10, rival: 0, light: 3,
+      nodes: [null,null,null,null,null,null,null], outcomes: {},
+      choice2: null, echoDone: false, echoMsg: "", ability: "ready",
+      saved: false, stolen: 0, firstWrong: {},
+      msg: "Mizan is watching your brass. Wrong answers feed him.",
+      msgKind: "", rescue: "Guide rescue" };
+  }
+  function steal(s, n) { n = Math.min(n, s.brass); s.brass -= n; s.rival += n; s.stolen += n; return n; }
+
+  function reduce(s, ev) {
+    switch (ev.type) {
+      case "reset": return fresh();
+      case "rescue-name": if (ev.name) s.rescue = ev.name; return s;
+      case "choice2": s.choice2 = ev.text; return s;
+      case "ability-toggle":
+        if (s.ability === "ready") { s.ability = "armed";
+          s.msg = '<span class="save">' + s.rescue + ' armed.</span> If this station goes wrong, Mizan gets nothing and no star cracks.'; s.msgKind = "saved"; }
+        else if (s.ability === "armed") { s.ability = "ready";
+          s.msg = s.rescue + " stood down. It is still ready, once this run."; s.msgKind = ""; }
+        return s;
+      case "first-wrong": {
+        var n = ev.station;
+        if (!n || s.outcomes[n] || s.firstWrong[n]) return s;
+        s.firstWrong[n] = true;
+        if (s.ability === "armed") {
+          s.msg = '<span class="save">Mizan reached for your brass.</span> ' + s.rescue + ' is holding him off. One try left.'; s.msgKind = "saved";
+        } else {
+          s.msg = '<span class="steal">Wrong. Mizan snatched ' + steal(s, 1) + ' brass</span> and is circling for more. One try left.'; s.msgKind = "steal";
+        }
+        return s;
+      }
+      case "outcome": {
+        var st = ev.station, out = ev.outcome;
+        if (s.outcomes[st]) return s;
+        s.outcomes[st] = out;
+        if (st === 2 && !s.choice2) s.choice2 = "your station 2 answer";
+        var armed = s.ability === "armed";
+        if (out === "correct") {
+          s.brass += 2; s.nodes[st-1] = "lit";
+          if (armed) { s.ability = "ready";
+            s.msg = '<span class="gain">Clean station. +2 brass.</span> ' + s.rescue + ' was not needed, so it stays ready.'; }
+          else s.msg = '<span class="gain">Clean station. +2 brass.</span> Mizan gets nothing.';
+          s.msgKind = "gain";
+        } else if (armed) {
+          s.ability = "used"; s.saved = true; s.nodes[st-1] = "saved";
+          s.msg = '<span class="save">✧ ' + s.rescue + ' saved you.</span> Mizan reached for your brass and came up empty. No star cracked.';
+          s.msgKind = "saved";
+        } else if (out === "partly") {
+          s.msg = '<span class="steal">Mizan snatched ' + steal(s, 1) + ' brass</span> while you were close. The route node dims.';
+          s.nodes[st-1] = "half"; s.msgKind = "steal";
+        } else {
+          var already = s.firstWrong[st] ? 1 : 0;
+          var got = steal(s, Math.max(0, 3 - already));
+          s.light = Math.max(0, s.light - 1); s.nodes[st-1] = "scar";
+          s.msg = '<span class="steal">Mizan stole ' + (got + already) + ' brass.</span> A star cracks, your guide dims, and the route keeps the scar.';
+          s.msgKind = "steal";
+        }
+        return s;
+      }
+      case "echo": {
+        if (ev.station !== 5 || s.echoDone) return s;
+        s.echoDone = true;
+        var choice = s.choice2 || "your station 2 answer";
+        if (s.outcomes[2] === "correct") { s.brass += 2;
+          s.echoMsg = 'Echo: at station 2 you chose “' + choice + '” and it held. <span class="gain">+2 brass</span> arrives here, at station 5.'; }
+        else if (s.outcomes[2]) {
+          s.echoMsg = 'Echo: at station 2 you chose “' + choice + '” and it cost you. Mizan remembered. <span class="steal">He takes ' + steal(s, 1) + ' more brass</span> here, at station 5.'; }
+        else s.echoMsg = 'Echo: at station 2 you chose “' + choice + '”. Station 5 is where it lands.';
+        s.msg = s.echoMsg; s.msgKind = "echo";
+        return s;
+      }
+    }
+    return s;
+  }
+
+  var KEY = "samra-loop-v1", S = fresh(), listeners = [];
+  try { var saved = sessionStorage.getItem(KEY);
+    if (saved) { var p = JSON.parse(saved); if (p && p.nodes) S = p; } } catch (e) {}
+  function dispatch(ev) {
+    S = reduce(S, ev);
+    try { sessionStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+    listeners.forEach(function (fn) { fn(S, ev); });
+    return S;
+  }
+  window.SamraEngine = {
+    get state() { return S; },
+    dispatch: dispatch,
+    subscribe: function (fn) { listeners.push(fn); },
+    fresh: fresh, reduce: reduce,
+    shareText: function () {
+      var glyph = { lit: "✦", half: "◐", scar: "✕", saved: "✧" };
+      var route = S.nodes.map(function (nd) { return nd ? glyph[nd] : "·"; }).join(" ");
+      return "Samra Nights · tonight's route\n" + route +
+        "\nBrass kept " + S.brass + " · Mizan stole " + S.stolen +
+        (S.saved ? " · " + S.rescue + " saved me once" : "") +
+        "\nNo answers. Just the scars.";
+    }
+  };
+
+  /* ---------- Adapter: thin DOM layer, same HUD/classes as before ---------- */
+  var predict = { station: 0, stage: 0, clue: "" }, lastSig = "", rendering = false;
+  function stationNo() {
+    var el = document.querySelector(".dc-station-count");
+    if (el) { var m = el.textContent.match(/(\d+)\s*\/\s*7/); if (m) return +m[1]; }
+    var h = document.querySelector(".app-bar");
+    if (h) { var m2 = h.textContent.match(/Station\s+(\d+)\s+of\s+7/); if (m2) return +m2[1]; }
+    return 0;
+  }
+  function rootText() { var r = document.getElementById("root"); return r ? r.innerText : ""; }
+  function feedbackPresent() {
+    return !!document.querySelector('#root button[aria-label="Next station"],#root button[aria-label="See results"]');
+  }
+  function outcomeOf() {
+    var t = rootText();
+    if (/:\s*not correct/i.test(t) || /\bNot correct\./.test(t)) return "wrong";
+    if (/partly correct/i.test(t)) return "partly";
+    if (/:\s*correct/i.test(t) || /\bCorrect\./.test(t)) return "correct";
+    return null;
+  }
+  function starsHtml() {
+    var out = "";
+    for (var i = 0; i < 3; i++) out += '<span class="' + (i < S.light ? "" : "cracked") + '" aria-hidden="true">★</span>';
+    return out;
+  }
+  function nodesHtml(now) {
+    var glyph = { lit: "✦", half: "◐", scar: "✕", saved: "✧" };
+    return S.nodes.map(function (nd, i) {
+      return '<span class="sl-node ' + (nd || "") + (now === i + 1 ? " now" : "") +
+        '" title="Station ' + (i + 1) + (nd ? ": " + nd : ": not played") + '">' +
+        (nd ? glyph[nd] : (i + 1)) + "</span>";
+    }).join("");
+  }
+  function loopHtml(n) {
+    var armed = S.ability === "armed", used = S.ability === "used";
+    var abilityLabel = used ? S.rescue + " used" : armed ? S.rescue + " armed for this station"
+      : "Use " + S.rescue + " (once this run)";
+    var predictHtml = "";
+    if (!feedbackPresent()) {
+      if (predict.station !== n || predict.stage === 0)
+        predictHtml = '<button type="button" id="sl-predict">Predict first, then reveal a clue</button>';
+      else if (predict.stage === 1)
+        predictHtml = '<button type="button" id="sl-reveal">I have a guess. Reveal the clue</button>';
+    }
+    var clueHtml = "";
+    if (predict.station === n && predict.stage === 1 && !feedbackPresent())
+      clueHtml = '<p class="sl-clue">Say your guess in your head first. What would make it wrong? Then reveal the clue. You stay in the run.</p>';
+    if (predict.station === n && predict.stage === 2 && predict.clue)
+      clueHtml = '<p class="sl-clue">' + predict.clue + "</p>";
+    return '<div class="sl-res" role="status" aria-label="Run resources">'
+      + '<span class="sl-r">Light <span class="sl-stars">' + starsHtml() + '</span><b>' + S.light + "/3</b></span>"
+      + '<span class="sl-r">Your brass <b>' + S.brass + "</b></span>"
+      + '<span class="sl-r">Mizan\'s brass <b>' + S.rival + "</b></span>"
+      + '<span class="sl-r">Route <span class="sl-route">' + nodesHtml(n) + "</span></span></div>"
+      + '<p class="sl-msg" aria-live="polite">' + S.msg + "</p>"
+      + clueHtml
+      + '<div class="sl-actions"><button type="button" id="sl-ability" class="' + (armed ? "armed" : "") + '" '
+      + (used || feedbackPresent() ? "disabled" : "") + ' aria-pressed="' + armed + '">' + abilityLabel + "</button>"
+      + predictHtml + "</div>";
+  }
+  function bindLoop(n) {
+    var ab = document.getElementById("sl-ability");
+    if (ab) ab.addEventListener("click", function () { dispatch({ type: "ability-toggle" }); lastSig = ""; render(); });
+    var pr = document.getElementById("sl-predict");
+    if (pr) pr.addEventListener("click", function () { predict = { station: n, stage: 1, clue: "" }; lastSig = ""; render(); });
+    var rv = document.getElementById("sl-reveal");
+    if (rv) rv.addEventListener("click", function () {
+      var hintBtn = document.querySelector('#root button[aria-label="Show hint"]');
+      if (hintBtn && !/^Think:/.test(hintBtn.textContent.trim())) hintBtn.click();
+      setTimeout(function () {
+        var hb = document.querySelector('#root button[aria-label="Show hint"]');
+        var clue = hb ? hb.textContent.trim() : "";
+        if (clue && clue !== "Hint") predict.clue = "Clue: " + clue.replace(/^Think:\s*/, "") + " Now commit to your guess.";
+        else {
+          var m = rootText().match(/WHAT TO DO\s*\n([^\n]+)/);
+          predict.clue = "Clue: " + (m ? m[1] : "Read the question once more, slowly.") +
+            " Cross out the answer that only sounds right. Then commit.";
+        }
+        predict.stage = 2; lastSig = ""; render();
+      }, 350);
+    });
+  }
+  function renderScar() {
+    var copyBtn = document.querySelector('#root button[aria-label="Copy result grid"]');
+    if (!copyBtn) return false;
+    if (document.getElementById("samra-scar")) return true;
+    var host = copyBtn.closest("section") || copyBtn.parentElement;
+    var div = document.createElement("div"); div.id = "samra-scar";
+    div.innerHTML = "<p>Your scar map. Spoiler-free: the route, the thefts, the save. No answers.</p>"
+      + '<div class="sl-scar-route">' + nodesHtml(0) + "</div>"
+      + "<p>Brass kept <b>" + S.brass + "</b> · Mizan stole <b>" + S.stolen + "</b>"
+      + (S.saved ? " · " + S.rescue + " saved you once" : "") + "</p>"
+      + '<textarea id="sl-share-text" rows="4" readonly aria-label="Spoiler-free scar map share text"></textarea>'
+      + '<div style="margin-top:10px"><button type="button" id="sl-copy-scar">Copy scar map</button> <span id="sl-copy-status" aria-live="polite"></span></div>';
+    if (host.parentNode) host.parentNode.insertBefore(div, host.nextSibling); else host.appendChild(div);
+    var ta = div.querySelector("#sl-share-text"); ta.value = window.SamraEngine.shareText();
+    div.querySelector("#sl-copy-scar").addEventListener("click", function () {
+      var status = div.querySelector("#sl-copy-status");
+      function done() { status.textContent = "Copied. Paste it anywhere."; }
+      if (navigator.clipboard && navigator.clipboard.writeText)
+        navigator.clipboard.writeText(ta.value).then(done, function () { ta.select(); document.execCommand("copy"); done(); });
+      else { ta.select(); document.execCommand("copy"); done(); }
+    });
+    return true;
+  }
+  function render() {
+    if (rendering) return; rendering = true;
+    try {
+      var n = stationNo();
+      if (renderScar() && !n) return;
+      if (!n) return;
+      var rm = rootText().match(/([A-Z][a-z]+ Rescue)\s+live/);
+      if (rm) dispatch({ type: "rescue-name", name: rm[1] });
+      if (!feedbackPresent() && /One try left/.test(rootText()))
+        dispatch({ type: "first-wrong", station: n });
+      if (feedbackPresent()) { var out = outcomeOf(); if (out) dispatch({ type: "outcome", station: n, outcome: out }); }
+      if (!feedbackPresent()) dispatch({ type: "echo", station: n });
+      document.body.classList.toggle("samra-guide-dim",
+        S.nodes[n - 1] === "scar" && feedbackPresent());
+      var quit = document.querySelector('#root button[aria-label="Quit run"]');
+      if (!quit) return;
+      var section = quit.closest("section"); if (!section) return;
+      var bar = document.getElementById("samra-loop");
+      if (!bar || bar.nextSibling !== section) {
+        if (!bar) { bar = document.createElement("div"); bar.id = "samra-loop"; }
+        section.parentNode.insertBefore(bar, section);
+        lastSig = "";
+      }
+      var sig = [n, S.brass, S.rival, S.light, S.nodes.join(","), S.ability, S.msg,
+        predict.station, predict.stage, predict.clue, feedbackPresent()].join("|");
+      if (sig === lastSig) return;
+      lastSig = sig;
+      bar.innerHTML = loopHtml(n);
+      bar.classList.remove("sl-shake", "sl-saved");
+      if (S.msgKind === "steal") bar.classList.add("sl-shake");
+      if (S.msgKind === "saved") bar.classList.add("sl-saved");
+      bindLoop(n);
+    } finally { rendering = false; }
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("button") : null; if (!b) return;
+    var label = b.getAttribute("aria-label") || "", text = b.textContent.trim();
+    if (b.id === "dc-start-today" || b.id === "dc-characters-start" || label === "Quit run" ||
+        /Play another|Practice .* next/.test(label + " " + text)) {
+      dispatch({ type: "reset" });
+      predict = { station: 0, stage: 0, clue: "" }; lastSig = "";
+      document.body.classList.remove("samra-guide-dim");
+      return;
+    }
+    var n = stationNo();
+    if (n === 2 && b.closest("#root") && !b.closest("#samra-loop") &&
+        label !== "Quit run" && label !== "Skip station" && label !== "Show hint" && !feedbackPresent()) {
+      var btns = [].slice.call(document.querySelectorAll("#root button"))
+        .filter(function (x) { return x.offsetParent && !x.closest("#samra-loop"); });
+      var idx = btns.indexOf(b);
+      if (idx >= 1 && idx <= 3) dispatch({ type: "choice2", text: text });
+    }
+  }, true);
+  var timer = 0;
+  function schedule() { clearTimeout(timer); timer = setTimeout(render, 90); }
+  if (window.MutationObserver) {
+    var root = document.getElementById("root");
+    if (root) new MutationObserver(schedule).observe(root, { childList: true, subtree: true, characterData: true });
+  }
+  setInterval(render, 500);
+  render();
+})();
+
+</script>
 <script id="samra-exam-teach">
-(()=>{const PACKS=[['finance','Finance & FMVA','Mizan',150,12],['pharma','Pharma Clinical','Hakim',150,12],['healthcare','Healthcare Management','Hakim',100,12],['public-health','Saudi Public Health','Atlas',100,12],['spl','SPL Commercial','Saqr',100,12],['philosophy','Philosophy','Qalam',100,12],['ai','AI Agents','Jisr',100,12],['sci-fi-cinema','Sci-fi Cinema','Saqr',100,12],['space','Space','Atlas',50,8],['history','History','Qalam',50,8],['gaming','Gaming','Jisr',50,8],['cars','Cars','Mizan',50,8],['watches','Watches','Mizan',50,8],['music','Music','Qalam',50,8],['pokemon-cards','Pokémon Cards','Suhail',50,8],['nutrition','Nutrition','Hakim',50,8],['workout','Working Out','Hakim',50,8],['sports','Sports','Saqr',50,8],['football','Football','Saqr',50,8],['padel','Padel','Saqr',50,8],['tennis','Tennis','Saqr',50,8],['food','Food','Atlas',50,8],['general-knowledge','General Knowledge','Suhail',50,8]];
+(()=>{const PACKS=window.SamraCatalogue.packs.map(p=>[p.id,p.title,p.guide,p.questions,p.lessons]);
 const css=document.createElement('style');css.textContent=`
 #st-navbtns{position:fixed;right:14px;bottom:92px;z-index:9998;display:flex;gap:8px}
 #st-navbtns button{background:#aef6cf;color:#07111f;border:0;border-radius:999px;padding:13px 18px;font:700 15px system-ui;box-shadow:0 10px 34px #5fe6a055;cursor:pointer}
@@ -4761,247 +5077,7 @@ body.samra-guide-dim div[aria-label="Characters with you"] canvas{filter:brightn
 @media(prefers-reduced-motion:reduce){#samra-loop,#samra-loop button,#samra-scar button{animation:none!important;transition:none!important}}
 html[data-dc-motion="off"] #samra-loop,html[data-dc-motion="off"] #samra-loop button{animation:none!important;transition:none!important}
 </style>
-<script id="samra-loop-js">
-(function(){
-"use strict";
-var KEY="samra-loop-v1";
-function fresh(){return{brass:10,rival:0,light:3,nodes:[null,null,null,null,null,null,null],outcomes:{},choice2:null,echoDone:false,echoMsg:"",ability:"ready",saved:false,stolen:0,firstWrong:{},msg:"Mizan is watching your brass. Wrong answers feed him.",msgKind:"",rescue:"Guide rescue"};}
-var S=fresh();
-try{var saved=sessionStorage.getItem(KEY);if(saved){var p=JSON.parse(saved);if(p&&p.nodes)S=p;}}catch(e){}
-var predict={station:0,stage:0,clue:""};
-var lastSig="",rendering=false;
-function persist(){try{sessionStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
-function reset(){S=fresh();predict={station:0,stage:0,clue:""};lastSig="";document.body.classList.remove("samra-guide-dim");persist();}
-function stationNo(){
-  var el=document.querySelector(".dc-station-count");
-  if(el){var m=el.textContent.match(/(\d+)\s*\/\s*7/);if(m)return +m[1];}
-  var h=document.querySelector(".app-bar");if(h){var m2=h.textContent.match(/Station\s+(\d+)\s+of\s+7/);if(m2)return +m2[1];}
-  return 0;
-}
-function rootText(){var r=document.getElementById("root");return r?r.innerText:"";}
-function feedbackPresent(){
-  return !!document.querySelector('#root button[aria-label="Next station"],#root button[aria-label="See results"]');
-}
-function outcomeOf(){
-  var t=rootText();
-  if(/:\s*not correct/i.test(t)||/\bNot correct\./.test(t))return "wrong";
-  if(/partly correct/i.test(t))return "partly";
-  if(/:\s*correct/i.test(t)||/\bCorrect\./.test(t))return "correct";
-  return null;
-}
-function rescueName(){
-  var m=rootText().match(/([A-Z][a-z]+ Rescue)\s+live/);
-  if(m)S.rescue=m[1];
-  return S.rescue;
-}
-function steal(n,why){
-  n=Math.min(n,S.brass);S.brass-=n;S.rival+=n;S.stolen+=n;
-  return n;
-}
-function applyOutcome(n,out){
-  if(S.outcomes[n])return;
-  S.outcomes[n]=out;
-  if(n===2&&!S.choice2)S.choice2="your station 2 answer";
-  var armed=S.ability==="armed";
-  if(out==="correct"){
-    S.brass+=2;S.nodes[n-1]="lit";
-    document.body.classList.remove("samra-guide-dim");
-    if(armed){S.ability="ready";S.msg='<span class="gain">Clean station. +2 brass.</span> '+rescueName()+' was not needed, so it stays ready.';}
-    else S.msg='<span class="gain">Clean station. +2 brass.</span> Mizan gets nothing.';
-    S.msgKind="gain";
-  }else if(armed){
-    S.ability="used";S.saved=true;S.nodes[n-1]="saved";
-    document.body.classList.remove("samra-guide-dim");
-    S.msg='<span class="save">✧ '+rescueName()+' saved you.</span> Mizan reached for your brass and came up empty. No star cracked.';
-    S.msgKind="saved";
-  }else if(out==="partly"){
-    var got=steal(1);S.nodes[n-1]="half";
-    S.msg='<span class="steal">Mizan snatched '+got+' brass</span> while you were close. The route node dims.';
-    S.msgKind="steal";
-  }else{
-    var already=S.firstWrong[n]?1:0;
-    var got2=steal(Math.max(0,3-already));
-    S.light=Math.max(0,S.light-1);S.nodes[n-1]="scar";
-    document.body.classList.add("samra-guide-dim");
-    S.msg='<span class="steal">Mizan stole '+(got2+already)+' brass.</span> A star cracks, your guide dims, and the route keeps the scar.';
-    S.msgKind="steal";
-  }
-  persist();
-}
-function checkFirstWrong(n){
-  if(!n||S.outcomes[n]||S.firstWrong[n]||feedbackPresent())return;
-  if(/One try left/.test(rootText())){
-    S.firstWrong[n]=true;
-    if(S.ability==="armed"){
-      S.msg='<span class="save">Mizan reached for your brass.</span> '+rescueName()+' is holding him off. One try left.';
-      S.msgKind="saved";
-    }else{
-      var got=steal(1);
-      S.msg='<span class="steal">Wrong. Mizan snatched '+got+' brass</span> and is circling for more. One try left.';
-      S.msgKind="steal";
-    }
-    persist();
-  }
-}
-function checkEcho(n){
-  if(n!==5||S.echoDone||feedbackPresent())return;
-  S.echoDone=true;
-  var choice=S.choice2||"your station 2 answer";
-  if(S.outcomes[2]==="correct"){
-    S.brass+=2;
-    S.echoMsg='Echo: at station 2 you chose “'+choice+'” and it held. <span class="gain">+2 brass</span> arrives here, at station 5.';
-  }else if(S.outcomes[2]){
-    var got=steal(1);
-    S.echoMsg='Echo: at station 2 you chose “'+choice+'” and it cost you. Mizan remembered. <span class="steal">He takes '+got+' more brass</span> here, at station 5.';
-  }else{
-    S.echoMsg='Echo: at station 2 you chose “'+choice+'”. Station 5 is where it lands.';
-  }
-  S.msg=S.echoMsg;S.msgKind="echo";persist();
-}
-function starsHtml(){
-  var out="";
-  for(var i=0;i<3;i++)out+='<span class="'+(i<S.light?"":"cracked")+'" aria-hidden="true">★</span>';
-  return out;
-}
-function nodesHtml(now,big){
-  var glyph={lit:"✦",half:"◐",scar:"✕",saved:"✧"};
-  return S.nodes.map(function(nd,i){
-    return '<span class="sl-node '+(nd||"")+(now===i+1?" now":"")+'" title="Station '+(i+1)+(nd?": "+nd:": not played")+'">'+(nd?glyph[nd]:(i+1))+"</span>";
-  }).join("");
-}
-function loopHtml(n){
-  var armed=S.ability==="armed",used=S.ability==="used";
-  var abilityLabel=used?rescueName()+" used":armed?rescueName()+" armed for this station":"Use "+rescueName()+" (once this run)";
-  var predictHtml="";
-  if(!feedbackPresent()){
-    if(predict.station!==n||predict.stage===0){
-      predictHtml='<button type="button" id="sl-predict">Predict first, then reveal a clue</button>';
-    }else if(predict.stage===1){
-      predictHtml='<button type="button" id="sl-reveal">I have a guess. Reveal the clue</button>';
-    }
-  }
-  var clueHtml="";
-  if(predict.station===n&&predict.stage===1&&!feedbackPresent())
-    clueHtml='<p class="sl-clue">Say your guess in your head first. What would make it wrong? Then reveal the clue. You stay in the run.</p>';
-  if(predict.station===n&&predict.stage===2&&predict.clue)
-    clueHtml='<p class="sl-clue">'+predict.clue+"</p>";
-  return '<div class="sl-res" role="status" aria-label="Run resources">'
-    +'<span class="sl-r">Light <span class="sl-stars">'+starsHtml()+'</span><b>'+S.light+"/3</b></span>"
-    +'<span class="sl-r">Your brass <b>'+S.brass+"</b></span>"
-    +'<span class="sl-r">Mizan\'s brass <b>'+S.rival+"</b></span>"
-    +'<span class="sl-r">Route <span class="sl-route">'+nodesHtml(n)+"</span></span></div>"
-    +'<p class="sl-msg" aria-live="polite">'+S.msg+"</p>"
-    +clueHtml
-    +'<div class="sl-actions"><button type="button" id="sl-ability" class="'+(armed?"armed":"")+'" '+(used||feedbackPresent()?"disabled":"")+' aria-pressed="'+armed+'">'+abilityLabel+"</button>"
-    +predictHtml+"</div>";
-}
-function bindLoop(n){
-  var ab=document.getElementById("sl-ability");
-  if(ab)ab.addEventListener("click",function(){
-    if(S.ability==="ready"){S.ability="armed";S.msg='<span class="save">'+rescueName()+' armed.</span> If this station goes wrong, Mizan gets nothing and no star cracks.';S.msgKind="saved";}
-    else if(S.ability==="armed"){S.ability="ready";S.msg=rescueName()+" stood down. It is still ready, once this run.";S.msgKind="";}
-    persist();lastSig="";render();
-  });
-  var pr=document.getElementById("sl-predict");
-  if(pr)pr.addEventListener("click",function(){predict={station:n,stage:1,clue:""};lastSig="";render();});
-  var rv=document.getElementById("sl-reveal");
-  if(rv)rv.addEventListener("click",function(){
-    var hintBtn=document.querySelector('#root button[aria-label="Show hint"]');
-    if(hintBtn&&!/^Think:/.test(hintBtn.textContent.trim()))hintBtn.click();
-    setTimeout(function(){
-      var hb=document.querySelector('#root button[aria-label="Show hint"]');
-      var clue=hb?hb.textContent.trim():"";
-      if(clue&&clue!=="Hint")predict.clue="Clue: "+clue.replace(/^Think:\s*/,"")+" Now commit to your guess.";
-      else{
-        var t=rootText();var m=t.match(/WHAT TO DO\s*\n([^\n]+)/);
-        predict.clue="Clue: "+(m?m[1]:"Read the question once more, slowly.")+" Cross out the answer that only sounds right. Then commit.";
-      }
-      predict.stage=2;lastSig="";render();
-    },350);
-  });
-}
-function shareText(){
-  var glyph={lit:"✦",half:"◐",scar:"✕",saved:"✧"};
-  var route=S.nodes.map(function(nd){return nd?glyph[nd]:"·";}).join(" ");
-  return "Samra Nights · tonight's route\n"+route
-    +"\nBrass kept "+S.brass+" · Mizan stole "+S.stolen
-    +(S.saved?" · "+S.rescue+" saved me once":"")
-    +"\nNo answers. Just the scars.";
-}
-function renderScar(){
-  var copyBtn=document.querySelector('#root button[aria-label="Copy result grid"]');
-  if(!copyBtn)return false;
-  if(document.getElementById("samra-scar"))return true;
-  var host=copyBtn.closest("section")||copyBtn.parentElement;
-  var div=document.createElement("div");div.id="samra-scar";
-  div.innerHTML="<p>Your scar map. Spoiler-free: the route, the thefts, the save. No answers.</p>"
-    +'<div class="sl-scar-route">'+nodesHtml(0,true)+"</div>"
-    +"<p>Brass kept <b>"+S.brass+"</b> · Mizan stole <b>"+S.stolen+"</b>"
-    +(S.saved?" · "+S.rescue+" saved you once":"")+"</p>"
-    +'<textarea id="sl-share-text" rows="4" readonly aria-label="Spoiler-free scar map share text"></textarea>'
-    +'<div style="margin-top:10px"><button type="button" id="sl-copy-scar">Copy scar map</button> <span id="sl-copy-status" aria-live="polite"></span></div>';
-  if(host.parentNode)host.parentNode.insertBefore(div,host.nextSibling);else host.appendChild(div);
-  var ta=div.querySelector("#sl-share-text");ta.value=shareText();
-  div.querySelector("#sl-copy-scar").addEventListener("click",function(){
-    var status=div.querySelector("#sl-copy-status");
-    function done(){status.textContent="Copied. Paste it anywhere.";}
-    if(navigator.clipboard&&navigator.clipboard.writeText){
-      navigator.clipboard.writeText(ta.value).then(done,function(){ta.select();document.execCommand("copy");done();});
-    }else{ta.select();document.execCommand("copy");done();}
-  });
-  return true;
-}
-function render(){
-  if(rendering)return;rendering=true;
-  try{
-    var n=stationNo();
-    if(renderScar()&&!n)return;
-    if(!n)return;
-    rescueName();
-    checkFirstWrong(n);
-    if(feedbackPresent()){var out=outcomeOf();if(out)applyOutcome(n,out);}
-    checkEcho(n);
-    var quit=document.querySelector('#root button[aria-label="Quit run"]');
-    if(!quit)return;
-    var section=quit.closest("section");if(!section)return;
-    var bar=document.getElementById("samra-loop");
-    if(!bar||bar.nextSibling!==section){
-      if(!bar){bar=document.createElement("div");bar.id="samra-loop";}
-      section.parentNode.insertBefore(bar,section);
-      lastSig="";
-    }
-    var sig=[n,S.brass,S.rival,S.light,S.nodes.join(","),S.ability,S.msg,predict.station,predict.stage,predict.clue,feedbackPresent()].join("|");
-    if(sig===lastSig)return;
-    lastSig=sig;
-    bar.innerHTML=loopHtml(n);
-    bar.classList.remove("sl-shake","sl-saved");
-    if(S.msgKind==="steal")bar.classList.add("sl-shake");
-    if(S.msgKind==="saved")bar.classList.add("sl-saved");
-    bindLoop(n);
-  }finally{rendering=false;}
-}
-document.addEventListener("click",function(e){
-  var b=e.target.closest?e.target.closest("button"):null;if(!b)return;
-  var label=b.getAttribute("aria-label")||"";
-  var text=b.textContent.trim();
-  if(b.id==="dc-start-today"||b.id==="dc-characters-start"||label==="Quit run"||/Play another|Practice .* next/.test(label+" "+text)){reset();return;}
-  var n=stationNo();
-  if(n===2&&b.closest("#root")&&!b.closest("#samra-loop")&&label!=="Quit run"&&label!=="Skip station"&&label!=="Show hint"&&!feedbackPresent()){
-    var btns=[].slice.call(document.querySelectorAll("#root button")).filter(function(x){return x.offsetParent&&!x.closest("#samra-loop");});
-    var idx=btns.indexOf(b);
-    if(idx>=1&&idx<=3){S.choice2=text;persist();}
-  }
-},true);
-var timer=0;
-function schedule(){clearTimeout(timer);timer=setTimeout(render,90);}
-if(window.MutationObserver){
-  var root=document.getElementById("root");
-  if(root)new MutationObserver(schedule).observe(root,{childList:true,subtree:true,characterData:true});
-}
-setInterval(render,500);
-render();
-})();
-</script>
+
 <style id="samra-misclick-css">
 /* Misclick + clutter fix 2026-12-24: one nav, no floating pills, safe spacing */
 #st-navbtns{display:none!important}
