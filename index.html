@@ -4494,6 +4494,58 @@ font-variant-numeric:tabular-nums slashed-zero}
 .st-note{color:#b9cdbf;line-height:1.55}
 .sci-fi-topic{display:block;width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid #aef6cf2a;color:#eafff2;padding:20px 4px;cursor:pointer;font-family:inherit;min-height:64px}.sci-fi-topic strong{display:block;font-size:20px}.sci-fi-topic em{display:block;color:#b9cdbf;font-style:normal;font-size:15px;margin-top:4px;line-height:1.45}
 @media(max-width:640px){#st-navbtns{bottom:86px;right:10px}#st-panel{padding:18px 16px 90px}.st-scene{min-height:280px}.st-row{gap:12px;padding:17px 2px}}
+
+/* library-fix 2026-12-25: solid surfaces (starfield was washing text out),
+   one-screen question, grouped library, stepped lesson */
+#st-panel{background:#0a0a24}
+.st-q{color:#ffffff;background:#101736;border:1px solid #aef6cf59;border-radius:16px;padding:16px 18px;margin:12px 0 14px;font-size:clamp(20px,5.4vw,27px)}
+.st-ask{color:#cfe3d6;font-size:15px;margin:0}
+.st-opt{background:#141b3d;border:1px solid #aef6cf40;border-radius:14px;margin:0 0 8px;padding:12px 16px;color:#ffffff;font-size:17px;min-height:52px;align-items:center}
+.st-opt:hover{background:#1a2350}
+.st-opt.right{background:#0e3d2a;border-color:#5fe6a0;color:#ffffff}
+.st-opt.wrong{background:#4a1f24;border-color:#ff8a80;color:#ffffff}
+.st-opt:disabled{opacity:1}
+.st-fb{background:#101736;border:1px solid #ffc85766;border-radius:14px;padding:14px 16px;color:#ffffff;margin:12px 0}
+.st-fb .st-note{color:#cfe3d6}
+.st-note{color:#cfe3d6}
+.st-lede{color:#eafff2}
+.st-row small{color:#cfe3d6}
+.st-group{font-family:Georgia,serif;font-size:24px;color:#aef6cf;margin:30px 0 2px}
+.st-progress{height:8px;border-radius:99px;background:#ffffff26;overflow:hidden;margin:14px 0 4px}
+.st-progress i{display:block;height:100%;background:#5fe6a0;border-radius:99px;transition:width .35s ease}
+.st-qmeta{color:#cfe3d6;font-size:15px;margin:10px 0 0}
+.st-qmeta b{color:#ffc857}
+.st-nextbar{position:sticky;bottom:76px;margin-top:12px}
+.sm-confirm{z-index:20000!important;padding-bottom:96px;box-sizing:border-box}
+.st-answered .st-opt{min-height:44px;padding:9px 14px}
+.st-answered .st-ask{display:none}
+.st-nextbar .st-btn{width:100%;margin:0;padding:16px;font-size:17px}
+.st-stepnav{display:flex;gap:8px;margin:16px 0 4px}
+.st-stepnav span{flex:1;height:6px;border-radius:99px;background:#ffffff26}
+.st-stepnav span.on{background:#5fe6a0}
+.st-step h2{font-size:clamp(24px,6vw,34px)}
+.st-step{margin-top:18px}
+.st-scene{min-height:0;background:#07111f}
+.st-point{background:#101736;border:1px solid #aef6cf40;border-radius:14px;padding:14px 16px;color:#ffffff;min-height:64px}
+.lib-group{font-family:Georgia,serif;font-size:25px;color:#aef6cf;margin:26px 0 4px;text-align:left}
+.lib-row{display:flex;align-items:center;gap:10px;width:100%;text-align:left;background:#101736;border:1px solid #aef6cf40;border-radius:16px;color:#ffffff;padding:12px 14px;margin:0 0 10px;min-height:64px;cursor:pointer;font-family:inherit}
+.lib-row:hover{background:#1a2350}
+.lib-row b{display:block;font-size:19px;line-height:1.2}
+.lib-row small{display:block;color:#cfe3d6;font-size:14px;margin-top:2px}
+.lib-row .lib-main{flex:1;min-width:0}
+.lib-pill{flex:none;background:transparent;border:1px solid #aef6cf88;color:#aef6cf;border-radius:999px;padding:9px 14px;font:700 14px system-ui;cursor:pointer;min-height:44px}
+.lib-pill.play{background:#aef6cf;color:#07111f;border-color:#aef6cf}
+@media(max-width:640px){#st-panel{padding:14px 16px 96px}.st-top h1{font-size:30px;margin:4px 0 4px}.st-lede{font-size:15px;line-height:1.4}.st-opt{padding:12px 14px}.st-q{padding:13px 15px;font-size:20px}.st-scene svg{max-height:205px}.st-step h2{font-size:24px;margin-bottom:2px}.st-step p{font-size:15px}.st-point{padding:11px 14px;min-height:56px}.st-dial{margin:4px 0 2px}.st-fb{padding:12px 14px;font-size:16px}}
+
+
+.st-top h1{font-size:clamp(30px,5vw,48px)}
+.st-scene svg{max-height:320px}
+@media(max-height:820px){#st-panel{padding-top:12px}.st-top h1{font-size:27px;margin:2px 0}.st-lede{font-size:14.5px;line-height:1.35;margin-bottom:2px}.st-step{margin-top:12px}.st-step h2{font-size:23px}.st-q{font-size:19px;padding:12px 14px;margin:8px 0 10px}.st-opt{min-height:48px;padding:10px 14px;font-size:16px}.st-answered .st-opt{min-height:42px;padding:8px 14px}.st-fb{font-size:15px;padding:11px 14px;margin:10px 0}.st-scene svg{max-height:185px}.st-point{min-height:52px;padding:10px 14px;font-size:17px}.st-stepnav{margin:10px 0 2px}}
+
+
+#st-panel{padding-bottom:80px}
+@media(max-height:820px){.st-lesson .st-lede{display:none}}
+
 @media(prefers-reduced-motion:reduce){#st-panel *,#st-panel *::before,#st-panel *::after{animation:none!important;transition:none!important}}
 `;
 document.head.append(css);
@@ -4509,13 +4561,13 @@ const checkSvg=`<svg class="st-check" viewBox="0 0 52 52" aria-hidden="true"><ci
 async function load(id){if(cache[id])return cache[id];wrap.innerHTML=top('One moment…','');bindClose();const r=await fetch('bank/'+id+'.json');if(!r.ok)throw new Error(r.status);cache[id]=await r.json();return cache[id]}
 function doneSet(){try{return new Set(JSON.parse(localStorage.getItem('samra-teach-done')||'[]'))}catch(e){return new Set()}}
 function markDone(key){const s=doneSet();s.add(key);localStorage.setItem('samra-teach-done',JSON.stringify([...s]))}
-function home(m){mode=m;panel.hidden=false;panel.scrollTop=0;const done=doneSet();
+function home(m){mode=m;wrap.classList.remove('st-lesson');panel.hidden=false;panel.scrollTop=0;const done=doneSet();
 wrap.innerHTML=top(m==='teach'?'Learn it by <span class="st-shimmer">touching it.</span>':'Exam <span class="st-shimmer">bank</span>',
 m==='teach'?'Predict first. Then move the scene until it clicks. Then practise.':'Original exam-style practice. Your answer log stays on this device.')
-+PACKS.map((p,i)=>{const n=[...done].filter(k=>k.startsWith(p[0]+':')).length;return `<button class="st-row" data-p="${p[0]}"><span class="st-num">${String(i+1).padStart(2,'0')}</span><span><b>${p[1]}</b><small>with ${p[2]} · ${p[3]} questions</small></span><span class="st-meta">${m==='teach'?(n?`<span class="st-done">${n}/${p[4]} learned</span>`:p[4]+' lessons'):p[3]+' questions'}</span></button>`}).join('')
++['Study & work','Your interests'].map((g,gi)=>`<h2 class="st-group">${g}</h2>`+PACKS.slice(gi?7:0,gi?23:7).map((p,k)=>{const i=k+(gi?7:0);const n=[...done].filter(x=>x.startsWith(p[0]+':')).length;return `<button class="st-row" data-p="${p[0]}"><span class="st-num">${String(i+1).padStart(2,'0')}</span><span><b>${p[1]}</b><small>with ${p[2]} · ${p[3]} questions</small></span><span class="st-meta">${m==='teach'?(n?`<span class="st-done">${n}/${p[4]} learned</span>`:p[4]+' lessons'):p[3]+' questions'}</span></button>`}).join('')).join('')
 +`<p class="st-note">Finance is FMVA-type. Pharma is PharmD licensing-type. Sci-fi Cinema replaces NIOSH, which now has its own game. All questions original, no stills or copied text.</p>`;
 bindClose();wrap.querySelectorAll('[data-p]').forEach(b=>b.onclick=async()=>{packId=b.dataset.p;pack=await load(packId);mode==='teach'?lessons():examHome()})}
-function lessons(){panel.scrollTop=0;const done=doneSet();const guide=(PACKS.find(p=>p[0]===packId)||[])[2]||'';
+function lessons(){panel.scrollTop=0;wrap.classList.remove('st-lesson');const done=doneSet();const guide=(PACKS.find(p=>p[0]===packId)||[])[2]||'';
 wrap.innerHTML=top(esc(pack.title.replace(/^Samra /,'').replace(/ — .*$/,'')),`<span class="st-guide">${esc(guide)}</span> walks you through ${pack.lessons.length} scenes. Pick one.`)
 +pack.lessons.map((l,i)=>`<button class="st-row" data-i="${i}"><span class="st-num">${String(i+1).padStart(2,'0')}</span><span><b>${esc(l.title)}</b><small>${esc(l.plain)}</small></span><span class="st-meta">${done.has(packId+':'+i)?'<span class="st-done">Learned ✓</span>':''}</span></button>`).join('')
 +`<button class="st-btn" id="st-goexam">Now test me</button><button class="st-btn st-ghost" id="st-all">All topics</button>`;
@@ -4556,34 +4608,29 @@ function sceneSvg(){const pts=pack.lessons[0].points.length;return `<svg viewBox
 <g fill="#eafff2">${Array.from({length:26},(_,i)=>`<circle cx="${(i*173)%790+5}" cy="${(i*97)%380+10}" r="${1+(i%3)}" opacity="${.35+(i%5)*.13}"/>`).join('')}</g></svg>`}
 const NODE_POS=[[11,87],[32,72],[50,82],[68,58],[88,34]];
 function lesson(i){panel.scrollTop=0;const l=pack.lessons[i];const[qp,qr]=matchQs(l,i);const guide=(PACKS.find(p=>p[0]===packId)||[])[2]||'';
-let explored=new Set(),predicted=false,practised=false;
-wrap.innerHTML=top(esc(l.title),`<span class="st-guide">${esc(guide)}:</span> ${esc(l.plain)}`)
-+`<div class="st-step"><h2>Predict</h2><p class="st-q">${esc(qp.q)}</p><div id="st-pred">${qp.options.map((o,j)=>`<button class="st-opt" data-j="${j}"><span class="st-letter">${'ABCD'[j]}</span><span>${esc(o)}</span></button>`).join('')}</div><div id="st-pred-fb"></div></div>
-<div class="st-step" id="st-explore" hidden><h2>Now move it</h2><p>Tap each numbered point in the scene. Drag the dial and watch the scene answer.</p>
+let explored=new Set(),predicted=false,practised=false,step=0;
+const steps=['Predict','Move it','Practise','Remember'];
+function shell(body){wrap.classList.remove('st-answered');wrap.classList.add('st-lesson');wrap.innerHTML=top(esc(l.title),step===0?`<span class="st-guide">${esc(guide)}:</span> ${esc(l.plain)}`:`Step ${step+1} of 4 · ${steps[step]}`)
++`<div class="st-stepnav" aria-label="Step ${step+1} of 4: ${steps[step]}">${steps.map((_,j)=>`<span class="${j<=step?'on':''}"></span>`).join('')}</div>`+body;bindClose();panel.scrollTop=0}
+function optHtml(q){return q.options.map((o,j)=>`<button class="st-opt" data-j="${j}"><span class="st-letter">${'ABCD'[j]}</span><span>${esc(o)}</span></button>`).join('')}
+function wireOpts(boxId,fbId,q,done){wrap.querySelectorAll('#'+boxId+' .st-opt').forEach(b=>b.onclick=e=>{const j=+b.dataset.j,ok=j===q.answer;
+wrap.classList.add('st-answered');wrap.querySelectorAll('#'+boxId+' .st-opt').forEach((x,k)=>{x.disabled=true;if(k===q.answer)x.classList.add('right');if(k===j&&!ok)x.classList.add('wrong');if(k!==q.answer&&k!==j)x.style.display='none'});
+wrap.querySelector('#'+fbId).innerHTML=`<div class="st-fb">${ok?checkSvg+'<b>Exactly.</b>':'<b>Not quite.</b>'} ${esc(q.why)}<br><span class="st-note">${esc(q.remember)}</span></div><div class="st-nextbar"><button class="st-btn" id="st-continue">Continue</button></div>`;
+if(ok)burst(e.clientX,e.clientY);done();wrap.querySelector('#st-continue').onclick=()=>{step++;render()}})}
+function render(){
+if(step===0){shell(`<div class="st-step"><h2>Predict first</h2><p class="st-q">${esc(qp.q)}</p><p class="st-ask">Choose the best answer. Guessing is fine.</p><div id="st-pred">${optHtml(qp)}</div><div id="st-pred-fb"></div></div>`);
+wireOpts('st-pred','st-pred-fb',qp,()=>predicted=true)}
+else if(step===1){shell(`<div class="st-step"><h2>Now move it</h2><p>Tap each numbered point. Drag the dial and watch the scene answer.</p>
 <div class="st-scene" id="st-scene">${sceneSvg()}${l.points.map((_,j)=>`<button class="st-node" data-j="${j}" style="left:${NODE_POS[j%5][0]}%;top:${NODE_POS[j%5][1]}%" aria-label="Point ${j+1}">${j+1}</button>`).join('')}</div>
 <div class="st-dial"><label for="st-range">Turn it up</label><input type="range" id="st-range" min="0" max="100" value="35"><output id="st-out">35</output></div>
-<div class="st-point" id="st-point">Tap <b>1</b> to begin.</div></div>
-<div class="st-step" id="st-practise" hidden><h2>Practise</h2><p class="st-q">${esc(qr.q)}</p><div id="st-prac">${qr.options.map((o,j)=>`<button class="st-opt" data-j="${j}"><span class="st-letter">${'ABCD'[j]}</span><span>${esc(o)}</span></button>`).join('')}</div><div id="st-prac-fb"></div></div>
-<div id="st-finish" hidden><p class="st-remember">${esc(l.remember)}</p>
-<p class="st-note">Worked example: ${esc(l.example)}</p>
-<button class="st-btn" id="st-test">Now test me</button>
-${i+1<pack.lessons.length?`<button class="st-btn st-ghost" id="st-next-lesson">Next scene</button>`:''}
-<button class="st-btn st-ghost" id="st-back">All scenes</button></div>`;
-bindClose();
-const maybeFinish=()=>{if(predicted&&practised&&explored.size>=Math.min(3,l.points.length)){markDone(packId+':'+i);const f=wrap.querySelector('#st-finish');if(f.hidden){f.hidden=false;f.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'})}}};
-function wireOpts(boxId,fbId,q,done){wrap.querySelectorAll('#'+boxId+' .st-opt').forEach(b=>b.onclick=e=>{const j=+b.dataset.j,ok=j===q.answer;
-wrap.querySelectorAll('#'+boxId+' .st-opt').forEach((x,k)=>{x.disabled=true;if(k===q.answer)x.classList.add('right');if(k===j&&!ok)x.classList.add('wrong')});
-wrap.querySelector('#'+fbId).innerHTML=`<div class="st-fb">${ok?checkSvg+'<b>Exactly.</b>':'<b>Not quite.</b>'} ${esc(q.why)}<br><span class="st-note">${esc(q.remember)}</span></div>`;
-if(ok)burst(e.clientX,e.clientY);done()} )}
-wireOpts('st-pred','st-pred-fb',qp,()=>{predicted=true;const ex=wrap.querySelector('#st-explore');ex.hidden=false;wrap.querySelector('#st-practise').hidden=false;
-setTimeout(()=>ex.scrollIntoView({behavior:reduced?'auto':'smooth',block:'start'}),350);maybeFinish()});
-wireOpts('st-prac','st-prac-fb',qr,()=>{practised=true;maybeFinish()});
-const scene=wrap.querySelector('#st-scene'),motif=scene.querySelector('.st-motif'),route=scene.querySelector('.st-route');
+<div class="st-point" id="st-point">Tap <b>1</b> to begin.</div>
+<div class="st-nextbar"><button class="st-btn" id="st-continue" disabled style="opacity:.45">Tap 3 points to continue</button></div></div>`);
+const scene=wrap.querySelector('#st-scene'),motif=scene.querySelector('.st-motif'),route=scene.querySelector('.st-route'),cont=wrap.querySelector('#st-continue');
 wrap.querySelectorAll('.st-node').forEach(b=>b.onclick=()=>{const j=+b.dataset.j;explored.add(j);
 wrap.querySelectorAll('.st-node').forEach(x=>x.classList.toggle('on',+x.dataset.j===j));
 wrap.querySelector('#st-point').innerHTML=`<b>${j+1} of ${l.points.length}.</b> ${esc(l.points[j])}`;
 if(!reduced)motif.animate([{transform:'scale(1)'},{transform:'scale(1.035)'},{transform:'scale(1)'}],{duration:520,easing:'cubic-bezier(.2,.8,.2,1)'});
-maybeFinish()});
+if(explored.size>=Math.min(3,l.points.length)){cont.disabled=false;cont.style.opacity='1';cont.textContent='Continue'}});
 const range=wrap.querySelector('#st-range'),out=wrap.querySelector('#st-out');
 range.oninput=()=>{const v=+range.value;out.textContent=v;out.classList.remove('pop');void out.offsetWidth;out.classList.add('pop');
 motif.style.transform=`scale(${0.92+v/420}) rotate(${(v-50)/90}deg)`;motif.style.opacity=String(.55+v/220);
@@ -4591,9 +4638,18 @@ route.style.strokeDashoffset=String(-v*1.6)};
 range.oninput();
 if(!reduced&&matchMedia('(hover:hover)').matches){scene.onpointermove=e=>{const r=scene.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
 scene.querySelector('svg').style.transform=`translate(${x*10}px,${y*8}px)`};scene.onpointerleave=()=>scene.querySelector('svg').style.transform=''}
+cont.onclick=()=>{step++;render()}}
+else if(step===2){shell(`<div class="st-step"><h2>Practise</h2><p class="st-q">${esc(qr.q)}</p><p class="st-ask">Choose the best answer.</p><div id="st-prac">${optHtml(qr)}</div><div id="st-prac-fb"></div></div>`);
+wireOpts('st-prac','st-prac-fb',qr,()=>practised=true)}
+else{markDone(packId+':'+i);shell(`<div class="st-step"><h2>Remember this</h2><p class="st-remember">${esc(l.remember)}</p>
+<p class="st-note">Worked example: ${esc(l.example)}</p>
+<button class="st-btn" id="st-test">Now test me</button>
+${i+1<pack.lessons.length?`<button class="st-btn st-ghost" id="st-next-lesson">Next scene</button>`:''}
+<button class="st-btn st-ghost" id="st-back">All scenes</button></div>`);
 wrap.querySelector('#st-test').onclick=examHome;wrap.querySelector('#st-back').onclick=lessons;
-const nl=wrap.querySelector('#st-next-lesson');if(nl)nl.onclick=()=>lesson(i+1)}
-function examHome(){panel.scrollTop=0;const saved=JSON.parse(localStorage.getItem('samra-answer-log')||'[]').filter(x=>x.pack===pack.pack);
+const nl=wrap.querySelector('#st-next-lesson');if(nl)nl.onclick=()=>lesson(i+1)}}
+render()}
+function examHome(){panel.scrollTop=0;wrap.classList.remove('st-lesson');const saved=JSON.parse(localStorage.getItem('samra-answer-log')||'[]').filter(x=>x.pack===pack.pack);
 wrap.innerHTML=top(esc(pack.title.replace(/^Samra /,'').replace(/ — .*$/,'')),`${pack.questions.length} questions${saved.length?` · ${saved.filter(x=>x.ok).length}/${saved.length} correct so far`:''}`)
 +`<p class="st-note">${esc(pack.disclaimer||'Original practice questions.')}</p>
 <button class="st-btn" data-n="20">20-question exam</button><button class="st-btn" data-n="50">50-question exam</button><button class="st-btn st-ghost" data-n="999">Full bank</button>
@@ -4602,14 +4658,17 @@ wrap.innerHTML=top(esc(pack.title.replace(/^Samra /,'').replace(/ — .*$/,'')),
 bindClose();wrap.querySelector('#st-teachfirst').onclick=lessons;wrap.querySelector('#st-all').onclick=()=>home('exam');
 wrap.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>start(+b.dataset.n))}
 function start(n){qs=[...pack.questions].sort(()=>Math.random()-.5).slice(0,Math.min(n,pack.questions.length));idx=0;score=0;log=[];question()}
-function question(){const q=qs[idx];panel.scrollTop=0;
-wrap.innerHTML=top(`Question ${idx+1} <span class="st-shimmer">/ ${qs.length}</span>`,`${esc(q.topic)} · level ${esc(q.difficulty)}`)
-+`<p class="st-q">${esc(q.q)}</p>${q.options.map((o,i)=>`<button class="st-opt" data-i="${i}"><span class="st-letter">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`).join('')}<div id="st-fb"></div>`;
-bindClose();wrap.querySelectorAll('.st-opt').forEach(b=>b.onclick=e=>{const i=+b.dataset.i,ok=i===q.answer;if(ok){score++;burst(e.clientX,e.clientY)}
-wrap.querySelectorAll('.st-opt').forEach((x,j)=>{x.disabled=true;if(j===q.answer)x.classList.add('right');if(j===i&&!ok)x.classList.add('wrong')});
+function question(){const q=qs[idx];panel.scrollTop=0;wrap.classList.remove('st-answered');
+wrap.innerHTML=top(esc(pack.title.replace(/^Samra /,'').replace(/ — .*$/,'')),'')
++`<div class="st-progress" aria-hidden="true"><i style="width:${Math.round(100*(idx+1)/qs.length)}%"></i></div>
+<p class="st-qmeta"><b>Question ${idx+1} of ${qs.length}</b> · ${esc(q.topic)} · ${esc(q.difficulty)}</p>
+<p class="st-q">${esc(q.q)}</p><p class="st-ask">Choose the best answer.</p>
+${q.options.map((o,i)=>`<button class="st-opt" data-i="${i}"><span class="st-letter">${'ABCD'[i]}</span><span>${esc(o)}</span></button>`).join('')}<div id="st-fb"></div>`;
+bindClose();wrap.querySelectorAll('.st-opt').forEach(b=>b.onclick=e=>{wrap.classList.add('st-answered');const i=+b.dataset.i,ok=i===q.answer;if(ok){score++;burst(e.clientX,e.clientY)}
+wrap.querySelectorAll('.st-opt').forEach((x,j)=>{x.disabled=true;if(j===q.answer)x.classList.add('right');if(j===i&&!ok)x.classList.add('wrong');if(j!==q.answer&&j!==i)x.style.display='none'});
 const entry={pack:pack.pack,id:q.id,topic:q.topic,chosen:i,answer:q.answer,ok,at:new Date().toISOString()};log.push(entry);
 const all=JSON.parse(localStorage.getItem('samra-answer-log')||'[]');all.push(entry);localStorage.setItem('samra-answer-log',JSON.stringify(all.slice(-5000)));
-wrap.querySelector('#st-fb').innerHTML=`<div class="st-fb">${ok?checkSvg+'<b>Correct.</b>':'<b>Not quite.</b>'} ${esc(q.why)}<br><span class="st-note">${esc(q.remember)}</span></div><button class="st-btn" id="st-next">${idx+1<qs.length?'Next question':'See result'}</button>`;
+wrap.querySelector('#st-fb').innerHTML=`<div class="st-fb">${ok?checkSvg+'<b>Correct.</b>':'<b>Not quite.</b>'} ${esc(q.why)}<br><span class="st-note">${esc(q.remember)}</span></div><div class="st-nextbar"><button class="st-btn" id="st-next">${idx+1<qs.length?'Next question':'See result'}</button></div>`;
 wrap.querySelector('#st-next').onclick=()=>{idx++;idx<qs.length?question():result()}})}
 function result(){panel.scrollTop=0;wrap.innerHTML=top('Result',esc(pack.title))
 +`<div class="st-big">${score}/${qs.length}</div><p class="st-lede">${Math.round(100*score/qs.length)}% · logged on this device.</p>`
@@ -4619,8 +4678,30 @@ bindClose();wrap.querySelector('#st-again').onclick=examHome;wrap.querySelector(
 nav.querySelector('#st-teach').onclick=()=>home('teach');nav.querySelector('#st-exam').onclick=()=>home('exam');
 
 window.SAMRA_OPEN_PACK=async(id,m)=>{packId=id;mode=m||'teach';panel.hidden=false;pack=await load(id);mode==='teach'?lessons():examHome()};
-function swapLibrary(){document.querySelectorAll('.dc-topic-niosh').forEach(b=>{if(b.dataset.sciFi)return;b.dataset.sciFi='1';const c=b.cloneNode(false);c.dataset.sciFi='1';b.replaceWith(c);b=c;b.className='sci-fi-topic';b.innerHTML='<strong>Sci-fi Cinema</strong><em>Guess the world, build the world, timeline puzzles · 100 questions</em>';b.addEventListener('click',e=>{e.preventDefault();e.stopImmediatePropagation();document.querySelectorAll('.sm-confirm').forEach(x=>x.remove());window.SAMRA_OPEN_PACK('sci-fi-cinema','teach')},true)})}
-swapLibrary();new MutationObserver(()=>{swapLibrary();document.querySelectorAll('[data-sci-fi]').forEach(b=>{b.removeAttribute('aria-hidden');b.removeAttribute('tabindex');b.style.pointerEvents='auto'})}).observe(document.body,{childList:true,subtree:true});
+const CORE_PLAY={'healthcare':'Healthcare Management','pharma':'Pharma Clinical','public-health':'Saudi Public Health','spl':'SPL Commercial','finance':'Finance & FMVA','philosophy':'Philosophy','ai':'AI Agents'};
+function buildLibrary(){
+ const list=document.getElementById('dc-topic-list');if(!list||list.querySelector('[data-lib-pack]'))return;
+ const coreBtns={};list.querySelectorAll('button[data-dc-topic]').forEach(b=>{coreBtns[b.dataset.dcTopic]=b});
+ if(!Object.keys(coreBtns).length)return; /* core not rendered yet; observer retries */
+ const stash=document.createElement('div');stash.hidden=true;stash.id='lib-core-stash';
+ Object.values(coreBtns).forEach(b=>{b.style.pointerEvents='auto';b.removeAttribute('aria-hidden');b.tabIndex=-1;stash.append(b)});
+ const head=document.querySelector('#dc-library .dc-page-head p');
+ if(head)head.textContent='23 topics. Tap one to learn it, or play tonight\u2019s run.';
+ const row=p=>`<div class="lib-row" role="button" tabindex="0" data-lib-pack="${p[0]}" aria-label="Learn ${p[1]}"><span class="lib-main"><b>${p[1]}</b><small>${p[3]} questions · ${p[4]} lessons · with ${p[2]}</small></span>${CORE_PLAY[p[0]]?`<button type="button" class="lib-pill play" data-lib-play="${p[0]}">Play</button>`:''}<button type="button" class="lib-pill" data-lib-exam="${p[0]}">Exam</button></div>`;
+ list.innerHTML=`<div class="lib-row" role="button" tabindex="0" data-lib-mixed="1" aria-label="Play Mixed Dive"><span class="lib-main"><b>Mixed Dive</b><small>A little of everything · seven stations</small></span><button type="button" class="lib-pill play" data-lib-mixed="1">Play</button></div>`
+ +`<h2 class="lib-group">Study &amp; work</h2>`+PACKS.slice(0,7).map(row).join('')
+ +`<h2 class="lib-group">Your interests</h2>`+PACKS.slice(7,23).map(row).join('');
+ list.append(stash);
+ list.querySelectorAll('[data-lib-pack]').forEach(r=>{
+   const open=()=>window.SAMRA_OPEN_PACK(r.dataset.libPack,'teach');
+   r.addEventListener('click',e=>{if(e.target.closest('.lib-pill'))return;open()});
+   r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});
+ list.querySelectorAll('[data-lib-exam]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();window.SAMRA_OPEN_PACK(b.dataset.libExam,'exam')}));
+ list.querySelectorAll('[data-lib-play]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const c=coreBtns[CORE_PLAY[b.dataset.libPlay]];if(c)c.click()}));
+ list.querySelectorAll('[data-lib-mixed]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const c=coreBtns['Mixed Dive'];if(c)c.click()}));
+}
+buildLibrary();
+new MutationObserver(()=>buildLibrary()).observe(document.body,{childList:true,subtree:true});
 })();
 </script>
 <style id="eyebrow-cuts">
