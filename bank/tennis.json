@@ -1,0 +1,864 @@
+{
+  "pack": "tennis",
+  "title": "Tennis",
+  "exam": "Tennis — Samra Exam",
+  "disclaimer": "Original practice material for learning. Rules, formats and equipment guidance can vary by competition and level; check current official rules, warm up properly, and stop and seek medical advice if you feel pain or unwell.",
+  "lessons": [
+    {
+      "title": "Court and lines",
+      "plain": "A tennis court has baselines, sidelines and service boxes; singles and doubles use different sidelines.",
+      "points": [
+        "The baseline is the back line on each side.",
+        "Singles uses the inner sidelines; doubles uses the wider outer sidelines.",
+        "Service boxes sit between the net and service line.",
+        "A ball touching a line is in.",
+        "The net is lower in the middle than at the posts."
+      ],
+      "example": "A rally ball lands on the singles sideline, so it is in.",
+      "remember": "On the line is in."
+    },
+    {
+      "title": "Scoring",
+      "plain": "Games use 15, 30, 40; sets are won by games, usually with a tiebreak at six games all in many formats.",
+      "points": [
+        "Love means zero points.",
+        "Deuce is 40-40; advantage follows.",
+        "A set is commonly first to six games with a two-game margin.",
+        "Tiebreaks use plain counting: 1, 2, 3.",
+        "Match formats vary: best of three sets is common."
+      ],
+      "example": "At 5-5 in a set, a player needs two straight games or a tiebreak route.",
+      "remember": "15-30-40, deuce, advantage."
+    },
+    {
+      "title": "Serve and return",
+      "plain": "The serve starts each point overhead into the diagonal box; the return neutralises it.",
+      "points": [
+        "Two serve attempts are allowed per point.",
+        "A serve hitting the net and landing in is a let and replayed.",
+        "Foot faults occur when feet touch lines or court before contact.",
+        "Second serves usually add spin and margin.",
+        "A deep return pushes the server back."
+      ],
+      "example": "After a first-serve fault, the player spins a safer second serve in.",
+      "remember": "First serve risks, second serve secures."
+    },
+    {
+      "title": "Groundstrokes",
+      "plain": "Forehands and backhands from the baseline combine footwork, rotation and topspin for control.",
+      "points": [
+        "Prepare early with a unit turn.",
+        "Contact in front of the body improves control.",
+        "Topspin helps the ball dip inside the baseline.",
+        "Recovery steps return you toward a ready position.",
+        "Crosscourt shots travel over the lower net with more court."
+      ],
+      "example": "A topspin forehand clears the net and dips inside the baseline.",
+      "remember": "Turn early, hit in front, recover."
+    },
+    {
+      "title": "Volleys and net play",
+      "plain": "At the net, short punching volleys and overheads finish points before the ball bounces.",
+      "points": [
+        "Volleys use a compact motion, not a full swing.",
+        "Split-step as the opponent hits to react either way.",
+        "Approach shots should be deep or low to limit passes.",
+        "The overhead is hit like a serve from a high contact.",
+        "Drop volleys need soft hands and disguise."
+      ],
+      "example": "A deep approach forces a weak pass, which is volleyed into open court.",
+      "remember": "Split, punch, finish."
+    },
+    {
+      "title": "Spin and shot shapes",
+      "plain": "Topspin, slice and flat shots change bounce, speed and margin in different ways.",
+      "points": [
+        "Topspin makes the ball dip and bounce up.",
+        "Slice floats, stays low and can skid.",
+        "Flat shots travel fastest with least margin.",
+        "Kick serves bounce high and wide.",
+        "Drop shots work best when opponents are deep."
+      ],
+      "example": "A sliced backhand stays low, forcing the opponent to lift the next ball.",
+      "remember": "Spin shapes the bounce."
+    },
+    {
+      "title": "Tactics",
+      "plain": "Tennis tactics match patterns to strengths: serve placement, rally direction and court position.",
+      "points": [
+        "Serve wide to open the court, then hit into space.",
+        "Attack short balls by moving forward.",
+        "Change direction only from balance.",
+        "Target a weaker wing under pressure, but vary enough to stay unpredictable.",
+        "Defence resets with height and depth."
+      ],
+      "example": "A wide serve pulls the returner out; the next forehand goes to the open side.",
+      "remember": "Open the court, use the space."
+    },
+    {
+      "title": "Equipment and safety",
+      "plain": "Racket, strings, shoes and preparation affect comfort, control and injury risk.",
+      "points": [
+        "Court shoes support side-to-side movement.",
+        "String tension changes power and feel.",
+        "Grip size affects comfort and wrist load.",
+        "Warm up and build intensity gradually.",
+        "Hydrate and use shade and sunscreen outdoors."
+      ],
+      "example": "Before a hot match, a player warms up, checks shoes, and brings water.",
+      "remember": "Prepare body and gear."
+    }
+  ],
+  "questions": [
+    {
+      "id": "tennis-001",
+      "topic": "Court",
+      "difficulty": "easy",
+      "q": "In singles, which sidelines define the court width?",
+      "options": [
+        "The inner sidelines",
+        "The outer doubles sidelines",
+        "The service lines",
+        "The baseline extensions"
+      ],
+      "answer": 0,
+      "why": "Singles is narrower than doubles.",
+      "remember": "Singles: inner lines."
+    },
+    {
+      "id": "tennis-002",
+      "topic": "Court",
+      "difficulty": "easy",
+      "q": "A ball landing exactly on the baseline is:",
+      "options": [
+        "Out",
+        "In",
+        "A let",
+        "Replayed always"
+      ],
+      "answer": 1,
+      "why": "Line contact counts as in.",
+      "remember": "On the line, in."
+    },
+    {
+      "id": "tennis-003",
+      "topic": "Court",
+      "difficulty": "medium",
+      "q": "The service boxes are located:",
+      "options": [
+        "Behind the baseline",
+        "Outside the doubles lines",
+        "Between net and service line",
+        "Only at the net posts"
+      ],
+      "answer": 2,
+      "why": "Serves must land in those boxes.",
+      "remember": "Boxes near the net."
+    },
+    {
+      "id": "tennis-004",
+      "topic": "Court",
+      "difficulty": "medium",
+      "q": "Why is crosscourt often safer than down the line?",
+      "options": [
+        "It scores double",
+        "Opponents cannot move",
+        "It avoids the baseline",
+        "Lower net and longer diagonal court"
+      ],
+      "answer": 3,
+      "why": "Geometry gives more margin crosscourt.",
+      "remember": "Crosscourt has margin."
+    },
+    {
+      "id": "tennis-005",
+      "topic": "Court",
+      "difficulty": "hard",
+      "q": "In doubles, a rally ball lands in the doubles alley. It is:",
+      "options": [
+        "Out",
+        "A let",
+        "In",
+        "Only in on serve"
+      ],
+      "answer": 2,
+      "why": "The alley is live in doubles rallies.",
+      "remember": "Doubles alley counts."
+    },
+    {
+      "id": "tennis-006",
+      "topic": "Scoring",
+      "difficulty": "easy",
+      "q": "'Love' in tennis means:",
+      "options": [
+        "Zero points",
+        "A tiebreak",
+        "Match point",
+        "Advantage"
+      ],
+      "answer": 0,
+      "why": "Love is zero.",
+      "remember": "Love equals zero."
+    },
+    {
+      "id": "tennis-007",
+      "topic": "Scoring",
+      "difficulty": "easy",
+      "q": "After 30, the next point score is normally:",
+      "options": [
+        "35",
+        "50",
+        "Game always",
+        "40"
+      ],
+      "answer": 3,
+      "why": "Sequence is 15, 30, 40.",
+      "remember": "15-30-40."
+    },
+    {
+      "id": "tennis-008",
+      "topic": "Scoring",
+      "difficulty": "medium",
+      "q": "Deuce means:",
+      "options": [
+        "One set all",
+        "40-40",
+        "Six games all",
+        "Advantage server"
+      ],
+      "answer": 1,
+      "why": "Deuce is tied at 40.",
+      "remember": "Deuce: level at 40."
+    },
+    {
+      "id": "tennis-009",
+      "topic": "Scoring",
+      "difficulty": "medium",
+      "q": "To win a set 6-4, a player has:",
+      "options": [
+        "Six games with a two-game margin",
+        "Four points",
+        "Six tiebreaks",
+        "Won every rally"
+      ],
+      "answer": 0,
+      "why": "Sets count games, not points.",
+      "remember": "Games make sets."
+    },
+    {
+      "id": "tennis-010",
+      "topic": "Scoring",
+      "difficulty": "hard",
+      "q": "In a standard tiebreak, players change ends:",
+      "options": [
+        "After every point",
+        "After every six points",
+        "Never",
+        "Only at match point"
+      ],
+      "answer": 1,
+      "why": "Ends change every six tiebreak points.",
+      "remember": "Tiebreak: switch at six."
+    },
+    {
+      "id": "tennis-011",
+      "topic": "Scoring",
+      "difficulty": "medium",
+      "q": "Break point means the receiver can:",
+      "options": [
+        "Win the match automatically",
+        "Serve next",
+        "Win the game on the next point",
+        "Take a rest"
+      ],
+      "answer": 2,
+      "why": "Winning breaks the opponent's serve game.",
+      "remember": "Break point threatens serve."
+    },
+    {
+      "id": "tennis-012",
+      "topic": "Serve and return",
+      "difficulty": "easy",
+      "q": "How many serve attempts per point?",
+      "options": [
+        "One",
+        "Three",
+        "Unlimited",
+        "Two"
+      ],
+      "answer": 3,
+      "why": "First and second serve.",
+      "remember": "Two attempts."
+    },
+    {
+      "id": "tennis-013",
+      "topic": "Serve and return",
+      "difficulty": "easy",
+      "q": "A serve must land:",
+      "options": [
+        "Anywhere in court",
+        "On the baseline",
+        "In the diagonal service box",
+        "In the doubles alley"
+      ],
+      "answer": 2,
+      "why": "Serves go diagonally into the box.",
+      "remember": "Diagonal box."
+    },
+    {
+      "id": "tennis-014",
+      "topic": "Serve and return",
+      "difficulty": "medium",
+      "q": "A serve clips the net and lands in the box. It is:",
+      "options": [
+        "A let, replayed",
+        "An ace",
+        "A fault",
+        "Receiver's point"
+      ],
+      "answer": 0,
+      "why": "Net-touch serves in are lets.",
+      "remember": "Serve let: replay."
+    },
+    {
+      "id": "tennis-015",
+      "topic": "Serve and return",
+      "difficulty": "medium",
+      "q": "A foot fault happens when the server:",
+      "options": [
+        "Misses the toss",
+        "Serves slowly",
+        "Hits an ace",
+        "Touches the baseline or court before contact"
+      ],
+      "answer": 3,
+      "why": "Feet must stay behind the line until contact.",
+      "remember": "Feet behind the line."
+    },
+    {
+      "id": "tennis-016",
+      "topic": "Serve and return",
+      "difficulty": "hard",
+      "q": "Why do second serves usually carry more spin?",
+      "options": [
+        "Spin makes faults legal",
+        "Spin adds margin over the net and into the box",
+        "It removes the returner",
+        "It changes scoring"
+      ],
+      "answer": 1,
+      "why": "Topspin/kick improves safety.",
+      "remember": "Spin buys margin."
+    },
+    {
+      "id": "tennis-017",
+      "topic": "Serve and return",
+      "difficulty": "hard",
+      "q": "A deep return is valuable because it:",
+      "options": [
+        "Pushes the server back and neutralises attack",
+        "Ends the set",
+        "Counts as two points",
+        "Makes the net lower"
+      ],
+      "answer": 0,
+      "why": "Depth limits the server's next shot.",
+      "remember": "Deep return resets."
+    },
+    {
+      "id": "tennis-018",
+      "topic": "Groundstrokes",
+      "difficulty": "easy",
+      "q": "Good forehand contact is usually:",
+      "options": [
+        "Behind the back",
+        "In front of the body",
+        "At ankle height always",
+        "With eyes closed"
+      ],
+      "answer": 1,
+      "why": "Front contact aids control and power.",
+      "remember": "Hit in front."
+    },
+    {
+      "id": "tennis-019",
+      "topic": "Groundstrokes",
+      "difficulty": "easy",
+      "q": "Topspin helps a baseline shot by:",
+      "options": [
+        "Removing bounce",
+        "Making it illegal",
+        "Making it dip into court",
+        "Stopping the opponent"
+      ],
+      "answer": 2,
+      "why": "Rotation pulls the ball down.",
+      "remember": "Topspin dips."
+    },
+    {
+      "id": "tennis-020",
+      "topic": "Groundstrokes",
+      "difficulty": "medium",
+      "q": "A unit turn means:",
+      "options": [
+        "Spinning fully around",
+        "Facing the fence",
+        "Holding two rackets",
+        "Turning shoulders and hips early to prepare"
+      ],
+      "answer": 3,
+      "why": "Early turn prepares the swing.",
+      "remember": "Turn early."
+    },
+    {
+      "id": "tennis-021",
+      "topic": "Groundstrokes",
+      "difficulty": "medium",
+      "q": "After hitting from a corner, recovery means:",
+      "options": [
+        "Standing still to watch",
+        "Running to the net always",
+        "Moving back toward a ready position",
+        "Sitting down"
+      ],
+      "answer": 2,
+      "why": "Recovery prepares for the next ball.",
+      "remember": "Hit and recover."
+    },
+    {
+      "id": "tennis-022",
+      "topic": "Groundstrokes",
+      "difficulty": "hard",
+      "q": "Hitting late on a backhand often causes:",
+      "options": [
+        "Loss of control and direction",
+        "Automatic winners",
+        "Extra topspin for free",
+        "A let"
+      ],
+      "answer": 0,
+      "why": "Late contact reduces leverage.",
+      "remember": "Late equals loose."
+    },
+    {
+      "id": "tennis-023",
+      "topic": "Groundstrokes",
+      "difficulty": "medium",
+      "q": "A two-handed backhand can offer:",
+      "options": [
+        "No need for footwork",
+        "Legal double hits",
+        "Longer reach on every ball",
+        "Extra stability on return and high balls"
+      ],
+      "answer": 3,
+      "why": "Two hands stabilise contact.",
+      "remember": "Two hands, stable."
+    },
+    {
+      "id": "tennis-024",
+      "topic": "Net play",
+      "difficulty": "easy",
+      "q": "A volley is hit:",
+      "options": [
+        "After two bounces",
+        "Before the ball bounces",
+        "Only on serve",
+        "From behind the fence"
+      ],
+      "answer": 1,
+      "why": "Volleys are taken in the air.",
+      "remember": "Volley: no bounce."
+    },
+    {
+      "id": "tennis-025",
+      "topic": "Net play",
+      "difficulty": "easy",
+      "q": "Volley technique is mainly:",
+      "options": [
+        "A short punch or block",
+        "A full baseline swing",
+        "A throw",
+        "A slice serve"
+      ],
+      "answer": 0,
+      "why": "Compact motion suits fast net exchanges.",
+      "remember": "Punch the volley."
+    },
+    {
+      "id": "tennis-026",
+      "topic": "Net play",
+      "difficulty": "medium",
+      "q": "A split-step helps you:",
+      "options": [
+        "Jump over the net",
+        "React in either direction",
+        "Serve twice",
+        "Avoid warming up"
+      ],
+      "answer": 1,
+      "why": "Landing balanced speeds first step.",
+      "remember": "Split to react."
+    },
+    {
+      "id": "tennis-027",
+      "topic": "Net play",
+      "difficulty": "medium",
+      "q": "A good approach shot is usually:",
+      "options": [
+        "Short and high to the forehand",
+        "Into the net",
+        "Deep or low, limiting passing options",
+        "Straight at the opponent's racket"
+      ],
+      "answer": 2,
+      "why": "Approaches should pressure the passer.",
+      "remember": "Approach with pressure."
+    },
+    {
+      "id": "tennis-028",
+      "topic": "Net play",
+      "difficulty": "hard",
+      "q": "An overhead smash is most like which shot?",
+      "options": [
+        "The drop shot",
+        "The slice return",
+        "The lob",
+        "The serve"
+      ],
+      "answer": 3,
+      "why": "High contact and downward path resemble serving.",
+      "remember": "Overhead like serve."
+    },
+    {
+      "id": "tennis-029",
+      "topic": "Net play",
+      "difficulty": "hard",
+      "q": "A drop volley works best when:",
+      "options": [
+        "You are behind the baseline",
+        "The ball is at your feet",
+        "The opponent is deep and off balance",
+        "It is match point only"
+      ],
+      "answer": 2,
+      "why": "Soft touch punishes deep positioning.",
+      "remember": "Soft hands, deep opponent."
+    },
+    {
+      "id": "tennis-030",
+      "topic": "Spin",
+      "difficulty": "easy",
+      "q": "Slice shots tend to:",
+      "options": [
+        "Stay low after bouncing",
+        "Bounce over the fence",
+        "Stop mid-air",
+        "Count double"
+      ],
+      "answer": 0,
+      "why": "Underspin keeps the bounce low.",
+      "remember": "Slice stays low."
+    },
+    {
+      "id": "tennis-031",
+      "topic": "Spin",
+      "difficulty": "easy",
+      "q": "A drop shot aims to:",
+      "options": [
+        "Fly to the baseline",
+        "Hit the back fence",
+        "Replace the serve",
+        "Land short and die near the net"
+      ],
+      "answer": 3,
+      "why": "Drop shots pull opponents forward.",
+      "remember": "Short and soft."
+    },
+    {
+      "id": "tennis-032",
+      "topic": "Spin",
+      "difficulty": "medium",
+      "q": "A kick serve is known for:",
+      "options": [
+        "Never bouncing",
+        "Bouncing high after landing",
+        "Rolling under the net",
+        "Being underarm"
+      ],
+      "answer": 1,
+      "why": "Heavy topspin lifts the bounce.",
+      "remember": "Kick jumps up."
+    },
+    {
+      "id": "tennis-033",
+      "topic": "Spin",
+      "difficulty": "medium",
+      "q": "Flat shots generally have:",
+      "options": [
+        "Speed but less margin",
+        "Most margin",
+        "No pace",
+        "Automatic spin"
+      ],
+      "answer": 0,
+      "why": "Flat trajectories clear net by less.",
+      "remember": "Flat: fast, fine margins."
+    },
+    {
+      "id": "tennis-034",
+      "topic": "Spin",
+      "difficulty": "hard",
+      "q": "Heavy topspin to a one-handed backhand can trouble it because:",
+      "options": [
+        "Backhands are banned",
+        "High contact is harder to control",
+        "The ball becomes heavier",
+        "It must be volleyed"
+      ],
+      "answer": 1,
+      "why": "Shoulder-high backhands are demanding.",
+      "remember": "High ball tests backhand."
+    },
+    {
+      "id": "tennis-035",
+      "topic": "Spin",
+      "difficulty": "hard",
+      "q": "A lob over a net player should be:",
+      "options": [
+        "Low into their racket",
+        "Into the net cord",
+        "High and deep enough to clear their reach",
+        "Short in the service box"
+      ],
+      "answer": 2,
+      "why": "Depth and height beat the overhead.",
+      "remember": "Lob high and deep."
+    },
+    {
+      "id": "tennis-036",
+      "topic": "Tactics",
+      "difficulty": "easy",
+      "q": "Serving wide can:",
+      "options": [
+        "End the match",
+        "Remove the return",
+        "Change the lines",
+        "Open space on the other side"
+      ],
+      "answer": 3,
+      "why": "Wide serves pull returners off court.",
+      "remember": "Wide serve, open court."
+    },
+    {
+      "id": "tennis-037",
+      "topic": "Tactics",
+      "difficulty": "easy",
+      "q": "A short ball invites you to:",
+      "options": [
+        "Retreat to the fence",
+        "Stop the rally",
+        "Move forward and attack",
+        "Serve again"
+      ],
+      "answer": 2,
+      "why": "Short balls are attacking chances.",
+      "remember": "Short ball: step in."
+    },
+    {
+      "id": "tennis-038",
+      "topic": "Tactics",
+      "difficulty": "medium",
+      "q": "Changing direction down the line is safest when:",
+      "options": [
+        "You are balanced and the ball is suitable",
+        "Stretched fully wide",
+        "Falling backward",
+        "Eyes closed"
+      ],
+      "answer": 0,
+      "why": "Balance controls risk.",
+      "remember": "Balanced change."
+    },
+    {
+      "id": "tennis-039",
+      "topic": "Tactics",
+      "difficulty": "medium",
+      "q": "Under pressure, a defensive reset shot should have:",
+      "options": [
+        "No net clearance",
+        "Maximum flat pace",
+        "A drop-shot shape",
+        "Height and depth"
+      ],
+      "answer": 3,
+      "why": "Height and depth buy recovery time.",
+      "remember": "High and deep resets."
+    },
+    {
+      "id": "tennis-040",
+      "topic": "Tactics",
+      "difficulty": "hard",
+      "q": "Why vary serve placement even if one spot works?",
+      "options": [
+        "Rules require variety",
+        "Predictability lets returners adjust",
+        "Aces stop counting",
+        "It changes the score"
+      ],
+      "answer": 1,
+      "why": "Variation prevents anticipation.",
+      "remember": "Vary to stay unread."
+    },
+    {
+      "id": "tennis-041",
+      "topic": "Tactics",
+      "difficulty": "hard",
+      "q": "Hitting behind an opponent works because:",
+      "options": [
+        "Their momentum carries them the wrong way",
+        "They must stop moving",
+        "It is worth two points",
+        "The ball slows down"
+      ],
+      "answer": 0,
+      "why": "Wrong-footing exploits recovery movement.",
+      "remember": "Behind beats momentum."
+    },
+    {
+      "id": "tennis-042",
+      "topic": "Equipment and safety",
+      "difficulty": "easy",
+      "q": "Tennis shoes are designed mainly for:",
+      "options": [
+        "Running marathons",
+        "Lateral movement and court grip",
+        "Swimming",
+        "Climbing"
+      ],
+      "answer": 1,
+      "why": "Side-to-side support matters.",
+      "remember": "Shoes for side steps."
+    },
+    {
+      "id": "tennis-043",
+      "topic": "Equipment and safety",
+      "difficulty": "easy",
+      "q": "Before intense play, you should:",
+      "options": [
+        "Start with maximum serves cold",
+        "Skip water",
+        "Warm up gradually",
+        "Stretch only after injury"
+      ],
+      "answer": 2,
+      "why": "Gradual warm-up prepares tissue.",
+      "remember": "Warm up gradually."
+    },
+    {
+      "id": "tennis-044",
+      "topic": "Equipment and safety",
+      "difficulty": "medium",
+      "q": "Lower string tension generally gives:",
+      "options": [
+        "Less power always",
+        "No change",
+        "Illegal rackets",
+        "More power and a softer feel"
+      ],
+      "answer": 3,
+      "why": "Looser strings trampoline more.",
+      "remember": "Looser: livelier."
+    },
+    {
+      "id": "tennis-045",
+      "topic": "Equipment and safety",
+      "difficulty": "medium",
+      "q": "A grip that is far too small can:",
+      "options": [
+        "Improve every shot",
+        "Make serves lets",
+        "Increase wrist and forearm strain",
+        "Remove sweat"
+      ],
+      "answer": 2,
+      "why": "Poor fit overloads the hand and arm.",
+      "remember": "Fit protects the arm."
+    },
+    {
+      "id": "tennis-046",
+      "topic": "Equipment and safety",
+      "difficulty": "hard",
+      "q": "Persistent elbow pain when hitting suggests:",
+      "options": [
+        "Reducing load and getting assessed",
+        "Heavier racket and harder hitting",
+        "Ignoring technique",
+        "Playing through sharp pain"
+      ],
+      "answer": 0,
+      "why": "Pain signals overload or technique issues.",
+      "remember": "Pain: reduce and assess."
+    },
+    {
+      "id": "tennis-047",
+      "topic": "Etiquette",
+      "difficulty": "easy",
+      "q": "If a ball rolls onto your court mid-point, safest is to:",
+      "options": [
+        "Ignore it underfoot",
+        "Kick it away during rally",
+        "Use both balls",
+        "Stop and replay the point"
+      ],
+      "answer": 3,
+      "why": "Stray balls cause falls.",
+      "remember": "Stray ball: stop."
+    },
+    {
+      "id": "tennis-048",
+      "topic": "Etiquette",
+      "difficulty": "medium",
+      "q": "Calling lines in a friendly match, close calls should:",
+      "options": [
+        "Always favour yourself",
+        "Favour the opponent or be replayed by agreement",
+        "Be argued loudly",
+        "Change after the game"
+      ],
+      "answer": 1,
+      "why": "Generosity keeps trust.",
+      "remember": "Close call: be generous."
+    },
+    {
+      "id": "tennis-049",
+      "topic": "Etiquette",
+      "difficulty": "medium",
+      "q": "Between sets, players normally:",
+      "options": [
+        "Take a short rest and change ends as required",
+        "Leave the venue",
+        "Replay the set",
+        "Switch rackets with opponents"
+      ],
+      "answer": 0,
+      "why": "Breaks and end changes follow format.",
+      "remember": "Rest, switch, resume."
+    },
+    {
+      "id": "tennis-050",
+      "topic": "Basics",
+      "difficulty": "hard",
+      "q": "Why does depth matter so much in baseline rallies?",
+      "options": [
+        "Deep balls score double",
+        "Deep balls push opponents back and limit angles",
+        "Short balls are illegal",
+        "Depth removes footwork"
+      ],
+      "answer": 1,
+      "why": "Depth controls court position.",
+      "remember": "Depth pushes back."
+    }
+  ]
+}

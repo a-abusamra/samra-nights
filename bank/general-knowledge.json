@@ -1,0 +1,864 @@
+{
+  "pack": "general-knowledge",
+  "title": "General Knowledge",
+  "exam": "General Knowledge — Samra Exam",
+  "disclaimer": "Original practice material for learning. Facts about places, science and history are presented in general terms; borders, names and scientific understanding can change, so verify important details against current reliable sources.",
+  "lessons": [
+    {
+      "title": "Maps and places",
+      "plain": "Maps shrink the world: scale, compass directions and coordinates help locate places.",
+      "points": [
+        "North is usually at the top of a standard map.",
+        "Latitude measures distance north or south of the equator.",
+        "Longitude measures distance east or west of the prime meridian.",
+        "A scale bar shows how map distance relates to real distance.",
+        "Continents are large landmasses; oceans are the largest water bodies."
+      ],
+      "example": "A point just north of the equator has a small positive latitude.",
+      "remember": "Latitude flat lines, longitude long lines."
+    },
+    {
+      "title": "Earth and nature",
+      "plain": "Earth's tilt, rotation and water cycle drive seasons, day and night, and weather patterns.",
+      "points": [
+        "Earth rotates on its axis, causing day and night.",
+        "Axial tilt causes seasons as Earth orbits the Sun.",
+        "Evaporation, condensation and precipitation form the water cycle.",
+        "Rivers generally flow from higher to lower ground.",
+        "Photosynthesis lets plants make sugars using light, water and carbon dioxide."
+      ],
+      "example": "Rain falls, collects in rivers, evaporates, and condenses into clouds again.",
+      "remember": "Spin for days, tilt for seasons."
+    },
+    {
+      "title": "Science basics",
+      "plain": "Science tests ideas with evidence: observe, hypothesise, experiment, and revise.",
+      "points": [
+        "A hypothesis is a testable explanation.",
+        "Variables are factors that can change in an experiment.",
+        "Gravity pulls objects toward Earth.",
+        "Water is made of hydrogen and oxygen.",
+        "Electric circuits need a complete loop for current to flow."
+      ],
+      "example": "A plant experiment changes only light while keeping water the same.",
+      "remember": "Test one change at a time."
+    },
+    {
+      "title": "Human body",
+      "plain": "Body systems work together: heart and lungs supply oxygen, the brain coordinates, muscles move us.",
+      "points": [
+        "The heart pumps blood around the body.",
+        "Lungs exchange oxygen and carbon dioxide.",
+        "Bones support and protect; muscles produce movement.",
+        "The brain and nerves coordinate signals.",
+        "Digestion breaks food into usable nutrients."
+      ],
+      "example": "During exercise, breathing and heart rate rise to supply muscles.",
+      "remember": "Heart pumps, lungs exchange, brain coordinates."
+    },
+    {
+      "title": "History in outline",
+      "plain": "History studies the past through evidence such as documents, artefacts and buildings.",
+      "points": [
+        "Primary sources come from the time studied.",
+        "Secondary sources interpret primary evidence later.",
+        "Ancient Egypt built pyramids along the Nile.",
+        "Printing spread books and ideas more widely.",
+        "Timelines order events and show cause and effect."
+      ],
+      "example": "A letter written during an event is a primary source.",
+      "remember": "Primary: from the time."
+    },
+    {
+      "title": "Arts and language",
+      "plain": "Stories, music and images communicate ideas; language has grammar, vocabulary and figurative tools.",
+      "points": [
+        "A metaphor describes one thing as another.",
+        "Rhythm is the pattern of beats in music or poetry.",
+        "Primary colours in paint are traditionally red, blue and yellow.",
+        "A novel is a long work of prose fiction.",
+        "Synonyms have similar meanings; antonyms have opposite meanings."
+      ],
+      "example": "Calling time a thief is a metaphor, not a literal claim.",
+      "remember": "Metaphor means it as another."
+    },
+    {
+      "title": "Numbers and logic",
+      "plain": "Arithmetic, fractions, percentages and patterns solve everyday problems.",
+      "points": [
+        "Percent means per hundred.",
+        "A fraction shows parts of a whole.",
+        "Even numbers divide by two with no remainder.",
+        "Averages summarise a set but can hide spread.",
+        "Logical conclusions must follow from the premises."
+      ],
+      "example": "25 percent of 80 is 20, because a quarter of 80 is 20.",
+      "remember": "Percent: per hundred."
+    },
+    {
+      "title": "Everyday world",
+      "plain": "Money, time zones, measurement and technology shape daily life.",
+      "points": [
+        "Time zones differ because Earth rotates.",
+        "A kilometre is 1,000 metres.",
+        "Budgets compare income with spending.",
+        "Passwords should be unique and hard to guess.",
+        "Recycling saves materials but reducing and reusing come first."
+      ],
+      "example": "When it is noon in one place, another place may still be in morning.",
+      "remember": "Rotate Earth, shift clocks."
+    }
+  ],
+  "questions": [
+    {
+      "id": "general-knowledge-001",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "q": "Which line divides Earth into northern and southern hemispheres?",
+      "options": [
+        "The equator",
+        "The prime meridian",
+        "The tropic of Cancer only",
+        "The international date line"
+      ],
+      "answer": 0,
+      "why": "The equator is 0 degrees latitude.",
+      "remember": "Equator splits north-south."
+    },
+    {
+      "id": "general-knowledge-002",
+      "topic": "Geography",
+      "difficulty": "easy",
+      "q": "The largest ocean on Earth is the:",
+      "options": [
+        "Atlantic Ocean",
+        "Pacific Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "answer": 1,
+      "why": "The Pacific is the largest ocean.",
+      "remember": "Pacific is biggest."
+    },
+    {
+      "id": "general-knowledge-003",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "q": "Latitude measures position:",
+      "options": [
+        "East or west of Greenwich",
+        "Above sea level only",
+        "North or south of the equator",
+        "By population"
+      ],
+      "answer": 2,
+      "why": "Latitude runs parallel to the equator.",
+      "remember": "Latitude: north-south."
+    },
+    {
+      "id": "general-knowledge-004",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "q": "The Sahara is best described as a:",
+      "options": [
+        "Rainforest in South America",
+        "Mountain range in Asia",
+        "Frozen sea",
+        "Large hot desert in North Africa"
+      ],
+      "answer": 3,
+      "why": "The Sahara covers much of North Africa.",
+      "remember": "Sahara: North African desert."
+    },
+    {
+      "id": "general-knowledge-005",
+      "topic": "Geography",
+      "difficulty": "hard",
+      "q": "Why do standard world maps distort areas near the poles?",
+      "options": [
+        "Maps are drawn incorrectly on purpose",
+        "Poles move daily",
+        "Flattening a sphere onto a page stretches some regions",
+        "Oceans change size"
+      ],
+      "answer": 2,
+      "why": "Projection always involves distortion.",
+      "remember": "Flat map, stretched poles."
+    },
+    {
+      "id": "general-knowledge-006",
+      "topic": "Geography",
+      "difficulty": "medium",
+      "q": "A delta forms where a river:",
+      "options": [
+        "Deposits sediment as it meets slower water",
+        "Flows uphill",
+        "Freezes completely",
+        "Crosses a desert only"
+      ],
+      "answer": 0,
+      "why": "Sediment builds land at river mouths.",
+      "remember": "Delta: sediment settles."
+    },
+    {
+      "id": "general-knowledge-007",
+      "topic": "Nature",
+      "difficulty": "easy",
+      "q": "Plants make food using sunlight in a process called:",
+      "options": [
+        "Evaporation",
+        "Digestion",
+        "Condensation",
+        "Photosynthesis"
+      ],
+      "answer": 3,
+      "why": "Photosynthesis produces sugars and oxygen.",
+      "remember": "Plants photosynthesise."
+    },
+    {
+      "id": "general-knowledge-008",
+      "topic": "Nature",
+      "difficulty": "easy",
+      "q": "Day and night are caused mainly by:",
+      "options": [
+        "The Moon blocking the Sun daily",
+        "Earth rotating on its axis",
+        "Clouds covering Earth",
+        "Earth stopping"
+      ],
+      "answer": 1,
+      "why": "Rotation turns places toward and away from the Sun.",
+      "remember": "Spin makes days."
+    },
+    {
+      "id": "general-knowledge-009",
+      "topic": "Nature",
+      "difficulty": "medium",
+      "q": "Seasons happen mainly because:",
+      "options": [
+        "Earth's axis is tilted as it orbits the Sun",
+        "Earth gets much closer to the Sun in summer everywhere",
+        "The Sun turns off in winter",
+        "Oceans freeze yearly"
+      ],
+      "answer": 0,
+      "why": "Tilt changes sunlight angle and day length.",
+      "remember": "Tilt makes seasons."
+    },
+    {
+      "id": "general-knowledge-010",
+      "topic": "Nature",
+      "difficulty": "medium",
+      "q": "In the water cycle, condensation is:",
+      "options": [
+        "Rain falling",
+        "Water vapour cooling into liquid droplets",
+        "Ice melting only",
+        "Rivers flowing to sea"
+      ],
+      "answer": 1,
+      "why": "Clouds form by condensation.",
+      "remember": "Vapour to droplets."
+    },
+    {
+      "id": "general-knowledge-011",
+      "topic": "Nature",
+      "difficulty": "hard",
+      "q": "Why does the Moon shine at night?",
+      "options": [
+        "It produces its own light like the Sun",
+        "City lights reflect off it mainly",
+        "It reflects sunlight",
+        "It stores lightning"
+      ],
+      "answer": 2,
+      "why": "Moonlight is reflected sunlight.",
+      "remember": "Moon reflects Sun."
+    },
+    {
+      "id": "general-knowledge-012",
+      "topic": "Nature",
+      "difficulty": "hard",
+      "q": "A food chain shows:",
+      "options": [
+        "Animals queuing for food",
+        "How to cook meals",
+        "Plant roots only",
+        "Energy passing from one organism to another"
+      ],
+      "answer": 3,
+      "why": "Feeding relationships transfer energy.",
+      "remember": "Who eats whom."
+    },
+    {
+      "id": "general-knowledge-013",
+      "topic": "Science",
+      "difficulty": "easy",
+      "q": "Water is made of hydrogen and:",
+      "options": [
+        "Carbon",
+        "Iron",
+        "Oxygen",
+        "Helium"
+      ],
+      "answer": 2,
+      "why": "H2O: hydrogen and oxygen.",
+      "remember": "H two O."
+    },
+    {
+      "id": "general-knowledge-014",
+      "topic": "Science",
+      "difficulty": "easy",
+      "q": "Gravity on Earth pulls objects:",
+      "options": [
+        "Toward Earth's centre",
+        "Away from Earth",
+        "Only sideways",
+        "Only when they are heavy"
+      ],
+      "answer": 0,
+      "why": "Gravity attracts mass toward Earth.",
+      "remember": "Gravity pulls down."
+    },
+    {
+      "id": "general-knowledge-015",
+      "topic": "Science",
+      "difficulty": "medium",
+      "q": "A hypothesis should be:",
+      "options": [
+        "Impossible to check",
+        "Always proven first",
+        "A guess with no prediction",
+        "Testable with evidence"
+      ],
+      "answer": 3,
+      "why": "Science tests hypotheses.",
+      "remember": "Testable idea."
+    },
+    {
+      "id": "general-knowledge-016",
+      "topic": "Science",
+      "difficulty": "medium",
+      "q": "In a fair experiment, you should change:",
+      "options": [
+        "Everything at once",
+        "One variable at a time",
+        "Nothing",
+        "The results"
+      ],
+      "answer": 1,
+      "why": "Single changes isolate causes.",
+      "remember": "One change, clear cause."
+    },
+    {
+      "id": "general-knowledge-017",
+      "topic": "Science",
+      "difficulty": "hard",
+      "q": "Electric current flows in a circuit when:",
+      "options": [
+        "The loop is complete and unbroken",
+        "The switch is open",
+        "Wires are cut",
+        "The battery is removed"
+      ],
+      "answer": 0,
+      "why": "Circuits need a closed path.",
+      "remember": "Complete loop, current flows."
+    },
+    {
+      "id": "general-knowledge-018",
+      "topic": "Science",
+      "difficulty": "hard",
+      "q": "Why does ice float on water?",
+      "options": [
+        "Ice is heavier than water",
+        "Ice is less dense than liquid water",
+        "Water pushes all solids up",
+        "Freezing removes gravity"
+      ],
+      "answer": 1,
+      "why": "Water expands when freezing.",
+      "remember": "Ice is less dense."
+    },
+    {
+      "id": "general-knowledge-019",
+      "topic": "Body",
+      "difficulty": "easy",
+      "q": "Which organ pumps blood around the body?",
+      "options": [
+        "The liver",
+        "The lung",
+        "The heart",
+        "The stomach"
+      ],
+      "answer": 2,
+      "why": "The heart is the pump.",
+      "remember": "Heart pumps."
+    },
+    {
+      "id": "general-knowledge-020",
+      "topic": "Body",
+      "difficulty": "easy",
+      "q": "Lungs mainly exchange:",
+      "options": [
+        "Food and water",
+        "Blood and bone",
+        "Sound and light",
+        "Oxygen and carbon dioxide"
+      ],
+      "answer": 3,
+      "why": "Gas exchange happens in lungs.",
+      "remember": "Lungs swap gases."
+    },
+    {
+      "id": "general-knowledge-021",
+      "topic": "Body",
+      "difficulty": "medium",
+      "q": "Bones and muscles work together because:",
+      "options": [
+        "Bones contract like muscles",
+        "Muscles replace joints",
+        "Muscles pull on bones to create movement",
+        "Bones pump blood"
+      ],
+      "answer": 2,
+      "why": "Muscle contraction moves the skeleton.",
+      "remember": "Muscles pull bones."
+    },
+    {
+      "id": "general-knowledge-022",
+      "topic": "Body",
+      "difficulty": "medium",
+      "q": "The brain and spinal cord form the:",
+      "options": [
+        "Central nervous system",
+        "Digestive system",
+        "Circulatory system",
+        "Skeletal system"
+      ],
+      "answer": 0,
+      "why": "They coordinate signals.",
+      "remember": "Brain plus cord: central."
+    },
+    {
+      "id": "general-knowledge-023",
+      "topic": "Body",
+      "difficulty": "hard",
+      "q": "During vigorous exercise, heart rate rises mainly to:",
+      "options": [
+        "Cool the skin only",
+        "Digest food faster",
+        "Make bones stronger instantly",
+        "Deliver more oxygen to muscles"
+      ],
+      "answer": 3,
+      "why": "Muscles need more oxygen and fuel.",
+      "remember": "Exercise demands oxygen."
+    },
+    {
+      "id": "general-knowledge-024",
+      "topic": "Body",
+      "difficulty": "hard",
+      "q": "Red blood cells mainly carry:",
+      "options": [
+        "Nerve signals",
+        "Oxygen",
+        "Food chunks",
+        "Bone minerals only"
+      ],
+      "answer": 1,
+      "why": "Haemoglobin carries oxygen.",
+      "remember": "Red cells carry oxygen."
+    },
+    {
+      "id": "general-knowledge-025",
+      "topic": "History",
+      "difficulty": "easy",
+      "q": "A primary source is:",
+      "options": [
+        "Evidence from the time being studied",
+        "A modern textbook summary",
+        "A film made centuries later",
+        "A rumour"
+      ],
+      "answer": 0,
+      "why": "Primary sources are first-hand.",
+      "remember": "Primary: first-hand."
+    },
+    {
+      "id": "general-knowledge-026",
+      "topic": "History",
+      "difficulty": "easy",
+      "q": "The ancient Egyptian pyramids were built near which river?",
+      "options": [
+        "The Amazon",
+        "The Nile",
+        "The Danube",
+        "The Yangtze"
+      ],
+      "answer": 1,
+      "why": "Egyptian civilisation centred on the Nile.",
+      "remember": "Pyramids by the Nile."
+    },
+    {
+      "id": "general-knowledge-027",
+      "topic": "History",
+      "difficulty": "medium",
+      "q": "Printing with movable type helped ideas spread because:",
+      "options": [
+        "Writing was invented then",
+        "Paper became illegal",
+        "Books became faster and cheaper to produce",
+        "Libraries closed"
+      ],
+      "answer": 2,
+      "why": "Cheaper books widened access.",
+      "remember": "Print spreads ideas."
+    },
+    {
+      "id": "general-knowledge-028",
+      "topic": "History",
+      "difficulty": "medium",
+      "q": "A timeline is useful for:",
+      "options": [
+        "Measuring temperature",
+        "Drawing maps only",
+        "Counting money",
+        "Ordering events and seeing sequence"
+      ],
+      "answer": 3,
+      "why": "Sequence supports cause-and-effect thinking.",
+      "remember": "Timeline shows order."
+    },
+    {
+      "id": "general-knowledge-029",
+      "topic": "History",
+      "difficulty": "hard",
+      "q": "Why do historians compare multiple sources?",
+      "options": [
+        "To make history longer",
+        "Because one source is always false",
+        "To check bias, gaps and reliability",
+        "To avoid evidence"
+      ],
+      "answer": 2,
+      "why": "Corroboration strengthens conclusions.",
+      "remember": "Compare to verify."
+    },
+    {
+      "id": "general-knowledge-030",
+      "topic": "History",
+      "difficulty": "hard",
+      "q": "Artefacts help historians by:",
+      "options": [
+        "Showing how people lived, worked and believed",
+        "Speaking for themselves",
+        "Replacing all documents",
+        "Proving every claim alone"
+      ],
+      "answer": 0,
+      "why": "Objects are material evidence.",
+      "remember": "Objects tell stories."
+    },
+    {
+      "id": "general-knowledge-031",
+      "topic": "Arts and language",
+      "difficulty": "easy",
+      "q": "A synonym for 'rapid' is:",
+      "options": [
+        "Slow",
+        "Heavy",
+        "Quiet",
+        "Fast"
+      ],
+      "answer": 3,
+      "why": "Rapid and fast mean similar.",
+      "remember": "Rapid equals fast."
+    },
+    {
+      "id": "general-knowledge-032",
+      "topic": "Arts and language",
+      "difficulty": "easy",
+      "q": "An antonym for 'ancient' is:",
+      "options": [
+        "Old",
+        "Modern",
+        "Antique",
+        "Historic"
+      ],
+      "answer": 1,
+      "why": "Modern opposes ancient.",
+      "remember": "Ancient versus modern."
+    },
+    {
+      "id": "general-knowledge-033",
+      "topic": "Arts and language",
+      "difficulty": "medium",
+      "q": "'Time is a thief' is an example of:",
+      "options": [
+        "Metaphor",
+        "Literal reporting",
+        "A shopping list",
+        "A measurement"
+      ],
+      "answer": 0,
+      "why": "Time is described as a thief figuratively.",
+      "remember": "Metaphor describes as."
+    },
+    {
+      "id": "general-knowledge-034",
+      "topic": "Arts and language",
+      "difficulty": "medium",
+      "q": "In music, rhythm refers to:",
+      "options": [
+        "Only loudness",
+        "The pattern of beats and timing",
+        "The colour of instruments",
+        "Song titles"
+      ],
+      "answer": 1,
+      "why": "Rhythm organises time in music.",
+      "remember": "Rhythm is beat pattern."
+    },
+    {
+      "id": "general-knowledge-035",
+      "topic": "Arts and language",
+      "difficulty": "hard",
+      "q": "A narrator who cannot be fully trusted is called:",
+      "options": [
+        "Omniscient always",
+        "Silent",
+        "Unreliable",
+        "A protagonist only"
+      ],
+      "answer": 2,
+      "why": "Unreliable narrators distort or omit.",
+      "remember": "Unreliable narrator misleads."
+    },
+    {
+      "id": "general-knowledge-036",
+      "topic": "Arts and language",
+      "difficulty": "hard",
+      "q": "Traditional primary colours in paint are:",
+      "options": [
+        "Green, purple and orange",
+        "Black, white and grey",
+        "Pink, brown and gold",
+        "Red, blue and yellow"
+      ],
+      "answer": 3,
+      "why": "Paint primaries mix to make other hues.",
+      "remember": "Red, blue, yellow."
+    },
+    {
+      "id": "general-knowledge-037",
+      "topic": "Numbers and logic",
+      "difficulty": "easy",
+      "q": "25 percent of 80 is:",
+      "options": [
+        "25",
+        "40",
+        "20",
+        "8"
+      ],
+      "answer": 2,
+      "why": "A quarter of 80 is 20.",
+      "remember": "Quarter of eighty."
+    },
+    {
+      "id": "general-knowledge-038",
+      "topic": "Numbers and logic",
+      "difficulty": "easy",
+      "q": "Which number is even?",
+      "options": [
+        "14",
+        "7",
+        "9",
+        "15"
+      ],
+      "answer": 0,
+      "why": "14 divides by two evenly.",
+      "remember": "Even divides by two."
+    },
+    {
+      "id": "general-knowledge-039",
+      "topic": "Numbers and logic",
+      "difficulty": "medium",
+      "q": "Three quarters as a percentage is:",
+      "options": [
+        "34 percent",
+        "30 percent",
+        "7.5 percent",
+        "75 percent"
+      ],
+      "answer": 3,
+      "why": "3/4 equals 75 per hundred.",
+      "remember": "Three quarters: seventy-five."
+    },
+    {
+      "id": "general-knowledge-040",
+      "topic": "Numbers and logic",
+      "difficulty": "medium",
+      "q": "The average of 4, 6 and 8 is:",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "18"
+      ],
+      "answer": 1,
+      "why": "Sum 18 divided by 3 equals 6.",
+      "remember": "Add, divide by count."
+    },
+    {
+      "id": "general-knowledge-041",
+      "topic": "Numbers and logic",
+      "difficulty": "hard",
+      "q": "If all roses are flowers and this is a rose, then logically:",
+      "options": [
+        "This is a flower",
+        "This is not a flower",
+        "All flowers are roses",
+        "Nothing follows"
+      ],
+      "answer": 0,
+      "why": "The conclusion follows from premises.",
+      "remember": "Rose, therefore flower."
+    },
+    {
+      "id": "general-knowledge-042",
+      "topic": "Numbers and logic",
+      "difficulty": "hard",
+      "q": "A price rises from 50 to 60. The percentage increase is:",
+      "options": [
+        "10 percent",
+        "20 percent",
+        "60 percent",
+        "5 percent"
+      ],
+      "answer": 1,
+      "why": "Increase 10 on base 50 is 20 percent.",
+      "remember": "Ten on fifty: twenty percent."
+    },
+    {
+      "id": "general-knowledge-043",
+      "topic": "Everyday world",
+      "difficulty": "easy",
+      "q": "One kilometre equals:",
+      "options": [
+        "100 metres",
+        "10 metres",
+        "1,000 metres",
+        "10,000 metres"
+      ],
+      "answer": 2,
+      "why": "Kilo means thousand.",
+      "remember": "Kilo: thousand."
+    },
+    {
+      "id": "general-knowledge-044",
+      "topic": "Everyday world",
+      "difficulty": "easy",
+      "q": "A budget helps you:",
+      "options": [
+        "Avoid all bills",
+        "Print money",
+        "Predict weather",
+        "Compare income with spending"
+      ],
+      "answer": 3,
+      "why": "Budgets plan money in and out.",
+      "remember": "Budget balances in and out."
+    },
+    {
+      "id": "general-knowledge-045",
+      "topic": "Everyday world",
+      "difficulty": "medium",
+      "q": "Time zones exist because:",
+      "options": [
+        "Clocks are decorative",
+        "Countries dislike agreement",
+        "Earth rotates, so sunlight reaches places at different times",
+        "The Sun moves around Earth daily"
+      ],
+      "answer": 2,
+      "why": "Rotation creates local solar time differences.",
+      "remember": "Rotation shifts local time."
+    },
+    {
+      "id": "general-knowledge-046",
+      "topic": "Everyday world",
+      "difficulty": "medium",
+      "q": "A strong password practice is to:",
+      "options": [
+        "Use unique passwords for different accounts",
+        "Reuse one password everywhere",
+        "Use your birthdate",
+        "Share passwords by message"
+      ],
+      "answer": 0,
+      "why": "Uniqueness limits breach damage.",
+      "remember": "Unique passwords."
+    },
+    {
+      "id": "general-knowledge-047",
+      "topic": "Everyday world",
+      "difficulty": "hard",
+      "q": "The waste hierarchy generally puts first:",
+      "options": [
+        "Recycle, then throw away, then buy more",
+        "Burn, then bury, then reduce",
+        "Buy, then store, then forget",
+        "Reduce, then reuse, then recycle"
+      ],
+      "answer": 3,
+      "why": "Prevention beats recycling.",
+      "remember": "Reduce first."
+    },
+    {
+      "id": "general-knowledge-048",
+      "topic": "Geography",
+      "difficulty": "hard",
+      "q": "The prime meridian passes through:",
+      "options": [
+        "The equator's midpoint in the Pacific",
+        "Greenwich, London",
+        "The North Pole only",
+        "Mount Everest"
+      ],
+      "answer": 1,
+      "why": "Longitude zero is Greenwich.",
+      "remember": "Zero longitude: Greenwich."
+    },
+    {
+      "id": "general-knowledge-049",
+      "topic": "Science",
+      "difficulty": "medium",
+      "q": "Which state of matter has a definite volume but takes its container's shape?",
+      "options": [
+        "Liquid",
+        "Solid",
+        "Gas only",
+        "Plasma only"
+      ],
+      "answer": 0,
+      "why": "Liquids flow to container shape.",
+      "remember": "Liquid takes shape."
+    },
+    {
+      "id": "general-knowledge-050",
+      "topic": "Nature",
+      "difficulty": "medium",
+      "q": "Bees help many flowering plants by:",
+      "options": [
+        "Eating all seeds",
+        "Carrying pollen between flowers",
+        "Making rain",
+        "Blocking sunlight"
+      ],
+      "answer": 1,
+      "why": "Pollination enables seed production.",
+      "remember": "Bees carry pollen."
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "pack": "gaming",
+  "title": "Gaming",
+  "exam": "Gaming — Samra Exam",
+  "disclaimer": "Original practice material for learning. Game titles and factual credits are referenced for education; no screenshots, artwork or quotations are reproduced. Industry practices change over time.",
+  "lessons": [
+    {
+      "title": "Arcade beginnings",
+      "plain": "Arcades taught the industry short loops, high scores and instant readability.",
+      "points": [
+        "Early games used simple graphics and immediate goals.",
+        "Coins per play rewarded difficulty and replay.",
+        "High-score tables created public competition.",
+        "Pong (1972) showed a game could be a business.",
+        "Designers learned to teach through play, not manuals."
+      ],
+      "example": "A good arcade game explains itself in seconds.",
+      "remember": "Seconds to learn, coins to master."
+    },
+    {
+      "title": "Consoles and generations",
+      "plain": "Home consoles brought games to the television; each generation raised power and expectations.",
+      "points": [
+        "Cartridges made games portable between machines.",
+        "The NES era rebuilt trust after the 1983 crash in North America.",
+        "CDs expanded storage for voice, music and video.",
+        "Online services turned consoles into platforms.",
+        "Controllers shaped genres as much as processors."
+      ],
+      "example": "A D-pad and two buttons defined a generation of platformers.",
+      "remember": "Hardware shapes the games."
+    },
+    {
+      "title": "PC gaming",
+      "plain": "The open PC platform favours mods, strategy depth, simulation and rapid experimentation.",
+      "points": [
+        "Keyboard and mouse suit strategy and shooters.",
+        "Mods extend games and launch careers.",
+        "Digital stores changed distribution and pricing.",
+        "Hardware variety demands scalable settings.",
+        "Early access lets players fund and test development."
+      ],
+      "example": "A mod can outlive the game it modified.",
+      "remember": "Open platform, endless variants."
+    },
+    {
+      "title": "Game design basics",
+      "plain": "Design is rules plus feedback: players act, the game answers, and mastery grows.",
+      "points": [
+        "Core loop is the repeated action that carries the game.",
+        "Feedback must be clear, fast and fair.",
+        "Difficulty should teach, not merely punish.",
+        "Choices need visible consequences.",
+        "Playtesting reveals what designers cannot see."
+      ],
+      "example": "Jump, land, collect: a loop you feel in your hands.",
+      "remember": "Loop, feedback, mastery."
+    },
+    {
+      "title": "Genres",
+      "plain": "Genres are promises: they tell players what kind of decisions and skills a game will ask for.",
+      "points": [
+        "Platformers test timing and movement.",
+        "RPGs emphasise character growth and choices.",
+        "Strategy games reward planning under constraints.",
+        "Roguelikes use runs, randomness and permanent lessons.",
+        "Simulation games model systems players can poke."
+      ],
+      "example": "A genre label sets expectations before the first input.",
+      "remember": "Genre is a promise."
+    },
+    {
+      "title": "Multiplayer and esports",
+      "plain": "Playing against people creates stories no script can; organised competition turns skill into spectacle.",
+      "points": [
+        "Matchmaking tries to pair similar skill levels.",
+        "Latency can decide outcomes, so netcode matters.",
+        "Team games need roles, communication and trust.",
+        "Esports needs watchable rules and clear stakes.",
+        "Toxicity is a design and moderation problem."
+      ],
+      "example": "A comeback win is remembered because people caused it.",
+      "remember": "People are the hardest opponents."
+    },
+    {
+      "title": "Industry and platforms",
+      "plain": "Games are software, media and services at once; business models shape design.",
+      "points": [
+        "Premium, subscription and free-to-play models reward different behaviour.",
+        "Live services update games for years after launch.",
+        "Platform fees and discovery decide who gets seen.",
+        "Indie tools lowered the cost of making games.",
+        "Crunch harms workers and quality alike."
+      ],
+      "example": "A battle pass is a design choice and a business choice.",
+      "remember": "Business model is game design."
+    },
+    {
+      "title": "Culture, access and preservation",
+      "plain": "Games are culture: who can play, who is represented and what survives all matter.",
+      "points": [
+        "Accessibility options widen who can play.",
+        "Localisation is cultural adaptation, not only translation.",
+        "Preservation fights hardware decay and licence loss.",
+        "Speedrunning and mods create folk culture around games.",
+        "Critique helps the medium mature."
+      ],
+      "example": "Remappable controls can be the difference between playing and not.",
+      "remember": "Access is part of quality."
+    }
+  ],
+  "questions": [
+    {
+      "id": "gaming-001",
+      "topic": "Arcade beginnings",
+      "difficulty": "easy",
+      "q": "Pong, released in 1972, was a game about:",
+      "options": [
+        "Table tennis with paddles and a ball",
+        "Space exploration",
+        "Car racing",
+        "Chess"
+      ],
+      "answer": 0,
+      "why": "Atari's Pong helped launch the arcade business.",
+      "remember": "Pong bounced first."
+    },
+    {
+      "id": "gaming-002",
+      "topic": "Arcade beginnings",
+      "difficulty": "easy",
+      "q": "Arcade games were traditionally paid for by:",
+      "options": [
+        "Monthly subscriptions",
+        "Coins or tokens per play",
+        "Buying the cabinet",
+        "Watching advertisements only"
+      ],
+      "answer": 1,
+      "why": "Pay-per-play shaped difficulty and length.",
+      "remember": "Coins shaped design."
+    },
+    {
+      "id": "gaming-003",
+      "topic": "Arcade beginnings",
+      "difficulty": "medium",
+      "q": "High-score tables mattered because they:",
+      "options": [
+        "Stored saved games",
+        "Replaced gameplay",
+        "Made competition public and gave players a reason to replay",
+        "Sold merchandise"
+      ],
+      "answer": 2,
+      "why": "Names on a cabinet were local fame.",
+      "remember": "Scores made rivals."
+    },
+    {
+      "id": "gaming-004",
+      "topic": "Arcade beginnings",
+      "difficulty": "medium",
+      "q": "Pac-Man (1980) was created by which company?",
+      "options": [
+        "Nintendo",
+        "Sega",
+        "Atari",
+        "Namco"
+      ],
+      "answer": 3,
+      "why": "Toru Iwatani designed Pac-Man at Namco.",
+      "remember": "Namco made Pac-Man."
+    },
+    {
+      "id": "gaming-005",
+      "topic": "Arcade beginnings",
+      "difficulty": "medium",
+      "q": "Space Invaders (1978) came from:",
+      "options": [
+        "Taito in Japan",
+        "Atari in the United States",
+        "Nintendo in Japan",
+        "Commodore in Canada"
+      ],
+      "answer": 0,
+      "why": "Tomohiro Nishikado designed it at Taito.",
+      "remember": "Taito invaded space."
+    },
+    {
+      "id": "gaming-006",
+      "topic": "Arcade beginnings",
+      "difficulty": "hard",
+      "q": "Why were early arcade games short and difficult?",
+      "options": [
+        "Players disliked games",
+        "Operators earned per play, so quick turnover and replay were profitable",
+        "Hardware could not run longer",
+        "Laws limited play time"
+      ],
+      "answer": 1,
+      "why": "Economics and design reinforced each other.",
+      "remember": "Short games, more coins."
+    },
+    {
+      "id": "gaming-007",
+      "topic": "Arcade beginnings",
+      "difficulty": "hard",
+      "q": "Readable silhouettes in early games were essential because:",
+      "options": [
+        "Colour was banned",
+        "Players sat far away",
+        "Low resolution and fast action left no room for visual confusion",
+        "Cabinets had no screens"
+      ],
+      "answer": 2,
+      "why": "Clarity was survival at few pixels.",
+      "remember": "Few pixels, clear shapes."
+    },
+    {
+      "id": "gaming-008",
+      "topic": "Consoles",
+      "difficulty": "easy",
+      "q": "A game cartridge is:",
+      "options": [
+        "A controller",
+        "A television",
+        "A memory card only",
+        "Removable storage containing a game for a console"
+      ],
+      "answer": 3,
+      "why": "Cartridges made console libraries swappable.",
+      "remember": "Cartridge carries the game."
+    },
+    {
+      "id": "gaming-009",
+      "topic": "Consoles",
+      "difficulty": "easy",
+      "q": "The Nintendo Entertainment System is commonly shortened to:",
+      "options": [
+        "NES",
+        "N64",
+        "SNES",
+        "GBA"
+      ],
+      "answer": 0,
+      "why": "The NES revived home consoles in North America in the mid-1980s.",
+      "remember": "NES rebuilt the living room."
+    },
+    {
+      "id": "gaming-010",
+      "topic": "Consoles",
+      "difficulty": "medium",
+      "q": "The North American video game crash of 1983 was driven partly by:",
+      "options": [
+        "A ban on televisions",
+        "Too many poor-quality games and loss of retailer and consumer trust",
+        "The invention of PCs ending all play",
+        "A shortage of electricity"
+      ],
+      "answer": 1,
+      "why": "Quality control became a selling point afterwards.",
+      "remember": "Bad games crashed trust."
+    },
+    {
+      "id": "gaming-011",
+      "topic": "Consoles",
+      "difficulty": "medium",
+      "q": "Moving from cartridges to CDs mainly increased:",
+      "options": [
+        "Controller buttons",
+        "Television size",
+        "Storage capacity for audio, video and larger worlds",
+        "Player count automatically"
+      ],
+      "answer": 2,
+      "why": "CDs held far more data than typical cartridges.",
+      "remember": "CDs held worlds."
+    },
+    {
+      "id": "gaming-012",
+      "topic": "Consoles",
+      "difficulty": "medium",
+      "q": "A D-pad is:",
+      "options": [
+        "A dance mat",
+        "A storage disc",
+        "A microphone",
+        "A cross-shaped directional control pressed with the thumb"
+      ],
+      "answer": 3,
+      "why": "Nintendo popularised it on controllers.",
+      "remember": "Cross under the thumb."
+    },
+    {
+      "id": "gaming-013",
+      "topic": "Consoles",
+      "difficulty": "hard",
+      "q": "Why do controller designs shape genres?",
+      "options": [
+        "Available inputs decide what actions feel natural and precise",
+        "Controllers change graphics chips",
+        "Genres ignore controls",
+        "Players never adapt"
+      ],
+      "answer": 0,
+      "why": "Twin sticks enabled modern console shooters.",
+      "remember": "Inputs shape genres."
+    },
+    {
+      "id": "gaming-014",
+      "topic": "Consoles",
+      "difficulty": "hard",
+      "q": "Backward compatibility means a console can:",
+      "options": [
+        "Only play future games",
+        "Play games made for an earlier system",
+        "Record television",
+        "Run without power"
+      ],
+      "answer": 1,
+      "why": "It protects libraries and eases upgrades.",
+      "remember": "Old games, new machine."
+    },
+    {
+      "id": "gaming-015",
+      "topic": "PC gaming",
+      "difficulty": "easy",
+      "q": "Keyboard and mouse are especially suited to:",
+      "options": [
+        "Dance games",
+        "Racing wheels",
+        "Strategy games and first-person shooters",
+        "Light-gun games"
+      ],
+      "answer": 2,
+      "why": "Precise pointing and many hotkeys help both genres.",
+      "remember": "Mouse aims, keys command."
+    },
+    {
+      "id": "gaming-016",
+      "topic": "PC gaming",
+      "difficulty": "medium",
+      "q": "A mod is:",
+      "options": [
+        "A type of monitor",
+        "A cheat code only",
+        "A console generation",
+        "Player-made modification or addition to a game"
+      ],
+      "answer": 3,
+      "why": "Mods can add levels, systems or whole games.",
+      "remember": "Players rebuild the game."
+    },
+    {
+      "id": "gaming-017",
+      "topic": "PC gaming",
+      "difficulty": "medium",
+      "q": "Digital distribution changed PC gaming by:",
+      "options": [
+        "Removing shelf-space limits and enabling frequent sales and updates",
+        "Ending indie games",
+        "Making downloads impossible",
+        "Requiring cartridges"
+      ],
+      "answer": 0,
+      "why": "Stores became platforms, not just shops.",
+      "remember": "Shelves became infinite."
+    },
+    {
+      "id": "gaming-018",
+      "topic": "PC gaming",
+      "difficulty": "hard",
+      "q": "Scalable graphics settings matter on PC because:",
+      "options": [
+        "All PCs are identical",
+        "Players' hardware varies widely in power",
+        "Settings change the story",
+        "Monitors are all the same"
+      ],
+      "answer": 1,
+      "why": "Options let weak and strong machines both play.",
+      "remember": "Settings fit the machine."
+    },
+    {
+      "id": "gaming-019",
+      "topic": "PC gaming",
+      "difficulty": "medium",
+      "q": "Early access means:",
+      "options": [
+        "A game is finished early",
+        "Only critics may play",
+        "Players buy and play a game still in development",
+        "The game is free forever"
+      ],
+      "answer": 2,
+      "why": "Feedback and funding arrive before launch.",
+      "remember": "Play it while it is built."
+    },
+    {
+      "id": "gaming-020",
+      "topic": "PC gaming",
+      "difficulty": "hard",
+      "q": "A dedicated server differs from peer-to-peer play in that:",
+      "options": [
+        "Players need no internet",
+        "Matches cannot end",
+        "Graphics improve automatically",
+        "A central machine hosts the match, usually improving fairness and stability"
+      ],
+      "answer": 3,
+      "why": "Hosting quality affects latency and cheating.",
+      "remember": "Central host, fairer match."
+    },
+    {
+      "id": "gaming-021",
+      "topic": "Game design",
+      "difficulty": "easy",
+      "q": "A core loop is:",
+      "options": [
+        "The main repeated cycle of actions in a game",
+        "The credits sequence",
+        "A loading screen",
+        "The box art"
+      ],
+      "answer": 0,
+      "why": "Loops carry moment-to-moment play.",
+      "remember": "Loop carries the game."
+    },
+    {
+      "id": "gaming-022",
+      "topic": "Game design",
+      "difficulty": "easy",
+      "q": "Good feedback in a game means:",
+      "options": [
+        "The game stays silent",
+        "The player can clearly tell what their action caused",
+        "Scores are hidden",
+        "Controls change randomly"
+      ],
+      "answer": 1,
+      "why": "Clear response teaches the rules.",
+      "remember": "Action, clear answer."
+    },
+    {
+      "id": "gaming-023",
+      "topic": "Game design",
+      "difficulty": "medium",
+      "q": "Difficulty that teaches rather than punishes usually:",
+      "options": [
+        "Kills the player without warning repeatedly",
+        "Removes all checkpoints",
+        "Introduces challenges gradually and makes failure informative",
+        "Hides the controls"
+      ],
+      "answer": 2,
+      "why": "Fair failure builds mastery.",
+      "remember": "Fail, learn, retry."
+    },
+    {
+      "id": "gaming-024",
+      "topic": "Game design",
+      "difficulty": "medium",
+      "q": "Playtesting is essential because:",
+      "options": [
+        "Players design the whole game",
+        "It replaces development",
+        "It guarantees sales",
+        "Designers cannot reliably predict how new players will understand the game"
+      ],
+      "answer": 3,
+      "why": "Watching strangers exposes confusion.",
+      "remember": "Strangers reveal the truth."
+    },
+    {
+      "id": "gaming-025",
+      "topic": "Game design",
+      "difficulty": "hard",
+      "q": "A meaningful choice in a game requires:",
+      "options": [
+        "Different outcomes the player can understand and care about",
+        "Many identical buttons",
+        "No consequences",
+        "Random results only"
+      ],
+      "answer": 0,
+      "why": "Choice without consequence is decoration.",
+      "remember": "Consequences make choice real."
+    },
+    {
+      "id": "gaming-026",
+      "topic": "Game design",
+      "difficulty": "hard",
+      "q": "Emergent gameplay happens when:",
+      "options": [
+        "A cutscene plays",
+        "Systems interact to create situations designers did not script directly",
+        "The game crashes",
+        "Players read the manual"
+      ],
+      "answer": 1,
+      "why": "Simulation plus player freedom produces surprises.",
+      "remember": "Systems surprise everyone."
+    },
+    {
+      "id": "gaming-027",
+      "topic": "Game design",
+      "difficulty": "medium",
+      "q": "A tutorial works best when it:",
+      "options": [
+        "Is a long unskippable lecture",
+        "Hides basic controls",
+        "Teaches through doing, in small safe steps",
+        "Comes after the final boss"
+      ],
+      "answer": 2,
+      "why": "Learning by play sticks.",
+      "remember": "Do, then understand."
+    },
+    {
+      "id": "gaming-028",
+      "topic": "Genres",
+      "difficulty": "easy",
+      "q": "A platformer mainly tests:",
+      "options": [
+        "Turn-based tactics",
+        "Card drafting",
+        "City budgets",
+        "Jumping, timing and movement through levels"
+      ],
+      "answer": 3,
+      "why": "Traversal is the core skill.",
+      "remember": "Jump well, land well."
+    },
+    {
+      "id": "gaming-029",
+      "topic": "Genres",
+      "difficulty": "easy",
+      "q": "RPG stands for:",
+      "options": [
+        "Role-playing game",
+        "Rapid pixel game",
+        "Racing points game",
+        "Real physics game"
+      ],
+      "answer": 0,
+      "why": "Character growth and role are central.",
+      "remember": "RPG means role-playing."
+    },
+    {
+      "id": "gaming-030",
+      "topic": "Genres",
+      "difficulty": "medium",
+      "q": "A roguelike typically features:",
+      "options": [
+        "One fixed level",
+        "Repeated runs, randomised elements and learning from failure",
+        "No death",
+        "Only multiplayer"
+      ],
+      "answer": 1,
+      "why": "Death teaches; runs differ.",
+      "remember": "Die, learn, rerun."
+    },
+    {
+      "id": "gaming-031",
+      "topic": "Genres",
+      "difficulty": "medium",
+      "q": "Real-time strategy games require players to:",
+      "options": [
+        "Take turns only",
+        "Solve crossword clues",
+        "Manage resources and units while the clock runs",
+        "Race cars"
+      ],
+      "answer": 2,
+      "why": "Simultaneous decisions create pressure.",
+      "remember": "Plan while it moves."
+    },
+    {
+      "id": "gaming-032",
+      "topic": "Genres",
+      "difficulty": "hard",
+      "q": "Genre labels help players because they:",
+      "options": [
+        "Guarantee quality",
+        "Reveal the ending",
+        "Replace reviews",
+        "Set expectations about skills, pacing and decisions"
+      ],
+      "answer": 3,
+      "why": "A promise can still be broken well.",
+      "remember": "Labels set expectations."
+    },
+    {
+      "id": "gaming-033",
+      "topic": "Genres",
+      "difficulty": "medium",
+      "q": "A simulation game focuses on:",
+      "options": [
+        "Modelling a system players can experiment with",
+        "Only scripted cutscenes",
+        "Matching colours",
+        "Typing speed"
+      ],
+      "answer": 0,
+      "why": "Systems respond to player tinkering.",
+      "remember": "Poke the system, watch it react."
+    },
+    {
+      "id": "gaming-034",
+      "topic": "Multiplayer and esports",
+      "difficulty": "easy",
+      "q": "Matchmaking in online games tries to:",
+      "options": [
+        "Always pair beginners with champions",
+        "Pair players of similar skill",
+        "Delay matches forever",
+        "Choose maps only"
+      ],
+      "answer": 1,
+      "why": "Close matches are usually more fun.",
+      "remember": "Similar skill, better match."
+    },
+    {
+      "id": "gaming-035",
+      "topic": "Multiplayer and esports",
+      "difficulty": "medium",
+      "q": "Latency in online play is:",
+      "options": [
+        "Screen brightness",
+        "Number of players",
+        "Delay between a player's action and the game's response",
+        "Download size"
+      ],
+      "answer": 2,
+      "why": "High latency makes actions feel unresponsive.",
+      "remember": "Delay you can feel."
+    },
+    {
+      "id": "gaming-036",
+      "topic": "Multiplayer and esports",
+      "difficulty": "medium",
+      "q": "Esports refers to:",
+      "options": [
+        "Exercise games only",
+        "Sports games exclusively",
+        "Game development",
+        "Organised competitive video gaming, often with spectators"
+      ],
+      "answer": 3,
+      "why": "Competition plus audience defines it.",
+      "remember": "Competition with an audience."
+    },
+    {
+      "id": "gaming-037",
+      "topic": "Multiplayer and esports",
+      "difficulty": "hard",
+      "q": "Team games need role design because:",
+      "options": [
+        "Different strengths create cooperation and counter-play",
+        "Everyone must be identical",
+        "Communication is banned",
+        "Roles remove skill"
+      ],
+      "answer": 0,
+      "why": "Roles turn five players into a team.",
+      "remember": "Roles make the team."
+    },
+    {
+      "id": "gaming-038",
+      "topic": "Multiplayer and esports",
+      "difficulty": "hard",
+      "q": "Toxicity in online games is best treated as:",
+      "options": [
+        "Unfixable and irrelevant",
+        "A design, moderation and community problem, not only individual rudeness",
+        "Proof a game is good",
+        "A graphics issue"
+      ],
+      "answer": 1,
+      "why": "Systems can reward or discourage behaviour.",
+      "remember": "Design shapes behaviour."
+    },
+    {
+      "id": "gaming-039",
+      "topic": "Multiplayer and esports",
+      "difficulty": "medium",
+      "q": "A spectator mode matters for esports because:",
+      "options": [
+        "Players watch themselves only",
+        "It improves aim",
+        "Viewers need clear information to follow fast action",
+        "It replaces commentary"
+      ],
+      "answer": 2,
+      "why": "Watchability is a design feature.",
+      "remember": "If viewers cannot follow, it fails."
+    },
+    {
+      "id": "gaming-040",
+      "topic": "Industry and platforms",
+      "difficulty": "easy",
+      "q": "Free-to-play games earn money mainly through:",
+      "options": [
+        "Selling the console",
+        "Coin slots",
+        "Newspaper ads only",
+        "Optional purchases inside the game"
+      ],
+      "answer": 3,
+      "why": "Cosmetics and passes are common models.",
+      "remember": "Free entry, paid extras."
+    },
+    {
+      "id": "gaming-041",
+      "topic": "Industry and platforms",
+      "difficulty": "medium",
+      "q": "A live-service game is:",
+      "options": [
+        "Updated with new content and events over a long period after launch",
+        "Finished forever at launch",
+        "Played only offline",
+        "A board game"
+      ],
+      "answer": 0,
+      "why": "Retention becomes the business goal.",
+      "remember": "Launch is the beginning."
+    },
+    {
+      "id": "gaming-042",
+      "topic": "Industry and platforms",
+      "difficulty": "medium",
+      "q": "Indie games became more common partly because:",
+      "options": [
+        "Consoles were banned",
+        "Accessible engines and digital stores lowered making and selling costs",
+        "Players stopped buying big games",
+        "Graphics became unnecessary"
+      ],
+      "answer": 1,
+      "why": "Tools democratised development.",
+      "remember": "Cheaper tools, more voices."
+    },
+    {
+      "id": "gaming-043",
+      "topic": "Industry and platforms",
+      "difficulty": "hard",
+      "q": "A business model shapes design because:",
+      "options": [
+        "Money never affects design",
+        "Players ignore incentives",
+        "What a game sells influences what it encourages players to do",
+        "All models are identical"
+      ],
+      "answer": 2,
+      "why": "Daily rewards exist to drive return visits.",
+      "remember": "Sell the behaviour you design."
+    },
+    {
+      "id": "gaming-044",
+      "topic": "Industry and platforms",
+      "difficulty": "hard",
+      "q": "Crunch in game development means:",
+      "options": [
+        "Eating while coding",
+        "A graphics technique",
+        "A type of level",
+        "Sustained excessive overtime, which harms workers and often quality"
+      ],
+      "answer": 3,
+      "why": "It is a labour and quality issue.",
+      "remember": "Overtime is not a plan."
+    },
+    {
+      "id": "gaming-045",
+      "topic": "Industry and platforms",
+      "difficulty": "medium",
+      "q": "Platform discovery matters because:",
+      "options": [
+        "Being visible in a store or feed can decide whether a game finds players",
+        "Games sell themselves always",
+        "Stores hide all games",
+        "Reviews are banned"
+      ],
+      "answer": 0,
+      "why": "Attention is scarce.",
+      "remember": "Visibility is survival."
+    },
+    {
+      "id": "gaming-046",
+      "topic": "Culture and access",
+      "difficulty": "easy",
+      "q": "Remappable controls help players who:",
+      "options": [
+        "Want better graphics",
+        "Need inputs arranged differently to play comfortably or at all",
+        "Play only online",
+        "Own two consoles"
+      ],
+      "answer": 1,
+      "why": "Access options widen the audience.",
+      "remember": "Controls should fit the player."
+    },
+    {
+      "id": "gaming-047",
+      "topic": "Culture and access",
+      "difficulty": "medium",
+      "q": "Localisation is more than translation because it:",
+      "options": [
+        "Only changes font",
+        "Removes dialogue",
+        "Adapts humour, references, units and cultural context",
+        "Adds difficulty"
+      ],
+      "answer": 2,
+      "why": "Meaning travels, not just words.",
+      "remember": "Adapt meaning, not words."
+    },
+    {
+      "id": "gaming-048",
+      "topic": "Culture and access",
+      "difficulty": "medium",
+      "q": "Game preservation is difficult because:",
+      "options": [
+        "Games are indestructible",
+        "No one values old games",
+        "Discs last forever",
+        "Hardware decays, licences expire and online servers shut down"
+      ],
+      "answer": 3,
+      "why": "Digital works can vanish quickly.",
+      "remember": "Games can disappear."
+    },
+    {
+      "id": "gaming-049",
+      "topic": "Culture and access",
+      "difficulty": "hard",
+      "q": "Speedrunning is a culture of:",
+      "options": [
+        "Completing games as fast as possible, often exploiting glitches creatively",
+        "Playing slowly for story",
+        "Modifying hardware only",
+        "Watching esports"
+      ],
+      "answer": 0,
+      "why": "It turns mastery into performance.",
+      "remember": "Fast is its own art."
+    },
+    {
+      "id": "gaming-050",
+      "topic": "Culture and access",
+      "difficulty": "hard",
+      "q": "Accessibility should be considered:",
+      "options": [
+        "Only after release",
+        "From the start of design, not bolted on at the end",
+        "Never, to keep purity",
+        "Only for menus"
+      ],
+      "answer": 1,
+      "why": "Early access design is cheaper and better.",
+      "remember": "Access from day one."
+    }
+  ]
+}

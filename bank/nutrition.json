@@ -1,0 +1,864 @@
+{
+  "pack": "nutrition",
+  "title": "Nutrition Foundations",
+  "exam": "Nutrition Foundations — Samra Exam",
+  "disclaimer": "Original practice material for learning. This is general education, not medical advice. Needs vary with health conditions, medicines, pregnancy, age and allergies; seek a qualified clinician or registered dietitian for personal guidance, and urgent care for concerning symptoms.",
+  "lessons": [
+    {
+      "title": "The balanced plate",
+      "plain": "A balanced meal combines varied foods in proportions that support energy, fullness and nutrient variety.",
+      "points": [
+        "Fill a large share with vegetables or fruit.",
+        "Include a protein food such as beans, fish, eggs, dairy or meat.",
+        "Add whole grains or starchy vegetables for sustained energy.",
+        "Include healthy fats in modest amounts.",
+        "Vary colours and food groups across the week."
+      ],
+      "example": "Grilled fish, brown rice, salad and olive-oil dressing covers protein, fibre-rich carbohydrate, vegetables and fat.",
+      "remember": "Vegetables + protein + whole grains + healthy fat."
+    },
+    {
+      "title": "Macronutrients",
+      "plain": "Carbohydrate, protein and fat each do different jobs; none needs to be feared in isolation.",
+      "points": [
+        "Carbohydrate is a major energy source, especially for active people.",
+        "Protein supports growth, repair and immune function.",
+        "Fat supports hormones, cell membranes and vitamin absorption.",
+        "Fibre is a carbohydrate the body does not fully digest.",
+        "Total pattern and portion matter more than one food."
+      ],
+      "example": "Lentils provide protein, fibre and carbohydrate together, showing foods rarely fit one box.",
+      "remember": "Energy, building blocks and essential fats all matter."
+    },
+    {
+      "title": "Fibre and gut health",
+      "plain": "Fibre from plants feeds gut microbes and helps digestion and fullness.",
+      "points": [
+        "Beans, lentils, oats, fruit, vegetables, nuts and seeds are rich sources.",
+        "Increase fibre gradually to reduce gas and discomfort.",
+        "Drink enough fluid as fibre rises.",
+        "Whole foods usually beat isolated fibre added to poor-quality products.",
+        "Persistent bowel changes deserve medical assessment."
+      ],
+      "example": "Swapping white rice for a mix of brown rice and lentils raises fibre without removing a favourite food.",
+      "remember": "Add plants gradually, with fluid."
+    },
+    {
+      "title": "Vitamins and minerals",
+      "plain": "Micronutrients are needed in small amounts but enable major body processes.",
+      "points": [
+        "A varied diet is the usual first route to adequacy.",
+        "Iron supports oxygen transport; vitamin C aids iron absorption from plants.",
+        "Calcium and vitamin D support bone health.",
+        "Iodine supports thyroid function.",
+        "More of a supplement is not always better and can cause harm."
+      ],
+      "example": "Beans with peppers and citrus combine plant iron with vitamin C.",
+      "remember": "Variety first; supplements only with a reason."
+    },
+    {
+      "title": "Hydration",
+      "plain": "Water needs vary with heat, activity, body size and health; thirst is a useful guide for many healthy adults.",
+      "points": [
+        "Water is the default drink for most people.",
+        "Urine that is pale yellow often suggests adequate hydration.",
+        "Sweat losses rise in heat and long exercise.",
+        "Electrolytes matter more during prolonged heavy sweating.",
+        "Forced excessive water intake can be dangerous."
+      ],
+      "example": "On a hot walk, carry water and drink to thirst rather than waiting until very thirsty.",
+      "remember": "Drink to thirst; plan ahead in heat."
+    },
+    {
+      "title": "Labels and portions",
+      "plain": "Labels let you compare products, but serving size is the key to honest maths.",
+      "points": [
+        "Check serving size before calories, sugar, salt or fat.",
+        "Ingredients are usually listed by descending weight.",
+        "Front-of-pack claims do not replace the nutrition panel.",
+        "Compare similar products per 100 g as well as per serving.",
+        "Portions at home can quietly exceed label servings."
+      ],
+      "example": "A drink labelled 90 kcal per serving may contain two servings in the bottle.",
+      "remember": "Serving size first, claims last."
+    },
+    {
+      "title": "Eating patterns",
+      "plain": "Sustainable patterns beat short, rigid diets for most people.",
+      "points": [
+        "Regular meals can prevent extreme hunger and overeating later.",
+        "Protein and fibre at meals support fullness.",
+        "Highly processed foods are easy to overeat; environment matters.",
+        "Cultural and enjoyable foods can fit a healthy pattern.",
+        "Weight change reflects long-term energy balance and many other factors."
+      ],
+      "example": "Keeping fruit and nuts visible and biscuits out of sight changes choices without willpower battles.",
+      "remember": "Design the environment, not just the menu."
+    },
+    {
+      "title": "Food safety and special needs",
+      "plain": "Safe storage and preparation prevent illness, and some people need tailored advice.",
+      "points": [
+        "Wash hands before handling food.",
+        "Separate raw meat from ready-to-eat foods.",
+        "Cook and reheat foods thoroughly and refrigerate leftovers promptly.",
+        "Allergies can be life-threatening; read labels and ask about ingredients.",
+        "Diabetes, kidney disease, pregnancy and eating disorders need professional guidance."
+      ],
+      "example": "Use separate boards for raw chicken and salad, then wash hands and surfaces.",
+      "remember": "Clean, separate, cook, chill."
+    }
+  ],
+  "questions": [
+    {
+      "id": "nutrition-001",
+      "topic": "Balanced plate",
+      "difficulty": "easy",
+      "q": "Which meal is most balanced overall?",
+      "options": [
+        "White bread and jam only",
+        "Fried snacks and soda",
+        "Fish, brown rice, salad and olive oil",
+        "Cake with sweet tea"
+      ],
+      "answer": 2,
+      "why": "It combines protein, fibre-rich carbohydrate, vegetables and healthy fat.",
+      "remember": "Protein + plants + whole grain."
+    },
+    {
+      "id": "nutrition-002",
+      "topic": "Balanced plate",
+      "difficulty": "easy",
+      "q": "What should fill a large share of a balanced plate?",
+      "options": [
+        "Vegetables or fruit",
+        "Sweets",
+        "Processed meat",
+        "Butter"
+      ],
+      "answer": 0,
+      "why": "Vegetables and fruit add fibre, water and micronutrients with modest energy.",
+      "remember": "Plants take space."
+    },
+    {
+      "id": "nutrition-003",
+      "topic": "Balanced plate",
+      "difficulty": "medium",
+      "q": "Why include both protein and fibre at a meal?",
+      "options": [
+        "They cancel all calories",
+        "They can support fullness and steadier energy",
+        "They remove the need for water",
+        "They make portion size irrelevant"
+      ],
+      "answer": 1,
+      "why": "Protein and fibre slow digestion and help satiety.",
+      "remember": "Fullness has ingredients."
+    },
+    {
+      "id": "nutrition-004",
+      "topic": "Balanced plate",
+      "difficulty": "medium",
+      "q": "Which swap adds variety without removing a favourite staple?",
+      "options": [
+        "Replace all meals with juice",
+        "Skip protein at dinner",
+        "Use only one vegetable all week",
+        "Mix lentils into rice"
+      ],
+      "answer": 3,
+      "why": "Lentils add fibre and protein while keeping rice familiar.",
+      "remember": "Add before you subtract."
+    },
+    {
+      "id": "nutrition-005",
+      "topic": "Balanced plate",
+      "difficulty": "hard",
+      "q": "A plate is mostly refined grains with little protein or produce. The best first improvement is to:",
+      "options": [
+        "Remove carbohydrate completely forever",
+        "Add a vitamin pill and change nothing else",
+        "Add vegetables and a protein food, then adjust portions",
+        "Eat the same meal faster"
+      ],
+      "answer": 2,
+      "why": "The pattern lacks fibre, protein and micronutrient variety.",
+      "remember": "Fix the pattern first."
+    },
+    {
+      "id": "nutrition-006",
+      "topic": "Balanced plate",
+      "difficulty": "easy",
+      "q": "Dietary variety across the week mainly helps by:",
+      "options": [
+        "Guaranteeing weight loss",
+        "Removing food-safety risks",
+        "Making labels unnecessary",
+        "Covering different nutrients"
+      ],
+      "answer": 3,
+      "why": "Different foods supply different nutrient combinations.",
+      "remember": "Variety covers gaps."
+    },
+    {
+      "id": "nutrition-007",
+      "topic": "Macronutrients",
+      "difficulty": "easy",
+      "q": "Which nutrient is a major energy source, especially during activity?",
+      "options": [
+        "Vitamin C",
+        "Calcium",
+        "Water",
+        "Carbohydrate"
+      ],
+      "answer": 3,
+      "why": "Carbohydrate fuels activity and replenishes glycogen.",
+      "remember": "Carbs are fuel."
+    },
+    {
+      "id": "nutrition-008",
+      "topic": "Macronutrients",
+      "difficulty": "easy",
+      "q": "Protein is especially important for:",
+      "options": [
+        "Making bones out of calcium alone",
+        "Replacing sleep",
+        "Growth, repair and immune function",
+        "Producing vitamin D in skin"
+      ],
+      "answer": 2,
+      "why": "Amino acids from protein build and repair tissues.",
+      "remember": "Protein builds and repairs."
+    },
+    {
+      "id": "nutrition-009",
+      "topic": "Macronutrients",
+      "difficulty": "medium",
+      "q": "Why does the body need dietary fat?",
+      "options": [
+        "For cell membranes, hormones and absorbing some vitamins",
+        "Only to store flavour",
+        "To replace all protein",
+        "To prevent thirst"
+      ],
+      "answer": 0,
+      "why": "Fat has structural and regulatory roles.",
+      "remember": "Fat is functional."
+    },
+    {
+      "id": "nutrition-010",
+      "topic": "Macronutrients",
+      "difficulty": "medium",
+      "q": "Which food provides protein, fibre and carbohydrate together?",
+      "options": [
+        "Olive oil",
+        "Egg white",
+        "Sugar",
+        "Lentils"
+      ],
+      "answer": 3,
+      "why": "Legumes combine all three.",
+      "remember": "Beans are multi-taskers."
+    },
+    {
+      "id": "nutrition-011",
+      "topic": "Macronutrients",
+      "difficulty": "hard",
+      "q": "Two meals have equal calories. Why might one keep you full longer?",
+      "options": [
+        "Its calories are ignored by the body",
+        "It was eaten standing up",
+        "Higher protein, fibre and food volume slow digestion",
+        "It contains no water"
+      ],
+      "answer": 2,
+      "why": "Composition and volume affect satiety beyond calories.",
+      "remember": "Calories are not the whole story."
+    },
+    {
+      "id": "nutrition-012",
+      "topic": "Macronutrients",
+      "difficulty": "medium",
+      "q": "Which statement about carbohydrate is most accurate?",
+      "options": [
+        "All carbohydrate is harmful",
+        "Quality and portion matter; whole-food sources bring fibre",
+        "Fruit sugar and soda are nutritionally identical in context",
+        "Athletes should never eat carbohydrate"
+      ],
+      "answer": 1,
+      "why": "Source, fibre and overall pattern change the effect.",
+      "remember": "Judge the food, not just the nutrient."
+    },
+    {
+      "id": "nutrition-013",
+      "topic": "Fibre and gut",
+      "difficulty": "easy",
+      "q": "Which is a rich fibre source?",
+      "options": [
+        "Beans",
+        "White sugar",
+        "Butter",
+        "Clear juice"
+      ],
+      "answer": 0,
+      "why": "Beans are high in soluble and insoluble fibre.",
+      "remember": "Beans bring fibre."
+    },
+    {
+      "id": "nutrition-014",
+      "topic": "Fibre and gut",
+      "difficulty": "medium",
+      "q": "When increasing fibre, the safest general approach is to:",
+      "options": [
+        "Double it overnight without fluid",
+        "Increase gradually and drink enough fluid",
+        "Stop eating vegetables",
+        "Take laxatives daily without advice"
+      ],
+      "answer": 1,
+      "why": "Gradual change reduces gas and discomfort.",
+      "remember": "Slow fibre, steady fluid."
+    },
+    {
+      "id": "nutrition-015",
+      "topic": "Fibre and gut",
+      "difficulty": "medium",
+      "q": "Fibre supports gut microbes mainly because:",
+      "options": [
+        "It sterilises the gut",
+        "It replaces all gut bacteria",
+        "It is fully absorbed in the stomach",
+        "Some fibre is fermented by microbes in the colon"
+      ],
+      "answer": 3,
+      "why": "Fermentation produces useful compounds for colon cells.",
+      "remember": "Feed the microbes."
+    },
+    {
+      "id": "nutrition-016",
+      "topic": "Fibre and gut",
+      "difficulty": "hard",
+      "q": "A product adds isolated fibre to a sugary snack. Best interpretation?",
+      "options": [
+        "It becomes equivalent to vegetables",
+        "Sugar no longer counts",
+        "It may help fibre intake but does not make the snack nutrient-rich overall",
+        "It proves the product prevents disease"
+      ],
+      "answer": 2,
+      "why": "One added nutrient does not transform overall quality.",
+      "remember": "One nutrient is not a halo."
+    },
+    {
+      "id": "nutrition-017",
+      "topic": "Fibre and gut",
+      "difficulty": "easy",
+      "q": "Which breakfast usually has more fibre?",
+      "options": [
+        "White toast with jam",
+        "Sweetened cereal drink",
+        "Plain croissant",
+        "Oats with berries and nuts"
+      ],
+      "answer": 3,
+      "why": "Oats, fruit and nuts all contribute fibre.",
+      "remember": "Oats plus plants."
+    },
+    {
+      "id": "nutrition-018",
+      "topic": "Fibre and gut",
+      "difficulty": "hard",
+      "q": "Persistent unexplained bowel change, blood in stool or weight loss should prompt:",
+      "options": [
+        "Medical assessment rather than self-treating with fibre alone",
+        "Ignoring it if fibre increases",
+        "A juice cleanse",
+        "Stopping all plant foods"
+      ],
+      "answer": 0,
+      "why": "These can be warning signs needing evaluation.",
+      "remember": "Red flags need a clinician."
+    },
+    {
+      "id": "nutrition-019",
+      "topic": "Vitamins and minerals",
+      "difficulty": "easy",
+      "q": "Iron is needed mainly to:",
+      "options": [
+        "Build tooth enamel only",
+        "Digest fat directly",
+        "Make urine yellow",
+        "Support oxygen transport in blood"
+      ],
+      "answer": 3,
+      "why": "Iron is part of haemoglobin.",
+      "remember": "Iron carries oxygen."
+    },
+    {
+      "id": "nutrition-020",
+      "topic": "Vitamins and minerals",
+      "difficulty": "medium",
+      "q": "Which pairing improves absorption of iron from plant foods?",
+      "options": [
+        "Beans with only black tea at the same meal",
+        "Beans with peppers or citrus",
+        "Spinach with no other food",
+        "Lentils with extra salt"
+      ],
+      "answer": 1,
+      "why": "Vitamin C enhances non-haem iron absorption.",
+      "remember": "Vitamin C helps plant iron."
+    },
+    {
+      "id": "nutrition-021",
+      "topic": "Vitamins and minerals",
+      "difficulty": "medium",
+      "q": "Calcium and vitamin D are both important for:",
+      "options": [
+        "Night vision only",
+        "Bone health",
+        "Blood clotting only",
+        "Hair colour"
+      ],
+      "answer": 1,
+      "why": "They work together in bone mineralisation.",
+      "remember": "Calcium plus D for bones."
+    },
+    {
+      "id": "nutrition-022",
+      "topic": "Vitamins and minerals",
+      "difficulty": "hard",
+      "q": "Why can high-dose supplements be risky?",
+      "options": [
+        "Excesses can cause toxicity and interact with medicines",
+        "Vitamins have no upper limits",
+        "Supplements are always inert",
+        "They replace the need for food safely"
+      ],
+      "answer": 0,
+      "why": "Fat-soluble vitamins and some minerals accumulate or interact.",
+      "remember": "More is not always better."
+    },
+    {
+      "id": "nutrition-023",
+      "topic": "Vitamins and minerals",
+      "difficulty": "easy",
+      "q": "Iodine supports normal function of the:",
+      "options": [
+        "Thyroid gland",
+        "Appendix",
+        "Gallbladder only",
+        "Spleen only"
+      ],
+      "answer": 0,
+      "why": "Thyroid hormones require iodine.",
+      "remember": "Iodine for thyroid."
+    },
+    {
+      "id": "nutrition-024",
+      "topic": "Vitamins and minerals",
+      "difficulty": "hard",
+      "q": "Someone eats very few animal products. Which nutrient deserves particular planning?",
+      "options": [
+        "Vitamin C",
+        "Potassium",
+        "Vitamin B12",
+        "Fibre"
+      ],
+      "answer": 2,
+      "why": "B12 is mainly from animal foods or fortified foods/supplements.",
+      "remember": "Plan B12 without animal foods."
+    },
+    {
+      "id": "nutrition-025",
+      "topic": "Hydration",
+      "difficulty": "easy",
+      "q": "For most healthy adults, the default everyday drink is:",
+      "options": [
+        "Energy drink",
+        "Water",
+        "Sweet soda",
+        "Fruit juice"
+      ],
+      "answer": 1,
+      "why": "Water hydrates without added sugar or caffeine.",
+      "remember": "Water first."
+    },
+    {
+      "id": "nutrition-026",
+      "topic": "Hydration",
+      "difficulty": "medium",
+      "q": "Pale-yellow urine usually suggests:",
+      "options": [
+        "Hydration is probably adequate",
+        "Severe dehydration",
+        "Too much protein for certain",
+        "Kidney failure"
+      ],
+      "answer": 0,
+      "why": "Very dark urine can signal concentrated urine; context matters.",
+      "remember": "Pale yellow is a guide."
+    },
+    {
+      "id": "nutrition-027",
+      "topic": "Hydration",
+      "difficulty": "medium",
+      "q": "Electrolyte drinks are most relevant when:",
+      "options": [
+        "Sweating heavily for a prolonged period",
+        "Sitting at a desk briefly",
+        "Eating a normal meal",
+        "Sleeping"
+      ],
+      "answer": 0,
+      "why": "Long heavy sweating loses sodium as well as water.",
+      "remember": "Long sweat, think salts."
+    },
+    {
+      "id": "nutrition-028",
+      "topic": "Hydration",
+      "difficulty": "hard",
+      "q": "Why can forcing very large volumes of water be dangerous?",
+      "options": [
+        "Water always damages kidneys in any amount",
+        "It removes all body fat",
+        "It stops digestion permanently",
+        "It can dilute blood sodium"
+      ],
+      "answer": 3,
+      "why": "Overhydration can cause hyponatraemia.",
+      "remember": "Thirst guides; excess harms."
+    },
+    {
+      "id": "nutrition-029",
+      "topic": "Hydration",
+      "difficulty": "easy",
+      "q": "Thirst during exercise in heat is a signal to:",
+      "options": [
+        "Drink fluid and consider shade or rest",
+        "Ignore it until collapse",
+        "Only eat salty snacks",
+        "Wear heavier clothing"
+      ],
+      "answer": 0,
+      "why": "Heat and sweat increase fluid needs.",
+      "remember": "Answer thirst in heat."
+    },
+    {
+      "id": "nutrition-030",
+      "topic": "Hydration",
+      "difficulty": "medium",
+      "q": "Which foods also contribute meaningful water?",
+      "options": [
+        "Dry crackers only",
+        "Oil and butter",
+        "Fruit, vegetables, soups and yoghurt",
+        "Sugar cubes"
+      ],
+      "answer": 2,
+      "why": "Many whole foods are mostly water.",
+      "remember": "Food hydrates too."
+    },
+    {
+      "id": "nutrition-031",
+      "topic": "Labels and portions",
+      "difficulty": "easy",
+      "q": "On a nutrition label, check first:",
+      "options": [
+        "Serving size",
+        "The colour of the packet",
+        "The brand slogan",
+        "The barcode number"
+      ],
+      "answer": 0,
+      "why": "All listed amounts depend on serving size.",
+      "remember": "Serving size first."
+    },
+    {
+      "id": "nutrition-032",
+      "topic": "Labels and portions",
+      "difficulty": "medium",
+      "q": "A bottle has 2 servings at 90 kcal each. Drinking it all provides:",
+      "options": [
+        "90 kcal",
+        "180 kcal",
+        "45 kcal",
+        "0 kcal"
+      ],
+      "answer": 1,
+      "why": "Multiply per-serving values by servings consumed.",
+      "remember": "Multiply the servings."
+    },
+    {
+      "id": "nutrition-033",
+      "topic": "Labels and portions",
+      "difficulty": "medium",
+      "q": "Ingredients are usually listed:",
+      "options": [
+        "Alphabetically",
+        "By vitamin content",
+        "In descending order by weight",
+        "Randomly"
+      ],
+      "answer": 2,
+      "why": "The first ingredients contribute the most weight.",
+      "remember": "First means most."
+    },
+    {
+      "id": "nutrition-034",
+      "topic": "Labels and portions",
+      "difficulty": "hard",
+      "q": "To compare two cereals fairly, the most useful approach is to compare:",
+      "options": [
+        "Only front-of-pack claims",
+        "Per 100 g and realistic serving, including fibre, sugar and salt",
+        "Only packet size",
+        "Only the first ingredient"
+      ],
+      "answer": 1,
+      "why": "Standardised amounts plus nutrients give a fuller picture.",
+      "remember": "Compare like with like."
+    },
+    {
+      "id": "nutrition-035",
+      "topic": "Labels and portions",
+      "difficulty": "easy",
+      "q": "A 'low-fat' claim does not guarantee a food is:",
+      "options": [
+        "Legal to sell",
+        "Low in sugar or overall nutrient-rich",
+        "Edible",
+        "Packaged"
+      ],
+      "answer": 1,
+      "why": "Fat may be replaced by sugar or starch.",
+      "remember": "Claims are narrow."
+    },
+    {
+      "id": "nutrition-036",
+      "topic": "Labels and portions",
+      "difficulty": "medium",
+      "q": "Home portions often exceed label servings because:",
+      "options": [
+        "Labels measure home cooking automatically",
+        "Food expands after serving",
+        "Calories disappear at home",
+        "Bowls, plates and refills make amounts easy to underestimate"
+      ],
+      "answer": 3,
+      "why": "Visual estimation is unreliable without reference.",
+      "remember": "Measure once to learn."
+    },
+    {
+      "id": "nutrition-037",
+      "topic": "Eating patterns",
+      "difficulty": "easy",
+      "q": "Regular meals can help by:",
+      "options": [
+        "Guaranteeing weight loss",
+        "Removing the need for sleep",
+        "Preventing extreme hunger later",
+        "Making snacks impossible"
+      ],
+      "answer": 2,
+      "why": "Extreme hunger makes overeating more likely.",
+      "remember": "Avoid the hunger cliff."
+    },
+    {
+      "id": "nutrition-038",
+      "topic": "Eating patterns",
+      "difficulty": "medium",
+      "q": "Which environment change best supports healthier snacking?",
+      "options": [
+        "Ban all enjoyable foods",
+        "Hide all food",
+        "Keep fruit visible and biscuits out of sight",
+        "Eat only while distracted"
+      ],
+      "answer": 2,
+      "why": "Visibility and convenience shape choices.",
+      "remember": "Make the good choice easy."
+    },
+    {
+      "id": "nutrition-039",
+      "topic": "Eating patterns",
+      "difficulty": "medium",
+      "q": "Highly processed foods are often easy to overeat because they are:",
+      "options": [
+        "Always high in fibre",
+        "Impossible to digest",
+        "Energy-dense, soft and highly palatable",
+        "Low in calories by definition"
+      ],
+      "answer": 2,
+      "why": "Low fibre, high energy density and flavour drive intake.",
+      "remember": "Designed to be easy to eat."
+    },
+    {
+      "id": "nutrition-040",
+      "topic": "Eating patterns",
+      "difficulty": "hard",
+      "q": "Long-term weight change is best described as influenced by:",
+      "options": [
+        "One 'bad' food",
+        "Meal timing alone",
+        "Water weight only",
+        "Sustained energy balance plus sleep, activity, health and environment"
+      ],
+      "answer": 3,
+      "why": "Many factors affect intake, expenditure and adherence.",
+      "remember": "Pattern over perfection."
+    },
+    {
+      "id": "nutrition-041",
+      "topic": "Eating patterns",
+      "difficulty": "easy",
+      "q": "A sustainable eating pattern should usually:",
+      "options": [
+        "Require permanent misery",
+        "Exclude whole food groups without reason",
+        "Include foods you enjoy and can maintain",
+        "Change completely every day"
+      ],
+      "answer": 2,
+      "why": "Adherence matters for long-term benefit.",
+      "remember": "Sustainable beats strict."
+    },
+    {
+      "id": "nutrition-042",
+      "topic": "Eating patterns",
+      "difficulty": "hard",
+      "q": "Frequent binge eating with distress is best met with:",
+      "options": [
+        "Public weigh-ins",
+        "Compassionate professional support, not shame or crash dieting",
+        "Skipping meals to compensate",
+        "Ignoring it"
+      ],
+      "answer": 1,
+      "why": "It may be an eating disorder needing specialist care.",
+      "remember": "Distress deserves support."
+    },
+    {
+      "id": "nutrition-043",
+      "topic": "Food safety",
+      "difficulty": "easy",
+      "q": "Before handling food, you should:",
+      "options": [
+        "Touch raw meat first",
+        "Use the same cloth for everything",
+        "Leave food out to warm up",
+        "Wash hands with soap"
+      ],
+      "answer": 3,
+      "why": "Handwashing reduces contamination.",
+      "remember": "Clean hands first."
+    },
+    {
+      "id": "nutrition-044",
+      "topic": "Food safety",
+      "difficulty": "easy",
+      "q": "Raw chicken and salad should be:",
+      "options": [
+        "Kept separate, with separate utensils or washing between",
+        "Mixed before cooking",
+        "Stored with salad underneath chicken",
+        "Washed together in one bowl"
+      ],
+      "answer": 0,
+      "why": "Separation prevents cross-contamination.",
+      "remember": "Separate raw from ready."
+    },
+    {
+      "id": "nutrition-045",
+      "topic": "Food safety",
+      "difficulty": "medium",
+      "q": "Leftovers should generally be:",
+      "options": [
+        "Left on the counter overnight",
+        "Refrigerated promptly and reheated thoroughly",
+        "Reheated only until lukewarm repeatedly",
+        "Stored uncovered beside raw meat"
+      ],
+      "answer": 1,
+      "why": "Prompt chilling and thorough reheating reduce risk.",
+      "remember": "Chill promptly, reheat thoroughly."
+    },
+    {
+      "id": "nutrition-046",
+      "topic": "Food safety",
+      "difficulty": "medium",
+      "q": "For a person with a severe food allergy, the safest approach is to:",
+      "options": [
+        "Read labels, ask about ingredients and carry prescribed emergency medicine",
+        "Rely on smell",
+        "Try a small bite to test",
+        "Assume 'may contain' means safe"
+      ],
+      "answer": 0,
+      "why": "Trace amounts can trigger severe reactions.",
+      "remember": "Allergy means check every time."
+    },
+    {
+      "id": "nutrition-047",
+      "topic": "Food safety",
+      "difficulty": "hard",
+      "q": "Which situation most needs tailored professional nutrition advice?",
+      "options": [
+        "Choosing between two vegetables",
+        "Kidney disease, pregnancy, diabetes or an eating disorder",
+        "Planning a picnic menu",
+        "Learning to read labels"
+      ],
+      "answer": 1,
+      "why": "These conditions change nutrient needs and risks.",
+      "remember": "Special needs, specialist advice."
+    },
+    {
+      "id": "nutrition-048",
+      "topic": "Food safety",
+      "difficulty": "medium",
+      "q": "The safest way to thaw frozen meat is:",
+      "options": [
+        "On a warm counter all day",
+        "In the refrigerator, cold water changed regularly, or microwave then cook promptly",
+        "In hot water for hours",
+        "Beside ready-to-eat food uncovered"
+      ],
+      "answer": 1,
+      "why": "Controlled thawing limits bacterial growth.",
+      "remember": "Thaw cold, cook promptly."
+    },
+    {
+      "id": "nutrition-049",
+      "topic": "Food safety",
+      "difficulty": "hard",
+      "q": "A buffet dish has sat warm for many hours. The safest choice is to:",
+      "options": [
+        "Eat it if it smells fine",
+        "Add lemon juice to make it safe",
+        "Freeze it to remove bacteria",
+        "Avoid it; reheating may not destroy all toxins"
+      ],
+      "answer": 3,
+      "why": "Some bacterial toxins are heat-stable and smell is unreliable.",
+      "remember": "Time and temperature matter."
+    },
+    {
+      "id": "nutrition-050",
+      "topic": "Balanced plate",
+      "difficulty": "hard",
+      "q": "Which plate best supports an active person after training, in general terms?",
+      "options": [
+        "Rice, chicken or tofu, vegetables, fruit and water",
+        "Only a protein shake and nothing else all day",
+        "Sweets and soda alone",
+        "Skip food to 'earn' a larger meal later"
+      ],
+      "answer": 0,
+      "why": "Carbohydrate, protein, produce and fluid support recovery.",
+      "remember": "Refuel, repair, rehydrate."
+    }
+  ]
+}

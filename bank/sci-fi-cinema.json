@@ -1,0 +1,1666 @@
+{
+  "pack": "sci-fi-cinema",
+  "title": "Sci-Fi Cinema",
+  "exam": "Sci-Fi Cinema — Samra Exam",
+  "disclaimer": "Original practice material for learning. Film titles and factual credits are referenced for education; no stills, scripts or quotations are reproduced. Interpretations of films vary.",
+  "lessons": [
+    {
+      "title": "Origins: trick film to Metropolis",
+      "plain": "Science fiction cinema began with stage tricks, animation and bold design long before digital effects.",
+      "points": [
+        "Georges Méliès used stop tricks and painted sets in the 1900s.",
+        "German expressionism gave the future sharp shadows and monumental sets.",
+        "Fritz Lang's Metropolis (1927) imagined a divided vertical city.",
+        "Early serials made space heroes popular with young audiences.",
+        "Design often carried ideas that budgets could not show literally."
+      ],
+      "example": "A Trip to the Moon (1902) turns a cannon launch into a theatrical voyage.",
+      "remember": "Tricks first, technology later."
+    },
+    {
+      "title": "1950s: invasion and the atomic age",
+      "plain": "Post-war sci-fi mixed wonder with fear of invasion, radiation and conformity.",
+      "points": [
+        "Flying-saucer films reflected Cold War anxiety.",
+        "Giant-monster films often echoed nuclear fears.",
+        "Technicolor made alien worlds vivid and strange.",
+        "Low budgets encouraged suggestion over spectacle.",
+        "Many plots asked whether science was outrunning wisdom."
+      ],
+      "example": "The Day the Earth Stood Still (1951) uses a visitor to warn against violence.",
+      "remember": "1950s wonder had a warning inside."
+    },
+    {
+      "title": "1960s-70s: auteurs remake the genre",
+      "plain": "Directors used sci-fi for philosophy, politics and visual experiment, not only adventure.",
+      "points": [
+        "2001: A Space Odyssey (1968) favoured image and sound over exposition.",
+        "Planet of the Apes (1968) used a familiar genre to discuss society.",
+        "Soviet films by Andrei Tarkovsky treated space as inner journey.",
+        "Ecological themes grew with Silent Running (1972).",
+        "Independent films proved small casts could carry big ideas."
+      ],
+      "example": "Solaris (1972) is less about reaching a planet than facing memory.",
+      "remember": "Auteur sci-fi asks what the future reveals about us."
+    },
+    {
+      "title": "The blockbuster turn",
+      "plain": "From the late 1970s, effects, merchandising and global release made sci-fi central to popular cinema.",
+      "points": [
+        "Star Wars (1977) revived space opera for a mass audience.",
+        "Close Encounters of the Third Kind (1977) made contact wondrous, not only hostile.",
+        "Alien (1979) fused science fiction with horror and industrial design.",
+        "Sequels and franchises became a major studio strategy.",
+        "Sound and effects crafts became stars in their own right."
+      ],
+      "example": "Alien's lived-in spacecraft made the future feel used, not shiny.",
+      "remember": "Blockbuster sci-fi sells a world, not just a plot."
+    },
+    {
+      "title": "Dystopia and cyberpunk",
+      "plain": "Dystopian films imagine systems that control people; cyberpunk adds street-level technology and corporate power.",
+      "points": [
+        "Dystopia is a warning built from present trends.",
+        "Cyberpunk mixes high technology with low living standards.",
+        "Body modification raises questions of identity and ownership.",
+        "Surveillance stories ask who watches and who benefits.",
+        "Hope often survives in small acts of resistance."
+      ],
+      "example": "Blade Runner (1982) pairs advanced androids with a decaying city.",
+      "remember": "High tech, low life, hard questions."
+    },
+    {
+      "title": "Aliens and first contact",
+      "plain": "Contact stories test whether humans can understand a mind unlike their own.",
+      "points": [
+        "Visitors can be invaders, teachers, mirrors or neighbours.",
+        "Language is often the real technology of contact.",
+        "Fear says as much about humans as about aliens.",
+        "Design choices signal whether aliens feel knowable.",
+        "Good contact films resist easy translation."
+      ],
+      "example": "Arrival (2016) makes learning an alien language the central drama.",
+      "remember": "First contact is first understanding."
+    },
+    {
+      "title": "Time travel on screen",
+      "plain": "Time-travel films turn causality into drama: change the past, and the present answers back.",
+      "points": [
+        "Fixed timelines suggest events cannot be escaped.",
+        "Branching timelines allow alternate outcomes.",
+        "Loops can be comic, tragic or puzzle-like.",
+        "Small budgets suit time travel because ideas carry the film.",
+        "Consistent internal rules matter more than real physics."
+      ],
+      "example": "Primer (2004) shows how a tiny device can create huge confusion.",
+      "remember": "Rules first, paradox second."
+    },
+    {
+      "title": "AI and robots",
+      "plain": "Screen robots ask what counts as a person and who is responsible for a machine's choices.",
+      "points": [
+        "Robots can be tools, servants, children, threats or citizens.",
+        "Androids blur appearance and personhood.",
+        "AI stories often mirror fears about labour and control.",
+        "Empathy tests reveal human prejudice as well as machine limits.",
+        "The creator's responsibility is a recurring theme."
+      ],
+      "example": "Ex Machina (2014) turns a conversation test into a power struggle.",
+      "remember": "Personhood is the real machine question."
+    },
+    {
+      "title": "Television science fiction",
+      "plain": "TV sci-fi builds worlds slowly, using episodes to test one idea at a time.",
+      "points": [
+        "Anthology shows can reset the world each episode.",
+        "Long-running series build cultures and histories over years.",
+        "Doctor Who (from 1963) uses regeneration to renew its lead.",
+        "Star Trek (from 1966) used future settings for social debate.",
+        "Streaming revived serialised, novel-like sci-fi storytelling."
+      ],
+      "example": "Black Mirror episodes each isolate a technology and follow its human cost.",
+      "remember": "TV gives ideas room to breathe."
+    },
+    {
+      "title": "World science fiction cinema",
+      "plain": "Sci-fi is global: each cinema brings its own history, fears and visual language.",
+      "points": [
+        "Japanese anime shaped global images of cities and machines.",
+        "Soviet and European films often favoured philosophy over action.",
+        "Korean cinema blends genre with sharp social commentary.",
+        "Low-budget films worldwide use one location and a strong premise.",
+        "Subtitles open whole traditions, not just single films."
+      ],
+      "example": "Akira (1988) made animated cyberpunk a global reference point.",
+      "remember": "Every country dreams the future differently."
+    },
+    {
+      "title": "Craft: effects, sound and design",
+      "plain": "Effects work best when they serve story; sound and design often sell what images cannot.",
+      "points": [
+        "Practical effects are built and filmed in camera.",
+        "Miniatures, matte paintings and stop motion built early worlds.",
+        "CGI expanded scale but can age quickly.",
+        "Sound design gives machines weight and character.",
+        "Production design tells us who holds power in a world."
+      ],
+      "example": "Jurassic Park (1993) blended animatronics and CGI so each covered the other.",
+      "remember": "Best effect is the one you believe."
+    },
+    {
+      "title": "Reading a sci-fi film",
+      "plain": "A strong reading asks what present-day fear or hope the future is really about.",
+      "points": [
+        "Identify the one changed rule of the world.",
+        "Ask who benefits from the technology and who pays.",
+        "Notice what the film treats as normal.",
+        "Separate prediction from metaphor.",
+        "Judge craft and idea together, not separately."
+      ],
+      "example": "Gattaca (1997) is about genetics, but also about discrimination and ambition.",
+      "remember": "The future is a lens on the present."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sci-fi-cinema-001",
+      "topic": "Origins",
+      "difficulty": "easy",
+      "q": "Who directed A Trip to the Moon (1902)?",
+      "options": [
+        "Georges Méliès",
+        "Fritz Lang",
+        "D. W. Griffith",
+        "Sergei Eisenstein"
+      ],
+      "answer": 0,
+      "why": "Méliès, a stage magician turned filmmaker, made the early lunar voyage.",
+      "remember": "Méliès equals movie magic."
+    },
+    {
+      "id": "sci-fi-cinema-002",
+      "topic": "Origins",
+      "difficulty": "easy",
+      "q": "Metropolis (1927) was directed by:",
+      "options": [
+        "F. W. Murnau",
+        "Fritz Lang",
+        "Jean Renoir",
+        "Alfred Hitchcock"
+      ],
+      "answer": 1,
+      "why": "Lang's German film imagined a vast divided future city.",
+      "remember": "Lang built Metropolis."
+    },
+    {
+      "id": "sci-fi-cinema-003",
+      "topic": "Origins",
+      "difficulty": "medium",
+      "q": "Early trick films often created impossible events by:",
+      "options": [
+        "Using computer rendering",
+        "Filming in outer space",
+        "Stopping the camera, changing the scene, then restarting",
+        "Using colour television"
+      ],
+      "answer": 2,
+      "why": "The stop trick let objects appear, vanish or transform.",
+      "remember": "Stop, change, restart."
+    },
+    {
+      "id": "sci-fi-cinema-004",
+      "topic": "Origins",
+      "difficulty": "medium",
+      "q": "German expressionist design is known for:",
+      "options": [
+        "Flat natural daylight only",
+        "Handheld documentary realism",
+        "Pastel musical staging",
+        "Sharp shadows, distorted sets and strong contrast"
+      ],
+      "answer": 3,
+      "why": "Expressionism externalised anxiety through design.",
+      "remember": "Shadows carry the feeling."
+    },
+    {
+      "id": "sci-fi-cinema-005",
+      "topic": "Origins",
+      "difficulty": "medium",
+      "q": "Frankenstein (1931) was directed by:",
+      "options": [
+        "James Whale",
+        "Tod Browning",
+        "Howard Hawks",
+        "John Ford"
+      ],
+      "answer": 0,
+      "why": "Whale directed Universal's Frankenstein and its sequel.",
+      "remember": "Whale made the monster."
+    },
+    {
+      "id": "sci-fi-cinema-006",
+      "topic": "Origins",
+      "difficulty": "hard",
+      "q": "Why did early sci-fi rely heavily on design and theatre techniques?",
+      "options": [
+        "Audiences disliked stories",
+        "Effects technology was limited, so sets and tricks carried the imagined world",
+        "Cameras could not move at all",
+        "Sound film banned imagination"
+      ],
+      "answer": 1,
+      "why": "Painted sets, models and tricks substituted for later effects.",
+      "remember": "Design did the heavy lifting."
+    },
+    {
+      "id": "sci-fi-cinema-007",
+      "topic": "Origins",
+      "difficulty": "easy",
+      "q": "A film serial in early cinema was:",
+      "options": [
+        "A film with no actors",
+        "A news broadcast",
+        "A story released in instalments, often ending on cliffhangers",
+        "A single unedited shot"
+      ],
+      "answer": 2,
+      "why": "Serials brought audiences back week after week.",
+      "remember": "Serial means come back next week."
+    },
+    {
+      "id": "sci-fi-cinema-008",
+      "topic": "Origins",
+      "difficulty": "hard",
+      "q": "Things to Come (1936) is notable as an early British sci-fi film based on writing by:",
+      "options": [
+        "Jules Verne",
+        "Mary Shelley",
+        "Arthur C. Clarke",
+        "H. G. Wells"
+      ],
+      "answer": 3,
+      "why": "Wells contributed to the screenplay of Things to Come.",
+      "remember": "Wells wrote the future early."
+    },
+    {
+      "id": "sci-fi-cinema-009",
+      "topic": "Origins",
+      "difficulty": "medium",
+      "q": "The main legacy of Metropolis for later sci-fi is:",
+      "options": [
+        "Its monumental city design and robot imagery",
+        "Its use of digital CGI",
+        "Its colour musical numbers",
+        "Its found-footage style"
+      ],
+      "answer": 0,
+      "why": "Its city and robot became reference points for decades.",
+      "remember": "Metropolis set the city template."
+    },
+    {
+      "id": "sci-fi-cinema-010",
+      "topic": "1950s sci-fi",
+      "difficulty": "easy",
+      "q": "The Day the Earth Stood Still was released in:",
+      "options": [
+        "1931",
+        "1951",
+        "1971",
+        "1991"
+      ],
+      "answer": 1,
+      "why": "Robert Wise directed the 1951 visitor film.",
+      "remember": "1951: visitor with a warning."
+    },
+    {
+      "id": "sci-fi-cinema-011",
+      "topic": "1950s sci-fi",
+      "difficulty": "easy",
+      "q": "Godzilla (1954) came from which country's cinema?",
+      "options": [
+        "France",
+        "Brazil",
+        "Japan",
+        "Canada"
+      ],
+      "answer": 2,
+      "why": "Ishirō Honda directed the Japanese film.",
+      "remember": "Godzilla is Japanese."
+    },
+    {
+      "id": "sci-fi-cinema-012",
+      "topic": "1950s sci-fi",
+      "difficulty": "medium",
+      "q": "1950s invasion films are often read as reflecting:",
+      "options": [
+        "Victorian manners",
+        "Medieval religion",
+        "Ocean exploration only",
+        "Cold War fears of infiltration and attack"
+      ],
+      "answer": 3,
+      "why": "Contemporary anxieties shaped the invader metaphor.",
+      "remember": "Invaders mirrored real fears."
+    },
+    {
+      "id": "sci-fi-cinema-013",
+      "topic": "1950s sci-fi",
+      "difficulty": "medium",
+      "q": "Forbidden Planet (1956) is loosely inspired by which Shakespeare play?",
+      "options": [
+        "The Tempest",
+        "Hamlet",
+        "Macbeth",
+        "Othello"
+      ],
+      "answer": 0,
+      "why": "A remote planet, a powerful father figure and a daughter echo The Tempest.",
+      "remember": "Forbidden Planet echoes The Tempest."
+    },
+    {
+      "id": "sci-fi-cinema-014",
+      "topic": "1950s sci-fi",
+      "difficulty": "medium",
+      "q": "Invasion of the Body Snatchers (1956) was directed by:",
+      "options": [
+        "Stanley Kubrick",
+        "Don Siegel",
+        "Billy Wilder",
+        "Akira Kurosawa"
+      ],
+      "answer": 1,
+      "why": "Siegel directed the 1956 original.",
+      "remember": "Siegel snatched the bodies."
+    },
+    {
+      "id": "sci-fi-cinema-015",
+      "topic": "1950s sci-fi",
+      "difficulty": "hard",
+      "q": "Why do many 1950s monster films connect to nuclear anxiety?",
+      "options": [
+        "Monsters were real news",
+        "Cinema was invented by physicists",
+        "Radiation and atomic testing were new, visible fears of the age",
+        "Colour film required radiation"
+      ],
+      "answer": 2,
+      "why": "Atomic-age fears gave monsters a contemporary meaning.",
+      "remember": "Monsters carried atomic fear."
+    },
+    {
+      "id": "sci-fi-cinema-016",
+      "topic": "1950s sci-fi",
+      "difficulty": "easy",
+      "q": "Destination Moon (1950) helped popularise:",
+      "options": [
+        "Underwater cities",
+        "Time-travel comedy",
+        "Silent film",
+        "A more technically minded depiction of a Moon voyage"
+      ],
+      "answer": 3,
+      "why": "It treated spaceflight procedure seriously for its era.",
+      "remember": "Destination: serious Moon trip."
+    },
+    {
+      "id": "sci-fi-cinema-017",
+      "topic": "1950s sci-fi",
+      "difficulty": "hard",
+      "q": "A low-budget 1950s film showing little of its creature is often using:",
+      "options": [
+        "Suggestion to build suspense and save money",
+        "A ban on showing actors",
+        "Digital de-aging",
+        "Documentary footage"
+      ],
+      "answer": 0,
+      "why": "Withholding the monster can be both economical and frightening.",
+      "remember": "Less shown, more feared."
+    },
+    {
+      "id": "sci-fi-cinema-018",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "easy",
+      "q": "2001: A Space Odyssey (1968) was directed by:",
+      "options": [
+        "Steven Spielberg",
+        "Stanley Kubrick",
+        "Ridley Scott",
+        "James Cameron"
+      ],
+      "answer": 1,
+      "why": "Kubrick co-wrote it with Arthur C. Clarke.",
+      "remember": "Kubrick plus Clarke equals 2001."
+    },
+    {
+      "id": "sci-fi-cinema-019",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "medium",
+      "q": "Arthur C. Clarke's role on 2001 was:",
+      "options": [
+        "Lead actor",
+        "Composer",
+        "Co-writer, developing the story with Kubrick",
+        "Cinematographer"
+      ],
+      "answer": 2,
+      "why": "Clarke and Kubrick developed the film and novel in parallel.",
+      "remember": "Clarke co-wrote 2001."
+    },
+    {
+      "id": "sci-fi-cinema-020",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "easy",
+      "q": "Planet of the Apes was first released in:",
+      "options": [
+        "1958",
+        "1988",
+        "2008",
+        "1968"
+      ],
+      "answer": 3,
+      "why": "Franklin J. Schaffner directed the 1968 film.",
+      "remember": "Apes arrived in 1968."
+    },
+    {
+      "id": "sci-fi-cinema-021",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "medium",
+      "q": "Solaris (1972) and Stalker (1979) were directed by:",
+      "options": [
+        "Andrei Tarkovsky",
+        "Ingmar Bergman",
+        "Federico Fellini",
+        "Yasujirō Ozu"
+      ],
+      "answer": 0,
+      "why": "Tarkovsky made both Soviet sci-fi landmarks.",
+      "remember": "Tarkovsky: slow, spiritual sci-fi."
+    },
+    {
+      "id": "sci-fi-cinema-022",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "medium",
+      "q": "Silent Running (1972) is especially associated with which theme?",
+      "options": [
+        "Corporate espionage",
+        "Preserving nature aboard a spacecraft",
+        "Time loops",
+        "Superhero origins"
+      ],
+      "answer": 1,
+      "why": "Its domed forests make ecology the drama.",
+      "remember": "Silent Running saves the forest."
+    },
+    {
+      "id": "sci-fi-cinema-023",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "hard",
+      "q": "2001's long, quiet space sequences mainly achieve:",
+      "options": [
+        "Faster exposition",
+        "Comic relief",
+        "A sense of scale, procedure and human smallness",
+        "Musical spectacle"
+      ],
+      "answer": 2,
+      "why": "Duration and silence make space feel vast.",
+      "remember": "Silence shows scale."
+    },
+    {
+      "id": "sci-fi-cinema-024",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "medium",
+      "q": "Dark Star (1974) was an early feature by:",
+      "options": [
+        "George Lucas",
+        "Peter Jackson",
+        "David Lynch",
+        "John Carpenter"
+      ],
+      "answer": 3,
+      "why": "Carpenter co-wrote and directed the low-budget space comedy.",
+      "remember": "Carpenter started in space."
+    },
+    {
+      "id": "sci-fi-cinema-025",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "hard",
+      "q": "Auteur sci-fi differs from purely formula genre film by:",
+      "options": [
+        "A director's personal themes and style shaping the genre material",
+        "Having no director",
+        "Avoiding all ideas",
+        "Using only unknown actors"
+      ],
+      "answer": 0,
+      "why": "The genre becomes a vehicle for a distinct vision.",
+      "remember": "Auteur means a personal signature."
+    },
+    {
+      "id": "sci-fi-cinema-026",
+      "topic": "1960s-70s auteurs",
+      "difficulty": "easy",
+      "q": "Logan's Run (1976) is set in:",
+      "options": [
+        "The medieval past",
+        "A domed future society with strict age rules",
+        "A submarine only",
+        "Present-day school"
+      ],
+      "answer": 1,
+      "why": "Its society enforces a lethal age limit.",
+      "remember": "Logan runs from the age rule."
+    },
+    {
+      "id": "sci-fi-cinema-027",
+      "topic": "Blockbuster era",
+      "difficulty": "easy",
+      "q": "Star Wars was first released in:",
+      "options": [
+        "1967",
+        "1987",
+        "1977",
+        "1997"
+      ],
+      "answer": 2,
+      "why": "George Lucas's film opened in 1977.",
+      "remember": "1977 changed blockbusters."
+    },
+    {
+      "id": "sci-fi-cinema-028",
+      "topic": "Blockbuster era",
+      "difficulty": "easy",
+      "q": "Alien (1979) was directed by:",
+      "options": [
+        "James Cameron",
+        "John Carpenter",
+        "Paul Verhoeven",
+        "Ridley Scott"
+      ],
+      "answer": 3,
+      "why": "Scott directed Alien; Cameron directed its sequel.",
+      "remember": "Scott started Alien."
+    },
+    {
+      "id": "sci-fi-cinema-029",
+      "topic": "Blockbuster era",
+      "difficulty": "medium",
+      "q": "Close Encounters of the Third Kind (1977) was directed by:",
+      "options": [
+        "Steven Spielberg",
+        "George Lucas",
+        "Robert Zemeckis",
+        "Denis Villeneuve"
+      ],
+      "answer": 0,
+      "why": "Spielberg made contact a story of wonder and obsession.",
+      "remember": "Spielberg: wonder at contact."
+    },
+    {
+      "id": "sci-fi-cinema-030",
+      "topic": "Blockbuster era",
+      "difficulty": "medium",
+      "q": "Space opera is best described as:",
+      "options": [
+        "Opera singing in orbit",
+        "Large-scale adventure across planets and empires",
+        "Documentary astronomy",
+        "Small domestic drama"
+      ],
+      "answer": 1,
+      "why": "Star Wars is the classic modern example.",
+      "remember": "Space opera means big adventure."
+    },
+    {
+      "id": "sci-fi-cinema-031",
+      "topic": "Blockbuster era",
+      "difficulty": "medium",
+      "q": "Alien's production design is often praised for making the ship feel:",
+      "options": [
+        "Like a royal palace",
+        "Entirely transparent",
+        "Industrial, worn and lived-in",
+        "Medieval"
+      ],
+      "answer": 2,
+      "why": "The Nostromo looks like a workplace, not a showroom.",
+      "remember": "Used future, real fear."
+    },
+    {
+      "id": "sci-fi-cinema-032",
+      "topic": "Blockbuster era",
+      "difficulty": "hard",
+      "q": "Why did merchandising matter to post-1977 sci-fi?",
+      "options": [
+        "It replaced filming",
+        "Studios banned sequels",
+        "Audiences stopped watching films",
+        "Toys and licensing could rival ticket income and keep worlds alive between films"
+      ],
+      "answer": 3,
+      "why": "Worlds became brands across products.",
+      "remember": "The world outlives the film."
+    },
+    {
+      "id": "sci-fi-cinema-033",
+      "topic": "Blockbuster era",
+      "difficulty": "easy",
+      "q": "The Terminator (1984) was directed by:",
+      "options": [
+        "James Cameron",
+        "Ridley Scott",
+        "Luc Besson",
+        "Alex Garland"
+      ],
+      "answer": 0,
+      "why": "Cameron directed The Terminator and its sequel.",
+      "remember": "Cameron built the Terminator."
+    },
+    {
+      "id": "sci-fi-cinema-034",
+      "topic": "Blockbuster era",
+      "difficulty": "medium",
+      "q": "Jurassic Park (1993) is science fiction as well as adventure because it centres on:",
+      "options": [
+        "Magic spells",
+        "Genetic engineering bringing extinct animals back",
+        "Ghost hunting",
+        "Ancient prophecy"
+      ],
+      "answer": 1,
+      "why": "Cloning is its scientific premise.",
+      "remember": "Cloning drives Jurassic Park."
+    },
+    {
+      "id": "sci-fi-cinema-035",
+      "topic": "Blockbuster era",
+      "difficulty": "hard",
+      "q": "A franchise film's creative risk is that:",
+      "options": [
+        "Sequels are always illegal",
+        "Actors cannot return",
+        "Familiarity can crowd out new ideas",
+        "Effects become impossible"
+      ],
+      "answer": 2,
+      "why": "Brands reward repetition; renewal needs deliberate risk.",
+      "remember": "Franchise comfort can dull ideas."
+    },
+    {
+      "id": "sci-fi-cinema-036",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "easy",
+      "q": "Blade Runner (1982) was directed by:",
+      "options": [
+        "Steven Spielberg",
+        "Tim Burton",
+        "Christopher Nolan",
+        "Ridley Scott"
+      ],
+      "answer": 3,
+      "why": "Scott directed Blade Runner after Alien.",
+      "remember": "Scott's city of rain and neon."
+    },
+    {
+      "id": "sci-fi-cinema-037",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "medium",
+      "q": "Cyberpunk is commonly summed up as:",
+      "options": [
+        "High technology combined with low living standards",
+        "Medieval knights with lasers",
+        "Clean utopian cities",
+        "Nature without machines"
+      ],
+      "answer": 0,
+      "why": "The contrast defines the subgenre.",
+      "remember": "High tech, low life."
+    },
+    {
+      "id": "sci-fi-cinema-038",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "easy",
+      "q": "Brazil (1985) was directed by:",
+      "options": [
+        "Ridley Scott",
+        "Terry Gilliam",
+        "David Cronenberg",
+        "John Hughes"
+      ],
+      "answer": 1,
+      "why": "Gilliam's film satirises bureaucracy.",
+      "remember": "Gilliam versus the paperwork."
+    },
+    {
+      "id": "sci-fi-cinema-039",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "medium",
+      "q": "Gattaca (1997) centres on discrimination based on:",
+      "options": [
+        "Hair colour only",
+        "Nationality of cars",
+        "Genetic profile",
+        "Musical taste"
+      ],
+      "answer": 2,
+      "why": "Genetic screening structures its society.",
+      "remember": "Gattaca judges the genes."
+    },
+    {
+      "id": "sci-fi-cinema-040",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "medium",
+      "q": "RoboCop (1987) was directed by:",
+      "options": [
+        "James Cameron",
+        "Luc Besson",
+        "Duncan Jones",
+        "Paul Verhoeven"
+      ],
+      "answer": 3,
+      "why": "Verhoeven mixed action with corporate satire.",
+      "remember": "Verhoeven made RoboCop."
+    },
+    {
+      "id": "sci-fi-cinema-041",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "hard",
+      "q": "A dystopia works as warning when:",
+      "options": [
+        "Its controls grow plausibly from present-day trends",
+        "It copies the past exactly",
+        "Nothing in it relates to now",
+        "It has no society"
+      ],
+      "answer": 0,
+      "why": "Plausible extrapolation makes the warning bite.",
+      "remember": "Warning needs a root in today."
+    },
+    {
+      "id": "sci-fi-cinema-042",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "easy",
+      "q": "The Matrix was released in:",
+      "options": [
+        "1989",
+        "1999",
+        "2009",
+        "2019"
+      ],
+      "answer": 1,
+      "why": "The Wachowskis directed the 1999 film.",
+      "remember": "1999 entered the Matrix."
+    },
+    {
+      "id": "sci-fi-cinema-043",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "medium",
+      "q": "Minority Report (2002) explores policing based on:",
+      "options": [
+        "Ancient oracles",
+        "Weather forecasts",
+        "Predicted future crimes",
+        "Sports results"
+      ],
+      "answer": 2,
+      "why": "Precrime arrests people before offences occur.",
+      "remember": "Arrest before the crime."
+    },
+    {
+      "id": "sci-fi-cinema-044",
+      "topic": "Dystopia and cyberpunk",
+      "difficulty": "hard",
+      "q": "Children of Men (2006) creates realism partly through:",
+      "options": [
+        "Musical numbers",
+        "Stop motion",
+        "Bright studio sets",
+        "Long takes that keep chaos continuous and unbroken"
+      ],
+      "answer": 3,
+      "why": "Extended shots immerse viewers in collapsing society.",
+      "remember": "Long takes, no escape."
+    },
+    {
+      "id": "sci-fi-cinema-045",
+      "topic": "Aliens and contact",
+      "difficulty": "easy",
+      "q": "Arrival (2016) was directed by:",
+      "options": [
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Spike Jonze",
+        "Bong Joon-ho"
+      ],
+      "answer": 0,
+      "why": "Villeneuve directed Arrival and later Dune.",
+      "remember": "Villeneuve listens to aliens."
+    },
+    {
+      "id": "sci-fi-cinema-046",
+      "topic": "Aliens and contact",
+      "difficulty": "medium",
+      "q": "In contact stories, language matters because:",
+      "options": [
+        "Aliens always speak English",
+        "Understanding may require new ways of thinking, not just new words",
+        "Translation is instant",
+        "Words never cause conflict"
+      ],
+      "answer": 1,
+      "why": "Arrival makes linguistics the key technology.",
+      "remember": "Language is the technology."
+    },
+    {
+      "id": "sci-fi-cinema-047",
+      "topic": "Aliens and contact",
+      "difficulty": "easy",
+      "q": "District 9 (2009) was directed by:",
+      "options": [
+        "Peter Jackson",
+        "Duncan Jones",
+        "Neill Blomkamp",
+        "Alex Garland"
+      ],
+      "answer": 2,
+      "why": "Blomkamp directed the South African-set film.",
+      "remember": "Blomkamp's District 9."
+    },
+    {
+      "id": "sci-fi-cinema-048",
+      "topic": "Aliens and contact",
+      "difficulty": "medium",
+      "q": "An alien designed to be hard to read emotionally mainly creates:",
+      "options": [
+        "Instant trust",
+        "Comedy only",
+        "No tension",
+        "Uncertainty about its intentions"
+      ],
+      "answer": 3,
+      "why": "Unreadable design keeps contact genuinely alien.",
+      "remember": "Unreadable means uncertain."
+    },
+    {
+      "id": "sci-fi-cinema-049",
+      "topic": "Aliens and contact",
+      "difficulty": "medium",
+      "q": "The War of the Worlds (1953) adapted a novel by:",
+      "options": [
+        "H. G. Wells",
+        "Jules Verne",
+        "Isaac Asimov",
+        "Frank Herbert"
+      ],
+      "answer": 0,
+      "why": "Wells published the invasion novel in the 1890s.",
+      "remember": "Wells invaded first."
+    },
+    {
+      "id": "sci-fi-cinema-050",
+      "topic": "Aliens and contact",
+      "difficulty": "hard",
+      "q": "Why can first-contact films be about humans more than aliens?",
+      "options": [
+        "Aliens write the scripts",
+        "Human reactions reveal fear, greed, curiosity and prejudice",
+        "Humans never appear",
+        "Contact removes all conflict"
+      ],
+      "answer": 1,
+      "why": "The visitor is a mirror for humanity.",
+      "remember": "Alien as mirror."
+    },
+    {
+      "id": "sci-fi-cinema-051",
+      "topic": "Aliens and contact",
+      "difficulty": "easy",
+      "q": "E.T. the Extra-Terrestrial (1982) was directed by:",
+      "options": [
+        "George Lucas",
+        "John Carpenter",
+        "Steven Spielberg",
+        "Tim Burton"
+      ],
+      "answer": 2,
+      "why": "Spielberg made the gentle visitor film.",
+      "remember": "Spielberg's gentle visitor."
+    },
+    {
+      "id": "sci-fi-cinema-052",
+      "topic": "Aliens and contact",
+      "difficulty": "hard",
+      "q": "A contact film that refuses easy translation is arguing that:",
+      "options": [
+        "Communication is pointless",
+        "Aliens must be enemies",
+        "Language has no rules",
+        "Some difference may remain genuinely difficult to bridge"
+      ],
+      "answer": 3,
+      "why": "It respects otherness instead of erasing it.",
+      "remember": "Otherness can stay other."
+    },
+    {
+      "id": "sci-fi-cinema-053",
+      "topic": "Time travel",
+      "difficulty": "easy",
+      "q": "Back to the Future was released in:",
+      "options": [
+        "1985",
+        "1975",
+        "1995",
+        "2005"
+      ],
+      "answer": 0,
+      "why": "Robert Zemeckis directed the 1985 film.",
+      "remember": "1985 went back in time."
+    },
+    {
+      "id": "sci-fi-cinema-054",
+      "topic": "Time travel",
+      "difficulty": "medium",
+      "q": "A fixed-timeline story implies:",
+      "options": [
+        "Every change creates a new universe",
+        "Attempts to change the past end up causing known events",
+        "Time travel is impossible to depict",
+        "Characters forget everything"
+      ],
+      "answer": 1,
+      "why": "The loop closes on itself.",
+      "remember": "Fixed time closes the loop."
+    },
+    {
+      "id": "sci-fi-cinema-055",
+      "topic": "Time travel",
+      "difficulty": "medium",
+      "q": "A branching-timeline story allows:",
+      "options": [
+        "Only one event ever",
+        "No consequences",
+        "Different choices to create alternate outcomes",
+        "Time to stop permanently"
+      ],
+      "answer": 2,
+      "why": "Branches multiply possibilities.",
+      "remember": "Branches multiply outcomes."
+    },
+    {
+      "id": "sci-fi-cinema-056",
+      "topic": "Time travel",
+      "difficulty": "easy",
+      "q": "Groundhog Day (1993) is built around:",
+      "options": [
+        "A space station",
+        "A robot uprising",
+        "An alien invasion",
+        "A repeating day"
+      ],
+      "answer": 3,
+      "why": "Its loop turns repetition into character change.",
+      "remember": "Same day, new person."
+    },
+    {
+      "id": "sci-fi-cinema-057",
+      "topic": "Time travel",
+      "difficulty": "medium",
+      "q": "Primer (2004) is famous for:",
+      "options": [
+        "A complex time-travel plot made on a very small budget",
+        "The largest budget of its year",
+        "Being a musical",
+        "Having no dialogue"
+      ],
+      "answer": 0,
+      "why": "Ideas and structure carried the film.",
+      "remember": "Small budget, dense paradox."
+    },
+    {
+      "id": "sci-fi-cinema-058",
+      "topic": "Time travel",
+      "difficulty": "hard",
+      "q": "Why do consistent rules matter more than real physics in time-travel films?",
+      "options": [
+        "Physics is irrelevant to all stories",
+        "Audiences judge fairness by the film's own stated logic",
+        "Rules prevent drama",
+        "Real time machines are common"
+      ],
+      "answer": 1,
+      "why": "Internal consistency makes twists feel earned.",
+      "remember": "Fair rules, earned twists."
+    },
+    {
+      "id": "sci-fi-cinema-059",
+      "topic": "Time travel",
+      "difficulty": "medium",
+      "q": "La Jetée (1962) is distinctive because it is told mostly through:",
+      "options": [
+        "Live concert footage",
+        "Animation cels only",
+        "Still photographs",
+        "News broadcasts"
+      ],
+      "answer": 2,
+      "why": "Chris Marker's photo-film influenced later time-travel cinema.",
+      "remember": "Still photos, moving time."
+    },
+    {
+      "id": "sci-fi-cinema-060",
+      "topic": "Time travel",
+      "difficulty": "hard",
+      "q": "A time-loop story often uses repetition to show:",
+      "options": [
+        "That nothing can change",
+        "Only special effects",
+        "Random unrelated events",
+        "Character change measured against identical circumstances"
+      ],
+      "answer": 3,
+      "why": "The loop is a controlled experiment on character.",
+      "remember": "Loop tests the character."
+    },
+    {
+      "id": "sci-fi-cinema-061",
+      "topic": "AI and robots",
+      "difficulty": "easy",
+      "q": "Ex Machina (2014) was directed by:",
+      "options": [
+        "Alex Garland",
+        "Denis Villeneuve",
+        "Spike Jonze",
+        "Duncan Jones"
+      ],
+      "answer": 0,
+      "why": "Garland wrote and directed Ex Machina.",
+      "remember": "Garland tests the machine."
+    },
+    {
+      "id": "sci-fi-cinema-062",
+      "topic": "AI and robots",
+      "difficulty": "easy",
+      "q": "Her (2013) centres on a relationship with:",
+      "options": [
+        "A time machine",
+        "An AI operating system",
+        "A cloned dinosaur",
+        "A starship captain"
+      ],
+      "answer": 1,
+      "why": "Spike Jonze directed the film.",
+      "remember": "Her is the voice."
+    },
+    {
+      "id": "sci-fi-cinema-063",
+      "topic": "AI and robots",
+      "difficulty": "medium",
+      "q": "Moon (2009) was directed by:",
+      "options": [
+        "Neill Blomkamp",
+        "Christopher Nolan",
+        "Duncan Jones",
+        "Terry Gilliam"
+      ],
+      "answer": 2,
+      "why": "Jones's debut is a small-cast lunar story.",
+      "remember": "Jones went to the Moon."
+    },
+    {
+      "id": "sci-fi-cinema-064",
+      "topic": "AI and robots",
+      "difficulty": "medium",
+      "q": "An android differs from a typical robot in that it:",
+      "options": [
+        "Cannot move",
+        "Only exists in books",
+        "Runs on steam",
+        "Is designed to resemble a human"
+      ],
+      "answer": 3,
+      "why": "Human likeness raises personhood questions.",
+      "remember": "Android means human-like."
+    },
+    {
+      "id": "sci-fi-cinema-065",
+      "topic": "AI and robots",
+      "difficulty": "hard",
+      "q": "A robot story about labour is usually also about:",
+      "options": [
+        "Who profits from work and who bears its cost",
+        "Only metal design",
+        "Space weather",
+        "Ancient history"
+      ],
+      "answer": 0,
+      "why": "Machines expose human economic choices.",
+      "remember": "Robot labour mirrors human labour."
+    },
+    {
+      "id": "sci-fi-cinema-066",
+      "topic": "AI and robots",
+      "difficulty": "medium",
+      "q": "Westworld as a TV series (from 2016) explores:",
+      "options": [
+        "Ocean piracy",
+        "Artificial hosts in a themed park gaining awareness",
+        "Medieval farming",
+        "Sports management"
+      ],
+      "answer": 1,
+      "why": "It reworks the 1973 film's premise.",
+      "remember": "Hosts wake up."
+    },
+    {
+      "id": "sci-fi-cinema-067",
+      "topic": "AI and robots",
+      "difficulty": "hard",
+      "q": "Why does creator responsibility recur in AI films?",
+      "options": [
+        "Machines build themselves from nothing",
+        "Creators never appear",
+        "Makers design incentives and limits, so outcomes trace back to choices",
+        "Responsibility is legally settled"
+      ],
+      "answer": 2,
+      "why": "Frankenstein's question still applies.",
+      "remember": "Maker shares the blame."
+    },
+    {
+      "id": "sci-fi-cinema-068",
+      "topic": "AI and robots",
+      "difficulty": "easy",
+      "q": "A.I. Artificial Intelligence (2001) was directed by:",
+      "options": [
+        "Stanley Kubrick",
+        "Ridley Scott",
+        "James Cameron",
+        "Steven Spielberg"
+      ],
+      "answer": 3,
+      "why": "Spielberg completed a project Kubrick had developed.",
+      "remember": "Spielberg finished Kubrick's project."
+    },
+    {
+      "id": "sci-fi-cinema-069",
+      "topic": "Television sci-fi",
+      "difficulty": "easy",
+      "q": "Doctor Who first aired in:",
+      "options": [
+        "1963",
+        "1953",
+        "1983",
+        "2003"
+      ],
+      "answer": 0,
+      "why": "The BBC series began in 1963.",
+      "remember": "Doctor Who since 1963."
+    },
+    {
+      "id": "sci-fi-cinema-070",
+      "topic": "Television sci-fi",
+      "difficulty": "easy",
+      "q": "Star Trek first aired in:",
+      "options": [
+        "1956",
+        "1966",
+        "1986",
+        "2006"
+      ],
+      "answer": 1,
+      "why": "Gene Roddenberry created the series.",
+      "remember": "Star Trek since 1966."
+    },
+    {
+      "id": "sci-fi-cinema-071",
+      "topic": "Television sci-fi",
+      "difficulty": "medium",
+      "q": "The Twilight Zone (from 1959) was created and hosted by:",
+      "options": [
+        "Gene Roddenberry",
+        "Charlie Brooker",
+        "Rod Serling",
+        "Joss Whedon"
+      ],
+      "answer": 2,
+      "why": "Serling's anthology mixed sci-fi, fantasy and moral twists.",
+      "remember": "Serling opened the Zone."
+    },
+    {
+      "id": "sci-fi-cinema-072",
+      "topic": "Television sci-fi",
+      "difficulty": "medium",
+      "q": "An anthology series is useful for sci-fi because:",
+      "options": [
+        "It needs one endless plot",
+        "Actors never change",
+        "It avoids ideas",
+        "Each episode can test a different premise"
+      ],
+      "answer": 3,
+      "why": "Black Mirror uses this structure.",
+      "remember": "New world every episode."
+    },
+    {
+      "id": "sci-fi-cinema-073",
+      "topic": "Television sci-fi",
+      "difficulty": "medium",
+      "q": "Regeneration in Doctor Who allows:",
+      "options": [
+        "The lead role to be recast while the character continues",
+        "The show to avoid stories",
+        "Time to stop",
+        "Only one actor forever"
+      ],
+      "answer": 0,
+      "why": "It turned recasting into mythology.",
+      "remember": "New face, same Doctor."
+    },
+    {
+      "id": "sci-fi-cinema-074",
+      "topic": "Television sci-fi",
+      "difficulty": "hard",
+      "q": "Long-running TV sci-fi can do what a single film rarely can:",
+      "options": [
+        "Avoid character development",
+        "Build cultures and consequences gradually over many episodes",
+        "Use no sets",
+        "End every story in minutes"
+      ],
+      "answer": 1,
+      "why": "Serial time deepens world-building.",
+      "remember": "Years build worlds."
+    },
+    {
+      "id": "sci-fi-cinema-075",
+      "topic": "Television sci-fi",
+      "difficulty": "easy",
+      "q": "Black Mirror was created by:",
+      "options": [
+        "Rod Serling",
+        "Damon Lindelof",
+        "Charlie Brooker",
+        "Russell T Davies"
+      ],
+      "answer": 2,
+      "why": "Brooker's anthology examines technology and society.",
+      "remember": "Brooker holds the mirror."
+    },
+    {
+      "id": "sci-fi-cinema-076",
+      "topic": "Television sci-fi",
+      "difficulty": "hard",
+      "q": "Battlestar Galactica (2004 series) is often praised for treating space opera as:",
+      "options": [
+        "Pure slapstick",
+        "A cooking show",
+        "Documentary",
+        "Political and moral drama under survival pressure"
+      ],
+      "answer": 3,
+      "why": "Its fleet politics ground the spectacle.",
+      "remember": "Politics aboard the fleet."
+    },
+    {
+      "id": "sci-fi-cinema-077",
+      "topic": "World cinema",
+      "difficulty": "easy",
+      "q": "Akira (1988) is a landmark of which form?",
+      "options": [
+        "Japanese anime",
+        "French musical",
+        "Italian western",
+        "Indian melodrama"
+      ],
+      "answer": 0,
+      "why": "Katsuhiro Otomo directed the animated film.",
+      "remember": "Akira: anime landmark."
+    },
+    {
+      "id": "sci-fi-cinema-078",
+      "topic": "World cinema",
+      "difficulty": "medium",
+      "q": "Ghost in the Shell (1995) was directed by:",
+      "options": [
+        "Hayao Miyazaki",
+        "Mamoru Oshii",
+        "Satoshi Kon",
+        "Hideaki Anno"
+      ],
+      "answer": 1,
+      "why": "Oshii directed the 1995 anime film.",
+      "remember": "Oshii's Ghost."
+    },
+    {
+      "id": "sci-fi-cinema-079",
+      "topic": "World cinema",
+      "difficulty": "easy",
+      "q": "Snowpiercer (2013) was directed by:",
+      "options": [
+        "Park Chan-wook",
+        "Kim Jee-woon",
+        "Bong Joon-ho",
+        "Lee Chang-dong"
+      ],
+      "answer": 2,
+      "why": "Bong's train film is a class allegory.",
+      "remember": "Bong rides the train."
+    },
+    {
+      "id": "sci-fi-cinema-080",
+      "topic": "World cinema",
+      "difficulty": "medium",
+      "q": "The Host (2006) blends monster film with:",
+      "options": [
+        "Courtroom procedure only",
+        "Silent comedy",
+        "Space opera",
+        "Family drama and social satire"
+      ],
+      "answer": 3,
+      "why": "Bong Joon-ho mixes genres deliberately.",
+      "remember": "Monster plus family."
+    },
+    {
+      "id": "sci-fi-cinema-081",
+      "topic": "World cinema",
+      "difficulty": "medium",
+      "q": "Alphaville (1965) was directed by:",
+      "options": [
+        "Jean-Luc Godard",
+        "François Truffaut",
+        "Chris Marker",
+        "Agnès Varda"
+      ],
+      "answer": 0,
+      "why": "Godard made a noir-like future with present-day Paris.",
+      "remember": "Godard's future is Paris now."
+    },
+    {
+      "id": "sci-fi-cinema-082",
+      "topic": "World cinema",
+      "difficulty": "hard",
+      "q": "Why can a low-budget national cinema still produce major sci-fi?",
+      "options": [
+        "Budgets never matter at all",
+        "A strong premise and local perspective can outweigh spectacle",
+        "Only Hollywood has ideas",
+        "Sci-fi needs no story"
+      ],
+      "answer": 1,
+      "why": "Constraint can sharpen invention.",
+      "remember": "Premise beats budget."
+    },
+    {
+      "id": "sci-fi-cinema-083",
+      "topic": "World cinema",
+      "difficulty": "easy",
+      "q": "Dune (2021) was directed by:",
+      "options": [
+        "Christopher Nolan",
+        "Ridley Scott",
+        "Denis Villeneuve",
+        "Peter Jackson"
+      ],
+      "answer": 2,
+      "why": "Villeneuve adapted Frank Herbert's novel.",
+      "remember": "Villeneuve walks on Dune."
+    },
+    {
+      "id": "sci-fi-cinema-084",
+      "topic": "World cinema",
+      "difficulty": "hard",
+      "q": "Watching sci-fi from another country mainly adds:",
+      "options": [
+        "Identical plots with new actors",
+        "No new ideas",
+        "Only subtitle practice",
+        "Different histories and fears shaping the imagined future"
+      ],
+      "answer": 3,
+      "why": "The future is culturally situated.",
+      "remember": "Futures have homelands."
+    },
+    {
+      "id": "sci-fi-cinema-085",
+      "topic": "Craft",
+      "difficulty": "easy",
+      "q": "Practical effects are:",
+      "options": [
+        "Effects created physically and filmed in camera",
+        "Effects added only by computer",
+        "Sound effects",
+        "Marketing materials"
+      ],
+      "answer": 0,
+      "why": "Models, makeup and animatronics are practical.",
+      "remember": "Built, then filmed."
+    },
+    {
+      "id": "sci-fi-cinema-086",
+      "topic": "Craft",
+      "difficulty": "medium",
+      "q": "Stop-motion animation works by:",
+      "options": [
+        "Filming actors in slow motion",
+        "Moving a model slightly between individually photographed frames",
+        "Drawing only backgrounds",
+        "Using live television"
+      ],
+      "answer": 1,
+      "why": "Ray Harryhausen mastered the technique.",
+      "remember": "Move, shoot, repeat."
+    },
+    {
+      "id": "sci-fi-cinema-087",
+      "topic": "Craft",
+      "difficulty": "medium",
+      "q": "A matte painting traditionally provided:",
+      "options": [
+        "Actor dialogue",
+        "Film stock",
+        "A painted background or environment combined with live action",
+        "Ticket sales"
+      ],
+      "answer": 2,
+      "why": "Paintings extended sets and landscapes.",
+      "remember": "Painting extends the world."
+    },
+    {
+      "id": "sci-fi-cinema-088",
+      "topic": "Craft",
+      "difficulty": "hard",
+      "q": "Jurassic Park's effects endured partly because:",
+      "options": [
+        "It used no effects",
+        "Dinosaurs were real",
+        "It was shot in black and white",
+        "CGI and animatronics were combined so each covered the other's limits"
+      ],
+      "answer": 3,
+      "why": "Hybrid craft ages better than one technique alone.",
+      "remember": "Hybrid effects last."
+    },
+    {
+      "id": "sci-fi-cinema-089",
+      "topic": "Craft",
+      "difficulty": "medium",
+      "q": "Sound design matters in sci-fi because:",
+      "options": [
+        "Invented machines and creatures need believable sonic weight",
+        "Films have no images",
+        "Music replaces story",
+        "Silence is banned"
+      ],
+      "answer": 0,
+      "why": "Sound sells scale and material.",
+      "remember": "Hear the machine's weight."
+    },
+    {
+      "id": "sci-fi-cinema-090",
+      "topic": "Craft",
+      "difficulty": "easy",
+      "q": "Ben Burtt is celebrated for:",
+      "options": [
+        "Directing Alien",
+        "Sound design on Star Wars",
+        "Writing Dune",
+        "Painting matte backgrounds"
+      ],
+      "answer": 1,
+      "why": "Burtt created many iconic Star Wars sounds.",
+      "remember": "Burtt built the sounds."
+    },
+    {
+      "id": "sci-fi-cinema-091",
+      "topic": "Craft",
+      "difficulty": "hard",
+      "q": "Production design can show power by:",
+      "options": [
+        "Using only dialogue",
+        "Hiding all sets",
+        "Making rulers' spaces grand and workers' spaces cramped or worn",
+        "Removing colour"
+      ],
+      "answer": 2,
+      "why": "Space itself tells the social story.",
+      "remember": "Rooms reveal power."
+    },
+    {
+      "id": "sci-fi-cinema-092",
+      "topic": "Craft",
+      "difficulty": "medium",
+      "q": "Performance capture records:",
+      "options": [
+        "Only ticket data",
+        "Weather on set",
+        "Film reviews",
+        "An actor's movements and expressions to drive a digital character"
+      ],
+      "answer": 3,
+      "why": "Avatar popularised its large-scale use.",
+      "remember": "Actor drives the digital body."
+    },
+    {
+      "id": "sci-fi-cinema-093",
+      "topic": "Reading sci-fi film",
+      "difficulty": "easy",
+      "q": "The changed rule of a sci-fi world is called its:",
+      "options": [
+        "Premise",
+        "Credits",
+        "Aspect ratio",
+        "Soundtrack"
+      ],
+      "answer": 0,
+      "why": "One altered rule generates the story.",
+      "remember": "Premise is the changed rule."
+    },
+    {
+      "id": "sci-fi-cinema-094",
+      "topic": "Reading sci-fi film",
+      "difficulty": "medium",
+      "q": "Asking who benefits from a film's technology reveals:",
+      "options": [
+        "The camera brand",
+        "The politics inside the imagined world",
+        "The actor's age",
+        "Ticket prices"
+      ],
+      "answer": 1,
+      "why": "Benefit and cost map power.",
+      "remember": "Follow benefit and cost."
+    },
+    {
+      "id": "sci-fi-cinema-095",
+      "topic": "Reading sci-fi film",
+      "difficulty": "medium",
+      "q": "A sci-fi prediction differs from a metaphor because:",
+      "options": [
+        "They are identical",
+        "Metaphors need spaceships",
+        "Prediction claims what may happen; metaphor comments on what is happening",
+        "Predictions are always right"
+      ],
+      "answer": 2,
+      "why": "Many films do both at once.",
+      "remember": "Prediction versus comment."
+    },
+    {
+      "id": "sci-fi-cinema-096",
+      "topic": "Reading sci-fi film",
+      "difficulty": "hard",
+      "q": "If a future film treats surveillance as normal background, that choice suggests:",
+      "options": [
+        "Surveillance is unimportant",
+        "Cameras do not exist",
+        "The film is a documentary",
+        "The society has accepted being watched, which is itself a theme"
+      ],
+      "answer": 3,
+      "why": "Normality is a statement.",
+      "remember": "Background is a statement."
+    },
+    {
+      "id": "sci-fi-cinema-097",
+      "topic": "Reading sci-fi film",
+      "difficulty": "easy",
+      "q": "Everything Everywhere All at Once (2022) centres on:",
+      "options": [
+        "A multiverse connected to family and regret",
+        "A lunar colony",
+        "Robot sports",
+        "Ancient Rome"
+      ],
+      "answer": 0,
+      "why": "The Daniels directed the film.",
+      "remember": "Multiverse, family at centre."
+    },
+    {
+      "id": "sci-fi-cinema-098",
+      "topic": "Reading sci-fi film",
+      "difficulty": "medium",
+      "q": "Inception (2010) was directed by:",
+      "options": [
+        "Denis Villeneuve",
+        "Christopher Nolan",
+        "Alex Garland",
+        "Spike Jonze"
+      ],
+      "answer": 1,
+      "why": "Nolan's film layers dreams within dreams.",
+      "remember": "Nolan layers the dream."
+    },
+    {
+      "id": "sci-fi-cinema-099",
+      "topic": "Reading sci-fi film",
+      "difficulty": "hard",
+      "q": "Judging a sci-fi film only by scientific accuracy misses:",
+      "options": [
+        "Nothing at all",
+        "The credits",
+        "Theme, character and craft, which may be its real aims",
+        "Its running time"
+      ],
+      "answer": 2,
+      "why": "Accuracy is one lens, not the whole judgement.",
+      "remember": "Accuracy is one lens."
+    },
+    {
+      "id": "sci-fi-cinema-100",
+      "topic": "Reading sci-fi film",
+      "difficulty": "medium",
+      "q": "Gravity (2013) was directed by:",
+      "options": [
+        "Christopher Nolan",
+        "Ridley Scott",
+        "James Cameron",
+        "Alfonso Cuarón"
+      ],
+      "answer": 3,
+      "why": "Cuarón's film is a survival story in orbit.",
+      "remember": "Cuarón in orbit."
+    }
+  ]
+}

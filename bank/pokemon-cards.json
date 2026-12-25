@@ -1,0 +1,864 @@
+{
+ "pack": "pokemon-cards",
+ "title": "Pokemon Cards",
+ "exam": "Pokemon Cards — Samra Exam",
+ "disclaimer": "Unofficial original practice material for learning. Not affiliated with, sponsored, or endorsed by Nintendo, Creatures Inc., GAME FREAK inc., or The Pokemon Company. Pokemon names are used for factual identification only. No card art or text is reproduced. This is not valuation or investment advice.",
+ "lessons": [
+  {
+   "title": "Anatomy of a Pokemon card",
+   "plain": "Every card packs identity, health, attacks and set information into a small frame.",
+   "points": [
+    "The name and HP sit at the top of most Pokemon cards.",
+    "Attacks list energy costs and damage or effects.",
+    "Weakness, resistance and retreat cost appear near the bottom.",
+    "A set symbol and collector number identify the printing.",
+    "Trainer and Energy cards support Pokemon in a deck."
+   ],
+   "example": "A card numbered 4/102 belongs to a set of 102 cards.",
+   "remember": "Name, HP, attacks, set number."
+  },
+  {
+   "title": "Types, evolution and energy",
+   "plain": "Types create matchups, evolution grows Pokemon, and Energy powers attacks.",
+   "points": [
+    "Fire, Water, Grass and Lightning are classic types.",
+    "Weakness means extra damage from a named type.",
+    "Basic Pokemon can evolve into Stage 1, then Stage 2.",
+    "Energy cards are attached to pay attack costs.",
+    "Retreating swaps the Active Pokemon, usually for an Energy cost."
+   ],
+   "example": "A Grass Pokemon weak to Fire takes extra Fire damage.",
+   "remember": "Type, weakness, evolution, Energy."
+  },
+  {
+   "title": "Rarity, sets and printings",
+   "plain": "Rarity symbols and set details tell you how a card was distributed.",
+   "points": [
+    "A circle usually marks common, diamond uncommon, star rare.",
+    "Holographic cards have a shiny foil treatment.",
+    "Promos come from events, products or special releases.",
+    "First Edition stamps appeared on early print runs.",
+    "Alternate-art cards show different artwork for a card."
+   ],
+   "example": "A star symbol means the card was printed as a rare.",
+   "remember": "Circle, diamond, star."
+  },
+  {
+   "title": "How the card game plays",
+   "plain": "Players battle with a deck, prize cards, and one Active Pokemon at a time.",
+   "points": [
+    "Standard decks contain exactly 60 cards.",
+    "Each player sets aside six Prize cards at the start.",
+    "You win by taking all your Prize cards, among other ways.",
+    "Only one Pokemon is Active; others wait on the Bench.",
+    "Supporter cards are limited to one per turn."
+   ],
+   "example": "Knocking out a Pokemon lets you take a Prize card.",
+   "remember": "Sixty cards, six prizes."
+  },
+  {
+   "title": "Condition and grading",
+   "plain": "Condition describes wear; grading companies score and seal cards.",
+   "points": [
+    "Centering, corners, edges and surface affect grades.",
+    "A sleeve and toploader protect against scratches and bends.",
+    "Grading slabs seal a card with a numeric grade.",
+    "Whitening on edges is common wear on dark borders.",
+    "A grade is an opinion at a moment, not a promise of value."
+   ],
+   "example": "A bent corner lowers condition even if the art is clean.",
+   "remember": "Corners, edges, surface, centering."
+  },
+  {
+   "title": "Storage and care",
+   "plain": "Cool, dry, dark storage and gentle handling keep cards looking their best.",
+   "points": [
+    "Handle cards by edges with clean, dry hands.",
+    "Sleeves protect surfaces; binders or boxes organise sets.",
+    "Avoid humidity, direct sunlight and extreme heat.",
+    "Do not use rubber bands directly on cards.",
+    "Keep valuable cards away from drinks and food."
+   ],
+   "example": "A card left in sunlight can fade over time.",
+   "remember": "Sleeve it, store it dry."
+  },
+  {
+   "title": "History of the trading card game",
+   "plain": "The Pokemon TCG launched in Japan in 1996 and spread worldwide.",
+   "points": [
+    "The game first released in Japan in October 1996.",
+    "Wizards of the Coast originally published it in English.",
+    "The Base Set introduced many now-iconic cards.",
+    "EX, GX, V and ex mechanics marked different eras.",
+    "The game is still played in organised tournaments."
+   ],
+   "example": "Base Set Charizard became a cultural icon of the hobby.",
+   "remember": "1996: cards begin in Japan."
+  },
+  {
+   "title": "Collecting safely and honestly",
+   "plain": "Collect for enjoyment, verify what you buy, and never treat cards as guaranteed money.",
+   "points": [
+    "Fake cards often have wrong fonts, colours or card stock.",
+    "Buy from sellers who show clear front and back photos.",
+    "Check set symbols and numbers against known references.",
+    "Set a budget and stop when it is spent.",
+    "No card is a guaranteed financial return."
+   ],
+   "example": "A too-good-to-be-true listing deserves extra checking.",
+   "remember": "Enjoy first, verify always."
+  }
+ ],
+ "questions": [
+  {
+   "id": "pokemon-cards-001",
+   "topic": "Card anatomy",
+   "difficulty": "easy",
+   "q": "What does HP on a Pokemon card represent?",
+   "options": [
+    "Its height",
+    "How much damage the Pokemon can take before being Knocked Out",
+    "Its price",
+    "Its speed only"
+   ],
+   "answer": 1,
+   "why": "Damage counters accumulate against HP.",
+   "remember": "HP is health."
+  },
+  {
+   "id": "pokemon-cards-002",
+   "topic": "Card anatomy",
+   "difficulty": "easy",
+   "q": "Where is a Pokemon's name usually printed?",
+   "options": [
+    "On the back",
+    "In the set symbol",
+    "At the top of the card",
+    "Under the barcode"
+   ],
+   "answer": 2,
+   "why": "Name and HP headline the card.",
+   "remember": "Name sits on top."
+  },
+  {
+   "id": "pokemon-cards-003",
+   "topic": "Card anatomy",
+   "difficulty": "medium",
+   "q": "A collector number like 4/102 means…",
+   "options": [
+    "Four copies exist",
+    "It costs 102",
+    "It has 4 HP",
+    "Card 4 in a set numbered to 102"
+   ],
+   "answer": 3,
+   "why": "The denominator is the set's numbered size.",
+   "remember": "Number over set size."
+  },
+  {
+   "id": "pokemon-cards-004",
+   "topic": "Card anatomy",
+   "difficulty": "medium",
+   "q": "What do attack Energy costs show?",
+   "options": [
+    "The card's rarity",
+    "The set name",
+    "Which Energy must be attached to use the attack",
+    "The illustrator"
+   ],
+   "answer": 2,
+   "why": "Symbols beside an attack are its cost.",
+   "remember": "Symbols are the cost."
+  },
+  {
+   "id": "pokemon-cards-005",
+   "topic": "Card anatomy",
+   "difficulty": "hard",
+   "q": "Weakness, resistance and retreat cost are usually found…",
+   "options": [
+    "On the card back",
+    "In the artwork only",
+    "Near the bottom of a Pokemon card",
+    "On the booster pack"
+   ],
+   "answer": 2,
+   "why": "They sit below the attacks in classic layouts.",
+   "remember": "Battle details sit low."
+  },
+  {
+   "id": "pokemon-cards-006",
+   "topic": "Card anatomy",
+   "difficulty": "hard",
+   "q": "Trainer cards in a deck mainly…",
+   "options": [
+    "Provide effects that support your Pokemon and strategy",
+    "Replace all Pokemon",
+    "Act as Prize cards only",
+    "Change the card back"
+   ],
+   "answer": 0,
+   "why": "Items, Supporters and Stadiums are Trainer types.",
+   "remember": "Trainers support the team."
+  },
+  {
+   "id": "pokemon-cards-007",
+   "topic": "Types and evolution",
+   "difficulty": "easy",
+   "q": "Which of these is a classic Pokemon TCG type?",
+   "options": [
+    "Plastic",
+    "Wood",
+    "Lightning",
+    "Sound"
+   ],
+   "answer": 2,
+   "why": "Fire, Water, Grass, Lightning and others are types.",
+   "remember": "Lightning is a type."
+  },
+  {
+   "id": "pokemon-cards-008",
+   "topic": "Types and evolution",
+   "difficulty": "easy",
+   "q": "A Basic Pokemon can evolve into…",
+   "options": [
+    "A Trainer card",
+    "A Stage 1 Pokemon",
+    "An Energy card",
+    "A Prize card"
+   ],
+   "answer": 1,
+   "why": "Evolution proceeds Basic, Stage 1, Stage 2.",
+   "remember": "Basic grows to Stage 1."
+  },
+  {
+   "id": "pokemon-cards-009",
+   "topic": "Types and evolution",
+   "difficulty": "medium",
+   "q": "Weakness on a card means…",
+   "options": [
+    "Extra damage from attacks of the named type",
+    "The Pokemon cannot attack",
+    "The card is fake",
+    "It must retreat"
+   ],
+   "answer": 0,
+   "why": "Weakness modifies damage taken.",
+   "remember": "Weakness means extra damage."
+  },
+  {
+   "id": "pokemon-cards-010",
+   "topic": "Types and evolution",
+   "difficulty": "medium",
+   "q": "Energy cards are attached to Pokemon to…",
+   "options": [
+    "Increase rarity",
+    "Change the artwork",
+    "Mark Prize cards",
+    "Pay for attacks and retreat costs"
+   ],
+   "answer": 3,
+   "why": "Attached Energy fuels what Pokemon do.",
+   "remember": "Energy pays the cost."
+  },
+  {
+   "id": "pokemon-cards-011",
+   "topic": "Types and evolution",
+   "difficulty": "hard",
+   "q": "Retreating your Active Pokemon usually requires…",
+   "options": [
+    "Discarding Energy equal to its retreat cost",
+    "Taking a Prize card",
+    "Shuffling your hand",
+    "Evolving it"
+   ],
+   "answer": 0,
+   "why": "The retreat cost symbols must be paid, unless effects say otherwise.",
+   "remember": "Retreat costs Energy."
+  },
+  {
+   "id": "pokemon-cards-012",
+   "topic": "Types and evolution",
+   "difficulty": "hard",
+   "q": "Resistance on a card generally…",
+   "options": [
+    "Increases damage taken",
+    "Reduces damage from a named type",
+    "Blocks evolution",
+    "Prevents all attacks"
+   ],
+   "answer": 1,
+   "why": "Resistance subtracts from matching attack damage.",
+   "remember": "Resistance softens hits."
+  },
+  {
+   "id": "pokemon-cards-013",
+   "topic": "Rarity and sets",
+   "difficulty": "easy",
+   "q": "A circle rarity symbol usually means…",
+   "options": [
+    "Rare",
+    "Common",
+    "Promo",
+    "Fake"
+   ],
+   "answer": 1,
+   "why": "Circle common, diamond uncommon, star rare in classic sets.",
+   "remember": "Circle means common."
+  },
+  {
+   "id": "pokemon-cards-014",
+   "topic": "Rarity and sets",
+   "difficulty": "easy",
+   "q": "A holographic card is recognisable by…",
+   "options": [
+    "Shiny foil treatment",
+    "A torn corner",
+    "No artwork",
+    "A blank back"
+   ],
+   "answer": 0,
+   "why": "Foil areas reflect light with a pattern.",
+   "remember": "Holo means shiny foil."
+  },
+  {
+   "id": "pokemon-cards-015",
+   "topic": "Rarity and sets",
+   "difficulty": "medium",
+   "q": "Promo cards are typically obtained from…",
+   "options": [
+    "Events, products or special releases",
+    "Only booster packs",
+    "Grading slabs",
+    "Energy packs only"
+   ],
+   "answer": 0,
+   "why": "Promotions distribute them outside normal set packs.",
+   "remember": "Promos come from promotions."
+  },
+  {
+   "id": "pokemon-cards-016",
+   "topic": "Rarity and sets",
+   "difficulty": "medium",
+   "q": "Alternate-art cards feature…",
+   "options": [
+    "No text at all",
+    "A different game",
+    "Blank fronts",
+    "Different artwork for a card in a set"
+   ],
+   "answer": 3,
+   "why": "Same card identity, new illustration treatment.",
+   "remember": "Alt art, same card."
+  },
+  {
+   "id": "pokemon-cards-017",
+   "topic": "Rarity and sets",
+   "difficulty": "hard",
+   "q": "First Edition stamps on early English cards indicate…",
+   "options": [
+    "Cards from the first print run of a set",
+    "The first card ever made",
+    "A grading score",
+    "A tournament win"
+   ],
+   "answer": 0,
+   "why": "The stamp marked initial printings of early sets.",
+   "remember": "Stamp means first run."
+  },
+  {
+   "id": "pokemon-cards-018",
+   "topic": "Rarity and sets",
+   "difficulty": "hard",
+   "q": "A set symbol on a card helps you…",
+   "options": [
+    "Know its exact value",
+    "Win the game",
+    "Identify which expansion the printing belongs to",
+    "Read its HP"
+   ],
+   "answer": 2,
+   "why": "Symbols distinguish printings across sets.",
+   "remember": "Symbol names the set."
+  },
+  {
+   "id": "pokemon-cards-019",
+   "topic": "Game rules",
+   "difficulty": "easy",
+   "q": "A standard Pokemon TCG deck contains…",
+   "options": [
+    "40 cards",
+    "Exactly 60 cards",
+    "100 cards",
+    "As many as you like"
+   ],
+   "answer": 1,
+   "why": "Constructed decks are 60 cards.",
+   "remember": "Sixty-card decks."
+  },
+  {
+   "id": "pokemon-cards-020",
+   "topic": "Game rules",
+   "difficulty": "easy",
+   "q": "How many Prize cards does each player set aside?",
+   "options": [
+    "Three",
+    "Ten",
+    "Six",
+    "One"
+   ],
+   "answer": 2,
+   "why": "Six prizes structure the main win condition.",
+   "remember": "Six prizes to take."
+  },
+  {
+   "id": "pokemon-cards-021",
+   "topic": "Game rules",
+   "difficulty": "medium",
+   "q": "How many Pokemon can be Active at once for a player?",
+   "options": [
+    "Two",
+    "Six",
+    "One",
+    "Unlimited"
+   ],
+   "answer": 2,
+   "why": "Others wait on the Bench.",
+   "remember": "One Active at a time."
+  },
+  {
+   "id": "pokemon-cards-022",
+   "topic": "Game rules",
+   "difficulty": "medium",
+   "q": "You generally take a Prize card when you…",
+   "options": [
+    "Knock Out an opponent's Pokemon",
+    "Draw a card",
+    "Attach Energy",
+    "Shuffle your deck"
+   ],
+   "answer": 0,
+   "why": "Knock Outs award prizes, sometimes more for special Pokemon.",
+   "remember": "Knock Out, take a prize."
+  },
+  {
+   "id": "pokemon-cards-023",
+   "topic": "Game rules",
+   "difficulty": "hard",
+   "q": "Supporter cards are limited to…",
+   "options": [
+    "One per game",
+    "Three per turn",
+    "Unlimited per turn",
+    "One per turn"
+   ],
+   "answer": 3,
+   "why": "The Supporter rule balances powerful effects.",
+   "remember": "One Supporter per turn."
+  },
+  {
+   "id": "pokemon-cards-024",
+   "topic": "Game rules",
+   "difficulty": "hard",
+   "q": "A player can also win by…",
+   "options": [
+    "Having the shiniest cards",
+    "Owning a full set",
+    "Leaving the opponent with no Pokemon in play",
+    "Drawing first"
+   ],
+   "answer": 2,
+   "why": "No Pokemon in play means no way to continue.",
+   "remember": "Empty board loses."
+  },
+  {
+   "id": "pokemon-cards-025",
+   "topic": "Condition and grading",
+   "difficulty": "easy",
+   "q": "Which protects a card from scratches and bends?",
+   "options": [
+    "A sleeve plus a rigid toploader",
+    "A rubber band",
+    "A pocket",
+    "Direct sunlight"
+   ],
+   "answer": 0,
+   "why": "Soft sleeve guards surface, rigid holder guards shape.",
+   "remember": "Sleeve, then toploader."
+  },
+  {
+   "id": "pokemon-cards-026",
+   "topic": "Condition and grading",
+   "difficulty": "easy",
+   "q": "Grading companies typically…",
+   "options": [
+    "Print new copies",
+    "Score condition and seal the card in a slab",
+    "Set official prices",
+    "Repair bent corners"
+   ],
+   "answer": 1,
+   "why": "They authenticate, grade and encapsulate.",
+   "remember": "Grade, seal, slab."
+  },
+  {
+   "id": "pokemon-cards-027",
+   "topic": "Condition and grading",
+   "difficulty": "medium",
+   "q": "Which four areas most affect a grade?",
+   "options": [
+    "Art, name, type and HP",
+    "Centering, corners, edges and surface",
+    "Price, age, seller and postage",
+    "Weight, smell, colour and size"
+   ],
+   "answer": 1,
+   "why": "Graders assess those physical qualities.",
+   "remember": "Four corners of grading."
+  },
+  {
+   "id": "pokemon-cards-028",
+   "topic": "Condition and grading",
+   "difficulty": "medium",
+   "q": "Whitening on card edges is…",
+   "options": [
+    "A rarity symbol",
+    "Foil treatment",
+    "A printing of snow",
+    "Wear showing light card stock at the edge"
+   ],
+   "answer": 3,
+   "why": "Dark borders show edge wear as white specks.",
+   "remember": "Whitening is edge wear."
+  },
+  {
+   "id": "pokemon-cards-029",
+   "topic": "Condition and grading",
+   "difficulty": "hard",
+   "q": "A high grade should be understood as…",
+   "options": [
+    "A promise the card will rise in price",
+    "An expert opinion on condition, not a guarantee of value",
+    "Proof it wins games",
+    "A licence to reprint it"
+   ],
+   "answer": 1,
+   "why": "Condition and market value are different things.",
+   "remember": "Grade is condition, not value."
+  },
+  {
+   "id": "pokemon-cards-030",
+   "topic": "Condition and grading",
+   "difficulty": "hard",
+   "q": "Centering describes…",
+   "options": [
+    "How evenly the artwork sits within the borders",
+    "How heavy the card is",
+    "The number of attacks",
+    "Where the set symbol is"
+   ],
+   "answer": 0,
+   "why": "Off-centre printing lowers eye appeal and grades.",
+   "remember": "Centering is border balance."
+  },
+  {
+   "id": "pokemon-cards-031",
+   "topic": "Storage and care",
+   "difficulty": "easy",
+   "q": "Cards should be stored away from…",
+   "options": [
+    "Humidity and direct sunlight",
+    "Sleeves",
+    "Binders",
+    "Dry boxes"
+   ],
+   "answer": 0,
+   "why": "Moisture warps and sun fades cards.",
+   "remember": "Dry and dark wins."
+  },
+  {
+   "id": "pokemon-cards-032",
+   "topic": "Storage and care",
+   "difficulty": "easy",
+   "q": "The safest way to handle a collectible card is…",
+   "options": [
+    "By its edges with clean, dry hands",
+    "By pinching the artwork",
+    "With wet hands",
+    "Bending it to test strength"
+   ],
+   "answer": 0,
+   "why": "Edge handling avoids surface marks.",
+   "remember": "Edges only, clean hands."
+  },
+  {
+   "id": "pokemon-cards-033",
+   "topic": "Storage and care",
+   "difficulty": "medium",
+   "q": "Why avoid rubber bands on cards?",
+   "options": [
+    "They make cards holographic",
+    "They improve centering",
+    "They add rarity",
+    "They can dent, stick to and damage cards"
+   ],
+   "answer": 3,
+   "why": "Pressure and ageing rubber harm surfaces.",
+   "remember": "Bands bite cards."
+  },
+  {
+   "id": "pokemon-cards-034",
+   "topic": "Storage and care",
+   "difficulty": "medium",
+   "q": "A binder is best used with…",
+   "options": [
+    "Loose cards and drinks nearby",
+    "Cards forced into small pockets",
+    "Direct sun on the shelf",
+    "Sleeved cards in quality pages"
+   ],
+   "answer": 3,
+   "why": "Sleeves plus pages prevent friction wear.",
+   "remember": "Sleeve before binder."
+  },
+  {
+   "id": "pokemon-cards-035",
+   "topic": "Storage and care",
+   "difficulty": "hard",
+   "q": "Extreme heat in storage can…",
+   "options": [
+    "Improve condition",
+    "Add a First Edition stamp",
+    "Warp cards and damage foil layers",
+    "Increase HP"
+   ],
+   "answer": 2,
+   "why": "Heat and humidity stress card stock and foil.",
+   "remember": "Heat warps cards."
+  },
+  {
+   "id": "pokemon-cards-036",
+   "topic": "Storage and care",
+   "difficulty": "hard",
+   "q": "Before grading a card, a sensible step is…",
+   "options": [
+    "Polish it with chemicals",
+    "Trim its edges",
+    "Inspect it under good light for surface and edge flaws",
+    "Bend it flat"
+   ],
+   "answer": 2,
+   "why": "Honest inspection sets expectations; altering cards is wrong.",
+   "remember": "Inspect, never alter."
+  },
+  {
+   "id": "pokemon-cards-037",
+   "topic": "History",
+   "difficulty": "easy",
+   "q": "The Pokemon Trading Card Game first released in…",
+   "options": [
+    "The United States in 1980",
+    "Japan in 1996",
+    "Europe in 2010",
+    "Australia in 2005"
+   ],
+   "answer": 1,
+   "why": "It launched in Japan in October 1996.",
+   "remember": "Japan, 1996."
+  },
+  {
+   "id": "pokemon-cards-038",
+   "topic": "History",
+   "difficulty": "easy",
+   "q": "Which early set introduced many iconic cards?",
+   "options": [
+    "A set with no Pokemon",
+    "Base Set",
+    "The Energy-only set",
+    "A blank promo set"
+   ],
+   "answer": 1,
+   "why": "Base Set launched the English game with famous cards.",
+   "remember": "Base Set started it."
+  },
+  {
+   "id": "pokemon-cards-039",
+   "topic": "History",
+   "difficulty": "medium",
+   "q": "Who originally published the English TCG?",
+   "options": [
+    "A newspaper company",
+    "The Olympic Committee",
+    "A toy railway firm",
+    "Wizards of the Coast"
+   ],
+   "answer": 3,
+   "why": "Wizards handled early English releases before The Pokemon Company era.",
+   "remember": "Wizards published early English."
+  },
+  {
+   "id": "pokemon-cards-040",
+   "topic": "History",
+   "difficulty": "medium",
+   "q": "Charizard is best described as…",
+   "options": [
+    "A Fire-type Stage 2 evolution of Charmander",
+    "A Water-type Basic",
+    "A Trainer card",
+    "An Energy type"
+   ],
+   "answer": 0,
+   "why": "Charmander evolves to Charmeleon, then Charizard.",
+   "remember": "Charmander line ends in Charizard."
+  },
+  {
+   "id": "pokemon-cards-041",
+   "topic": "History",
+   "difficulty": "hard",
+   "q": "EX, GX, V and ex are examples of…",
+   "options": [
+    "Special Pokemon mechanics from different eras",
+    "Rarity symbols",
+    "Card sizes",
+    "Grading companies"
+   ],
+   "answer": 0,
+   "why": "Each era introduced its own powerful card mechanic.",
+   "remember": "Mechanics mark eras."
+  },
+  {
+   "id": "pokemon-cards-042",
+   "topic": "History",
+   "difficulty": "hard",
+   "q": "Pikachu is known as…",
+   "options": [
+    "A Grass-type evolution",
+    "A Stadium card",
+    "An Electric-type Pokemon and the franchise mascot",
+    "A type of Energy"
+   ],
+   "answer": 2,
+   "why": "Pikachu is Electric-type and the series mascot.",
+   "remember": "Pikachu is Electric."
+  },
+  {
+   "id": "pokemon-cards-043",
+   "topic": "Collecting safely",
+   "difficulty": "easy",
+   "q": "A fake card often gives itself away through…",
+   "options": [
+    "A set symbol",
+    "Being sleeved",
+    "Having HP",
+    "Wrong fonts, colours or flimsy card stock"
+   ],
+   "answer": 3,
+   "why": "Print quality and details differ from genuine cards.",
+   "remember": "Fakes look off up close."
+  },
+  {
+   "id": "pokemon-cards-044",
+   "topic": "Collecting safely",
+   "difficulty": "easy",
+   "q": "Before buying a card online, you should ask for…",
+   "options": [
+    "No photos at all",
+    "Only a stock image",
+    "The seller's password",
+    "Clear photos of front and back"
+   ],
+   "answer": 3,
+   "why": "Real photos reveal condition and authenticity clues.",
+   "remember": "See front and back."
+  },
+  {
+   "id": "pokemon-cards-045",
+   "topic": "Collecting safely",
+   "difficulty": "medium",
+   "q": "The healthiest collecting budget rule is…",
+   "options": [
+    "Spend until a rare card appears",
+    "Set a budget and stop when it is spent",
+    "Borrow to chase packs",
+    "Ignore all costs"
+   ],
+   "answer": 1,
+   "why": "Limits keep the hobby fun and sustainable.",
+   "remember": "Budget first, packs second."
+  },
+  {
+   "id": "pokemon-cards-046",
+   "topic": "Collecting safely",
+   "difficulty": "medium",
+   "q": "Which claim about cards is unsafe?",
+   "options": [
+    "That sleeves protect surfaces",
+    "That fakes exist",
+    "That condition affects desirability",
+    "That any card is a guaranteed financial return"
+   ],
+   "answer": 3,
+   "why": "No collectible guarantees profit.",
+   "remember": "No card guarantees profit."
+  },
+  {
+   "id": "pokemon-cards-047",
+   "topic": "Collecting safely",
+   "difficulty": "hard",
+   "q": "Checking a card's set symbol and number helps you…",
+   "options": [
+    "Predict future prices",
+    "Verify the exact printing against references",
+    "Change its type",
+    "Improve its condition"
+   ],
+   "answer": 1,
+   "why": "Printings differ by set, symbol and number.",
+   "remember": "Symbol plus number verifies."
+  },
+  {
+   "id": "pokemon-cards-048",
+   "topic": "Collecting safely",
+   "difficulty": "hard",
+   "q": "A listing far below every comparable price should prompt…",
+   "options": [
+    "Instant payment without questions",
+    "Sharing bank details",
+    "Extra verification before paying",
+    "Ignoring photos"
+   ],
+   "answer": 2,
+   "why": "Unrealistic prices can signal fakes or scams.",
+   "remember": "Too cheap means check twice."
+  },
+  {
+   "id": "pokemon-cards-049",
+   "topic": "Game rules",
+   "difficulty": "easy",
+   "q": "The Bench is where…",
+   "options": [
+    "Prize cards are kept",
+    "Discarded cards go",
+    "Energy is printed",
+    "Your other Pokemon in play wait"
+   ],
+   "answer": 3,
+   "why": "Benched Pokemon support and can become Active.",
+   "remember": "Bench is the waiting line."
+  },
+  {
+   "id": "pokemon-cards-050",
+   "topic": "Rarity and sets",
+   "difficulty": "easy",
+   "q": "Booster packs typically contain…",
+   "options": [
+    "A guaranteed complete set",
+    "A random assortment of cards from a set",
+    "Only Energy cards",
+    "A grading slab"
+   ],
+   "answer": 1,
+   "why": "Contents are randomised within set rarities.",
+   "remember": "Packs are random assortments."
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+  "pack": "sports",
+  "title": "Sports Science and Performance",
+  "exam": "Sports Science and Performance — Samra Exam",
+  "disclaimer": "Original practice material for learning. Rules, competitions and guidance can change; verify current rules with the relevant governing body. General fitness information here is not medical advice; seek qualified professional guidance for personal health or injury concerns.",
+  "lessons": [
+    {
+      "title": "How sports work",
+      "plain": "Sports combine rules, skills, tactics and physical capacity under agreed constraints.",
+      "points": [
+        "Rules define scoring, boundaries and fair play.",
+        "Technique is how a skill is executed.",
+        "Tactics are choices made against opponents.",
+        "Physical capacity supports repeated skill execution.",
+        "Officials apply rules; they do not decide who deserves to win."
+      ],
+      "example": "A basketball team uses spacing (tactics) so a shooter can use technique under fatigue.",
+      "remember": "Rules + skill + tactics + capacity."
+    },
+    {
+      "title": "Energy systems",
+      "plain": "Different efforts rely on energy pathways with different speeds and durations.",
+      "points": [
+        "Very short explosive efforts use stored phosphocreatine.",
+        "Hard efforts lasting under a few minutes rely heavily on glycolysis.",
+        "Longer steady efforts rely mainly on aerobic metabolism.",
+        "All systems contribute; proportions shift with intensity.",
+        "Recovery between efforts restores readiness."
+      ],
+      "example": "A sprinter, a middle-distance runner and a marathoner stress systems differently.",
+      "remember": "Short is stored, long is aerobic."
+    },
+    {
+      "title": "Skill learning",
+      "plain": "Skills improve through quality practice, feedback and gradually harder conditions.",
+      "points": [
+        "Break complex skills into parts, then recombine.",
+        "Feedback should be specific and timely.",
+        "Practice under game-like pressure transfers better.",
+        "Variability builds adaptable skill.",
+        "Sleep helps consolidate learning."
+      ],
+      "example": "Practising free throws after sprints mimics late-game fatigue.",
+      "remember": "Practise the game, not just the drill."
+    },
+    {
+      "title": "Tactics and decision-making",
+      "plain": "Good decisions come from reading cues early and choosing among prepared options.",
+      "points": [
+        "Scanning before receiving information speeds decisions.",
+        "Create numerical or spatial advantages.",
+        "Deception works when defenders must commit.",
+        "Risk should match score, time and situation.",
+        "Simple plans executed well beat complex plans executed poorly."
+      ],
+      "example": "A tennis player varies serve placement so the returner cannot lean one way.",
+      "remember": "See early, choose simply."
+    },
+    {
+      "title": "Strength, speed and endurance",
+      "plain": "Athletic qualities support each other but need specific training.",
+      "points": [
+        "Strength raises force capacity.",
+        "Speed needs maximal intent and full recovery.",
+        "Endurance supports repeated efforts.",
+        "Power is force expressed quickly.",
+        "Training everything maximally at once causes interference and fatigue."
+      ],
+      "example": "A jumper needs strength and the speed to express it quickly.",
+      "remember": "Strong, fast, repeatable."
+    },
+    {
+      "title": "Injury prevention and load",
+      "plain": "Most prevention is managing load, strength, technique and recovery.",
+      "points": [
+        "Sudden load spikes raise injury risk.",
+        "Strength training supports tissue capacity.",
+        "Technique under fatigue matters.",
+        "Pain that changes movement needs attention.",
+        "Return to play should be gradual and criteria-based."
+      ],
+      "example": "A runner increases distance gradually rather than doubling after a break.",
+      "remember": "Load gradually, return gradually."
+    },
+    {
+      "title": "Psychology and performance",
+      "plain": "Attention, confidence and routines shape performance under pressure.",
+      "points": [
+        "Focus on controllable cues, not outcomes alone.",
+        "Pre-performance routines stabilise attention.",
+        "Self-talk works best when specific and believable.",
+        "Mistakes need a reset routine, not rumination.",
+        "Confidence grows from preparation and evidence."
+      ],
+      "example": "A golfer uses the same breath and target routine before each putt.",
+      "remember": "Control the next cue."
+    },
+    {
+      "title": "Fair play, analytics and media",
+      "plain": "Modern sport mixes ethics, data and storytelling; each needs critical thinking.",
+      "points": [
+        "Anti-doping protects health and fairness.",
+        "Statistics describe; they do not automatically explain cause.",
+        "Small samples mislead.",
+        "Highlights omit context.",
+        "Respect for opponents and officials sustains the game."
+      ],
+      "example": "A player with few shots may be efficient or simply rarely involved; context decides.",
+      "remember": "Numbers need context."
+    }
+  ],
+  "questions": [
+    {
+      "id": "sports-001",
+      "topic": "How sports work",
+      "difficulty": "easy",
+      "q": "Tactics in sport are:",
+      "options": [
+        "The physical size of the field",
+        "Choices made to gain advantage against opponents",
+        "The colour of uniforms",
+        "Only the referee's decisions"
+      ],
+      "answer": 1,
+      "why": "Tactics organise skills against opposition.",
+      "remember": "Tactics are choices."
+    },
+    {
+      "id": "sports-002",
+      "topic": "How sports work",
+      "difficulty": "easy",
+      "q": "Technique refers to:",
+      "options": [
+        "The final score",
+        "Ticket prices",
+        "How a skill is executed",
+        "Team selection only"
+      ],
+      "answer": 2,
+      "why": "Technique is movement execution.",
+      "remember": "Technique is execution."
+    },
+    {
+      "id": "sports-003",
+      "topic": "How sports work",
+      "difficulty": "medium",
+      "q": "Why do sports need agreed rules?",
+      "options": [
+        "To remove all skill",
+        "To define scoring, boundaries and fair contest",
+        "To guarantee favourites win",
+        "To avoid officials"
+      ],
+      "answer": 1,
+      "why": "Constraints create the contest.",
+      "remember": "Rules create the game."
+    },
+    {
+      "id": "sports-004",
+      "topic": "How sports work",
+      "difficulty": "medium",
+      "q": "An official's main role is to:",
+      "options": [
+        "Apply the rules impartially",
+        "Help the home team",
+        "Entertain the crowd first",
+        "Coach both teams"
+      ],
+      "answer": 0,
+      "why": "Officials protect fairness and safety.",
+      "remember": "Officials apply, not favour."
+    },
+    {
+      "id": "sports-005",
+      "topic": "How sports work",
+      "difficulty": "hard",
+      "q": "A team dominates possession but creates no chances. The lesson is:",
+      "options": [
+        "Possession always equals superiority",
+        "Control without penetration may not threaten",
+        "Scoring is irrelevant",
+        "Defending is impossible"
+      ],
+      "answer": 1,
+      "why": "Territory and chance quality matter beyond possession share.",
+      "remember": "Possession needs purpose."
+    },
+    {
+      "id": "sports-006",
+      "topic": "How sports work",
+      "difficulty": "easy",
+      "q": "Fair play includes:",
+      "options": [
+        "Winning by any means",
+        "Hiding injuries from medics",
+        "Respecting opponents, officials and rules",
+        "Abusing officials"
+      ],
+      "answer": 2,
+      "why": "Integrity sustains competition.",
+      "remember": "Respect the contest."
+    },
+    {
+      "id": "sports-007",
+      "topic": "Energy systems",
+      "difficulty": "easy",
+      "q": "Very short explosive efforts rely heavily on:",
+      "options": [
+        "Fat oxidation only",
+        "Digestion during the effort",
+        "Stored phosphocreatine",
+        "Bone breakdown"
+      ],
+      "answer": 2,
+      "why": "Phosphocreatine supplies rapid ATP for seconds.",
+      "remember": "Seconds use stored energy."
+    },
+    {
+      "id": "sports-008",
+      "topic": "Energy systems",
+      "difficulty": "medium",
+      "q": "Long steady exercise relies mainly on:",
+      "options": [
+        "Aerobic metabolism",
+        "Phosphocreatine alone",
+        "No energy system",
+        "Anaerobic effort only"
+      ],
+      "answer": 0,
+      "why": "Oxygen-based metabolism sustains duration.",
+      "remember": "Long means aerobic."
+    },
+    {
+      "id": "sports-009",
+      "topic": "Energy systems",
+      "difficulty": "medium",
+      "q": "As intensity rises sharply, energy contribution shifts toward:",
+      "options": [
+        "Faster, less sustainable pathways",
+        "Only fat burning",
+        "Sleep metabolism",
+        "No change at all"
+      ],
+      "answer": 0,
+      "why": "Higher power demands faster ATP supply.",
+      "remember": "Intensity changes the mix."
+    },
+    {
+      "id": "sports-010",
+      "topic": "Energy systems",
+      "difficulty": "hard",
+      "q": "Why do repeated sprints get slower without enough recovery?",
+      "options": [
+        "Motivation is the only factor",
+        "Muscles forget how to contract",
+        "Oxygen becomes harmful",
+        "Stored energy and metabolite clearance need time to restore"
+      ],
+      "answer": 3,
+      "why": "Incomplete recovery reduces repeat power.",
+      "remember": "Recovery restores repeatability."
+    },
+    {
+      "id": "sports-011",
+      "topic": "Energy systems",
+      "difficulty": "easy",
+      "q": "All energy systems:",
+      "options": [
+        "Work one at a time with no overlap",
+        "Stop during competition",
+        "Contribute together in shifting proportions",
+        "Only matter for elite athletes"
+      ],
+      "answer": 2,
+      "why": "Proportions change; none switches off completely.",
+      "remember": "Systems blend."
+    },
+    {
+      "id": "sports-012",
+      "topic": "Energy systems",
+      "difficulty": "hard",
+      "q": "A middle-distance race is demanding because it requires:",
+      "options": [
+        "Only flexibility",
+        "No pacing",
+        "Pure maximal strength alone",
+        "High aerobic power plus tolerance of hard glycolytic effort"
+      ],
+      "answer": 3,
+      "why": "It blends speed endurance and aerobic capacity.",
+      "remember": "Middle distance blends systems."
+    },
+    {
+      "id": "sports-013",
+      "topic": "Skill learning",
+      "difficulty": "easy",
+      "q": "Specific feedback is better than 'try harder' because it:",
+      "options": [
+        "Is always louder",
+        "Removes practice",
+        "Tells the athlete what to change",
+        "Guarantees success"
+      ],
+      "answer": 2,
+      "why": "Actionable cues guide correction.",
+      "remember": "Feedback must point somewhere."
+    },
+    {
+      "id": "sports-014",
+      "topic": "Skill learning",
+      "difficulty": "medium",
+      "q": "Practising under game-like pressure helps because it:",
+      "options": [
+        "Makes drills easier",
+        "Removes decision-making",
+        "Transfers skill to competition conditions",
+        "Avoids fatigue forever"
+      ],
+      "answer": 2,
+      "why": "Representative practice matches performance demands.",
+      "remember": "Train like the game."
+    },
+    {
+      "id": "sports-015",
+      "topic": "Skill learning",
+      "difficulty": "medium",
+      "q": "Variable practice builds:",
+      "options": [
+        "Only one rigid movement",
+        "Adaptable skill for changing situations",
+        "No learning",
+        "Dependence on one drill"
+      ],
+      "answer": 1,
+      "why": "Variation teaches adjustment.",
+      "remember": "Vary to adapt."
+    },
+    {
+      "id": "sports-016",
+      "topic": "Skill learning",
+      "difficulty": "hard",
+      "q": "An athlete performs a skill perfectly in drills but fails in matches. Likely gap:",
+      "options": [
+        "The skill was never learned at all",
+        "Matches have no rules",
+        "Decision-making and pressure conditions were not practised",
+        "Drills are useless"
+      ],
+      "answer": 2,
+      "why": "Transfer requires representative cues and pressure.",
+      "remember": "Drill skill must transfer."
+    },
+    {
+      "id": "sports-017",
+      "topic": "Skill learning",
+      "difficulty": "easy",
+      "q": "Breaking a complex skill into parts helps by:",
+      "options": [
+        "Avoiding the full skill forever",
+        "Removing feedback",
+        "Guaranteeing mastery",
+        "Making learning manageable before recombining"
+      ],
+      "answer": 3,
+      "why": "Part practice reduces overload.",
+      "remember": "Parts, then whole."
+    },
+    {
+      "id": "sports-018",
+      "topic": "Skill learning",
+      "difficulty": "medium",
+      "q": "Sleep supports skill learning by:",
+      "options": [
+        "Replacing practice",
+        "Making muscles larger overnight alone",
+        "Removing the need for feedback",
+        "Helping consolidate memory"
+      ],
+      "answer": 3,
+      "why": "Consolidation stabilises learning.",
+      "remember": "Sleep locks in learning."
+    },
+    {
+      "id": "sports-019",
+      "topic": "Tactics",
+      "difficulty": "easy",
+      "q": "Scanning before receiving the ball helps a player:",
+      "options": [
+        "Avoid teammates",
+        "Decide faster with earlier information",
+        "Break rules safely",
+        "Run without looking"
+      ],
+      "answer": 1,
+      "why": "Early cues speed choices.",
+      "remember": "Scan before you receive."
+    },
+    {
+      "id": "sports-020",
+      "topic": "Tactics",
+      "difficulty": "medium",
+      "q": "Creating a numerical advantage means:",
+      "options": [
+        "Having more attackers than defenders in a key area",
+        "Owning more equipment",
+        "Scoring more points already",
+        "Playing longer"
+      ],
+      "answer": 0,
+      "why": "Overloads force defensive dilemmas.",
+      "remember": "Overload the area."
+    },
+    {
+      "id": "sports-021",
+      "topic": "Tactics",
+      "difficulty": "medium",
+      "q": "Deception works best when the defender:",
+      "options": [
+        "Must commit to one option",
+        "Is not watching",
+        "Knows the outcome",
+        "Cannot move"
+      ],
+      "answer": 0,
+      "why": "Feints exploit commitment.",
+      "remember": "Make them commit."
+    },
+    {
+      "id": "sports-022",
+      "topic": "Tactics",
+      "difficulty": "hard",
+      "q": "Late in a game, trailing by a small margin, risk tolerance should generally:",
+      "options": [
+        "Decrease to zero",
+        "Stay identical regardless of score",
+        "Focus only on statistics",
+        "Increase, because safe play may run out of time"
+      ],
+      "answer": 3,
+      "why": "Score and time change optimal risk.",
+      "remember": "Context sets risk."
+    },
+    {
+      "id": "sports-023",
+      "topic": "Tactics",
+      "difficulty": "easy",
+      "q": "A simple plan executed well usually beats:",
+      "options": [
+        "Any opponent automatically",
+        "A complex plan executed poorly",
+        "The rules",
+        "Good preparation"
+      ],
+      "answer": 1,
+      "why": "Execution quality decides value.",
+      "remember": "Simple and sharp."
+    },
+    {
+      "id": "sports-024",
+      "topic": "Tactics",
+      "difficulty": "hard",
+      "q": "Spacing in team sports mainly helps by:",
+      "options": [
+        "Making players farther from action for no reason",
+        "Stretching defence and creating passing or driving lanes",
+        "Removing teamwork",
+        "Guaranteeing shots"
+      ],
+      "answer": 1,
+      "why": "Space forces defenders to cover more ground.",
+      "remember": "Space stretches defence."
+    },
+    {
+      "id": "sports-025",
+      "topic": "Athletic qualities",
+      "difficulty": "easy",
+      "q": "Power is:",
+      "options": [
+        "Force with no speed",
+        "Endurance only",
+        "Flexibility only",
+        "Force expressed quickly"
+      ],
+      "answer": 3,
+      "why": "Power combines force and velocity.",
+      "remember": "Power is fast force."
+    },
+    {
+      "id": "sports-026",
+      "topic": "Athletic qualities",
+      "difficulty": "medium",
+      "q": "Speed training needs:",
+      "options": [
+        "Constant fatigue",
+        "Slow jogging only",
+        "No warm-up",
+        "Maximal intent and generous recovery"
+      ],
+      "answer": 3,
+      "why": "Quality speed requires freshness.",
+      "remember": "Fast needs fresh."
+    },
+    {
+      "id": "sports-027",
+      "topic": "Athletic qualities",
+      "difficulty": "medium",
+      "q": "Endurance supports team sport by:",
+      "options": [
+        "Replacing skill",
+        "Allowing repeated high-quality efforts",
+        "Removing tactics",
+        "Preventing all fatigue"
+      ],
+      "answer": 1,
+      "why": "Aerobic fitness aids recovery between efforts.",
+      "remember": "Endurance repeats effort."
+    },
+    {
+      "id": "sports-028",
+      "topic": "Athletic qualities",
+      "difficulty": "hard",
+      "q": "Training maximal strength, sprinting and long endurance all hard daily risks:",
+      "options": [
+        "Perfect adaptation in all qualities",
+        "No need for food",
+        "Automatic injury immunity",
+        "Interference and accumulated fatigue"
+      ],
+      "answer": 3,
+      "why": "Competing stresses need planning and recovery.",
+      "remember": "Everything hard is nothing optimal."
+    },
+    {
+      "id": "sports-029",
+      "topic": "Athletic qualities",
+      "difficulty": "easy",
+      "q": "Strength training for athletes mainly raises:",
+      "options": [
+        "Force capacity and tissue robustness",
+        "Only body weight",
+        "Flexibility alone",
+        "Referee sympathy"
+      ],
+      "answer": 0,
+      "why": "Stronger tissues tolerate sport demands better.",
+      "remember": "Strength is capacity."
+    },
+    {
+      "id": "sports-030",
+      "topic": "Athletic qualities",
+      "difficulty": "medium",
+      "q": "Agility differs from straight speed because it includes:",
+      "options": [
+        "Only top speed",
+        "Changing direction in response to cues or planned cuts",
+        "Only jumping",
+        "No decision-making"
+      ],
+      "answer": 1,
+      "why": "Agility combines movement and perception.",
+      "remember": "Agility reads and moves."
+    },
+    {
+      "id": "sports-031",
+      "topic": "Injury and load",
+      "difficulty": "easy",
+      "q": "A sudden spike in training load:",
+      "options": [
+        "Guarantees fitness",
+        "Raises injury risk",
+        "Replaces recovery",
+        "Is required weekly"
+      ],
+      "answer": 1,
+      "why": "Tissues need gradual adaptation.",
+      "remember": "Spikes raise risk."
+    },
+    {
+      "id": "sports-032",
+      "topic": "Injury and load",
+      "difficulty": "medium",
+      "q": "Return to play after injury should be:",
+      "options": [
+        "Immediate full match regardless of symptoms",
+        "Based only on the calendar",
+        "Avoided forever after any injury",
+        "Gradual and based on meeting criteria"
+      ],
+      "answer": 3,
+      "why": "Criteria-based progression protects healing tissue.",
+      "remember": "Earn each step back."
+    },
+    {
+      "id": "sports-033",
+      "topic": "Injury and load",
+      "difficulty": "medium",
+      "q": "Pain that changes how you move is:",
+      "options": [
+        "A signal to modify and seek assessment if it persists",
+        "Proof training is working",
+        "Always safe to ignore",
+        "Only a motivation problem"
+      ],
+      "answer": 0,
+      "why": "Altered movement can overload other tissues.",
+      "remember": "Movement-changing pain matters."
+    },
+    {
+      "id": "sports-034",
+      "topic": "Injury and load",
+      "difficulty": "hard",
+      "q": "Most injury prevention programmes work mainly by:",
+      "options": [
+        "One magic stretch",
+        "Avoiding all training",
+        "Building strength, control and load tolerance over time",
+        "Wearing a specific colour"
+      ],
+      "answer": 2,
+      "why": "Capacity and exposure management drive prevention.",
+      "remember": "Capacity prevents."
+    },
+    {
+      "id": "sports-035",
+      "topic": "Injury and load",
+      "difficulty": "easy",
+      "q": "Warm-ups before sport help by:",
+      "options": [
+        "Preparing tissues and rehearsing movements",
+        "Replacing fitness",
+        "Guaranteeing no injury",
+        "Removing the need for technique"
+      ],
+      "answer": 0,
+      "why": "Preparation reduces abrupt demand.",
+      "remember": "Prepare before you perform."
+    },
+    {
+      "id": "sports-036",
+      "topic": "Injury and load",
+      "difficulty": "hard",
+      "q": "An athlete hides concussion symptoms to keep playing. The correct response is:",
+      "options": [
+        "Remove from play and get medical assessment",
+        "Let them continue if they insist",
+        "Give caffeine and continue",
+        "Wait until after the final"
+      ],
+      "answer": 0,
+      "why": "Concussion needs immediate recognition and care.",
+      "remember": "Head injury: out and assessed."
+    },
+    {
+      "id": "sports-037",
+      "topic": "Psychology",
+      "difficulty": "easy",
+      "q": "A pre-performance routine helps by:",
+      "options": [
+        "Guaranteeing success",
+        "Removing opponents",
+        "Replacing preparation",
+        "Stabilising attention on controllable cues"
+      ],
+      "answer": 3,
+      "why": "Routines anchor focus under pressure.",
+      "remember": "Routine steadies attention."
+    },
+    {
+      "id": "sports-038",
+      "topic": "Psychology",
+      "difficulty": "medium",
+      "q": "Useful self-talk is usually:",
+      "options": [
+        "Specific, believable and cue-based",
+        "Only negative",
+        "Focused on the crowd",
+        "About outcomes you cannot control"
+      ],
+      "answer": 0,
+      "why": "Cues direct action.",
+      "remember": "Talk in cues."
+    },
+    {
+      "id": "sports-039",
+      "topic": "Psychology",
+      "difficulty": "medium",
+      "q": "After a mistake, the best reset is to:",
+      "options": [
+        "Use a brief routine and focus on the next action",
+        "Ruminate for the rest of the match",
+        "Blame officials",
+        "Stop trying"
+      ],
+      "answer": 0,
+      "why": "Next-action focus restores performance.",
+      "remember": "Next play, next cue."
+    },
+    {
+      "id": "sports-040",
+      "topic": "Psychology",
+      "difficulty": "hard",
+      "q": "Confidence built only on outcomes is fragile because:",
+      "options": [
+        "Preparation never matters",
+        "Winning is guaranteed",
+        "Confidence is irrelevant",
+        "Outcomes fluctuate even when preparation is good"
+      ],
+      "answer": 3,
+      "why": "Process evidence is steadier.",
+      "remember": "Confidence from preparation."
+    },
+    {
+      "id": "sports-041",
+      "topic": "Psychology",
+      "difficulty": "easy",
+      "q": "Focusing on controllable cues means attending to:",
+      "options": [
+        "The crowd's opinion",
+        "The final result only",
+        "Opponents' thoughts",
+        "Your breathing, position and next task"
+      ],
+      "answer": 3,
+      "why": "Control directs attention usefully.",
+      "remember": "Control the controllables."
+    },
+    {
+      "id": "sports-042",
+      "topic": "Psychology",
+      "difficulty": "medium",
+      "q": "Choking under pressure often involves:",
+      "options": [
+        "Too much preparation alone",
+        "Attention shifting to self-monitoring or outcome fear",
+        "Perfect routines",
+        "No arousal at all"
+      ],
+      "answer": 1,
+      "why": "Pressure disrupts automatic execution.",
+      "remember": "Pressure steals attention."
+    },
+    {
+      "id": "sports-043",
+      "topic": "Fair play and data",
+      "difficulty": "easy",
+      "q": "Anti-doping rules exist to protect:",
+      "options": [
+        "Ticket sales only",
+        "Uniform design",
+        "Health and fairness",
+        "Media stories"
+      ],
+      "answer": 2,
+      "why": "Doping harms athletes and distorts competition.",
+      "remember": "Clean sport, fair sport."
+    },
+    {
+      "id": "sports-044",
+      "topic": "Fair play and data",
+      "difficulty": "medium",
+      "q": "A statistic describing past performance does not automatically:",
+      "options": [
+        "Exist",
+        "Prove what caused it",
+        "Belong in analysis",
+        "Need context"
+      ],
+      "answer": 1,
+      "why": "Description is not causation.",
+      "remember": "Data describes; context explains."
+    },
+    {
+      "id": "sports-045",
+      "topic": "Fair play and data",
+      "difficulty": "medium",
+      "q": "Small samples mislead because:",
+      "options": [
+        "Numbers become illegal",
+        "Athletes stop trying",
+        "Random variation looks like a real pattern",
+        "Averages disappear"
+      ],
+      "answer": 2,
+      "why": "Few observations swing wildly.",
+      "remember": "Small samples shout."
+    },
+    {
+      "id": "sports-046",
+      "topic": "Fair play and data",
+      "difficulty": "hard",
+      "q": "A highlight reel is weak evidence of overall performance because it:",
+      "options": [
+        "Shows too much",
+        "Omits mistakes, context and ordinary plays",
+        "Includes every minute",
+        "Is always fabricated"
+      ],
+      "answer": 1,
+      "why": "Selection bias distorts judgement.",
+      "remember": "Highlights hide the whole."
+    },
+    {
+      "id": "sports-047",
+      "topic": "Fair play and data",
+      "difficulty": "easy",
+      "q": "Respecting officials includes:",
+      "options": [
+        "Surrounding them to intimidate",
+        "Ignoring safety instructions",
+        "Accepting decisions and communicating calmly",
+        "Demanding favourable calls"
+      ],
+      "answer": 2,
+      "why": "Officials enable fair, safe play.",
+      "remember": "Respect enables the game."
+    },
+    {
+      "id": "sports-048",
+      "topic": "Fair play and data",
+      "difficulty": "hard",
+      "q": "Two athletes have identical averages; one faced far stronger opposition. Fair comparison requires:",
+      "options": [
+        "Adjusting for context and opposition quality",
+        "Ignoring schedule",
+        "Using highlights only",
+        "Declaring them identical"
+      ],
+      "answer": 0,
+      "why": "Context changes meaning of numbers.",
+      "remember": "Adjust for opposition."
+    },
+    {
+      "id": "sports-049",
+      "topic": "Tactics",
+      "difficulty": "medium",
+      "q": "In invasion games, width in attack helps to:",
+      "options": [
+        "Reduce passing options",
+        "Slow every attack",
+        "Stretch the defence horizontally",
+        "Remove the need for support"
+      ],
+      "answer": 2,
+      "why": "Width creates gaps between defenders.",
+      "remember": "Width opens gaps."
+    },
+    {
+      "id": "sports-050",
+      "topic": "Skill learning",
+      "difficulty": "hard",
+      "q": "Deliberate practice is distinguished by:",
+      "options": [
+        "Targeted goals, feedback and effort at the edge of ability",
+        "Mindless repetition for hours",
+        "Only playing matches",
+        "Avoiding weaknesses"
+      ],
+      "answer": 0,
+      "why": "Quality and feedback drive improvement.",
+      "remember": "Practice with a target."
+    }
+  ]
+}

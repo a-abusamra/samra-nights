@@ -1,0 +1,864 @@
+{
+ "pack": "music",
+ "title": "Music and Listening",
+ "exam": "Music and Listening — Samra Exam",
+ "disclaimer": "Original practice material for learning. No lyrics are reproduced. Artist and composer names are used for factual identification only.",
+ "lessons": [
+  {
+   "title": "Rhythm, tempo and metre",
+   "plain": "Rhythm is when notes happen; tempo is how fast the beat goes.",
+   "points": [
+    "Tempo is measured in beats per minute (BPM).",
+    "A time signature shows beats per bar and beat type.",
+    "4/4 means four quarter-note beats in a bar.",
+    "Syncopation accents off-beats for groove.",
+    "A metronome keeps a steady practice tempo."
+   ],
+   "example": "A march in 2/4 feels like left, right, left, right.",
+   "remember": "Tempo is speed, rhythm is pattern."
+  },
+  {
+   "title": "Melody, scales and keys",
+   "plain": "Melody is the tune; scales and keys give it a home set of notes.",
+   "points": [
+    "A major scale follows whole, whole, half steps and so on.",
+    "Minor keys often sound darker than major keys.",
+    "The tonic is the home note of a key.",
+    "An octave doubles the frequency of a note.",
+    "A semitone is the smallest step in Western tuning."
+   ],
+   "example": "Singing do-re-mi climbs the start of a major scale.",
+   "remember": "Key is home, melody travels."
+  },
+  {
+   "title": "Harmony and chords",
+   "plain": "Harmony is notes sounding together; chords support the melody.",
+   "points": [
+    "A triad stacks three notes: root, third, fifth.",
+    "Major and minor triads differ in their third.",
+    "Chord progressions create tension and release.",
+    "The dominant chord pulls strongly back to the tonic.",
+    "Bass notes anchor the harmony from below."
+   ],
+   "example": "C-E-G together make a C major triad.",
+   "remember": "Chords are harmony in a stack."
+  },
+  {
+   "title": "Instruments and the orchestra",
+   "plain": "Instruments group into families by how they make sound.",
+   "points": [
+    "Strings vibrate strings; brass buzz lips into a mouthpiece.",
+    "Woodwinds use air through reeds or across an edge.",
+    "Percussion is struck, shaken or scraped.",
+    "A piano is both stringed and percussive in action.",
+    "The conductor coordinates tempo and expression."
+   ],
+   "example": "Violins bow strings while trumpets buzz into brass.",
+   "remember": "Families differ by sound-making."
+  },
+  {
+   "title": "Genres and music history",
+   "plain": "Genres are shared habits of rhythm, sound and culture, not rigid boxes.",
+   "points": [
+    "Baroque, Classical and Romantic are Western art-music eras.",
+    "Jazz grew in the United States with improvisation at its core.",
+    "Blues shaped rock, soul and much popular music.",
+    "Hip-hop emerged in the Bronx in the 1970s.",
+    "Electronic dance music is built around produced beats."
+   ],
+   "example": "A jazz soloist invents lines over a repeating chord cycle.",
+   "remember": "Genre is habit, not a cage."
+  },
+  {
+   "title": "Reading music",
+   "plain": "Notation writes pitch vertically and time horizontally.",
+   "points": [
+    "The treble clef suits higher pitches, bass clef lower ones.",
+    "Note heads on lines and spaces show pitch.",
+    "Stems, beams and flags show duration.",
+    "A sharp raises, a flat lowers, by a semitone.",
+    "Dynamics markings show loudness, like piano and forte."
+   ],
+   "example": "A note higher on the staff sounds higher.",
+   "remember": "Up the staff, up in pitch."
+  },
+  {
+   "title": "Recording and production",
+   "plain": "Production shapes recorded sound with microphones, mixing and effects.",
+   "points": [
+    "A microphone turns sound into an electrical signal.",
+    "Mixing balances levels, panning and tone of tracks.",
+    "Reverb imitates reflections in a space.",
+    "Compression reduces the gap between loud and quiet parts.",
+    "Sampling reuses a piece of existing recording."
+   ],
+   "example": "Panning a guitar left places it in the left speaker.",
+   "remember": "Mixing is balancing the picture."
+  },
+  {
+   "title": "Listening and live sound",
+   "plain": "Good listening notices layers: beat, bass, harmony, melody and texture.",
+   "points": [
+    "Timbre is tone colour, why a violin differs from a flute.",
+    "Texture describes how many layers sound at once.",
+    "Form is the overall shape, like verse and chorus.",
+    "Call and response trades phrases between voices.",
+    "Protecting hearing at loud shows prevents damage."
+   ],
+   "example": "A chorus usually returns as the song's memorable hook.",
+   "remember": "Listen in layers."
+  }
+ ],
+ "questions": [
+  {
+   "id": "music-001",
+   "topic": "Rhythm and tempo",
+   "difficulty": "easy",
+   "q": "Tempo is measured in…",
+   "options": [
+    "Beats per minute",
+    "Decibels",
+    "Hertz only",
+    "Bars per page"
+   ],
+   "answer": 0,
+   "why": "BPM counts the pulse speed.",
+   "remember": "Tempo counts beats."
+  },
+  {
+   "id": "music-002",
+   "topic": "Rhythm and tempo",
+   "difficulty": "easy",
+   "q": "In 4/4 time, a bar contains…",
+   "options": [
+    "Four quarter-note beats",
+    "Four whole notes",
+    "Eight half notes",
+    "One beat"
+   ],
+   "answer": 0,
+   "why": "The top number counts beats, the bottom names the beat type.",
+   "remember": "4/4: four quarter beats."
+  },
+  {
+   "id": "music-003",
+   "topic": "Rhythm and tempo",
+   "difficulty": "medium",
+   "q": "Syncopation means…",
+   "options": [
+    "Playing very quietly",
+    "Accenting off-beats or unexpected moments",
+    "Speeding up constantly",
+    "Using no rhythm"
+   ],
+   "answer": 1,
+   "why": "Displaced accents create groove and surprise.",
+   "remember": "Syncopation lands off the beat."
+  },
+  {
+   "id": "music-004",
+   "topic": "Rhythm and tempo",
+   "difficulty": "medium",
+   "q": "A metronome helps musicians by…",
+   "options": [
+    "Tuning strings",
+    "Keeping a steady tempo for practice",
+    "Writing lyrics",
+    "Amplifying sound"
+   ],
+   "answer": 1,
+   "why": "Its click marks an even pulse.",
+   "remember": "Metronome guards the pulse."
+  },
+  {
+   "id": "music-005",
+   "topic": "Rhythm and tempo",
+   "difficulty": "hard",
+   "q": "A dotted note lasts…",
+   "options": [
+    "Twice as long",
+    "Half as long again as its undotted value",
+    "Half as long",
+    "The same length"
+   ],
+   "answer": 1,
+   "why": "The dot adds half the note's value.",
+   "remember": "Dot adds a half."
+  },
+  {
+   "id": "music-006",
+   "topic": "Rhythm and tempo",
+   "difficulty": "hard",
+   "q": "Swing rhythm is characterised by…",
+   "options": [
+    "Perfectly even eighths always",
+    "Uneven subdivision of beats, long then short",
+    "No pulse at all",
+    "Only whole notes"
+   ],
+   "answer": 1,
+   "why": "Swing delays off-beats for a lilting feel.",
+   "remember": "Swing leans on the off-beat."
+  },
+  {
+   "id": "music-007",
+   "topic": "Melody and scales",
+   "difficulty": "easy",
+   "q": "The tonic of a key is…",
+   "options": [
+    "Its fastest note",
+    "Its loudest chord",
+    "A type of drum",
+    "Its home note"
+   ],
+   "answer": 3,
+   "why": "Music tends to resolve back to the tonic.",
+   "remember": "Tonic is home."
+  },
+  {
+   "id": "music-008",
+   "topic": "Melody and scales",
+   "difficulty": "easy",
+   "q": "An octave higher note has…",
+   "options": [
+    "Half the frequency",
+    "The same frequency",
+    "Double the frequency",
+    "Ten times the frequency"
+   ],
+   "answer": 2,
+   "why": "Octaves are 2:1 frequency ratios.",
+   "remember": "Octave doubles frequency."
+  },
+  {
+   "id": "music-009",
+   "topic": "Melody and scales",
+   "difficulty": "medium",
+   "q": "A semitone is…",
+   "options": [
+    "A whole scale",
+    "Two octaves",
+    "A drum pattern",
+    "The smallest step in standard Western tuning"
+   ],
+   "answer": 3,
+   "why": "Adjacent piano keys are a semitone apart.",
+   "remember": "Semitone is the small step."
+  },
+  {
+   "id": "music-010",
+   "topic": "Melody and scales",
+   "difficulty": "medium",
+   "q": "Major scales are often described as sounding…",
+   "options": [
+    "Always slower",
+    "Brighter than minor scales",
+    "Impossible to sing",
+    "Identical to minor"
+   ],
+   "answer": 1,
+   "why": "The raised third gives major its brighter colour.",
+   "remember": "Major sounds brighter."
+  },
+  {
+   "id": "music-011",
+   "topic": "Melody and scales",
+   "difficulty": "hard",
+   "q": "The pattern of a major scale is…",
+   "options": [
+    "Half steps all the way",
+    "Whole, whole, half, whole, whole, whole, half",
+    "Whole steps all the way",
+    "Half, whole, half, whole, half, whole, half"
+   ],
+   "answer": 1,
+   "why": "That step pattern defines the major scale.",
+   "remember": "W-W-H-W-W-W-H."
+  },
+  {
+   "id": "music-012",
+   "topic": "Melody and scales",
+   "difficulty": "hard",
+   "q": "Transposing a song means…",
+   "options": [
+    "Playing it faster only",
+    "Removing the melody",
+    "Recording it twice",
+    "Moving it to a different key"
+   ],
+   "answer": 3,
+   "why": "All pitches shift by the same interval.",
+   "remember": "Transpose shifts the key."
+  },
+  {
+   "id": "music-013",
+   "topic": "Harmony and chords",
+   "difficulty": "easy",
+   "q": "A basic triad contains…",
+   "options": [
+    "Three notes: root, third and fifth",
+    "One note",
+    "Seven notes",
+    "Only drums"
+   ],
+   "answer": 0,
+   "why": "Triads stack thirds from the root.",
+   "remember": "Triad stacks three."
+  },
+  {
+   "id": "music-014",
+   "topic": "Harmony and chords",
+   "difficulty": "easy",
+   "q": "C-E-G together form…",
+   "options": [
+    "A G minor chord",
+    "A scale",
+    "A rhythm",
+    "A C major triad"
+   ],
+   "answer": 3,
+   "why": "C root, E major third, G fifth.",
+   "remember": "C-E-G is C major."
+  },
+  {
+   "id": "music-015",
+   "topic": "Harmony and chords",
+   "difficulty": "medium",
+   "q": "Major and minor triads differ mainly in…",
+   "options": [
+    "The root",
+    "The third of the chord",
+    "The number of notes",
+    "The tempo"
+   ],
+   "answer": 1,
+   "why": "Lowering the third by semitone makes it minor.",
+   "remember": "Third decides major or minor."
+  },
+  {
+   "id": "music-016",
+   "topic": "Harmony and chords",
+   "difficulty": "medium",
+   "q": "The dominant chord tends to…",
+   "options": [
+    "End all music permanently",
+    "Replace the melody",
+    "Silence the bass",
+    "Pull strongly back toward the tonic"
+   ],
+   "answer": 3,
+   "why": "Its tension resolves home to the tonic.",
+   "remember": "Dominant pulls home."
+  },
+  {
+   "id": "music-017",
+   "topic": "Harmony and chords",
+   "difficulty": "hard",
+   "q": "An inversion of a chord changes…",
+   "options": [
+    "The key signature",
+    "The tempo",
+    "Which chord note is lowest",
+    "The lyrics"
+   ],
+   "answer": 2,
+   "why": "Same notes, different bass note.",
+   "remember": "Inversion changes the bass."
+  },
+  {
+   "id": "music-018",
+   "topic": "Harmony and chords",
+   "difficulty": "hard",
+   "q": "A cadence is…",
+   "options": [
+    "A drum solo",
+    "A harmonic formula that ends a phrase",
+    "A tuning method",
+    "A type of microphone"
+   ],
+   "answer": 1,
+   "why": "Cadences punctuate musical sentences.",
+   "remember": "Cadence is musical punctuation."
+  },
+  {
+   "id": "music-019",
+   "topic": "Instruments",
+   "difficulty": "easy",
+   "q": "Which is a brass instrument?",
+   "options": [
+    "Violin",
+    "Trumpet",
+    "Flute",
+    "Cello"
+   ],
+   "answer": 1,
+   "why": "Brass players buzz lips into a mouthpiece.",
+   "remember": "Trumpet is brass."
+  },
+  {
+   "id": "music-020",
+   "topic": "Instruments",
+   "difficulty": "easy",
+   "q": "Which family is the violin in?",
+   "options": [
+    "Brass",
+    "Woodwind",
+    "Strings",
+    "Percussion"
+   ],
+   "answer": 2,
+   "why": "Its sound comes from vibrating strings.",
+   "remember": "Violin is strings."
+  },
+  {
+   "id": "music-021",
+   "topic": "Instruments",
+   "difficulty": "medium",
+   "q": "How does a clarinet mainly produce sound?",
+   "options": [
+    "Lips buzz in brass",
+    "Strings are struck",
+    "A single reed vibrates against the mouthpiece",
+    "Air hits a drum skin"
+   ],
+   "answer": 2,
+   "why": "Reed vibration sets the air column sounding.",
+   "remember": "Clarinet reed vibrates."
+  },
+  {
+   "id": "music-022",
+   "topic": "Instruments",
+   "difficulty": "medium",
+   "q": "The piano makes sound when hammers…",
+   "options": [
+    "Strike strings",
+    "Blow air through pipes",
+    "Rub reeds",
+    "Shake bells"
+   ],
+   "answer": 0,
+   "why": "Keys throw felt hammers at strings.",
+   "remember": "Hammers strike piano strings."
+  },
+  {
+   "id": "music-023",
+   "topic": "Instruments",
+   "difficulty": "hard",
+   "q": "Why do larger string instruments sound lower?",
+   "options": [
+    "They are painted darker",
+    "They have more players",
+    "Their bows are heavier only",
+    "Longer, thicker strings vibrate more slowly"
+   ],
+   "answer": 3,
+   "why": "Longer vibrating length lowers pitch.",
+   "remember": "Longer string, lower pitch."
+  },
+  {
+   "id": "music-024",
+   "topic": "Instruments",
+   "difficulty": "hard",
+   "q": "A conductor's main job in performance is to…",
+   "options": [
+    "Coordinate tempo, entries and expression",
+    "Play every instrument",
+    "Sell tickets",
+    "Tune the hall"
+   ],
+   "answer": 0,
+   "why": "Gestures unify timing and interpretation.",
+   "remember": "Conductor unifies the ensemble."
+  },
+  {
+   "id": "music-025",
+   "topic": "Genres and history",
+   "difficulty": "easy",
+   "q": "Jazz is especially known for…",
+   "options": [
+    "Having no rhythm",
+    "Only written solos",
+    "Silent performance",
+    "Improvisation"
+   ],
+   "answer": 3,
+   "why": "Players invent lines over chord changes.",
+   "remember": "Jazz improvises."
+  },
+  {
+   "id": "music-026",
+   "topic": "Genres and history",
+   "difficulty": "easy",
+   "q": "Hip-hop emerged in the 1970s in…",
+   "options": [
+    "Vienna",
+    "New Orleans in 1800",
+    "London in 1600",
+    "The Bronx, New York"
+   ],
+   "answer": 3,
+   "why": "DJ and MC culture grew at Bronx parties.",
+   "remember": "Hip-hop began in the Bronx."
+  },
+  {
+   "id": "music-027",
+   "topic": "Genres and history",
+   "difficulty": "medium",
+   "q": "Which era came first?",
+   "options": [
+    "Romantic",
+    "Classical",
+    "Baroque",
+    "Modern jazz"
+   ],
+   "answer": 2,
+   "why": "Baroque precedes Classical, then Romantic.",
+   "remember": "Baroque before Romantic."
+  },
+  {
+   "id": "music-028",
+   "topic": "Genres and history",
+   "difficulty": "medium",
+   "q": "Blues strongly influenced…",
+   "options": [
+    "Only opera staging",
+    "Baroque counterpoint",
+    "Rock and soul music",
+    "Church organ design"
+   ],
+   "answer": 2,
+   "why": "Its forms and phrasing fed later popular styles.",
+   "remember": "Blues fed rock."
+  },
+  {
+   "id": "music-029",
+   "topic": "Genres and history",
+   "difficulty": "hard",
+   "q": "Ludwig van Beethoven is associated mainly with…",
+   "options": [
+    "The transition from Classical to Romantic eras",
+    "Inventing hip-hop",
+    "The first electric guitar",
+    "Writing film scores in Hollywood"
+   ],
+   "answer": 0,
+   "why": "His later works stretched Classical forms toward Romantic expression.",
+   "remember": "Beethoven bridges eras."
+  },
+  {
+   "id": "music-030",
+   "topic": "Genres and history",
+   "difficulty": "hard",
+   "q": "Johann Sebastian Bach is a central figure of…",
+   "options": [
+    "Jazz fusion",
+    "Baroque music",
+    "Punk rock",
+    "Electronic dance music"
+   ],
+   "answer": 1,
+   "why": "His counterpoint defines much Baroque practice.",
+   "remember": "Bach is Baroque."
+  },
+  {
+   "id": "music-031",
+   "topic": "Reading music",
+   "difficulty": "easy",
+   "q": "Notes higher on the staff sound…",
+   "options": [
+    "Lower in pitch",
+    "Louder always",
+    "Faster always",
+    "Higher in pitch"
+   ],
+   "answer": 3,
+   "why": "Vertical position maps to pitch.",
+   "remember": "Up the staff, up in pitch."
+  },
+  {
+   "id": "music-032",
+   "topic": "Reading music",
+   "difficulty": "easy",
+   "q": "A sharp sign does what to a note?",
+   "options": [
+    "Lowers it by an octave",
+    "Makes it longer",
+    "Raises it by a semitone",
+    "Makes it silent"
+   ],
+   "answer": 2,
+   "why": "Sharp and flat shift by one semitone.",
+   "remember": "Sharp raises a semitone."
+  },
+  {
+   "id": "music-033",
+   "topic": "Reading music",
+   "difficulty": "medium",
+   "q": "The bass clef is generally used for…",
+   "options": [
+    "Lower pitches",
+    "Higher pitches only",
+    "Drums only",
+    "Lyrics"
+   ],
+   "answer": 0,
+   "why": "Piano left hand typically reads bass clef.",
+   "remember": "Bass clef reads low."
+  },
+  {
+   "id": "music-034",
+   "topic": "Reading music",
+   "difficulty": "medium",
+   "q": "In notation, forte means…",
+   "options": [
+    "Soft",
+    "Fast",
+    "Slow",
+    "Loud"
+   ],
+   "answer": 3,
+   "why": "Piano means soft, forte means loud in dynamics.",
+   "remember": "Forte means loud."
+  },
+  {
+   "id": "music-035",
+   "topic": "Reading music",
+   "difficulty": "hard",
+   "q": "A key signature tells the player…",
+   "options": [
+    "The tempo in BPM",
+    "How loud to play",
+    "Which notes are routinely sharp or flat in the key",
+    "Where to sit"
+   ],
+   "answer": 2,
+   "why": "It avoids marking every affected note.",
+   "remember": "Key signature presets accidentals."
+  },
+  {
+   "id": "music-036",
+   "topic": "Reading music",
+   "difficulty": "hard",
+   "q": "A rest in notation indicates…",
+   "options": [
+    "A louder note",
+    "A repeated section",
+    "A measured silence",
+    "A tuning break"
+   ],
+   "answer": 2,
+   "why": "Rests have durations like notes.",
+   "remember": "Rest means timed silence."
+  },
+  {
+   "id": "music-037",
+   "topic": "Production",
+   "difficulty": "easy",
+   "q": "A microphone converts sound into…",
+   "options": [
+    "An electrical signal",
+    "Light",
+    "Printed notation",
+    "Heat only"
+   ],
+   "answer": 0,
+   "why": "That signal can be recorded and processed.",
+   "remember": "Mic turns sound to signal."
+  },
+  {
+   "id": "music-038",
+   "topic": "Production",
+   "difficulty": "easy",
+   "q": "Panning in a mix controls…",
+   "options": [
+    "Left-right placement of a sound",
+    "Its pitch",
+    "The song length",
+    "The key"
+   ],
+   "answer": 0,
+   "why": "Pan pots position sounds in the stereo field.",
+   "remember": "Pan places left or right."
+  },
+  {
+   "id": "music-039",
+   "topic": "Production",
+   "difficulty": "medium",
+   "q": "Reverb imitates…",
+   "options": [
+    "A faster tempo",
+    "Reflections of sound in a space",
+    "A higher key",
+    "A second singer exactly"
+   ],
+   "answer": 1,
+   "why": "It adds the sense of room around a sound.",
+   "remember": "Reverb is the room."
+  },
+  {
+   "id": "music-040",
+   "topic": "Production",
+   "difficulty": "medium",
+   "q": "Compression mainly…",
+   "options": [
+    "Deletes quiet parts",
+    "Raises pitch",
+    "Reduces the gap between loud and quiet parts",
+    "Adds lyrics"
+   ],
+   "answer": 2,
+   "why": "It evens dynamics for control and punch.",
+   "remember": "Compression evens dynamics."
+  },
+  {
+   "id": "music-041",
+   "topic": "Production",
+   "difficulty": "hard",
+   "q": "Sampling in production means…",
+   "options": [
+    "Tuning a guitar",
+    "Writing a scale",
+    "Booking a studio",
+    "Reusing part of an existing recording"
+   ],
+   "answer": 3,
+   "why": "Samples are lifted and often transformed.",
+   "remember": "Sampling reuses recordings."
+  },
+  {
+   "id": "music-042",
+   "topic": "Production",
+   "difficulty": "hard",
+   "q": "Why record separate tracks for instruments?",
+   "options": [
+    "To make files larger only",
+    "Because one track is illegal",
+    "So each can be balanced and processed independently",
+    "To avoid mixing"
+   ],
+   "answer": 2,
+   "why": "Multitracking gives control at mixdown.",
+   "remember": "Separate tracks, separate control."
+  },
+  {
+   "id": "music-043",
+   "topic": "Listening",
+   "difficulty": "easy",
+   "q": "Timbre describes…",
+   "options": [
+    "Speed of the beat",
+    "Tone colour that distinguishes instruments",
+    "Loudness only",
+    "Song length"
+   ],
+   "answer": 1,
+   "why": "It is why flute and violin differ at same pitch.",
+   "remember": "Timbre is tone colour."
+  },
+  {
+   "id": "music-044",
+   "topic": "Listening",
+   "difficulty": "easy",
+   "q": "A chorus in a pop song is usually…",
+   "options": [
+    "The silent intro",
+    "A guitar tuning",
+    "The final fade only",
+    "The repeated, memorable hook section"
+   ],
+   "answer": 3,
+   "why": "Verses change words; choruses return.",
+   "remember": "Chorus is the hook that returns."
+  },
+  {
+   "id": "music-045",
+   "topic": "Listening",
+   "difficulty": "medium",
+   "q": "Call and response is…",
+   "options": [
+    "Phrases traded between a leader and a group or instrument",
+    "Echo in a hall",
+    "Two songs at once",
+    "A recording error"
+   ],
+   "answer": 0,
+   "why": "It is central to gospel, blues and many traditions.",
+   "remember": "Call, then answer."
+  },
+  {
+   "id": "music-046",
+   "topic": "Listening",
+   "difficulty": "medium",
+   "q": "Texture in music refers to…",
+   "options": [
+    "How layers of sound combine",
+    "The feel of an instrument's wood",
+    "Ticket prices",
+    "Stage lighting"
+   ],
+   "answer": 0,
+   "why": "Thin texture has few layers, thick has many.",
+   "remember": "Texture counts the layers."
+  },
+  {
+   "id": "music-047",
+   "topic": "Listening",
+   "difficulty": "hard",
+   "q": "At very loud concerts, hearing protection helps prevent…",
+   "options": [
+    "Noise-induced hearing damage",
+    "Pitch changes",
+    "Tempo drift",
+    "Stage fright"
+   ],
+   "answer": 0,
+   "why": "Earplugs lower sound pressure at the ear.",
+   "remember": "Protect ears from loud sound."
+  },
+  {
+   "id": "music-048",
+   "topic": "Listening",
+   "difficulty": "hard",
+   "q": "Form in music means…",
+   "options": [
+    "The shape of a guitar",
+    "A registration document",
+    "The overall structure of sections",
+    "The loudest moment"
+   ],
+   "answer": 2,
+   "why": "Verse-chorus and sonata are forms.",
+   "remember": "Form is the architecture."
+  },
+  {
+   "id": "music-049",
+   "topic": "Harmony and chords",
+   "difficulty": "medium",
+   "q": "The bass line in a song mainly…",
+   "options": [
+    "Anchors the harmony and groove from below",
+    "Replaces the melody always",
+    "Sets the key signature",
+    "Tunes the drums"
+   ],
+   "answer": 0,
+   "why": "Low notes outline chords and rhythm.",
+   "remember": "Bass anchors harmony."
+  },
+  {
+   "id": "music-050",
+   "topic": "Listening",
+   "difficulty": "easy",
+   "q": "A verse in a pop song usually…",
+   "options": [
+    "Repeats the hook unchanged",
+    "Carries changing words that tell the story",
+    "Is always silent",
+    "Contains only drums"
+   ],
+   "answer": 1,
+   "why": "Verses advance lyrics between choruses.",
+   "remember": "Verses tell, chorus hooks."
+  }
+ ]
+}

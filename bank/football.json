@@ -1,0 +1,864 @@
+{
+  "pack": "football",
+  "title": "Football Tactics and Analysis",
+  "exam": "Football Tactics and Analysis — Samra Exam",
+  "disclaimer": "Original practice material for learning. Rules, competitions and guidance can change; verify current rules with the relevant governing body. General fitness information here is not medical advice; seek qualified professional guidance for personal health or injury concerns.",
+  "lessons": [
+    {
+      "title": "Laws and match basics",
+      "plain": "Football is eleven against eleven, decided by goals, governed by the Laws of the Game.",
+      "points": [
+        "A standard match is two halves of 45 minutes plus added time.",
+        "The ball is out when it wholly crosses a boundary line.",
+        "A goal counts when the whole ball crosses the goal line legally.",
+        "Offside is judged when the ball is played, not when received.",
+        "Referees manage safety, fairness and time."
+      ],
+      "example": "A shot hitting the post and bouncing out is not a goal because the whole ball did not cross the line.",
+      "remember": "Whole ball, whole line."
+    },
+    {
+      "title": "Positions and formations",
+      "plain": "Formations describe starting positions; roles and movements matter more than numbers.",
+      "points": [
+        "Goalkeepers protect goal and start attacks.",
+        "Defenders protect space and build play.",
+        "Midfielders connect defence and attack.",
+        "Forwards create and finish chances.",
+        "Formations shift between attacking and defending phases."
+      ],
+      "example": "A team listed as 4-3-3 may defend as 4-5-1 when out of possession.",
+      "remember": "Numbers are starting points."
+    },
+    {
+      "title": "Technique essentials",
+      "plain": "First touch, passing, dribbling and finishing decide how well tactics survive contact with reality.",
+      "points": [
+        "Scan before receiving.",
+        "First touch should move the ball into useful space.",
+        "Pass weight and direction set up the receiver's next action.",
+        "Dribble to unbalance, not merely to show skill.",
+        "Finishing improves with composure and placement."
+      ],
+      "example": "A midfielder opens their body to receive on the back foot and play forward.",
+      "remember": "Touch sets the next move."
+    },
+    {
+      "title": "Attacking principles",
+      "plain": "Good attacks create space, overloads and high-quality chances.",
+      "points": [
+        "Width stretches defences.",
+        "Depth pins defenders back.",
+        "Support angles give passing options.",
+        "Switching play attacks the weak side.",
+        "Cutbacks often create better chances than hopeful crosses."
+      ],
+      "example": "A winger stays wide, receives a switch, and cuts the ball back for a midfielder.",
+      "remember": "Width, depth, support."
+    },
+    {
+      "title": "Defending principles",
+      "plain": "Defending is collective: press, cover, compactness and patience.",
+      "points": [
+        "Press together or not at all.",
+        "Nearest player pressures; teammates cover passing lanes.",
+        "Compactness protects central space.",
+        "Delay attackers when outnumbered.",
+        "Win the ball, then secure the first pass."
+      ],
+      "example": "A striker curves a press to force play toward the touchline where help waits.",
+      "remember": "Press together, protect the middle."
+    },
+    {
+      "title": "Transitions",
+      "plain": "The moments after possession changes are often the most dangerous.",
+      "points": [
+        "Counter-attacks exploit disorganised defences.",
+        "Counter-pressing tries to win the ball back immediately.",
+        "Rest defence positions players to stop counters.",
+        "First pass after winning the ball sets the transition.",
+        "Fouls to stop counters carry disciplinary risk."
+      ],
+      "example": "A full-back stays tucked in while attacking so a turnover does not expose the flank.",
+      "remember": "Attack with insurance."
+    },
+    {
+      "title": "Analysis and data",
+      "plain": "Football analysis combines video, data and context; no single number tells the story.",
+      "points": [
+        "Expected goals estimates chance quality.",
+        "Possession without penetration can mislead.",
+        "Pressing data needs context about opponent and game state.",
+        "Video shows mechanisms behind numbers.",
+        "Small samples and opponent strength distort conclusions."
+      ],
+      "example": "A team losing despite better chances may need finishing variance, not a new system.",
+      "remember": "Chances, context, video."
+    },
+    {
+      "title": "Training and team building",
+      "plain": "Teams improve through clear identity, repeatable training and squad balance.",
+      "points": [
+        "Train principles, not only set plays.",
+        "Small-sided games develop decisions under pressure.",
+        "Load management protects availability.",
+        "Set pieces are rehearsed scoring routes.",
+        "Recruitment should fit roles and style."
+      ],
+      "example": "A coach trains build-up against a press in small-sided games all week.",
+      "remember": "Identity, rehearsed weekly."
+    }
+  ],
+  "questions": [
+    {
+      "id": "football-001",
+      "topic": "Laws and basics",
+      "difficulty": "easy",
+      "q": "A standard football match consists of:",
+      "options": [
+        "Two halves of 45 minutes plus added time",
+        "Four quarters of 20 minutes",
+        "One half of 60 minutes",
+        "Three periods of 30 minutes"
+      ],
+      "answer": 0,
+      "why": "The Laws set two 45-minute halves.",
+      "remember": "Two halves, added time."
+    },
+    {
+      "id": "football-002",
+      "topic": "Laws and basics",
+      "difficulty": "easy",
+      "q": "A goal is scored when:",
+      "options": [
+        "Any part touches the line",
+        "The whole ball crosses the goal line legally",
+        "The crowd celebrates",
+        "The shot hits the post"
+      ],
+      "answer": 1,
+      "why": "The whole ball must cross between posts and under bar without infringement.",
+      "remember": "Whole ball over the line."
+    },
+    {
+      "id": "football-003",
+      "topic": "Laws and basics",
+      "difficulty": "medium",
+      "q": "Offside position is judged:",
+      "options": [
+        "When the receiver controls it",
+        "After the shot",
+        "When the ball is played by a teammate",
+        "When the referee notices"
+      ],
+      "answer": 2,
+      "why": "Timing of the pass decides offside.",
+      "remember": "Judged at the pass."
+    },
+    {
+      "id": "football-004",
+      "topic": "Laws and basics",
+      "difficulty": "medium",
+      "q": "The ball is out of play when it:",
+      "options": [
+        "Touches the line",
+        "Wholly crosses a boundary line",
+        "Bounces high",
+        "Hits the corner flag post and stays in"
+      ],
+      "answer": 1,
+      "why": "Part of the ball on the line means still in play.",
+      "remember": "Wholly over means out."
+    },
+    {
+      "id": "football-005",
+      "topic": "Laws and basics",
+      "difficulty": "hard",
+      "q": "A defender deliberately handles a shot on the goal line, stopping a certain goal. Likely outcome:",
+      "options": [
+        "Penalty kick and a red card for denying a goal by handball",
+        "Play on",
+        "Indirect free kick only",
+        "Goal awarded automatically"
+      ],
+      "answer": 0,
+      "why": "Denying a goal by deliberate handball is a sending-off offence; penalty if in the box.",
+      "remember": "Handball denial: penalty, red."
+    },
+    {
+      "id": "football-006",
+      "topic": "Laws and basics",
+      "difficulty": "medium",
+      "q": "Added time mainly compensates for:",
+      "options": [
+        "Bad weather only",
+        "Goals scored",
+        "Crowd noise",
+        "Stoppages such as injuries, substitutions and time-wasting"
+      ],
+      "answer": 3,
+      "why": "The referee adds time lost during play.",
+      "remember": "Added time repays stoppages."
+    },
+    {
+      "id": "football-007",
+      "topic": "Positions and formations",
+      "difficulty": "easy",
+      "q": "In a 4-3-3, the numbers refer to:",
+      "options": [
+        "Goals, assists and cards",
+        "Defenders, midfielders and forwards",
+        "Minutes per phase",
+        "Shirt numbers"
+      ],
+      "answer": 1,
+      "why": "Formation numbers run from defence to attack.",
+      "remember": "Back to front."
+    },
+    {
+      "id": "football-008",
+      "topic": "Positions and formations",
+      "difficulty": "medium",
+      "q": "A formation listed before kick-off may change because:",
+      "options": [
+        "Players forget positions",
+        "Rules require rotation",
+        "Numbers are random",
+        "Roles shift between attacking and defending phases"
+      ],
+      "answer": 3,
+      "why": "Teams defend and attack in different shapes.",
+      "remember": "Shape shifts by phase."
+    },
+    {
+      "id": "football-009",
+      "topic": "Positions and formations",
+      "difficulty": "medium",
+      "q": "A holding midfielder mainly provides:",
+      "options": [
+        "Only goals",
+        "Protection in front of defence and a passing base",
+        "Width on both wings",
+        "Goalkeeping cover"
+      ],
+      "answer": 1,
+      "why": "The role screens, recycles and balances.",
+      "remember": "Screen and connect."
+    },
+    {
+      "id": "football-010",
+      "topic": "Positions and formations",
+      "difficulty": "hard",
+      "q": "Inverted full-backs move into midfield mainly to:",
+      "options": [
+        "Avoid defending entirely",
+        "Create numerical superiority and control central space",
+        "Take goal kicks",
+        "Stay near the corner flag"
+      ],
+      "answer": 1,
+      "why": "Moving inside overloads midfield and aids build-up.",
+      "remember": "Inside to overload."
+    },
+    {
+      "id": "football-011",
+      "topic": "Positions and formations",
+      "difficulty": "easy",
+      "q": "A goalkeeper's modern role includes:",
+      "options": [
+        "Never leaving the line",
+        "Only punching crosses",
+        "Taking every throw-in",
+        "Starting attacks with distribution"
+      ],
+      "answer": 3,
+      "why": "Keepers are first passers in build-up.",
+      "remember": "Keeper starts attacks."
+    },
+    {
+      "id": "football-012",
+      "topic": "Positions and formations",
+      "difficulty": "medium",
+      "q": "A false nine is a forward who:",
+      "options": [
+        "Never enters the box by rule",
+        "Plays as goalkeeper",
+        "Stays offside deliberately",
+        "Drops into midfield to create overloads and space"
+      ],
+      "answer": 3,
+      "why": "Dropping deep drags defenders or creates a free player.",
+      "remember": "Drop to create space."
+    },
+    {
+      "id": "football-013",
+      "topic": "Technique",
+      "difficulty": "easy",
+      "q": "Scanning before receiving helps a player:",
+      "options": [
+        "Know pressure and options before the ball arrives",
+        "Avoid the ball",
+        "Break offside",
+        "Kick harder automatically"
+      ],
+      "answer": 0,
+      "why": "Early information speeds the next action.",
+      "remember": "Scan, then receive."
+    },
+    {
+      "id": "football-014",
+      "topic": "Technique",
+      "difficulty": "medium",
+      "q": "A good first touch usually:",
+      "options": [
+        "Moves the ball into space for the next action",
+        "Stops it dead under pressure always",
+        "Sends it back to the passer every time",
+        "Lifts it to knee height"
+      ],
+      "answer": 0,
+      "why": "Touch direction creates time.",
+      "remember": "Touch into space."
+    },
+    {
+      "id": "football-015",
+      "topic": "Technique",
+      "difficulty": "medium",
+      "q": "Pass weight matters because it:",
+      "options": [
+        "Sets whether the receiver can play quickly or must wait",
+        "Only affects appearance",
+        "Removes the need for movement",
+        "Guarantees a goal"
+      ],
+      "answer": 0,
+      "why": "Under- or over-hit passes invite pressure.",
+      "remember": "Weight sets tempo."
+    },
+    {
+      "id": "football-016",
+      "topic": "Technique",
+      "difficulty": "hard",
+      "q": "Receiving on the back foot with an open body helps because it:",
+      "options": [
+        "Hides the ball from teammates",
+        "Forces a backward pass",
+        "Lets the player see the field and play forward in fewer touches",
+        "Breaks the offside line"
+      ],
+      "answer": 2,
+      "why": "Open body shape expands vision and options.",
+      "remember": "Open up, play forward."
+    },
+    {
+      "id": "football-017",
+      "topic": "Technique",
+      "difficulty": "easy",
+      "q": "Dribbling is most valuable when it:",
+      "options": [
+        "Delays every attack",
+        "Avoids passing lanes",
+        "Shows skill near your own goal",
+        "Unbalances a defender or creates space"
+      ],
+      "answer": 3,
+      "why": "Purpose separates dribbling from decoration.",
+      "remember": "Dribble with purpose."
+    },
+    {
+      "id": "football-018",
+      "topic": "Technique",
+      "difficulty": "medium",
+      "q": "Composed finishing often prioritises:",
+      "options": [
+        "Placement and timing over maximum power",
+        "Closing eyes and swinging hard",
+        "Shooting from any angle immediately",
+        "Aiming only at the goalkeeper"
+      ],
+      "answer": 0,
+      "why": "Placement beats power in many chances.",
+      "remember": "Place it, don't blast it."
+    },
+    {
+      "id": "football-019",
+      "topic": "Attacking",
+      "difficulty": "easy",
+      "q": "Width in attack helps to:",
+      "options": [
+        "Reduce options",
+        "Slow play always",
+        "Protect your own goal",
+        "Stretch the defence and open central gaps"
+      ],
+      "answer": 3,
+      "why": "Wide players force defenders apart.",
+      "remember": "Width opens the middle."
+    },
+    {
+      "id": "football-020",
+      "topic": "Attacking",
+      "difficulty": "medium",
+      "q": "Depth in attack means:",
+      "options": [
+        "Standing in a line",
+        "Players positioning to stretch the defence vertically",
+        "Only defending deep",
+        "Passing backward"
+      ],
+      "answer": 1,
+      "why": "Runs and positioning behind lines pin defenders.",
+      "remember": "Depth pins them back."
+    },
+    {
+      "id": "football-021",
+      "topic": "Attacking",
+      "difficulty": "medium",
+      "q": "A cutback is often high-quality because the shooter:",
+      "options": [
+        "Faces goal with the defence moving toward its own goal",
+        "Shoots from the halfway line",
+        "Is always unmarked by rule",
+        "Cannot miss"
+      ],
+      "answer": 0,
+      "why": "Cutbacks create central chances against retreating defenders.",
+      "remember": "Cutback beats hopeful cross."
+    },
+    {
+      "id": "football-022",
+      "topic": "Attacking",
+      "difficulty": "hard",
+      "q": "Switching play quickly is effective when:",
+      "options": [
+        "Your team is defending a lead only",
+        "The defence has shifted to one side, leaving the far side exposed",
+        "The ball is out of play",
+        "Opponents are fully set centrally"
+      ],
+      "answer": 1,
+      "why": "Fast switches attack weak-side space before recovery.",
+      "remember": "Switch to the weak side."
+    },
+    {
+      "id": "football-023",
+      "topic": "Attacking",
+      "difficulty": "easy",
+      "q": "Support angles around the ball carrier provide:",
+      "options": [
+        "Only decoration",
+        "Passing options in multiple directions",
+        "Offside protection",
+        "Extra time"
+      ],
+      "answer": 1,
+      "why": "Angles prevent the carrier being trapped.",
+      "remember": "Angles give options."
+    },
+    {
+      "id": "football-024",
+      "topic": "Attacking",
+      "difficulty": "hard",
+      "q": "An overload on one flank is useful if it:",
+      "options": [
+        "Keeps every attacker in one corner permanently",
+        "Removes central threat entirely",
+        "Creates a free player or forces defence to shift, opening space elsewhere",
+        "Guarantees a cross"
+      ],
+      "answer": 2,
+      "why": "Overloads create dilemmas and free players.",
+      "remember": "Overload to free someone."
+    },
+    {
+      "id": "football-025",
+      "topic": "Defending",
+      "difficulty": "easy",
+      "q": "Compact defending mainly protects:",
+      "options": [
+        "The corner flags",
+        "The halfway line only",
+        "Central space in front of goal",
+        "The referee"
+      ],
+      "answer": 2,
+      "why": "Central chances are most dangerous.",
+      "remember": "Protect the middle."
+    },
+    {
+      "id": "football-026",
+      "topic": "Defending",
+      "difficulty": "medium",
+      "q": "Effective pressing requires:",
+      "options": [
+        "One player chasing alone",
+        "Everyone sprinting at the ball",
+        "Standing still",
+        "Coordinated pressure with cover behind"
+      ],
+      "answer": 3,
+      "why": "Uncoordinated pressing is played through.",
+      "remember": "Press together or drop."
+    },
+    {
+      "id": "football-027",
+      "topic": "Defending",
+      "difficulty": "medium",
+      "q": "When outnumbered, a defender should often:",
+      "options": [
+        "Dive in immediately",
+        "Delay the attack and protect the most dangerous space",
+        "Turn their back",
+        "Foul automatically"
+      ],
+      "answer": 1,
+      "why": "Delay lets teammates recover.",
+      "remember": "Delay, don't dive."
+    },
+    {
+      "id": "football-028",
+      "topic": "Defending",
+      "difficulty": "hard",
+      "q": "A curved pressing run by a striker aims to:",
+      "options": [
+        "Run in circles for fitness",
+        "Stay offside",
+        "Block one passing lane while pressuring the ball carrier",
+        "Force play centrally always"
+      ],
+      "answer": 2,
+      "why": "Body shape screens options while pressing.",
+      "remember": "Curve to screen."
+    },
+    {
+      "id": "football-029",
+      "topic": "Defending",
+      "difficulty": "easy",
+      "q": "After winning the ball, the first priority is often to:",
+      "options": [
+        "Shoot from anywhere",
+        "Dribble through three players",
+        "Kick it out immediately",
+        "Secure possession with a safe first pass"
+      ],
+      "answer": 3,
+      "why": "Losing it straight back wastes the regain.",
+      "remember": "Win it, keep it."
+    },
+    {
+      "id": "football-030",
+      "topic": "Defending",
+      "difficulty": "medium",
+      "q": "A low block defends by:",
+      "options": [
+        "Sitting deep and compact near the penalty area",
+        "Pressing at the opponent's box",
+        "Playing a high line",
+        "Man-marking the goalkeeper"
+      ],
+      "answer": 0,
+      "why": "Low blocks protect the box and concede territory.",
+      "remember": "Deep and compact."
+    },
+    {
+      "id": "football-031",
+      "topic": "Transitions",
+      "difficulty": "easy",
+      "q": "A counter-attack exploits:",
+      "options": [
+        "A set defence with ten behind the ball",
+        "A disorganised defence after a turnover",
+        "A goal kick routine",
+        "Half-time"
+      ],
+      "answer": 1,
+      "why": "Speed attacks unsettled structure.",
+      "remember": "Counter the disorder."
+    },
+    {
+      "id": "football-032",
+      "topic": "Transitions",
+      "difficulty": "medium",
+      "q": "Counter-pressing means:",
+      "options": [
+        "Defending only in your box",
+        "Slowing every restart",
+        "Pressing the referee",
+        "Pressing immediately after losing possession"
+      ],
+      "answer": 3,
+      "why": "Immediate pressure can regain or delay.",
+      "remember": "Lose it, hunt it."
+    },
+    {
+      "id": "football-033",
+      "topic": "Transitions",
+      "difficulty": "medium",
+      "q": "Rest defence refers to:",
+      "options": [
+        "Resting during half-time",
+        "Defenders who never move",
+        "The substitutes' bench",
+        "Players positioned behind the attack to stop counters"
+      ],
+      "answer": 3,
+      "why": "Insurance behind the ball prevents counters.",
+      "remember": "Attack with insurance."
+    },
+    {
+      "id": "football-034",
+      "topic": "Transitions",
+      "difficulty": "hard",
+      "q": "A team attacks with both full-backs high and no midfield cover. The main risk is:",
+      "options": [
+        "A turnover exposing huge space for a counter-attack",
+        "Too much possession",
+        "Scoring too quickly",
+        "Offside on every pass"
+      ],
+      "answer": 0,
+      "why": "No rest defence invites transitions.",
+      "remember": "No cover, no safety."
+    },
+    {
+      "id": "football-035",
+      "topic": "Transitions",
+      "difficulty": "easy",
+      "q": "The first pass after a regain often decides:",
+      "options": [
+        "The coin toss",
+        "Kit colours",
+        "Whether the transition speeds up or dies",
+        "Added time"
+      ],
+      "answer": 2,
+      "why": "Forward secure passes launch counters.",
+      "remember": "First pass sets speed."
+    },
+    {
+      "id": "football-036",
+      "topic": "Transitions",
+      "difficulty": "hard",
+      "q": "Stopping a promising counter with a deliberate foul usually risks:",
+      "options": [
+        "No punishment",
+        "A penalty automatically anywhere",
+        "A yellow card for stopping a promising attack",
+        "A goal for opponents"
+      ],
+      "answer": 2,
+      "why": "Tactical fouls are cautionable offences.",
+      "remember": "Tactical foul, yellow risk."
+    },
+    {
+      "id": "football-037",
+      "topic": "Analysis and data",
+      "difficulty": "easy",
+      "q": "Expected goals (xG) estimates:",
+      "options": [
+        "The quality of chances created",
+        "Goals already scored",
+        "Player fitness",
+        "Referee accuracy"
+      ],
+      "answer": 0,
+      "why": "xG values shot locations and contexts.",
+      "remember": "xG measures chance quality."
+    },
+    {
+      "id": "football-038",
+      "topic": "Analysis and data",
+      "difficulty": "medium",
+      "q": "High possession without penetration may indicate:",
+      "options": [
+        "Sterile control that does not threaten goal",
+        "Certain victory",
+        "Perfect defending",
+        "No need for forwards"
+      ],
+      "answer": 0,
+      "why": "Territory and chance creation matter.",
+      "remember": "Possession needs penetration."
+    },
+    {
+      "id": "football-039",
+      "topic": "Analysis and data",
+      "difficulty": "medium",
+      "q": "Video analysis complements data by showing:",
+      "options": [
+        "Only celebrations",
+        "The mechanisms and movements behind numbers",
+        "Ticket demand",
+        "Weather forecasts"
+      ],
+      "answer": 1,
+      "why": "Video explains how patterns arise.",
+      "remember": "Video shows the how."
+    },
+    {
+      "id": "football-040",
+      "topic": "Analysis and data",
+      "difficulty": "hard",
+      "q": "A striker scores far above xG over a few matches. Best interpretation:",
+      "options": [
+        "They will sustain it forever",
+        "xG is therefore useless",
+        "Possibly hot finishing; expect some regression over larger samples",
+        "Defenders will stop marking them"
+      ],
+      "answer": 2,
+      "why": "Small samples and variance inflate streaks.",
+      "remember": "Streaks regress."
+    },
+    {
+      "id": "football-041",
+      "topic": "Analysis and data",
+      "difficulty": "easy",
+      "q": "Pressing statistics need context because:",
+      "options": [
+        "Numbers are always false",
+        "Opponent style and game state affect opportunities to press",
+        "Pressing never matters",
+        "Only goals count"
+      ],
+      "answer": 1,
+      "why": "Raw counts ignore situations.",
+      "remember": "Context before conclusions."
+    },
+    {
+      "id": "football-042",
+      "topic": "Analysis and data",
+      "difficulty": "hard",
+      "q": "Comparing two midfielders by assists alone is weak because assists depend on:",
+      "options": [
+        "Only the midfielder's passing",
+        "Shirt number",
+        "Teammates' finishing and role in the team",
+        "Stadium size"
+      ],
+      "answer": 2,
+      "why": "Assists are a shared outcome.",
+      "remember": "Assists need finishers."
+    },
+    {
+      "id": "football-043",
+      "topic": "Training and team building",
+      "difficulty": "easy",
+      "q": "Small-sided games develop:",
+      "options": [
+        "Only long-distance running",
+        "Goalkeeping alone",
+        "Decisions and technique under pressure",
+        "Memorising laws"
+      ],
+      "answer": 2,
+      "why": "Constrained games repeat game problems.",
+      "remember": "Small games, real decisions."
+    },
+    {
+      "id": "football-044",
+      "topic": "Training and team building",
+      "difficulty": "medium",
+      "q": "Set pieces deserve rehearsal because they are:",
+      "options": [
+        "Repeatable scoring and defending situations",
+        "Random and untrainable",
+        "Only for goalkeepers",
+        "Irrelevant to results"
+      ],
+      "answer": 0,
+      "why": "Planned routines create edges.",
+      "remember": "Rehearse the repeatable."
+    },
+    {
+      "id": "football-045",
+      "topic": "Training and team building",
+      "difficulty": "medium",
+      "q": "Load management in a squad aims to:",
+      "options": [
+        "Train maximally every day",
+        "Avoid all matches",
+        "Replace tactics",
+        "Keep players available by balancing stress and recovery"
+      ],
+      "answer": 3,
+      "why": "Availability is a performance asset.",
+      "remember": "Available beats exhausted."
+    },
+    {
+      "id": "football-046",
+      "topic": "Training and team building",
+      "difficulty": "hard",
+      "q": "Recruitment fits a team best when it targets:",
+      "options": [
+        "The most famous name available",
+        "Only players from one club",
+        "Height regardless of role",
+        "Roles and attributes the system needs, not reputation alone"
+      ],
+      "answer": 3,
+      "why": "Fit multiplies talent.",
+      "remember": "Recruit for the role."
+    },
+    {
+      "id": "football-047",
+      "topic": "Training and team building",
+      "difficulty": "easy",
+      "q": "A clear team identity helps players:",
+      "options": [
+        "Make faster shared decisions",
+        "Ignore coaching",
+        "Avoid training",
+        "Play every position at once"
+      ],
+      "answer": 0,
+      "why": "Shared principles coordinate choices.",
+      "remember": "Identity speeds decisions."
+    },
+    {
+      "id": "football-048",
+      "topic": "Training and team building",
+      "difficulty": "medium",
+      "q": "Training build-up against a press should include:",
+      "options": [
+        "No opponents ever",
+        "Only fitness running",
+        "Realistic pressure and passing options like match day",
+        "Static lines with no decisions"
+      ],
+      "answer": 2,
+      "why": "Representative practice transfers.",
+      "remember": "Train the real problem."
+    },
+    {
+      "id": "football-049",
+      "topic": "Laws and basics",
+      "difficulty": "hard",
+      "q": "A player in an offside position receives the ball from an opponent's deliberate play (not a save). Generally:",
+      "options": [
+        "Always offside",
+        "They are not penalised for offside from that deliberate play",
+        "Goal kick automatically",
+        "Red card"
+      ],
+      "answer": 1,
+      "why": "Deliberate play by an opponent resets offside, unlike a deflection/save.",
+      "remember": "Deliberate play resets."
+    },
+    {
+      "id": "football-050",
+      "topic": "Attacking",
+      "difficulty": "medium",
+      "q": "A third-man run works because:",
+      "options": [
+        "Three players touch the ball by rule",
+        "Defenders cannot track movement",
+        "A pass into a teammate sets up a runner beyond the defence",
+        "It avoids passing"
+      ],
+      "answer": 2,
+      "why": "Layoffs release runners facing forward.",
+      "remember": "Layoff, third man runs."
+    }
+  ]
+}

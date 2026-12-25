@@ -1,0 +1,864 @@
+{
+ "pack": "cars",
+ "title": "Cars and Driving",
+ "exam": "Cars and Driving — Samra Exam",
+ "disclaimer": "Original practice material for learning. Always follow your car's manual, local road laws, and qualified mechanic advice for safety-critical work.",
+ "lessons": [
+  {
+   "title": "How a petrol engine works",
+   "plain": "A petrol engine burns fuel in cylinders to push pistons, turning heat into rotation.",
+   "points": [
+    "Four strokes: intake, compression, power, exhaust.",
+    "Spark plugs ignite the air-fuel mixture in a petrol engine.",
+    "A crankshaft turns up-and-down piston motion into rotation.",
+    "Turbochargers force more air in, so more fuel can burn.",
+    "Cooling and oil stop heat and friction destroying the engine."
+   ],
+   "example": "Pressing the accelerator opens the throttle, letting in more air and fuel.",
+   "remember": "Suck, squeeze, bang, blow."
+  },
+  {
+   "title": "Electric and hybrid cars",
+   "plain": "Electric cars use a battery and motor; hybrids combine an engine with electric help.",
+   "points": [
+    "An EV stores energy in a rechargeable battery pack.",
+    "Electric motors give strong torque from a standstill.",
+    "Regenerative braking recovers some energy when slowing.",
+    "A hybrid can drive on engine, motor, or both.",
+    "Charging speed depends on both car and charger limits."
+   ],
+   "example": "Lifting off in many EVs slows the car and sends energy back to the battery.",
+   "remember": "Battery + motor = instant push."
+  },
+  {
+   "title": "Gearboxes and drivetrains",
+   "plain": "The drivetrain carries power from engine or motor to the driven wheels.",
+   "points": [
+    "Gears trade speed for pulling force.",
+    "A clutch connects and disconnects a manual gearbox.",
+    "Automatics choose ratios without a clutch pedal.",
+    "Front-, rear- and all-wheel drive describe which wheels are driven.",
+    "A differential lets left and right wheels turn at different speeds."
+   ],
+   "example": "In a corner the outer wheel travels farther, so it must spin faster.",
+   "remember": "Gears trade speed for strength."
+  },
+  {
+   "title": "Brakes, steering and suspension",
+   "plain": "These systems slow the car, point it, and keep tyres pressed to the road.",
+   "points": [
+    "Disc brakes squeeze pads against a rotating disc.",
+    "ABS prevents wheels locking under hard braking.",
+    "Power steering reduces the effort to turn the wheel.",
+    "Springs support weight; dampers control bouncing.",
+    "Worn dampers lengthen stopping and unsettle cornering."
+   ],
+   "example": "On a wet road ABS pulses brake pressure so steering still works.",
+   "remember": "Grip first, then speed."
+  },
+  {
+   "title": "Tyres and grip",
+   "plain": "Tyres are the only contact with the road, so their condition decides grip.",
+   "points": [
+    "Tread channels water away to reduce aquaplaning.",
+    "Correct pressure affects grip, wear and fuel use.",
+    "Summer, winter and all-season tyres suit different temperatures.",
+    "Worn tyres need much longer to stop in the wet.",
+    "Matching tyres on an axle keeps handling predictable."
+   ],
+   "example": "A tyre worn smooth can float on standing water instead of gripping.",
+   "remember": "Four small patches do everything."
+  },
+  {
+   "title": "Safety systems",
+   "plain": "Modern cars combine crash protection with systems that help avoid the crash.",
+   "points": [
+    "Seatbelts hold occupants so airbags can work as designed.",
+    "Airbags cushion, they do not replace seatbelts.",
+    "Electronic stability control brakes single wheels to fight skids.",
+    "Automatic emergency braking can brake if a collision looms.",
+    "Blind-spot and lane systems warn; the driver stays responsible."
+   ],
+   "example": "Stability control can brake one wheel to stop the rear sliding out.",
+   "remember": "Belt first, electronics second."
+  },
+  {
+   "title": "Ownership and maintenance",
+   "plain": "Running a car well means servicing on time and checking the basics between services.",
+   "points": [
+    "Oil lubricates and helps cool the engine; it degrades over time.",
+    "Coolant prevents overheating and freezing.",
+    "Brake fluid absorbs water and needs periodic replacement.",
+    "A service history helps prove the car was maintained.",
+    "Warning lights mean check promptly, not ignore."
+   ],
+   "example": "Checking oil and tyre pressures monthly catches small problems early.",
+   "remember": "Small checks prevent big bills."
+  },
+  {
+   "title": "Car history and brands",
+   "plain": "Cars evolved from horseless carriages to software-heavy machines in about 140 years.",
+   "points": [
+    "Karl Benz built an early practical automobile in 1885-86.",
+    "Ford's Model T made cars affordable to many more people.",
+    "Toyota is a Japanese maker; Volkswagen is German.",
+    "The Porsche 911 has kept a rear-engine layout for decades.",
+    "Many brands share platforms and parts within a group."
+   ],
+   "example": "The Model T's moving assembly line cut build time and price.",
+   "remember": "History explains today's shapes."
+  }
+ ],
+ "questions": [
+  {
+   "id": "cars-001",
+   "topic": "Engines",
+   "difficulty": "easy",
+   "q": "What are the four strokes of a typical petrol engine, in order?",
+   "options": [
+    "Power, intake, exhaust, compression",
+    "Intake, compression, power, exhaust",
+    "Compression, exhaust, intake, power",
+    "Exhaust, power, compression, intake"
+   ],
+   "answer": 1,
+   "why": "That sequence draws in mixture, squeezes it, burns it, then expels it.",
+   "remember": "Suck, squeeze, bang, blow."
+  },
+  {
+   "id": "cars-002",
+   "topic": "Engines",
+   "difficulty": "easy",
+   "q": "What ignites the air-fuel mixture in a petrol engine?",
+   "options": [
+    "A glow plug in every petrol engine",
+    "The radiator",
+    "A spark plug",
+    "The alternator"
+   ],
+   "answer": 2,
+   "why": "Spark plugs fire at the timed moment in each cylinder.",
+   "remember": "Petrol needs a spark."
+  },
+  {
+   "id": "cars-003",
+   "topic": "Engines",
+   "difficulty": "medium",
+   "q": "What does a crankshaft do?",
+   "options": [
+    "Turns piston up-and-down motion into rotation",
+    "Stores electrical energy",
+    "Cools the exhaust",
+    "Steers the front wheels"
+   ],
+   "answer": 0,
+   "why": "Connecting rods push on offset crank pins, producing rotation.",
+   "remember": "Up-down becomes round-round."
+  },
+  {
+   "id": "cars-004",
+   "topic": "Engines",
+   "difficulty": "medium",
+   "q": "How does a turbocharger increase power?",
+   "options": [
+    "It adds a second fuel tank",
+    "It removes the need for oil",
+    "It forces more air into the cylinders",
+    "It makes the car lighter"
+   ],
+   "answer": 2,
+   "why": "More air allows more fuel to burn per cycle.",
+   "remember": "More air, more bang."
+  },
+  {
+   "id": "cars-005",
+   "topic": "Engines",
+   "difficulty": "hard",
+   "q": "Why do diesel engines not need spark plugs?",
+   "options": [
+    "Diesel does not burn",
+    "They use steam instead",
+    "Their fuel is already alight",
+    "Compression heats air enough to ignite injected fuel"
+   ],
+   "answer": 3,
+   "why": "Very high compression raises air temperature above ignition point.",
+   "remember": "Diesel: squeeze until it fires."
+  },
+  {
+   "id": "cars-006",
+   "topic": "Engines",
+   "difficulty": "hard",
+   "q": "What is engine displacement?",
+   "options": [
+    "The car's top speed",
+    "Fuel tank size",
+    "Total swept volume of all cylinders",
+    "Weight of the engine"
+   ],
+   "answer": 2,
+   "why": "It is bore, stroke and cylinder count combined as volume.",
+   "remember": "Displacement is swept volume."
+  },
+  {
+   "id": "cars-007",
+   "topic": "Electric and hybrid",
+   "difficulty": "easy",
+   "q": "What stores energy in a battery electric car?",
+   "options": [
+    "A rechargeable battery pack",
+    "A petrol tank",
+    "A flywheel only",
+    "Compressed air only"
+   ],
+   "answer": 0,
+   "why": "The pack feeds the electric motor through power electronics.",
+   "remember": "EV energy lives in the battery."
+  },
+  {
+   "id": "cars-008",
+   "topic": "Electric and hybrid",
+   "difficulty": "easy",
+   "q": "Why do EVs feel quick from a standstill?",
+   "options": [
+    "They have no tyres",
+    "They weigh nothing",
+    "Motors deliver strong torque immediately",
+    "Gears multiply speed infinitely"
+   ],
+   "answer": 2,
+   "why": "Electric torque is available from zero motor speed.",
+   "remember": "Instant torque, instant push."
+  },
+  {
+   "id": "cars-009",
+   "topic": "Electric and hybrid",
+   "difficulty": "medium",
+   "q": "What is regenerative braking?",
+   "options": [
+    "Braking with the handbrake only",
+    "Recharging at a petrol station",
+    "Using brakes to heat the cabin",
+    "Recovering energy while slowing to recharge the battery"
+   ],
+   "answer": 3,
+   "why": "The motor acts as a generator during deceleration.",
+   "remember": "Slowing down can charge up."
+  },
+  {
+   "id": "cars-010",
+   "topic": "Electric and hybrid",
+   "difficulty": "medium",
+   "q": "What makes a car a hybrid?",
+   "options": [
+    "It combines a combustion engine with electric drive",
+    "It has two steering wheels",
+    "It runs only on hydrogen",
+    "It has no gearbox of any kind"
+   ],
+   "answer": 0,
+   "why": "Both power sources can contribute, in varying designs.",
+   "remember": "Hybrid means two power sources."
+  },
+  {
+   "id": "cars-011",
+   "topic": "Electric and hybrid",
+   "difficulty": "hard",
+   "q": "A charger is rated faster than the car can accept. What limits charging?",
+   "options": [
+    "The colour of the cable",
+    "The time of day only",
+    "Nothing; ratings do not matter",
+    "The car's own charging limit"
+   ],
+   "answer": 3,
+   "why": "Actual rate is the lower of charger supply and car acceptance.",
+   "remember": "Slowest link sets the rate."
+  },
+  {
+   "id": "cars-012",
+   "topic": "Electric and hybrid",
+   "difficulty": "hard",
+   "q": "Why can cold weather reduce EV range?",
+   "options": [
+    "Tyres stop rotating",
+    "Battery chemistry works less efficiently and heating uses energy",
+    "Motors freeze solid",
+    "Electricity becomes heavier"
+   ],
+   "answer": 1,
+   "why": "Cold cells deliver less, and cabin heating draws from the pack.",
+   "remember": "Cold costs range twice."
+  },
+  {
+   "id": "cars-013",
+   "topic": "Gearboxes and drivetrains",
+   "difficulty": "easy",
+   "q": "What does a lower gear give you?",
+   "options": [
+    "More pulling force at lower speed",
+    "Higher top speed",
+    "Better fuel economy always",
+    "Less engine noise always"
+   ],
+   "answer": 0,
+   "why": "Gearing trades wheel speed for torque.",
+   "remember": "Low gear, strong pull."
+  },
+  {
+   "id": "cars-014",
+   "topic": "Gearboxes and drivetrains",
+   "difficulty": "easy",
+   "q": "In a manual car, what does the clutch do?",
+   "options": [
+    "Connects and disconnects engine from gearbox",
+    "Steers the car",
+    "Charges the battery",
+    "Opens the fuel cap"
+   ],
+   "answer": 0,
+   "why": "Pressing it breaks drive so gears can change smoothly.",
+   "remember": "Clutch is the disconnect."
+  },
+  {
+   "id": "cars-015",
+   "topic": "Gearboxes and drivetrains",
+   "difficulty": "medium",
+   "q": "What does all-wheel drive mean?",
+   "options": [
+    "All four wheels can receive drive power",
+    "All wheels steer",
+    "The car has four engines",
+    "Brakes work on all wheels only"
+   ],
+   "answer": 0,
+   "why": "Power is distributed to both axles, by various systems.",
+   "remember": "AWD drives both axles."
+  },
+  {
+   "id": "cars-016",
+   "topic": "Gearboxes and drivetrains",
+   "difficulty": "medium",
+   "q": "Why does a car need a differential?",
+   "options": [
+    "To store fuel",
+    "To make the horn louder",
+    "To replace the brakes",
+    "So left and right wheels can rotate at different speeds in turns"
+   ],
+   "answer": 3,
+   "why": "The outer wheel travels a longer path in a corner.",
+   "remember": "Corners need different speeds."
+  },
+  {
+   "id": "cars-017",
+   "topic": "Gearboxes and drivetrains",
+   "difficulty": "hard",
+   "q": "What is a CVT?",
+   "options": [
+    "A type of tyre",
+    "A transmission with continuously variable ratios",
+    "A brake cooling duct",
+    "A fuel additive"
+   ],
+   "answer": 1,
+   "why": "It varies ratio smoothly rather than in fixed steps.",
+   "remember": "CVT: no fixed steps."
+  },
+  {
+   "id": "cars-018",
+   "topic": "Gearboxes and drivetrains",
+   "difficulty": "hard",
+   "q": "Why can a dual-clutch gearbox shift very fast?",
+   "options": [
+    "It has no gears",
+    "It preselects the next gear on the other clutch",
+    "The driver shifts twice",
+    "It uses two engines"
+   ],
+   "answer": 1,
+   "why": "One clutch drives while the other readies the next ratio.",
+   "remember": "Next gear already waiting."
+  },
+  {
+   "id": "cars-019",
+   "topic": "Brakes and suspension",
+   "difficulty": "easy",
+   "q": "How do disc brakes slow a wheel?",
+   "options": [
+    "A belt tightens on the axle",
+    "Pads squeeze a rotating disc",
+    "Air is blown at the tyre",
+    "The engine reverses"
+   ],
+   "answer": 1,
+   "why": "Friction between pad and disc converts motion to heat.",
+   "remember": "Squeeze the disc to stop."
+  },
+  {
+   "id": "cars-020",
+   "topic": "Brakes and suspension",
+   "difficulty": "easy",
+   "q": "What does ABS mainly prevent?",
+   "options": [
+    "Engine overheating",
+    "Tyre punctures",
+    "Wheels locking under hard braking",
+    "Fuel running out"
+   ],
+   "answer": 2,
+   "why": "It modulates pressure so tyres keep rolling and steering.",
+   "remember": "ABS keeps wheels turning."
+  },
+  {
+   "id": "cars-021",
+   "topic": "Brakes and suspension",
+   "difficulty": "medium",
+   "q": "What is the job of a damper (shock absorber)?",
+   "options": [
+    "Control spring bouncing after bumps",
+    "Support the car's full weight alone",
+    "Steer the rear wheels",
+    "Cool the brakes"
+   ],
+   "answer": 0,
+   "why": "Springs carry weight; dampers dissipate the oscillation.",
+   "remember": "Springs bounce, dampers calm."
+  },
+  {
+   "id": "cars-022",
+   "topic": "Brakes and suspension",
+   "difficulty": "medium",
+   "q": "Why does worn suspension hurt braking?",
+   "options": [
+    "Brakes become too cold",
+    "The pedal disappears",
+    "Tyres lose consistent contact with the road",
+    "Fuel pressure drops"
+   ],
+   "answer": 2,
+   "why": "Uncontrolled wheel movement reduces available grip.",
+   "remember": "Contact patch is king."
+  },
+  {
+   "id": "cars-023",
+   "topic": "Brakes and suspension",
+   "difficulty": "hard",
+   "q": "What does brake fade mean?",
+   "options": [
+    "The pedal changes colour",
+    "Brakes lose effectiveness when very hot",
+    "Brakes work better downhill",
+    "The car stops too quickly"
+   ],
+   "answer": 1,
+   "why": "Overheated pads and fluid reduce friction and pedal feel.",
+   "remember": "Hot brakes fade."
+  },
+  {
+   "id": "cars-024",
+   "topic": "Brakes and suspension",
+   "difficulty": "hard",
+   "q": "Understeer is when the car…",
+   "options": [
+    "Turns more than asked and spins",
+    "Stops in a straight line",
+    "Turns less than the steering asks and runs wide",
+    "Accelerates by itself"
+   ],
+   "answer": 2,
+   "why": "Front tyres saturate first, so the nose pushes wide.",
+   "remember": "Understeer runs wide."
+  },
+  {
+   "id": "cars-025",
+   "topic": "Tyres and grip",
+   "difficulty": "easy",
+   "q": "What is tyre tread mainly for on wet roads?",
+   "options": [
+    "Channelling water away from the contact patch",
+    "Making the tyre look sporty",
+    "Reducing the car's weight",
+    "Heating the road"
+   ],
+   "answer": 0,
+   "why": "Grooves clear water so rubber can grip.",
+   "remember": "Tread moves water."
+  },
+  {
+   "id": "cars-026",
+   "topic": "Tyres and grip",
+   "difficulty": "easy",
+   "q": "What can wrong tyre pressure harm?",
+   "options": [
+    "Only the radio",
+    "Grip, wear and fuel use",
+    "The paint colour",
+    "Seat comfort only"
+   ],
+   "answer": 1,
+   "why": "Pressure shapes the contact patch and rolling resistance.",
+   "remember": "Pressure shapes grip."
+  },
+  {
+   "id": "cars-027",
+   "topic": "Tyres and grip",
+   "difficulty": "medium",
+   "q": "What is aquaplaning?",
+   "options": [
+    "The tyre rides on a film of water and loses grip",
+    "Driving through a car wash",
+    "A type of boat mode",
+    "Braking on ice only"
+   ],
+   "answer": 0,
+   "why": "Water builds up faster than tread can clear it.",
+   "remember": "Floating means no steering."
+  },
+  {
+   "id": "cars-028",
+   "topic": "Tyres and grip",
+   "difficulty": "medium",
+   "q": "Winter tyres help mainly because…",
+   "options": [
+    "They are always wider",
+    "They never wear out",
+    "Their compound and tread grip better in cold and snow",
+    "They heat the road"
+   ],
+   "answer": 2,
+   "why": "Softer cold-flexible rubber and sipes bite in winter.",
+   "remember": "Winter rubber stays flexible."
+  },
+  {
+   "id": "cars-029",
+   "topic": "Tyres and grip",
+   "difficulty": "hard",
+   "q": "Why are stopping distances much longer on worn tyres in rain?",
+   "options": [
+    "Worn tyres are heavier",
+    "Less tread depth clears less water, reducing grip",
+    "Rain makes brakes stronger",
+    "The engine idles faster"
+   ],
+   "answer": 1,
+   "why": "Shallow grooves cannot evacuate water at speed.",
+   "remember": "Shallow tread, long stop."
+  },
+  {
+   "id": "cars-030",
+   "topic": "Tyres and grip",
+   "difficulty": "hard",
+   "q": "What does a tyre size like 225/45 R17 tell you?",
+   "options": [
+    "Top speed and price",
+    "Width, sidewall ratio and wheel diameter",
+    "Engine size",
+    "Number of seats"
+   ],
+   "answer": 1,
+   "why": "225 mm wide, sidewall 45% of width, 17-inch rim.",
+   "remember": "Width, profile, rim."
+  },
+  {
+   "id": "cars-031",
+   "topic": "Safety systems",
+   "difficulty": "easy",
+   "q": "What should you always wear, even with airbags?",
+   "options": [
+    "A helmet in normal cars",
+    "Sunglasses",
+    "Gloves",
+    "A seatbelt"
+   ],
+   "answer": 3,
+   "why": "Airbags are designed to work with belts, not instead.",
+   "remember": "Belt first, bag second."
+  },
+  {
+   "id": "cars-032",
+   "topic": "Safety systems",
+   "difficulty": "easy",
+   "q": "What does electronic stability control do?",
+   "options": [
+    "Steers for you at all times",
+    "Inflates tyres automatically",
+    "Brakes individual wheels to fight a skid",
+    "Parks the car"
+   ],
+   "answer": 2,
+   "why": "It compares intended and actual direction and intervenes.",
+   "remember": "ESC catches skids."
+  },
+  {
+   "id": "cars-033",
+   "topic": "Safety systems",
+   "difficulty": "medium",
+   "q": "Automatic emergency braking is best described as…",
+   "options": [
+    "A guarantee against all crashes",
+    "A system that can brake if a collision seems imminent",
+    "A replacement for attention",
+    "Only a parking feature"
+   ],
+   "answer": 1,
+   "why": "It assists in emergencies but has limits.",
+   "remember": "Help, not a guarantee."
+  },
+  {
+   "id": "cars-034",
+   "topic": "Safety systems",
+   "difficulty": "medium",
+   "q": "Why are crumple zones useful?",
+   "options": [
+    "They absorb crash energy by deforming in a controlled way",
+    "They make cars look modern",
+    "They protect the paint",
+    "They increase top speed"
+   ],
+   "answer": 0,
+   "why": "Managed deformation lengthens the stop and lowers forces.",
+   "remember": "Crush metal, spare people."
+  },
+  {
+   "id": "cars-035",
+   "topic": "Safety systems",
+   "difficulty": "hard",
+   "q": "A blind-spot warning light means…",
+   "options": [
+    "Something may be beside you; still check before moving",
+    "The lane is guaranteed clear",
+    "Your mirror is broken",
+    "You must change lanes"
+   ],
+   "answer": 0,
+   "why": "Warnings assist; mirrors and shoulder checks still matter.",
+   "remember": "Warning is not permission."
+  },
+  {
+   "id": "cars-036",
+   "topic": "Safety systems",
+   "difficulty": "hard",
+   "q": "Why do head restraints matter in a rear impact?",
+   "options": [
+    "They improve aerodynamics",
+    "They hold luggage",
+    "They cool the cabin",
+    "They limit head snap-back and neck injury"
+   ],
+   "answer": 3,
+   "why": "Proper height supports the head during whiplash motion.",
+   "remember": "Headrest guards the neck."
+  },
+  {
+   "id": "cars-037",
+   "topic": "Ownership",
+   "difficulty": "easy",
+   "q": "What does engine oil mainly do?",
+   "options": [
+    "Fuels the engine",
+    "Inflates the tyres",
+    "Cleans the windows",
+    "Lubricates moving parts and helps manage heat"
+   ],
+   "answer": 3,
+   "why": "It reduces friction and carries heat and contaminants.",
+   "remember": "Oil is the engine's lifeblood."
+  },
+  {
+   "id": "cars-038",
+   "topic": "Ownership",
+   "difficulty": "easy",
+   "q": "What should you do when a red warning light appears?",
+   "options": [
+    "Stop safely and investigate promptly",
+    "Ignore it for a month",
+    "Drive faster",
+    "Turn the radio up"
+   ],
+   "answer": 0,
+   "why": "Red usually signals a serious fault needing immediate action.",
+   "remember": "Red means stop and check."
+  },
+  {
+   "id": "cars-039",
+   "topic": "Ownership",
+   "difficulty": "medium",
+   "q": "Why is coolant more than just water?",
+   "options": [
+    "It burns as fuel",
+    "It resists freezing and boiling and protects against corrosion",
+    "It makes the car heavier",
+    "It replaces engine oil"
+   ],
+   "answer": 1,
+   "why": "Additives widen the temperature range and protect metals.",
+   "remember": "Coolant is engineered water."
+  },
+  {
+   "id": "cars-040",
+   "topic": "Ownership",
+   "difficulty": "medium",
+   "q": "Why does brake fluid need periodic replacement?",
+   "options": [
+    "It absorbs water, lowering its boiling point",
+    "It evaporates into fuel",
+    "It turns into oil",
+    "It wears the tyres"
+   ],
+   "answer": 0,
+   "why": "Moisture risks vapour and fade under hard braking.",
+   "remember": "Old fluid boils sooner."
+  },
+  {
+   "id": "cars-041",
+   "topic": "Ownership",
+   "difficulty": "hard",
+   "q": "A full service history mainly proves…",
+   "options": [
+    "The car was never driven",
+    "The car cannot break down",
+    "The owner was wealthy",
+    "Maintenance was recorded as done on schedule"
+   ],
+   "answer": 3,
+   "why": "Records evidence care, though condition still needs checking.",
+   "remember": "Paper supports, inspection decides."
+  },
+  {
+   "id": "cars-042",
+   "topic": "Ownership",
+   "difficulty": "hard",
+   "q": "Short trips can be hard on an engine because…",
+   "options": [
+    "Engines dislike cities",
+    "Tyres overheat",
+    "It may not fully warm up, leaving moisture and fuel in oil",
+    "Batteries charge too much"
+   ],
+   "answer": 2,
+   "why": "Cold running enriches mixture and condenses water.",
+   "remember": "Warm it through sometimes."
+  },
+  {
+   "id": "cars-043",
+   "topic": "History and brands",
+   "difficulty": "easy",
+   "q": "Which maker is Japanese?",
+   "options": [
+    "Volkswagen",
+    "Toyota",
+    "Fiat",
+    "Peugeot"
+   ],
+   "answer": 1,
+   "why": "Toyota was founded in Japan; the others are European.",
+   "remember": "Toyota equals Japan."
+  },
+  {
+   "id": "cars-044",
+   "topic": "History and brands",
+   "difficulty": "easy",
+   "q": "Ford's Model T is famous for…",
+   "options": [
+    "Being the first electric car",
+    "Having no wheels",
+    "Making cars affordable to many more people",
+    "Flying"
+   ],
+   "answer": 2,
+   "why": "Mass production cut cost and build time dramatically.",
+   "remember": "Model T put masses on wheels."
+  },
+  {
+   "id": "cars-045",
+   "topic": "History and brands",
+   "difficulty": "medium",
+   "q": "Who built an early practical automobile in 1885-86?",
+   "options": [
+    "Henry Ford",
+    "Enzo Ferrari",
+    "Ferdinand Porsche",
+    "Karl Benz"
+   ],
+   "answer": 3,
+   "why": "Benz's Patent-Motorwagen is a landmark early car.",
+   "remember": "Benz built an early car."
+  },
+  {
+   "id": "cars-046",
+   "topic": "History and brands",
+   "difficulty": "medium",
+   "q": "The Porsche 911 is known for keeping which layout?",
+   "options": [
+    "Front engine, front drive",
+    "Mid engine in all versions",
+    "No engine",
+    "Rear-mounted engine"
+   ],
+   "answer": 3,
+   "why": "Its flat-six sits behind the rear axle, a defining trait.",
+   "remember": "911: engine in the back."
+  },
+  {
+   "id": "cars-047",
+   "topic": "History and brands",
+   "difficulty": "hard",
+   "q": "Why do related brands share platforms?",
+   "options": [
+    "It makes every car identical",
+    "Law requires it",
+    "It spreads development cost across many models",
+    "It removes the need for testing"
+   ],
+   "answer": 2,
+   "why": "Shared architecture saves money while bodies and tuning differ.",
+   "remember": "Share bones, differ in skin."
+  },
+  {
+   "id": "cars-048",
+   "topic": "History and brands",
+   "difficulty": "hard",
+   "q": "What did the moving assembly line mainly change?",
+   "options": [
+    "It made cars fly",
+    "It cut build time and cost per car",
+    "It removed workers entirely",
+    "It ended car ownership"
+   ],
+   "answer": 1,
+   "why": "Cars moved past workers doing repeated specialised tasks.",
+   "remember": "Line moves, cost falls."
+  },
+  {
+   "id": "cars-049",
+   "topic": "Safety systems",
+   "difficulty": "medium",
+   "q": "What does a tyre-pressure monitoring system warn about?",
+   "options": [
+    "Low fuel",
+    "Open windows",
+    "Worn brake pads only",
+    "A tyre losing pressure"
+   ],
+   "answer": 3,
+   "why": "Sensors flag under-inflation so you can check and inflate.",
+   "remember": "TPMS watches pressure."
+  },
+  {
+   "id": "cars-050",
+   "topic": "Ownership",
+   "difficulty": "medium",
+   "q": "Why rotate tyres on many cars?",
+   "options": [
+    "To change their size",
+    "To make them winter tyres",
+    "To avoid checking pressure",
+    "To even out wear between positions"
+   ],
+   "answer": 3,
+   "why": "Front and rear tyres wear at different rates.",
+   "remember": "Rotate to even wear."
+  }
+ ]
+}

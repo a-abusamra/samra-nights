@@ -1,0 +1,864 @@
+{
+ "pack": "watches",
+ "title": "Watches and Horology",
+ "exam": "Watches and Horology — Samra Exam",
+ "disclaimer": "Original practice material for learning. Brand names are used for factual identification only. This is not buying, valuation, or investment advice.",
+ "lessons": [
+  {
+   "title": "How a mechanical watch works",
+   "plain": "A spring stores energy and gears release it in tiny, timed steps.",
+   "points": [
+    "The mainspring stores energy when wound.",
+    "A gear train carries power toward the hands.",
+    "The escapement lets the train advance in small ticks.",
+    "A balance wheel swings back and forth to time those ticks.",
+    "Automatic watches wind themselves from wrist motion."
+   ],
+   "example": "A rotor spins as you walk, winding the mainspring.",
+   "remember": "Spring, gears, escapement, balance."
+  },
+  {
+   "title": "Quartz and smart watches",
+   "plain": "Quartz watches time with a vibrating crystal; smartwatches are small computers.",
+   "points": [
+    "A battery sends current through a quartz crystal.",
+    "The crystal vibrates at a very stable frequency.",
+    "A circuit counts vibrations and steps the motor.",
+    "Quartz is usually more accurate than mechanical.",
+    "Smartwatches add sensors, screens and software updates."
+   ],
+   "example": "Most quartz crystals vibrate 32,768 times per second.",
+   "remember": "Quartz counts crystal vibrations."
+  },
+  {
+   "title": "Complications",
+   "plain": "A complication is any function beyond hours, minutes and seconds.",
+   "points": [
+    "A date window is the most common complication.",
+    "A chronograph measures elapsed time like a stopwatch.",
+    "GMT watches track a second time zone.",
+    "A moonphase shows the moon's phase in a window.",
+    "Perpetual calendars account for month lengths and leap years."
+   ],
+   "example": "A traveller sets the GMT hand to home time.",
+   "remember": "Extra function, extra complication."
+  },
+  {
+   "title": "Cases, crystals and straps",
+   "plain": "Materials decide weight, scratch resistance, comfort and looks.",
+   "points": [
+    "Stainless steel is tough and corrosion-resistant.",
+    "Titanium is lighter than steel and resists corrosion.",
+    "Sapphire crystal resists scratches far better than mineral glass.",
+    "Gold is dense and softer than steel.",
+    "Leather, rubber and metal straps suit different uses."
+   ],
+   "example": "A diver on rubber strap handles water better than leather.",
+   "remember": "Sapphire fights scratches."
+  },
+  {
+   "title": "Water resistance and divers",
+   "plain": "Water-resistance ratings are lab pressure tests, not simple depth promises.",
+   "points": [
+    "Ratings are often given in metres or bar.",
+    "Screw-down crowns help seal a watch.",
+    "Gaskets age and need checking to keep seals.",
+    "Never operate pushers underwater unless the maker allows it.",
+    "A rotating bezel times dives or elapsed minutes."
+   ],
+   "example": "A 100 m rating suits swimming for most makers, if seals are sound.",
+   "remember": "Rating is pressure, not a promise."
+  },
+  {
+   "title": "Watch history and makers",
+   "plain": "Watchmaking moved from pocket to wrist, then quartz reshaped the industry.",
+   "points": [
+    "Rolex is a Swiss maker known for the Oyster case.",
+    "Omega is Swiss and its Speedmaster went to the Moon.",
+    "Seiko is a Japanese maker with quartz pioneering history.",
+    "The quartz crisis of the 1970s hit Swiss mechanical makers hard.",
+    "Cartier is a French house famous for shaped dress watches."
+   ],
+   "example": "Apollo astronauts wore Speedmaster chronographs.",
+   "remember": "History lives on the wrist."
+  },
+  {
+   "title": "Reading a watch and specs",
+   "plain": "Case size, lug-to-lug and thickness decide fit more than diameter alone.",
+   "points": [
+    "Diameter is measured across the case, usually without crown.",
+    "Lug-to-lug length decides overhang on the wrist.",
+    "Thickness affects how a watch slides under a cuff.",
+    "Lume is luminous material for reading in the dark.",
+    "Movement calibre names identify the mechanism inside."
+   ],
+   "example": "A 40 mm watch with long lugs can wear larger than a 42 mm one.",
+   "remember": "Fit is lug-to-lug, not just width."
+  },
+  {
+   "title": "Care, service and authenticity",
+   "plain": "Watches last decades with servicing, gentle handling and honest paperwork.",
+   "points": [
+    "Mechanical movements need periodic service and fresh oils.",
+    "Magnetism can make a mechanical watch run fast.",
+    "Keep watches away from strong magnets and hard knocks.",
+    "Buy from reputable sellers and check serials and papers.",
+    "No watch is a guaranteed financial return."
+   ],
+   "example": "A watch suddenly running minutes fast may be magnetised.",
+   "remember": "Service it, do not gamble on it."
+  }
+ ],
+ "questions": [
+  {
+   "id": "watches-001",
+   "topic": "Mechanical basics",
+   "difficulty": "easy",
+   "q": "What stores energy in a mechanical watch?",
+   "options": [
+    "The crystal",
+    "The strap",
+    "The mainspring",
+    "The dial"
+   ],
+   "answer": 2,
+   "why": "Winding coils the mainspring, which then unwinds slowly.",
+   "remember": "Spring stores the power."
+  },
+  {
+   "id": "watches-002",
+   "topic": "Mechanical basics",
+   "difficulty": "easy",
+   "q": "What does an automatic watch use to wind itself?",
+   "options": [
+    "Sunlight only",
+    "A phone charger",
+    "Shaking the crown",
+    "Wrist motion moving a rotor"
+   ],
+   "answer": 3,
+   "why": "The oscillating rotor winds the mainspring as you move.",
+   "remember": "Your wrist is the winder."
+  },
+  {
+   "id": "watches-003",
+   "topic": "Mechanical basics",
+   "difficulty": "medium",
+   "q": "What does the escapement do?",
+   "options": [
+    "Stores the date",
+    "Releases the gear train in small timed steps",
+    "Seals the case",
+    "Charges the battery"
+   ],
+   "answer": 1,
+   "why": "It meters power so hands advance at a controlled rate.",
+   "remember": "Escapement meters the ticks."
+  },
+  {
+   "id": "watches-004",
+   "topic": "Mechanical basics",
+   "difficulty": "medium",
+   "q": "What times the ticks in most mechanical watches?",
+   "options": [
+    "The crown",
+    "The balance wheel and hairspring",
+    "The bezel",
+    "The strap pins"
+   ],
+   "answer": 1,
+   "why": "Their oscillation sets the rate, like a tiny pendulum.",
+   "remember": "Balance sets the beat."
+  },
+  {
+   "id": "watches-005",
+   "topic": "Mechanical basics",
+   "difficulty": "hard",
+   "q": "What does a higher beat rate (vph) generally mean?",
+   "options": [
+    "The balance oscillates more times per hour",
+    "The watch is waterproof deeper",
+    "The case is larger",
+    "The strap is longer"
+   ],
+   "answer": 0,
+   "why": "Vibrations per hour counts balance oscillations.",
+   "remember": "More beats, finer slices."
+  },
+  {
+   "id": "watches-006",
+   "topic": "Mechanical basics",
+   "difficulty": "hard",
+   "q": "Why can magnetism make a mechanical watch run fast?",
+   "options": [
+    "It adds battery power",
+    "It can make hairspring coils stick, shortening its effective length",
+    "It tightens the strap",
+    "It changes the dial colour"
+   ],
+   "answer": 1,
+   "why": "A shorter effective hairspring oscillates faster.",
+   "remember": "Magnetised hairspring, fast watch."
+  },
+  {
+   "id": "watches-007",
+   "topic": "Quartz and smart",
+   "difficulty": "easy",
+   "q": "What vibrates to time a quartz watch?",
+   "options": [
+    "A balance wheel",
+    "A tuning fork in all models",
+    "The case back",
+    "A quartz crystal"
+   ],
+   "answer": 3,
+   "why": "Current makes the crystal vibrate at a stable frequency.",
+   "remember": "Crystal keeps quartz time."
+  },
+  {
+   "id": "watches-008",
+   "topic": "Quartz and smart",
+   "difficulty": "easy",
+   "q": "Quartz watches are generally…",
+   "options": [
+    "More accurate than mechanical watches",
+    "Always more expensive",
+    "Impossible to waterproof",
+    "Wound by hand daily"
+   ],
+   "answer": 0,
+   "why": "Crystal frequency is far more stable than a balance.",
+   "remember": "Quartz wins on accuracy."
+  },
+  {
+   "id": "watches-009",
+   "topic": "Quartz and smart",
+   "difficulty": "medium",
+   "q": "The common quartz frequency is…",
+   "options": [
+    "60 per second",
+    "32,768 vibrations per second",
+    "1,000 per hour",
+    "365 per day"
+   ],
+   "answer": 1,
+   "why": "That power of two divides neatly down to one pulse per second.",
+   "remember": "32,768 halves to one."
+  },
+  {
+   "id": "watches-010",
+   "topic": "Quartz and smart",
+   "difficulty": "medium",
+   "q": "A smartwatch differs most because it…",
+   "options": [
+    "Has no battery",
+    "Runs software with sensors and a screen",
+    "Cannot tell time",
+    "Must be wound"
+   ],
+   "answer": 1,
+   "why": "It is a wrist computer, not just a timekeeper.",
+   "remember": "Smart means software."
+  },
+  {
+   "id": "watches-011",
+   "topic": "Quartz and smart",
+   "difficulty": "hard",
+   "q": "Why do quartz second hands often tick once per second?",
+   "options": [
+    "The crystal stops between ticks",
+    "To save the strap",
+    "The circuit divides crystal pulses to a 1 Hz motor step",
+    "Mechanical law requires it"
+   ],
+   "answer": 2,
+   "why": "Stepping once per second saves battery power.",
+   "remember": "One step saves power."
+  },
+  {
+   "id": "watches-012",
+   "topic": "Quartz and smart",
+   "difficulty": "hard",
+   "q": "Solar watches recharge by…",
+   "options": [
+    "Winding the crown",
+    "Body heat alone",
+    "Converting light to electricity for a rechargeable cell",
+    "Radio signals"
+   ],
+   "answer": 2,
+   "why": "A photovoltaic dial or panel charges the cell.",
+   "remember": "Light becomes charge."
+  },
+  {
+   "id": "watches-013",
+   "topic": "Complications",
+   "difficulty": "easy",
+   "q": "In watch terms, a complication is…",
+   "options": [
+    "A broken movement",
+    "A long strap",
+    "A high price",
+    "Any function beyond basic time display"
+   ],
+   "answer": 3,
+   "why": "Date, chronograph and moonphase all count.",
+   "remember": "Extra function, complication."
+  },
+  {
+   "id": "watches-014",
+   "topic": "Complications",
+   "difficulty": "easy",
+   "q": "A chronograph is used to…",
+   "options": [
+    "Tell the moon phase",
+    "Track two time zones",
+    "Show the date only",
+    "Measure elapsed time like a stopwatch"
+   ],
+   "answer": 3,
+   "why": "Pushers start, stop and reset the timing hand.",
+   "remember": "Chronograph times events."
+  },
+  {
+   "id": "watches-015",
+   "topic": "Complications",
+   "difficulty": "medium",
+   "q": "A GMT watch helps travellers by…",
+   "options": [
+    "Measuring depth",
+    "Winding itself faster",
+    "Showing a second time zone",
+    "Resisting scratches"
+   ],
+   "answer": 2,
+   "why": "An extra hand or scale tracks another zone.",
+   "remember": "GMT means two zones."
+  },
+  {
+   "id": "watches-016",
+   "topic": "Complications",
+   "difficulty": "medium",
+   "q": "What does a moonphase display show?",
+   "options": [
+    "The phase of the moon",
+    "Tide height exactly",
+    "The date of Easter",
+    "Sunrise time"
+   ],
+   "answer": 0,
+   "why": "A rotating disc tracks the lunar cycle approximately.",
+   "remember": "Moonphase mirrors the sky."
+  },
+  {
+   "id": "watches-017",
+   "topic": "Complications",
+   "difficulty": "hard",
+   "q": "A perpetual calendar accounts for…",
+   "options": [
+    "Month lengths and leap years",
+    "Only weekends",
+    "Time zones",
+    "Battery level"
+   ],
+   "answer": 0,
+   "why": "Its mechanism knows short months and February in leap years.",
+   "remember": "Perpetual knows leap years."
+  },
+  {
+   "id": "watches-018",
+   "topic": "Complications",
+   "difficulty": "hard",
+   "q": "A tourbillon was invented to…",
+   "options": [
+    "Make watches waterproof",
+    "Replace the mainspring",
+    "Add a second time zone",
+    "Average out gravity effects on the escapement in pocket watches"
+   ],
+   "answer": 3,
+   "why": "Rotating the escapement cage averages positional errors.",
+   "remember": "Tourbillon fights gravity."
+  },
+  {
+   "id": "watches-019",
+   "topic": "Materials",
+   "difficulty": "easy",
+   "q": "Sapphire crystal is prized because it…",
+   "options": [
+    "Bends without breaking",
+    "Resists scratches very well",
+    "Glows in the dark",
+    "Is magnetic"
+   ],
+   "answer": 1,
+   "why": "Only very hard materials, like diamond, scratch it easily.",
+   "remember": "Sapphire shrugs off scratches."
+  },
+  {
+   "id": "watches-020",
+   "topic": "Materials",
+   "difficulty": "easy",
+   "q": "Titanium watch cases are known for being…",
+   "options": [
+    "Heavier than gold",
+    "Transparent",
+    "Light and corrosion-resistant",
+    "Magnetic"
+   ],
+   "answer": 2,
+   "why": "Titanium density is well below steel.",
+   "remember": "Titanium is light armour."
+  },
+  {
+   "id": "watches-021",
+   "topic": "Materials",
+   "difficulty": "medium",
+   "q": "Gold cases feel heavy mainly because gold is…",
+   "options": [
+    "Very magnetic",
+    "Very dense",
+    "Full of water",
+    "Hollow always"
+   ],
+   "answer": 1,
+   "why": "Density makes even a modest case noticeably weighty.",
+   "remember": "Gold weight is density."
+  },
+  {
+   "id": "watches-022",
+   "topic": "Materials",
+   "difficulty": "medium",
+   "q": "Which strap is usually best for swimming?",
+   "options": [
+    "Suede leather",
+    "Silk",
+    "Cardboard",
+    "Rubber"
+   ],
+   "answer": 3,
+   "why": "Rubber tolerates water; leather generally does not.",
+   "remember": "Rubber swims, leather soaks."
+  },
+  {
+   "id": "watches-023",
+   "topic": "Materials",
+   "difficulty": "hard",
+   "q": "Ceramic cases resist scratches but can…",
+   "options": [
+    "Melt in sunlight",
+    "Rust quickly",
+    "Stretch over time",
+    "Chip or crack on a hard impact"
+   ],
+   "answer": 3,
+   "why": "Hardness comes with brittleness.",
+   "remember": "Ceramic: hard but brittle."
+  },
+  {
+   "id": "watches-024",
+   "topic": "Materials",
+   "difficulty": "hard",
+   "q": "Lume on a dial is…",
+   "options": [
+    "A type of steel",
+    "The crown seal",
+    "A calendar disc",
+    "Luminous material for low-light reading"
+   ],
+   "answer": 3,
+   "why": "It charges in light and glows in darkness.",
+   "remember": "Lume glows after light."
+  },
+  {
+   "id": "watches-025",
+   "topic": "Water resistance",
+   "difficulty": "easy",
+   "q": "A screw-down crown helps by…",
+   "options": [
+    "Sealing the case against water entry",
+    "Winding faster",
+    "Making the dial brighter",
+    "Changing the strap"
+   ],
+   "answer": 0,
+   "why": "Threading it down compresses gaskets.",
+   "remember": "Screw it down to seal."
+  },
+  {
+   "id": "watches-026",
+   "topic": "Water resistance",
+   "difficulty": "easy",
+   "q": "A rotating dive bezel is used to…",
+   "options": [
+    "Time elapsed minutes, such as a dive",
+    "Set the date",
+    "Wind the watch",
+    "Measure heart rate"
+   ],
+   "answer": 0,
+   "why": "Align its marker with the minute hand at the start.",
+   "remember": "Bezel times the dive."
+  },
+  {
+   "id": "watches-027",
+   "topic": "Water resistance",
+   "difficulty": "medium",
+   "q": "Water-resistance metre ratings are best understood as…",
+   "options": [
+    "Exact safe depths for every activity",
+    "Lab pressure-test equivalents, not guaranteed diving depths",
+    "The length of the strap",
+    "A depth gauge reading"
+   ],
+   "answer": 1,
+   "why": "Movement, ageing seals and impacts change real resistance.",
+   "remember": "Rating is a lab test."
+  },
+  {
+   "id": "watches-028",
+   "topic": "Water resistance",
+   "difficulty": "medium",
+   "q": "Why do gaskets matter for water resistance?",
+   "options": [
+    "They power the movement",
+    "They hold the hands on",
+    "They polish the case",
+    "They seal gaps and age over time"
+   ],
+   "answer": 3,
+   "why": "Rubber seals harden and need periodic replacement.",
+   "remember": "Old gaskets leak."
+  },
+  {
+   "id": "watches-029",
+   "topic": "Water resistance",
+   "difficulty": "hard",
+   "q": "Unless the maker says otherwise, underwater you should not…",
+   "options": [
+    "Look at the time",
+    "Wear the watch",
+    "Use the bezel on land",
+    "Operate chronograph pushers"
+   ],
+   "answer": 3,
+   "why": "Pressing pushers can let water past their seals.",
+   "remember": "Pushers stay dry."
+  },
+  {
+   "id": "watches-030",
+   "topic": "Water resistance",
+   "difficulty": "hard",
+   "q": "A helium escape valve on some dive watches…",
+   "options": [
+    "Releases helium gas built up during saturation diving",
+    "Makes the watch float",
+    "Fills the case with air",
+    "Times decompression stops"
+   ],
+   "answer": 0,
+   "why": "Helium enters in chambers and must escape on ascent.",
+   "remember": "Valve vents helium."
+  },
+  {
+   "id": "watches-031",
+   "topic": "History and makers",
+   "difficulty": "easy",
+   "q": "Rolex and Omega are makers from which country?",
+   "options": [
+    "Switzerland",
+    "Japan",
+    "France",
+    "Germany"
+   ],
+   "answer": 0,
+   "why": "Both are Swiss watch houses.",
+   "remember": "Rolex and Omega are Swiss."
+  },
+  {
+   "id": "watches-032",
+   "topic": "History and makers",
+   "difficulty": "easy",
+   "q": "Seiko is a maker from which country?",
+   "options": [
+    "Switzerland",
+    "Japan",
+    "Italy",
+    "Britain"
+   ],
+   "answer": 1,
+   "why": "Seiko is Japanese and pioneered quartz wristwatches.",
+   "remember": "Seiko is Japanese."
+  },
+  {
+   "id": "watches-033",
+   "topic": "History and makers",
+   "difficulty": "medium",
+   "q": "Which watch model famously went to the Moon with Apollo crews?",
+   "options": [
+    "Cartier Tank",
+    "Rolex Datejust",
+    "Omega Speedmaster",
+    "Seiko 5"
+   ],
+   "answer": 2,
+   "why": "NASA qualified the Speedmaster chronograph for spaceflight.",
+   "remember": "Speedmaster went lunar."
+  },
+  {
+   "id": "watches-034",
+   "topic": "History and makers",
+   "difficulty": "medium",
+   "q": "The quartz crisis refers to…",
+   "options": [
+    "Cheap accurate quartz watches badly hurting mechanical makers in the 1970s",
+    "A shortage of crystals in 1900",
+    "Watches stopping worldwide",
+    "A ban on batteries"
+   ],
+   "answer": 0,
+   "why": "Swiss mechanical industry contracted sharply before recovering.",
+   "remember": "Quartz shook Switzerland."
+  },
+  {
+   "id": "watches-035",
+   "topic": "History and makers",
+   "difficulty": "hard",
+   "q": "Cartier is especially famous for…",
+   "options": [
+    "Dive computers",
+    "Pocket chronometers only",
+    "Shaped dress watches like the Tank",
+    "Plastic sports watches"
+   ],
+   "answer": 2,
+   "why": "The Tank and Santos are design icons from the French house.",
+   "remember": "Cartier means shaped elegance."
+  },
+  {
+   "id": "watches-036",
+   "topic": "History and makers",
+   "difficulty": "hard",
+   "q": "Wristwatches overtook pocket watches mainly around…",
+   "options": [
+    "The year 1700",
+    "The First World War era",
+    "The 1990s",
+    "Ancient Rome"
+   ],
+   "answer": 1,
+   "why": "Soldiers needed hands-free time reading in the trenches.",
+   "remember": "War moved watches to wrists."
+  },
+  {
+   "id": "watches-037",
+   "topic": "Reading specs",
+   "difficulty": "easy",
+   "q": "Watch diameter is usually measured…",
+   "options": [
+    "Including the strap",
+    "From lug tip to lug tip",
+    "Around the wrist",
+    "Across the case, excluding the crown"
+   ],
+   "answer": 3,
+   "why": "Lug-to-lug is the separate length measurement.",
+   "remember": "Diameter excludes crown."
+  },
+  {
+   "id": "watches-038",
+   "topic": "Reading specs",
+   "difficulty": "easy",
+   "q": "Lug-to-lug length mainly affects…",
+   "options": [
+    "Water resistance",
+    "Accuracy",
+    "Whether the watch overhangs your wrist",
+    "Battery life"
+   ],
+   "answer": 2,
+   "why": "Long lugs make a watch wear larger.",
+   "remember": "Lugs decide overhang."
+  },
+  {
+   "id": "watches-039",
+   "topic": "Reading specs",
+   "difficulty": "medium",
+   "q": "A calibre number identifies…",
+   "options": [
+    "The movement inside the watch",
+    "The strap size",
+    "The shop",
+    "The warranty length"
+   ],
+   "answer": 0,
+   "why": "Makers name movements by calibre reference.",
+   "remember": "Calibre names the movement."
+  },
+  {
+   "id": "watches-040",
+   "topic": "Reading specs",
+   "difficulty": "medium",
+   "q": "Case thickness matters most for…",
+   "options": [
+    "Telling the date",
+    "Charging speed",
+    "Sliding under a cuff and wrist presence",
+    "Strap colour"
+   ],
+   "answer": 2,
+   "why": "Thick cases catch on sleeves.",
+   "remember": "Thickness meets the cuff."
+  },
+  {
+   "id": "watches-041",
+   "topic": "Reading specs",
+   "difficulty": "hard",
+   "q": "Power reserve means…",
+   "options": [
+    "How deep it can dive",
+    "How long a fully wound watch runs before stopping",
+    "Battery voltage",
+    "Strap strength"
+   ],
+   "answer": 1,
+   "why": "It is stored running time from the mainspring.",
+   "remember": "Reserve is running hours."
+  },
+  {
+   "id": "watches-042",
+   "topic": "Reading specs",
+   "difficulty": "hard",
+   "q": "A watch running +5 seconds per day is…",
+   "options": [
+    "Broken beyond repair",
+    "Exactly quartz accuracy",
+    "Losing an hour a week",
+    "Gaining five seconds daily, within many mechanical tolerances"
+   ],
+   "answer": 3,
+   "why": "Small daily gains are normal for mechanical movements.",
+   "remember": "Seconds a day is normal."
+  },
+  {
+   "id": "watches-043",
+   "topic": "Care and authenticity",
+   "difficulty": "easy",
+   "q": "Mechanical watches periodically need…",
+   "options": [
+    "Servicing with cleaning and fresh oils",
+    "Daily battery changes",
+    "New straps monthly",
+    "Polishing every week"
+   ],
+   "answer": 0,
+   "why": "Oils degrade and parts wear over years.",
+   "remember": "Service keeps it alive."
+  },
+  {
+   "id": "watches-044",
+   "topic": "Care and authenticity",
+   "difficulty": "easy",
+   "q": "To reduce fake risk when buying, you should…",
+   "options": [
+    "Use reputable sellers and check papers and serials",
+    "Buy the cheapest listing blindly",
+    "Ignore serial numbers",
+    "Trust blurry photos"
+   ],
+   "answer": 0,
+   "why": "Provenance and verification lower authenticity risk.",
+   "remember": "Buy the seller first."
+  },
+  {
+   "id": "watches-045",
+   "topic": "Care and authenticity",
+   "difficulty": "medium",
+   "q": "Keeping a watch near strong magnets can…",
+   "options": [
+    "Improve accuracy permanently",
+    "Charge a mechanical watch",
+    "Disturb a mechanical movement's rate",
+    "Waterproof it"
+   ],
+   "answer": 2,
+   "why": "Magnetised hairsprings change oscillation.",
+   "remember": "Magnets disturb timing."
+  },
+  {
+   "id": "watches-046",
+   "topic": "Care and authenticity",
+   "difficulty": "medium",
+   "q": "Which claim about watches is unsafe to assume?",
+   "options": [
+    "That servicing helps longevity",
+    "That any watch is a guaranteed financial return",
+    "That gaskets age",
+    "That sapphire resists scratches"
+   ],
+   "answer": 1,
+   "why": "Values vary; no return is guaranteed.",
+   "remember": "No watch guarantees profit."
+  },
+  {
+   "id": "watches-047",
+   "topic": "Care and authenticity",
+   "difficulty": "hard",
+   "q": "A watch suddenly running minutes fast each day most likely suggests…",
+   "options": [
+    "Magnetisation or a movement fault needing a watchmaker",
+    "It needs a new strap",
+    "The dial is too bright",
+    "Normal quartz behaviour"
+   ],
+   "answer": 0,
+   "why": "A stuck hairspring or damage can cause large gains.",
+   "remember": "Suddenly fast means check it."
+  },
+  {
+   "id": "watches-048",
+   "topic": "Care and authenticity",
+   "difficulty": "hard",
+   "q": "Before swimming with an older watch, the wise step is…",
+   "options": [
+    "Polish the case",
+    "Have seals and water resistance tested",
+    "Wind it fully",
+    "Change the strap colour"
+   ],
+   "answer": 1,
+   "why": "A pressure test checks aged gaskets.",
+   "remember": "Test seals before swimming."
+  },
+  {
+   "id": "watches-049",
+   "topic": "Complications",
+   "difficulty": "medium",
+   "q": "A power-reserve indicator shows…",
+   "options": [
+    "The date",
+    "Water depth",
+    "How much running time remains before winding is needed",
+    "Strap length"
+   ],
+   "answer": 2,
+   "why": "It displays stored energy in the mainspring.",
+   "remember": "Indicator shows stored hours."
+  },
+  {
+   "id": "watches-050",
+   "topic": "Reading specs",
+   "difficulty": "easy",
+   "q": "A deployant clasp on a bracelet mainly…",
+   "options": [
+    "Winds the movement",
+    "Seals the case",
+    "Folds open and closed for secure, easy wear",
+    "Shows the date"
+   ],
+   "answer": 2,
+   "why": "It hinges so the bracelet opens without full separation.",
+   "remember": "Deployant folds securely."
+  }
+ ]
+}

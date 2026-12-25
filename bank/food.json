@@ -1,0 +1,864 @@
+{
+  "pack": "food",
+  "title": "Food, Cooking and Nutrition",
+  "exam": "Food, Cooking and Nutrition — Samra Exam",
+  "disclaimer": "Original practice material for general learning, not medical or allergy advice. Food-safety rules, allergen lists and nutrition needs vary by country and person; follow current local food-safety guidance and product labels, and seek qualified medical advice for allergies or health conditions. In a suspected severe allergic reaction, seek emergency help immediately.",
+  "lessons": [
+    {
+      "title": "Food safety basics",
+      "plain": "Clean hands, clean surfaces and separating raw from ready-to-eat food prevent most kitchen contamination.",
+      "points": [
+        "Wash hands with soap for about 20 seconds before cooking and after handling raw meat.",
+        "Keep raw meat, poultry and seafood away from ready-to-eat foods.",
+        "Clean boards, knives and counters after raw ingredients.",
+        "Do not wash raw chicken; splashing can spread bacteria.",
+        "When in doubt about safety, throw it out."
+      ],
+      "example": "After cutting raw chicken, you wash hands, board and knife before slicing salad vegetables.",
+      "remember": "Clean, separate, cook, chill."
+    },
+    {
+      "title": "Temperatures and storage",
+      "plain": "Cold storage slows bacteria; thorough cooking and prompt chilling keep food safer.",
+      "points": [
+        "Keep the fridge at or below 4°C (40°F).",
+        "Keep the freezer at about -18°C (0°F) or colder.",
+        "Perishable food should not sit out more than about 2 hours, less in great heat.",
+        "Reheat leftovers until steaming hot throughout.",
+        "Cool leftovers promptly in shallow containers before refrigerating."
+      ],
+      "example": "Cooked rice is cooled quickly, refrigerated, and reheated until steaming throughout.",
+      "remember": "Cold fridge, hot reheat, quick chill."
+    },
+    {
+      "title": "Allergies and labels",
+      "plain": "Food allergies can be serious; labels and asking about ingredients protect people with allergies.",
+      "points": [
+        "Major allergens in many countries include milk, egg, peanut, tree nuts, soy, wheat, fish, shellfish and sesame.",
+        "Allergen lists differ by country, so read local labels.",
+        "'May contain' warnings signal possible cross-contact.",
+        "Never guess ingredients for someone with an allergy; ask and check.",
+        "A suspected severe reaction is an emergency: seek help immediately."
+      ],
+      "example": "A guest mentions a peanut allergy, so you check every label and use clean utensils.",
+      "remember": "Read labels, never guess."
+    },
+    {
+      "title": "Balanced eating",
+      "plain": "A balanced plate mixes vegetables or fruit, protein foods, whole grains or starchy foods, and healthy fats.",
+      "points": [
+        "Vegetables and fruit add fibre, vitamins and volume.",
+        "Protein foods include beans, lentils, eggs, dairy, fish and meat.",
+        "Whole grains keep more fibre than refined grains.",
+        "Water is a good default drink.",
+        "Variety across the week covers more nutrients."
+      ],
+      "example": "Lunch combines lentils, brown rice, salad and yoghurt with water to drink.",
+      "remember": "Colour, protein, grains, water."
+    },
+    {
+      "title": "Nutrients in plain words",
+      "plain": "Carbohydrates give energy, protein builds and repairs, fats support hormones and absorption, fibre aids digestion.",
+      "points": [
+        "Fibre supports gut health and steadier energy.",
+        "Iron from plant foods is absorbed better with vitamin C foods.",
+        "Calcium supports bones; vitamin D helps calcium use.",
+        "Salt is needed in small amounts; excess raises blood pressure risk for many people.",
+        "Added sugars add energy with few nutrients."
+      ],
+      "example": "Beans with peppers and citrus combine plant iron with vitamin C.",
+      "remember": "Energy, build, absorb, digest."
+    },
+    {
+      "title": "Cooking methods",
+      "plain": "Heat transforms food: boiling, steaming, roasting, grilling and frying change texture and flavour differently.",
+      "points": [
+        "Steaming is gentle and keeps vegetables bright.",
+        "Roasting browns surfaces and deepens flavour.",
+        "Frying adds fat and crispness; oil temperature matters.",
+        "Resting roasted meat helps juices redistribute.",
+        "A food thermometer checks doneness more reliably than colour."
+      ],
+      "example": "Vegetables are steamed until just tender, keeping colour and bite.",
+      "remember": "Method shapes texture."
+    },
+    {
+      "title": "Flavour without copying recipes",
+      "plain": "Salt, acid, heat, sweetness, bitterness and umami can be balanced by tasting as you cook.",
+      "points": [
+        "Acid such as lemon brightens rich dishes.",
+        "Salt enhances flavour; add gradually and taste.",
+        "Chilli heat builds; start small.",
+        "Herbs added late keep fresh aroma; spices often bloom in oil.",
+        "Umami comes from foods like tomatoes, mushrooms and aged cheese."
+      ],
+      "example": "A soup tastes flat, so a squeeze of lemon lifts it without more salt.",
+      "remember": "Taste, adjust, taste again."
+    },
+    {
+      "title": "Shopping and waste",
+      "plain": "Planning, list-making and proper storage save money and reduce food waste.",
+      "points": [
+        "Check what you have before shopping.",
+        "Use first-in, first-out: older items get used first.",
+        "Freeze portions you will not eat soon, labelled with dates.",
+        "Best-before dates concern quality; use-by dates concern safety.",
+        "Plan a use-it-up meal for leftover vegetables."
+      ],
+      "example": "Leftover vegetables become a soup before they spoil.",
+      "remember": "Plan, label, use first what is oldest."
+    }
+  ],
+  "questions": [
+    {
+      "id": "food-001",
+      "topic": "Food safety",
+      "difficulty": "easy",
+      "q": "Before cooking, hands should be washed with soap for about:",
+      "options": [
+        "20 seconds",
+        "2 seconds",
+        "Only if visibly dirty",
+        "After eating only"
+      ],
+      "answer": 0,
+      "why": "Thorough handwashing removes microbes.",
+      "remember": "20 seconds of soap."
+    },
+    {
+      "id": "food-002",
+      "topic": "Food safety",
+      "difficulty": "easy",
+      "q": "Raw chicken should be kept:",
+      "options": [
+        "On top of salad",
+        "Separate from ready-to-eat food",
+        "In the fruit bowl",
+        "Next to cooked rice uncovered"
+      ],
+      "answer": 1,
+      "why": "Separation prevents cross-contamination.",
+      "remember": "Raw away from ready."
+    },
+    {
+      "id": "food-003",
+      "topic": "Food safety",
+      "difficulty": "medium",
+      "q": "Why should you not wash raw chicken?",
+      "options": [
+        "It makes chicken cook faster",
+        "Water removes all bacteria",
+        "Splashing can spread bacteria around the sink",
+        "It is required by labels"
+      ],
+      "answer": 2,
+      "why": "Washing spreads contamination; cooking kills bacteria.",
+      "remember": "Do not wash chicken."
+    },
+    {
+      "id": "food-004",
+      "topic": "Food safety",
+      "difficulty": "medium",
+      "q": "After cutting raw meat, before chopping vegetables you should:",
+      "options": [
+        "Only wipe the knife",
+        "Rinse vegetables in meat juices",
+        "Nothing",
+        "Wash hands, board and knife"
+      ],
+      "answer": 3,
+      "why": "Cleaning prevents cross-contamination.",
+      "remember": "Clean between raw and ready."
+    },
+    {
+      "id": "food-005",
+      "topic": "Food safety",
+      "difficulty": "hard",
+      "q": "A cooked dish sat out at room temperature for five hours. Safest choice?",
+      "options": [
+        "Reheat and eat it",
+        "Freeze it to make it safe",
+        "Throw it out",
+        "Taste to check"
+      ],
+      "answer": 2,
+      "why": "Time in the danger zone allows toxin and bacteria growth; reheating may not make it safe.",
+      "remember": "Long out, throw out."
+    },
+    {
+      "id": "food-006",
+      "topic": "Storage",
+      "difficulty": "easy",
+      "q": "A fridge should be kept at or below about:",
+      "options": [
+        "4°C (40°F)",
+        "10°C (50°F)",
+        "15°C (59°F)",
+        "Room temperature"
+      ],
+      "answer": 0,
+      "why": "Cold slows bacterial growth.",
+      "remember": "Fridge at 4 or below."
+    },
+    {
+      "id": "food-007",
+      "topic": "Storage",
+      "difficulty": "easy",
+      "q": "A freezer should be about:",
+      "options": [
+        "0°C (32°F)",
+        "5°C (41°F)",
+        "-2°C (28°F)",
+        "-18°C (0°F) or colder"
+      ],
+      "answer": 3,
+      "why": "Proper freezing pauses bacterial growth.",
+      "remember": "Freezer minus eighteen."
+    },
+    {
+      "id": "food-008",
+      "topic": "Storage",
+      "difficulty": "medium",
+      "q": "Perishable food left out in a warm room should generally be discarded after about:",
+      "options": [
+        "8 hours",
+        "2 hours, less in great heat",
+        "24 hours",
+        "It never spoils"
+      ],
+      "answer": 1,
+      "why": "The two-hour rule limits danger-zone time.",
+      "remember": "Two hours max."
+    },
+    {
+      "id": "food-009",
+      "topic": "Storage",
+      "difficulty": "medium",
+      "q": "Leftovers are safest reheated until:",
+      "options": [
+        "Steaming hot throughout",
+        "Warm at the edges",
+        "Room temperature",
+        "Cold in the middle"
+      ],
+      "answer": 0,
+      "why": "Even, thorough reheating reduces risk.",
+      "remember": "Steaming throughout."
+    },
+    {
+      "id": "food-010",
+      "topic": "Storage",
+      "difficulty": "hard",
+      "q": "Why cool leftovers in shallow containers?",
+      "options": [
+        "They look better",
+        "They chill faster and more evenly",
+        "Deep pots freeze food",
+        "Shallow containers add flavour"
+      ],
+      "answer": 1,
+      "why": "Faster cooling limits bacterial growth.",
+      "remember": "Shallow cools fast."
+    },
+    {
+      "id": "food-011",
+      "topic": "Storage",
+      "difficulty": "medium",
+      "q": "Cooked rice needs prompt refrigeration mainly because:",
+      "options": [
+        "Rice becomes poisonous instantly",
+        "Cold rice cannot be reheated",
+        "Some bacteria can survive cooking and grow if rice sits warm",
+        "Rice absorbs fridge smells only"
+      ],
+      "answer": 2,
+      "why": "Spores can germinate in warm stored rice.",
+      "remember": "Rice: chill promptly."
+    },
+    {
+      "id": "food-012",
+      "topic": "Allergies",
+      "difficulty": "easy",
+      "q": "Which is a common major food allergen in many countries?",
+      "options": [
+        "Rice",
+        "Carrot",
+        "Olive oil",
+        "Peanut"
+      ],
+      "answer": 3,
+      "why": "Peanut is a major allergen.",
+      "remember": "Peanut is major."
+    },
+    {
+      "id": "food-013",
+      "topic": "Allergies",
+      "difficulty": "easy",
+      "q": "For someone with a food allergy, ingredients should be:",
+      "options": [
+        "Guessed from appearance",
+        "Kept secret",
+        "Checked on labels and asked about, never guessed",
+        "Tested by a small bite"
+      ],
+      "answer": 2,
+      "why": "Guessing risks serious reactions.",
+      "remember": "Never guess ingredients."
+    },
+    {
+      "id": "food-014",
+      "topic": "Allergies",
+      "difficulty": "medium",
+      "q": "A 'may contain' warning means:",
+      "options": [
+        "Possible cross-contact with that allergen",
+        "The food definitely contains it as an ingredient",
+        "It is safe for all allergies",
+        "The label is decorative"
+      ],
+      "answer": 0,
+      "why": "It signals possible unintended presence.",
+      "remember": "May contain: possible contact."
+    },
+    {
+      "id": "food-015",
+      "topic": "Allergies",
+      "difficulty": "medium",
+      "q": "Sesame is:",
+      "options": [
+        "Never an allergen",
+        "Only a spice, so safe",
+        "Safe if toasted",
+        "A major allergen in several countries"
+      ],
+      "answer": 3,
+      "why": "Sesame appears on major allergen lists.",
+      "remember": "Sesame counts."
+    },
+    {
+      "id": "food-016",
+      "topic": "Allergies",
+      "difficulty": "hard",
+      "q": "Signs of a possible severe allergic reaction, such as breathing difficulty, require:",
+      "options": [
+        "Waiting to see for a day",
+        "Emergency help immediately",
+        "A glass of water only",
+        "More of the food"
+      ],
+      "answer": 1,
+      "why": "Severe reactions can escalate fast.",
+      "remember": "Breathing trouble: emergency."
+    },
+    {
+      "id": "food-017",
+      "topic": "Allergies",
+      "difficulty": "hard",
+      "q": "Why can allergen lists differ between countries?",
+      "options": [
+        "Regulations name different priority allergens",
+        "Allergies only exist in some places",
+        "Labels are optional everywhere",
+        "Food changes at borders"
+      ],
+      "answer": 0,
+      "why": "Local rules define labelling lists.",
+      "remember": "Lists are local."
+    },
+    {
+      "id": "food-018",
+      "topic": "Nutrition",
+      "difficulty": "easy",
+      "q": "Which food group adds the most fibre in a typical meal?",
+      "options": [
+        "Sweets",
+        "Vegetables, fruit, beans and whole grains",
+        "Soft drinks",
+        "Butter"
+      ],
+      "answer": 1,
+      "why": "Plant foods and whole grains supply fibre.",
+      "remember": "Fibre from plants."
+    },
+    {
+      "id": "food-019",
+      "topic": "Nutrition",
+      "difficulty": "easy",
+      "q": "Protein in the diet mainly helps:",
+      "options": [
+        "Replace sleep",
+        "Make water unnecessary",
+        "Build and repair body tissues",
+        "Colour food"
+      ],
+      "answer": 2,
+      "why": "Protein supports growth and repair.",
+      "remember": "Protein builds and repairs."
+    },
+    {
+      "id": "food-020",
+      "topic": "Nutrition",
+      "difficulty": "medium",
+      "q": "Whole grains differ from refined grains because they:",
+      "options": [
+        "Contain no carbohydrate",
+        "Are always gluten-free",
+        "Need no cooking",
+        "Keep more fibre and nutrients"
+      ],
+      "answer": 3,
+      "why": "Milling removes fibre-rich parts in refined grains.",
+      "remember": "Whole keeps fibre."
+    },
+    {
+      "id": "food-021",
+      "topic": "Nutrition",
+      "difficulty": "medium",
+      "q": "Plant iron absorption improves when eaten with:",
+      "options": [
+        "Tea at the same meal for everyone",
+        "Only sugar",
+        "Vitamin C foods",
+        "No other food"
+      ],
+      "answer": 2,
+      "why": "Vitamin C enhances non-heme iron absorption.",
+      "remember": "Iron plus vitamin C."
+    },
+    {
+      "id": "food-022",
+      "topic": "Nutrition",
+      "difficulty": "hard",
+      "q": "Vitamin D helps the body use:",
+      "options": [
+        "Calcium for bones",
+        "Chilli heat",
+        "Fibre for energy",
+        "Salt for flavour"
+      ],
+      "answer": 0,
+      "why": "Vitamin D supports calcium absorption.",
+      "remember": "D helps calcium."
+    },
+    {
+      "id": "food-023",
+      "topic": "Nutrition",
+      "difficulty": "medium",
+      "q": "A good default drink for most people is:",
+      "options": [
+        "Energy drinks",
+        "Sweetened soda",
+        "Milkshakes",
+        "Water"
+      ],
+      "answer": 3,
+      "why": "Water hydrates without added sugar.",
+      "remember": "Water first."
+    },
+    {
+      "id": "food-024",
+      "topic": "Nutrition",
+      "difficulty": "hard",
+      "q": "Why can excess salt be a concern?",
+      "options": [
+        "It removes all vitamins",
+        "It raises blood pressure risk for many people",
+        "It makes food unsafe instantly",
+        "It prevents cooking"
+      ],
+      "answer": 1,
+      "why": "High sodium intake is linked to hypertension.",
+      "remember": "Salt: small amounts."
+    },
+    {
+      "id": "food-025",
+      "topic": "Cooking",
+      "difficulty": "easy",
+      "q": "Steaming vegetables tends to:",
+      "options": [
+        "Keep them bright and just tender if timed well",
+        "Always make them mushy",
+        "Add frying fat",
+        "Remove all nutrients instantly"
+      ],
+      "answer": 0,
+      "why": "Gentle steam preserves texture and colour.",
+      "remember": "Steam gently."
+    },
+    {
+      "id": "food-026",
+      "topic": "Cooking",
+      "difficulty": "easy",
+      "q": "Roasting is known for:",
+      "options": [
+        "Keeping food raw inside always",
+        "Browning surfaces and deepening flavour",
+        "No heat",
+        "Only boiling"
+      ],
+      "answer": 1,
+      "why": "Dry heat browns via Maillard reactions.",
+      "remember": "Roast to brown."
+    },
+    {
+      "id": "food-027",
+      "topic": "Cooking",
+      "difficulty": "medium",
+      "q": "The most reliable way to check meat doneness is:",
+      "options": [
+        "Colour alone",
+        "Guessing by time only",
+        "A food thermometer in the thickest part",
+        "Touching the pan"
+      ],
+      "answer": 2,
+      "why": "Temperature beats appearance.",
+      "remember": "Thermometer tells truth."
+    },
+    {
+      "id": "food-028",
+      "topic": "Cooking",
+      "difficulty": "medium",
+      "q": "Resting roasted meat before slicing helps:",
+      "options": [
+        "It cook backwards",
+        "Bacteria grow safely",
+        "Flavour disappear",
+        "Juices redistribute, keeping slices moist"
+      ],
+      "answer": 3,
+      "why": "Resting improves juiciness.",
+      "remember": "Rest before slicing."
+    },
+    {
+      "id": "food-029",
+      "topic": "Cooking",
+      "difficulty": "hard",
+      "q": "Poultry is generally cooked safely to an internal temperature of about:",
+      "options": [
+        "50°C (122°F)",
+        "60°C (140°F)",
+        "74°C (165°F)",
+        "90°C (194°F) minimum by law everywhere"
+      ],
+      "answer": 2,
+      "why": "74°C/165°F is standard poultry guidance.",
+      "remember": "Poultry to seventy-four."
+    },
+    {
+      "id": "food-030",
+      "topic": "Cooking",
+      "difficulty": "medium",
+      "q": "Oil that is smoking heavily in a pan signals:",
+      "options": [
+        "It is too hot and should be handled carefully",
+        "Perfect flavour",
+        "The food is done",
+        "No risk"
+      ],
+      "answer": 0,
+      "why": "Smoking oil can burn food and is a fire risk.",
+      "remember": "Smoke means too hot."
+    },
+    {
+      "id": "food-031",
+      "topic": "Flavour",
+      "difficulty": "easy",
+      "q": "Lemon juice in a rich dish mainly adds:",
+      "options": [
+        "Sweetness only",
+        "Salt",
+        "Thickness",
+        "Acid that brightens flavour"
+      ],
+      "answer": 3,
+      "why": "Acid balances richness.",
+      "remember": "Acid brightens."
+    },
+    {
+      "id": "food-032",
+      "topic": "Flavour",
+      "difficulty": "easy",
+      "q": "When seasoning, best practice is to:",
+      "options": [
+        "Add all salt at once blindly",
+        "Add salt gradually and taste",
+        "Never taste",
+        "Salt after serving only for everyone"
+      ],
+      "answer": 1,
+      "why": "Gradual seasoning avoids oversalting.",
+      "remember": "Season, taste, adjust."
+    },
+    {
+      "id": "food-033",
+      "topic": "Flavour",
+      "difficulty": "medium",
+      "q": "Umami is the savoury taste found in:",
+      "options": [
+        "Tomatoes, mushrooms and aged cheese",
+        "Plain water",
+        "Sugar alone",
+        "Ice"
+      ],
+      "answer": 0,
+      "why": "Umami is savoury depth.",
+      "remember": "Umami is savoury."
+    },
+    {
+      "id": "food-034",
+      "topic": "Flavour",
+      "difficulty": "medium",
+      "q": "Fresh herbs are often added late because:",
+      "options": [
+        "They are unsafe cooked",
+        "Heat dulls their aroma",
+        "They turn into salt",
+        "They stop cooking"
+      ],
+      "answer": 1,
+      "why": "Late addition keeps freshness.",
+      "remember": "Herbs late, aroma stays."
+    },
+    {
+      "id": "food-035",
+      "topic": "Flavour",
+      "difficulty": "hard",
+      "q": "A dish tastes flat but salty enough. A good next lever is often:",
+      "options": [
+        "More salt automatically",
+        "Sugar in large amounts",
+        "Acid or fresh herbs",
+        "Water to dilute"
+      ],
+      "answer": 2,
+      "why": "Acid and aromatics lift flavour.",
+      "remember": "Flat? Try acid."
+    },
+    {
+      "id": "food-036",
+      "topic": "Flavour",
+      "difficulty": "medium",
+      "q": "Chilli heat is best managed by:",
+      "options": [
+        "Adding maximum first",
+        "Cooling with more chilli",
+        "Serving without warning",
+        "Starting small; heat builds and is hard to remove"
+      ],
+      "answer": 3,
+      "why": "Capsaicin accumulates.",
+      "remember": "Start small with chilli."
+    },
+    {
+      "id": "food-037",
+      "topic": "Shopping and waste",
+      "difficulty": "easy",
+      "q": "'Use by' dates mainly concern:",
+      "options": [
+        "Only colour",
+        "Price",
+        "Safety",
+        "Shelf position"
+      ],
+      "answer": 2,
+      "why": "Use-by is a safety date.",
+      "remember": "Use-by: safety."
+    },
+    {
+      "id": "food-038",
+      "topic": "Shopping and waste",
+      "difficulty": "easy",
+      "q": "'Best before' dates mainly concern:",
+      "options": [
+        "Quality",
+        "Guaranteed danger after",
+        "Allergy safety",
+        "Cooking time"
+      ],
+      "answer": 0,
+      "why": "Food may be safe after best-before if stored well and checked, quality declines.",
+      "remember": "Best-before: quality."
+    },
+    {
+      "id": "food-039",
+      "topic": "Shopping and waste",
+      "difficulty": "medium",
+      "q": "First-in, first-out means:",
+      "options": [
+        "Buy first, think later",
+        "Freeze everything",
+        "Eat dessert first",
+        "Use older stock before newer"
+      ],
+      "answer": 3,
+      "why": "Rotation reduces waste.",
+      "remember": "Oldest used first."
+    },
+    {
+      "id": "food-040",
+      "topic": "Shopping and waste",
+      "difficulty": "medium",
+      "q": "Labelling frozen portions with dates helps you:",
+      "options": [
+        "Make them cook faster",
+        "Use them before quality declines",
+        "Avoid thawing",
+        "Change allergens"
+      ],
+      "answer": 1,
+      "why": "Dates guide rotation.",
+      "remember": "Label and date."
+    },
+    {
+      "id": "food-041",
+      "topic": "Shopping and waste",
+      "difficulty": "hard",
+      "q": "Thawing meat on the counter all day is risky because:",
+      "options": [
+        "Outer parts warm into the danger zone",
+        "It thaws too evenly",
+        "Cold meat cannot cook",
+        "Fridges ban thawing"
+      ],
+      "answer": 0,
+      "why": "Counter thawing allows bacterial growth.",
+      "remember": "Thaw in fridge."
+    },
+    {
+      "id": "food-042",
+      "topic": "Food safety",
+      "difficulty": "medium",
+      "q": "A bulging or badly damaged can should be:",
+      "options": [
+        "Opened and tasted",
+        "Not eaten; discard it",
+        "Heated to fix it",
+        "Fed to guests first"
+      ],
+      "answer": 1,
+      "why": "Damage can signal contamination.",
+      "remember": "Bulging can: bin it."
+    },
+    {
+      "id": "food-043",
+      "topic": "Food safety",
+      "difficulty": "hard",
+      "q": "Why is tasting food to check if it has spoiled a bad test?",
+      "options": [
+        "Spoiled food always tastes sweet",
+        "Tasting kills bacteria",
+        "Harmful microbes or toxins may have no obvious taste",
+        "Only chefs may taste"
+      ],
+      "answer": 2,
+      "why": "Safety cannot be judged by taste.",
+      "remember": "Do not taste-test safety."
+    },
+    {
+      "id": "food-044",
+      "topic": "Nutrition",
+      "difficulty": "easy",
+      "q": "Beans and lentils provide:",
+      "options": [
+        "Only sugar",
+        "No nutrients",
+        "Vitamin D in large amounts",
+        "Protein and fibre"
+      ],
+      "answer": 3,
+      "why": "Legumes are protein- and fibre-rich.",
+      "remember": "Beans: protein plus fibre."
+    },
+    {
+      "id": "food-045",
+      "topic": "Nutrition",
+      "difficulty": "medium",
+      "q": "Oily fish is valued nutritionally for:",
+      "options": [
+        "Fibre",
+        "Vitamin C",
+        "Long-chain omega-3 fats",
+        "Calcium in the flesh only"
+      ],
+      "answer": 2,
+      "why": "Oily fish supplies EPA and DHA.",
+      "remember": "Oily fish, omega-3."
+    },
+    {
+      "id": "food-046",
+      "topic": "Cooking",
+      "difficulty": "hard",
+      "q": "Why pat food dry before searing?",
+      "options": [
+        "Surface moisture steams instead of browning",
+        "Dry food cannot burn",
+        "It removes allergens",
+        "It adds salt"
+      ],
+      "answer": 0,
+      "why": "Browning needs a dry surface.",
+      "remember": "Dry surface browns."
+    },
+    {
+      "id": "food-047",
+      "topic": "Allergies",
+      "difficulty": "medium",
+      "q": "Using the same utensil for allergen and allergen-free food risks:",
+      "options": [
+        "Better flavour",
+        "Faster cooking",
+        "Nothing",
+        "Cross-contact"
+      ],
+      "answer": 3,
+      "why": "Shared utensils transfer allergens.",
+      "remember": "Clean utensils matter."
+    },
+    {
+      "id": "food-048",
+      "topic": "Storage",
+      "difficulty": "hard",
+      "q": "Freezing food:",
+      "options": [
+        "Sterilises food completely",
+        "Pauses bacterial growth but does not reliably kill all bacteria",
+        "Makes spoiled food safe",
+        "Removes allergens"
+      ],
+      "answer": 1,
+      "why": "Freezing is pause, not sterilisation.",
+      "remember": "Freeze pauses, not purifies."
+    },
+    {
+      "id": "food-049",
+      "topic": "Balanced eating",
+      "difficulty": "medium",
+      "q": "A balanced plate often includes:",
+      "options": [
+        "Vegetables, a protein food, and grains or starchy food",
+        "Only protein",
+        "Only sweets",
+        "No vegetables"
+      ],
+      "answer": 0,
+      "why": "Mixing groups covers nutrients.",
+      "remember": "Veg, protein, grains."
+    },
+    {
+      "id": "food-050",
+      "topic": "Balanced eating",
+      "difficulty": "hard",
+      "q": "Why does variety across the week matter nutritionally?",
+      "options": [
+        "Variety removes calories",
+        "Different foods supply different nutrients",
+        "One food contains everything",
+        "It changes allergen lists"
+      ],
+      "answer": 1,
+      "why": "No single food covers all needs.",
+      "remember": "Variety covers gaps."
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "pack": "space",
+  "title": "Space and Astronomy",
+  "exam": "Space and Astronomy — Samra Exam",
+  "disclaimer": "Original practice material for learning. Astronomy and spaceflight facts are summarised in general terms; mission status and counts change, so verify current details against agency sources.",
+  "lessons": [
+    {
+      "title": "The Solar System",
+      "plain": "Our system formed from a collapsing cloud; gravity sorted it into a star, planets and smaller bodies.",
+      "points": [
+        "The Sun holds almost all the system's mass.",
+        "Rocky planets sit close in; gas and ice giants sit farther out.",
+        "Asteroids and comets are leftover building material.",
+        "Orbits are ellipses, not perfect circles.",
+        "Moons, rings and dwarf planets show how varied formation was."
+      ],
+      "example": "Jupiter's gravity shapes the asteroid belt and shields inner planets from some comets.",
+      "remember": "One star, many kinds of world."
+    },
+    {
+      "title": "Stars and galaxies",
+      "plain": "Stars fuse elements in their cores; galaxies are vast collections of stars, gas and dark matter.",
+      "points": [
+        "A star's mass decides its life and death.",
+        "Fusion in cores builds heavier elements over time.",
+        "The Milky Way is a barred spiral galaxy.",
+        "Nebulae are clouds where stars can form.",
+        "Most galaxies are receding as space expands."
+      ],
+      "example": "The iron in blood was forged in ancient stars.",
+      "remember": "We are made of star material."
+    },
+    {
+      "title": "Exploring the Moon and planets",
+      "plain": "Robots go first and far; humans follow where judgement and repair matter most.",
+      "points": [
+        "Orbiters map, landers sample, rovers explore.",
+        "Apollo landed humans on the Moon from 1969.",
+        "Mars rovers study ancient water and habitability.",
+        "Flybys give snapshots; orbiters give seasons of data.",
+        "Sample return lets Earth labs do the deepest analysis."
+      ],
+      "example": "A rover can work for years in radiation that would harm a crew.",
+      "remember": "Robots scout, humans follow."
+    },
+    {
+      "title": "Rockets and orbits",
+      "plain": "A rocket throws mass backward to move forward; an orbit is falling around a world fast enough to keep missing it.",
+      "points": [
+        "Newton's third law drives rocket propulsion.",
+        "Most of a rocket's mass is propellant.",
+        "Higher orbits are slower and wider.",
+        "Changing orbit costs propellant, called delta-v.",
+        "Re-entry turns speed into heat that shields must survive."
+      ],
+      "example": "The space station falls around Earth roughly every hour and a half.",
+      "remember": "Orbit is falling sideways fast."
+    },
+    {
+      "title": "Light, telescopes and spectra",
+      "plain": "Astronomy reads light: its brightness, colour and spectrum reveal distance, motion and composition.",
+      "points": [
+        "Light takes time, so telescopes see the past.",
+        "Spectra are fingerprints of elements.",
+        "Redshift shows objects receding as space expands.",
+        "Space telescopes avoid atmospheric blur.",
+        "Different wavelengths reveal different physics."
+      ],
+      "example": "A spectrum can show a distant star's elements without touching it.",
+      "remember": "Light carries the evidence."
+    },
+    {
+      "title": "Black holes and relativity",
+      "plain": "Gravity curves spacetime; black holes are regions where escape would need more than light speed.",
+      "points": [
+        "Einstein's relativity links gravity, space and time.",
+        "Time passes differently in strong gravity or at high speed.",
+        "An event horizon is the point of no return.",
+        "Accretion discs glow as matter heats while falling in.",
+        "Gravitational waves ripple spacetime from violent events."
+      ],
+      "example": "GPS satellites must correct for relativistic clock effects.",
+      "remember": "Gravity bends space and time."
+    },
+    {
+      "title": "Exoplanets and life",
+      "plain": "Thousands of planets orbit other stars; finding life means reading atmospheres for chemical clues.",
+      "points": [
+        "Transit method watches a star dim as a planet crosses.",
+        "Radial velocity watches a star wobble under a planet's pull.",
+        "The habitable zone is where surface liquid water is possible.",
+        "Biosignatures must rule out non-living explanations.",
+        "Extremophiles on Earth widen where life might persist."
+      ],
+      "example": "A planet's atmosphere can be sampled by starlight filtering through it.",
+      "remember": "Other worlds, chemical clues."
+    },
+    {
+      "title": "Human spaceflight",
+      "plain": "Keeping people alive in space means air, water, radiation protection and a plan for every failure.",
+      "points": [
+        "Life support recycles air and water where possible.",
+        "Microgravity weakens bone and muscle without exercise.",
+        "Radiation is a major risk beyond Earth's magnetic shield.",
+        "Crews train for emergencies they hope never happen.",
+        "International cooperation spreads cost and expertise."
+      ],
+      "example": "Station crews exercise daily to protect bone and muscle.",
+      "remember": "Humans are the fragile payload."
+    }
+  ],
+  "questions": [
+    {
+      "id": "space-001",
+      "topic": "Solar System",
+      "difficulty": "easy",
+      "q": "Which planet is closest to the Sun?",
+      "options": [
+        "Mercury",
+        "Venus",
+        "Mars",
+        "Earth"
+      ],
+      "answer": 0,
+      "why": "Mercury is the innermost planet.",
+      "remember": "Mercury first."
+    },
+    {
+      "id": "space-002",
+      "topic": "Solar System",
+      "difficulty": "easy",
+      "q": "The largest planet in the Solar System is:",
+      "options": [
+        "Saturn",
+        "Jupiter",
+        "Neptune",
+        "Earth"
+      ],
+      "answer": 1,
+      "why": "Jupiter is more massive than all other planets combined.",
+      "remember": "Jupiter is the giant."
+    },
+    {
+      "id": "space-003",
+      "topic": "Solar System",
+      "difficulty": "medium",
+      "q": "Planets orbit the Sun in paths that are:",
+      "options": [
+        "Perfect circles centred on the Sun",
+        "Straight lines",
+        "Ellipses with the Sun at one focus",
+        "Squares"
+      ],
+      "answer": 2,
+      "why": "Kepler's first law describes elliptical orbits.",
+      "remember": "Orbits are ellipses."
+    },
+    {
+      "id": "space-004",
+      "topic": "Solar System",
+      "difficulty": "medium",
+      "q": "The asteroid belt lies mainly between:",
+      "options": [
+        "Earth and Mars",
+        "Jupiter and Saturn",
+        "Mercury and Venus",
+        "Mars and Jupiter"
+      ],
+      "answer": 3,
+      "why": "Most main-belt asteroids orbit there.",
+      "remember": "Belt between Mars and Jupiter."
+    },
+    {
+      "id": "space-005",
+      "topic": "Solar System",
+      "difficulty": "hard",
+      "q": "Why are the outer planets rich in gas and ice while inner ones are rocky?",
+      "options": [
+        "Far from the young Sun it was cold enough for ices to form and gravity to capture gas",
+        "Outer planets formed first from rock",
+        "The Sun pushed all rock inward by wind alone",
+        "Inner planets lost their cores"
+      ],
+      "answer": 0,
+      "why": "Temperature in the early disc sorted materials.",
+      "remember": "Cold outskirts kept the gas."
+    },
+    {
+      "id": "space-006",
+      "topic": "Solar System",
+      "difficulty": "medium",
+      "q": "A comet's tail points:",
+      "options": [
+        "Behind its direction of travel always",
+        "Away from the Sun, pushed by solar wind and radiation",
+        "Toward Earth",
+        "Toward the nearest planet"
+      ],
+      "answer": 1,
+      "why": "Solar wind pushes tail material anti-sunward.",
+      "remember": "Tail points from the Sun."
+    },
+    {
+      "id": "space-007",
+      "topic": "Solar System",
+      "difficulty": "hard",
+      "q": "Pluto is classified as a dwarf planet mainly because it:",
+      "options": [
+        "Has no moons",
+        "Is smaller than Earth's Moon",
+        "Has not cleared its orbital neighbourhood of similar objects",
+        "Orbits backwards"
+      ],
+      "answer": 2,
+      "why": "The 2006 IAU definition uses orbital clearing.",
+      "remember": "Dwarf means not dominant."
+    },
+    {
+      "id": "space-008",
+      "topic": "Stars and galaxies",
+      "difficulty": "easy",
+      "q": "What process powers the Sun?",
+      "options": [
+        "Burning coal",
+        "Nuclear fission of uranium",
+        "Chemical rusting",
+        "Nuclear fusion of hydrogen into helium"
+      ],
+      "answer": 3,
+      "why": "Fusion in the core releases the Sun's energy.",
+      "remember": "Fusion powers stars."
+    },
+    {
+      "id": "space-009",
+      "topic": "Stars and galaxies",
+      "difficulty": "easy",
+      "q": "The Milky Way is best described as:",
+      "options": [
+        "A barred spiral galaxy",
+        "An elliptical galaxy with no disc",
+        "A single star cluster",
+        "A nebula"
+      ],
+      "answer": 0,
+      "why": "Our galaxy has a bar and spiral arms.",
+      "remember": "We live in a barred spiral."
+    },
+    {
+      "id": "space-010",
+      "topic": "Stars and galaxies",
+      "difficulty": "medium",
+      "q": "A light-year is a measure of:",
+      "options": [
+        "Time",
+        "Distance",
+        "Brightness",
+        "Speed"
+      ],
+      "answer": 1,
+      "why": "It is how far light travels in one year.",
+      "remember": "Light-year means distance."
+    },
+    {
+      "id": "space-011",
+      "topic": "Stars and galaxies",
+      "difficulty": "medium",
+      "q": "A star's eventual fate is decided mainly by its:",
+      "options": [
+        "Colour of its planets",
+        "Distance from Earth",
+        "Mass",
+        "Rotation direction"
+      ],
+      "answer": 2,
+      "why": "Mass sets core pressure, lifetime and ending.",
+      "remember": "Mass is destiny."
+    },
+    {
+      "id": "space-012",
+      "topic": "Stars and galaxies",
+      "difficulty": "hard",
+      "q": "Why do massive stars live shorter lives despite having more fuel?",
+      "options": [
+        "They have no hydrogen",
+        "Gravity stops fusion",
+        "They are colder inside",
+        "They burn fuel at a far higher rate to support their cores"
+      ],
+      "answer": 3,
+      "why": "Luminosity rises steeply with mass.",
+      "remember": "Big stars burn fast."
+    },
+    {
+      "id": "space-013",
+      "topic": "Stars and galaxies",
+      "difficulty": "medium",
+      "q": "A nebula is:",
+      "options": [
+        "A cloud of gas and dust in space",
+        "A type of planet",
+        "A black hole's surface",
+        "A comet tail"
+      ],
+      "answer": 0,
+      "why": "Stars can form inside nebulae.",
+      "remember": "Nebula means cloud."
+    },
+    {
+      "id": "space-014",
+      "topic": "Stars and galaxies",
+      "difficulty": "hard",
+      "q": "Elements heavier than iron are mainly forged in:",
+      "options": [
+        "The Sun's surface",
+        "Explosive events such as supernovae and neutron-star mergers",
+        "Earth's oceans",
+        "Comet tails"
+      ],
+      "answer": 1,
+      "why": "Extreme events supply the needed energy and neutrons.",
+      "remember": "Heavy elements need explosions."
+    },
+    {
+      "id": "space-015",
+      "topic": "Exploration",
+      "difficulty": "easy",
+      "q": "The first human Moon landing was in:",
+      "options": [
+        "1959",
+        "1979",
+        "1969",
+        "1989"
+      ],
+      "answer": 2,
+      "why": "Apollo 11 landed in July 1969.",
+      "remember": "1969: first footsteps."
+    },
+    {
+      "id": "space-016",
+      "topic": "Exploration",
+      "difficulty": "easy",
+      "q": "The first person in space was:",
+      "options": [
+        "Neil Armstrong",
+        "Alan Shepard",
+        "Valentina Tereshkova",
+        "Yuri Gagarin"
+      ],
+      "answer": 3,
+      "why": "Gagarin orbited Earth in 1961.",
+      "remember": "Gagarin first in space."
+    },
+    {
+      "id": "space-017",
+      "topic": "Exploration",
+      "difficulty": "medium",
+      "q": "A rover is preferred over a fixed lander when scientists want to:",
+      "options": [
+        "Examine multiple sites and rock types",
+        "Avoid moving parts entirely",
+        "Return samples instantly",
+        "Study only the landing spot"
+      ],
+      "answer": 0,
+      "why": "Mobility multiplies the geology sampled.",
+      "remember": "Rovers roam for variety."
+    },
+    {
+      "id": "space-018",
+      "topic": "Exploration",
+      "difficulty": "medium",
+      "q": "Sample-return missions are valuable because:",
+      "options": [
+        "Samples are heavier than spacecraft",
+        "Earth laboratories can analyse material far more deeply than spacecraft instruments",
+        "They avoid landing",
+        "They need no propulsion"
+      ],
+      "answer": 1,
+      "why": "Returned samples keep yielding results for decades.",
+      "remember": "Bring it home, learn more."
+    },
+    {
+      "id": "space-019",
+      "topic": "Exploration",
+      "difficulty": "hard",
+      "q": "Why do Mars missions launch in windows roughly every two years?",
+      "options": [
+        "Mars disappears between windows",
+        "Rockets work only in certain years",
+        "Earth and Mars align favourably for an efficient transfer only periodically",
+        "The Sun blocks Mars otherwise"
+      ],
+      "answer": 2,
+      "why": "Orbital geometry sets launch windows.",
+      "remember": "Geometry sets the window."
+    },
+    {
+      "id": "space-020",
+      "topic": "Exploration",
+      "difficulty": "medium",
+      "q": "An orbiter's advantage over a flyby is:",
+      "options": [
+        "It never needs fuel",
+        "It can land anywhere",
+        "It returns to Earth automatically",
+        "Repeated observation over time, including seasons and mapping"
+      ],
+      "answer": 3,
+      "why": "Staying allows global, repeated coverage.",
+      "remember": "Orbiters watch over time."
+    },
+    {
+      "id": "space-021",
+      "topic": "Rockets and orbits",
+      "difficulty": "easy",
+      "q": "A rocket moves forward because it:",
+      "options": [
+        "Expels mass backward, and reaction pushes it forward",
+        "Pushes against the air",
+        "Is pulled by the Moon",
+        "Floats on sunlight"
+      ],
+      "answer": 0,
+      "why": "Newton's third law: action and reaction.",
+      "remember": "Throw mass back, move forward."
+    },
+    {
+      "id": "space-022",
+      "topic": "Rockets and orbits",
+      "difficulty": "medium",
+      "q": "An object in orbit is best described as:",
+      "options": [
+        "Beyond gravity entirely",
+        "Constantly falling toward Earth while moving sideways fast enough to miss",
+        "Held up by engines",
+        "Floating because space has no gravity"
+      ],
+      "answer": 1,
+      "why": "Gravity still acts strongly in low orbit.",
+      "remember": "Orbit is falling and missing."
+    },
+    {
+      "id": "space-023",
+      "topic": "Rockets and orbits",
+      "difficulty": "medium",
+      "q": "Most of a launch rocket's starting mass is:",
+      "options": [
+        "Crew",
+        "Payload",
+        "Propellant",
+        "Paint"
+      ],
+      "answer": 2,
+      "why": "The rocket equation makes propellant dominate.",
+      "remember": "Mostly fuel at liftoff."
+    },
+    {
+      "id": "space-024",
+      "topic": "Rockets and orbits",
+      "difficulty": "hard",
+      "q": "Delta-v means:",
+      "options": [
+        "The spacecraft's colour",
+        "Distance to the Moon",
+        "Engine temperature",
+        "The total change in velocity a spacecraft can achieve"
+      ],
+      "answer": 3,
+      "why": "Delta-v is the currency of spaceflight manoeuvres.",
+      "remember": "Delta-v is the budget."
+    },
+    {
+      "id": "space-025",
+      "topic": "Rockets and orbits",
+      "difficulty": "hard",
+      "q": "Re-entry heating happens mainly because:",
+      "options": [
+        "The vehicle compresses and heats air ahead of it at hypersonic speed",
+        "Space is hot",
+        "The Sun melts shields",
+        "Friction with clouds only"
+      ],
+      "answer": 0,
+      "why": "Shock-heated air is the main source.",
+      "remember": "Speed becomes heat."
+    },
+    {
+      "id": "space-026",
+      "topic": "Rockets and orbits",
+      "difficulty": "medium",
+      "q": "Geostationary orbit is useful because a satellite there:",
+      "options": [
+        "Orbits every 90 minutes",
+        "Stays over the same point on the equator",
+        "Needs no power",
+        "Is closest to Earth"
+      ],
+      "answer": 1,
+      "why": "Its period matches Earth's rotation.",
+      "remember": "Same spot, all day."
+    },
+    {
+      "id": "space-027",
+      "topic": "Light and telescopes",
+      "difficulty": "easy",
+      "q": "Looking at a distant galaxy means seeing it:",
+      "options": [
+        "As it is right now",
+        "In the future",
+        "As it was when its light left",
+        "Only in imagination"
+      ],
+      "answer": 2,
+      "why": "Light travel time makes telescopes time machines.",
+      "remember": "Distant means past."
+    },
+    {
+      "id": "space-028",
+      "topic": "Light and telescopes",
+      "difficulty": "medium",
+      "q": "A spectrum of starlight reveals:",
+      "options": [
+        "The star's exact age in years directly",
+        "Its planets' names",
+        "Its surface weather map",
+        "Which elements are present, from their characteristic lines"
+      ],
+      "answer": 3,
+      "why": "Element lines are fingerprints in light.",
+      "remember": "Lines fingerprint elements."
+    },
+    {
+      "id": "space-029",
+      "topic": "Light and telescopes",
+      "difficulty": "medium",
+      "q": "Redshift in distant galaxies indicates:",
+      "options": [
+        "Space expanding, stretching light to longer wavelengths",
+        "Galaxies cooling to red",
+        "Dust turning light red only",
+        "Telescope error"
+      ],
+      "answer": 0,
+      "why": "Expansion stretches wavelengths.",
+      "remember": "Redshift means receding space."
+    },
+    {
+      "id": "space-030",
+      "topic": "Light and telescopes",
+      "difficulty": "hard",
+      "q": "Why put telescopes in space?",
+      "options": [
+        "Space is closer to stars in a useful way",
+        "To escape atmospheric blur and absorption, especially in infrared and ultraviolet",
+        "Ground telescopes cannot collect light",
+        "Astronauts repair them daily"
+      ],
+      "answer": 1,
+      "why": "The atmosphere blocks and distorts much light.",
+      "remember": "Above the blur."
+    },
+    {
+      "id": "space-031",
+      "topic": "Light and telescopes",
+      "difficulty": "medium",
+      "q": "A larger telescope mirror mainly improves:",
+      "options": [
+        "The speed of light",
+        "Weather on Earth",
+        "Light gathering and resolution",
+        "The number of stars"
+      ],
+      "answer": 2,
+      "why": "Bigger apertures collect more photons and finer detail.",
+      "remember": "Bigger mirror, fainter sights."
+    },
+    {
+      "id": "space-032",
+      "topic": "Light and telescopes",
+      "difficulty": "hard",
+      "q": "Parallax measures nearby star distances by:",
+      "options": [
+        "Timing radio echoes",
+        "Measuring star colour",
+        "Counting planets",
+        "Watching apparent shift against background stars as Earth orbits"
+      ],
+      "answer": 3,
+      "why": "The baseline is Earth's orbit diameter.",
+      "remember": "Shift gives distance."
+    },
+    {
+      "id": "space-033",
+      "topic": "Black holes and relativity",
+      "difficulty": "easy",
+      "q": "A black hole's event horizon is:",
+      "options": [
+        "The boundary beyond which nothing, not even light, can escape",
+        "Its solid surface",
+        "A ring of planets",
+        "The edge of the galaxy"
+      ],
+      "answer": 0,
+      "why": "Crossing it means no return.",
+      "remember": "Horizon means no return."
+    },
+    {
+      "id": "space-034",
+      "topic": "Black holes and relativity",
+      "difficulty": "medium",
+      "q": "In Einstein's relativity, gravity is described as:",
+      "options": [
+        "A rope pulling objects",
+        "Curvature of spacetime caused by mass and energy",
+        "Magnetism only",
+        "Air pressure"
+      ],
+      "answer": 1,
+      "why": "Mass curves spacetime; objects follow the curves.",
+      "remember": "Mass curves spacetime."
+    },
+    {
+      "id": "space-035",
+      "topic": "Black holes and relativity",
+      "difficulty": "medium",
+      "q": "Gravitational waves are:",
+      "options": [
+        "Sound waves in space air",
+        "Ocean tides",
+        "Ripples in spacetime from accelerating massive objects",
+        "Radio broadcasts"
+      ],
+      "answer": 2,
+      "why": "Detected from merging black holes and neutron stars.",
+      "remember": "Spacetime can ripple."
+    },
+    {
+      "id": "space-036",
+      "topic": "Black holes and relativity",
+      "difficulty": "hard",
+      "q": "GPS satellites need relativistic corrections because:",
+      "options": [
+        "Satellites are too far for radio",
+        "Earth rotates randomly",
+        "Maps change daily",
+        "Their clocks tick at different rates due to speed and weaker gravity"
+      ],
+      "answer": 3,
+      "why": "Without correction, positions would drift quickly.",
+      "remember": "Clocks in orbit differ."
+    },
+    {
+      "id": "space-037",
+      "topic": "Black holes and relativity",
+      "difficulty": "medium",
+      "q": "An accretion disc glows because infalling matter:",
+      "options": [
+        "Heats up through friction and compression as it spirals in",
+        "Reflects city lights",
+        "Burns like wood",
+        "Is made of mirrors"
+      ],
+      "answer": 0,
+      "why": "Gravitational energy becomes heat and light.",
+      "remember": "Falling matter glows."
+    },
+    {
+      "id": "space-038",
+      "topic": "Black holes and relativity",
+      "difficulty": "hard",
+      "q": "Time dilation means:",
+      "options": [
+        "Time stops for everyone",
+        "Moving clocks, and clocks in stronger gravity, tick slower relative to others",
+        "Clocks break in space",
+        "Days get longer everywhere"
+      ],
+      "answer": 1,
+      "why": "Relativity makes time observer-dependent.",
+      "remember": "Time is not universal."
+    },
+    {
+      "id": "space-039",
+      "topic": "Exoplanets and life",
+      "difficulty": "easy",
+      "q": "An exoplanet is:",
+      "options": [
+        "A moon of Jupiter",
+        "A dwarf planet",
+        "A planet orbiting a star other than the Sun",
+        "An asteroid near Earth"
+      ],
+      "answer": 2,
+      "why": "Exo means outside our system.",
+      "remember": "Exoplanet means other stars."
+    },
+    {
+      "id": "space-040",
+      "topic": "Exoplanets and life",
+      "difficulty": "medium",
+      "q": "The transit method detects exoplanets by:",
+      "options": [
+        "Photographing every planet directly",
+        "Listening for radio signals",
+        "Watching comets",
+        "Measuring a star's slight dimming as a planet crosses it"
+      ],
+      "answer": 3,
+      "why": "Repeated dips reveal size and period.",
+      "remember": "Dimming reveals the planet."
+    },
+    {
+      "id": "space-041",
+      "topic": "Exoplanets and life",
+      "difficulty": "medium",
+      "q": "The habitable zone around a star is where:",
+      "options": [
+        "A rocky planet could keep liquid water on its surface",
+        "Life is guaranteed",
+        "No radiation exists",
+        "Planets cannot form"
+      ],
+      "answer": 0,
+      "why": "It is a possibility zone, not a promise.",
+      "remember": "Zone means possible water."
+    },
+    {
+      "id": "space-042",
+      "topic": "Exoplanets and life",
+      "difficulty": "hard",
+      "q": "A claimed biosignature must first rule out:",
+      "options": [
+        "All telescopes",
+        "Non-living chemistry that could produce the same signal",
+        "The planet's existence",
+        "Gravity"
+      ],
+      "answer": 1,
+      "why": "Extraordinary claims need abiotic checks.",
+      "remember": "Rule out lifeless chemistry."
+    },
+    {
+      "id": "space-043",
+      "topic": "Exoplanets and life",
+      "difficulty": "medium",
+      "q": "Extremophiles matter for astrobiology because they:",
+      "options": [
+        "Live only in laboratories",
+        "Prove aliens exist",
+        "Show life survives in extreme heat, cold, acid and radiation on Earth",
+        "Replace telescopes"
+      ],
+      "answer": 2,
+      "why": "They widen the search space for life.",
+      "remember": "Life is tougher than expected."
+    },
+    {
+      "id": "space-044",
+      "topic": "Exoplanets and life",
+      "difficulty": "hard",
+      "q": "Radial-velocity detection works because a planet:",
+      "options": [
+        "Blocks the star completely",
+        "Emits loud sound",
+        "Changes the star's colour permanently",
+        "Pulls its star in a small wobble, shifting the star's spectral lines"
+      ],
+      "answer": 3,
+      "why": "The wobble's Doppler shift betrays the planet.",
+      "remember": "Wobble reveals the planet."
+    },
+    {
+      "id": "space-045",
+      "topic": "Human spaceflight",
+      "difficulty": "easy",
+      "q": "The International Space Station orbits in:",
+      "options": [
+        "Low Earth orbit",
+        "Geostationary orbit",
+        "Orbit around the Moon",
+        "Deep space beyond Mars"
+      ],
+      "answer": 0,
+      "why": "It circles Earth roughly every hour and a half.",
+      "remember": "Station stays close to Earth."
+    },
+    {
+      "id": "space-046",
+      "topic": "Human spaceflight",
+      "difficulty": "medium",
+      "q": "Astronauts exercise heavily in space mainly to:",
+      "options": [
+        "Pass the time",
+        "Counter bone and muscle loss in microgravity",
+        "Generate electricity",
+        "Warm the station"
+      ],
+      "answer": 1,
+      "why": "Loading the body slows deconditioning.",
+      "remember": "Exercise fights floating decay."
+    },
+    {
+      "id": "space-047",
+      "topic": "Human spaceflight",
+      "difficulty": "medium",
+      "q": "Beyond Earth's magnetic field, a major crew risk is:",
+      "options": [
+        "Ocean storms",
+        "Gravity doubling",
+        "Cosmic and solar radiation",
+        "Loss of radio physics"
+      ],
+      "answer": 2,
+      "why": "Shielding mass is costly but necessary.",
+      "remember": "Radiation is the deep-space risk."
+    },
+    {
+      "id": "space-048",
+      "topic": "Human spaceflight",
+      "difficulty": "hard",
+      "q": "Why is recycling air and water so important on long missions?",
+      "options": [
+        "Recycling is fashionable",
+        "Water cannot be stored",
+        "Crews dislike supplies",
+        "Carrying all consumables from Earth becomes prohibitively massive"
+      ],
+      "answer": 3,
+      "why": "Mass limits force closed-loop life support.",
+      "remember": "Recycle or carry tonnes."
+    },
+    {
+      "id": "space-049",
+      "topic": "Human spaceflight",
+      "difficulty": "medium",
+      "q": "Microgravity on a station happens because:",
+      "options": [
+        "Station and crew are in continuous free fall around Earth",
+        "Gravity is switched off in space",
+        "The station is beyond the Moon",
+        "Engines cancel gravity"
+      ],
+      "answer": 0,
+      "why": "Free fall feels like weightlessness.",
+      "remember": "Falling together feels weightless."
+    },
+    {
+      "id": "space-050",
+      "topic": "Human spaceflight",
+      "difficulty": "hard",
+      "q": "A key reason robotic precursors precede human Mars missions is:",
+      "options": [
+        "Robots are always cheaper in every way",
+        "They test landing, resources and hazards without risking crew",
+        "Humans cannot travel to Mars physically",
+        "Mars has no surface"
+      ],
+      "answer": 1,
+      "why": "Precursors retire risk before crews commit.",
+      "remember": "Robots retire the risk."
+    }
+  ]
+}

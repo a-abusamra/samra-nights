@@ -1,0 +1,864 @@
+{
+  "pack": "padel",
+  "title": "Padel",
+  "exam": "Padel — Samra Exam",
+  "disclaimer": "Original practice material for learning. Rules, equipment guidance and local competition formats can vary; check the current rules of your federation or club, warm up properly, and stop and seek medical advice if you feel pain or unwell.",
+  "lessons": [
+    {
+      "title": "What padel is",
+      "plain": "Padel is a doubles racket sport played in an enclosed court where the walls are part of the game.",
+      "points": [
+        "Usually played as doubles: two against two.",
+        "The court is smaller than a tennis court and enclosed by walls and fencing.",
+        "The ball may bounce off the walls and stay in play.",
+        "Serving is underarm, unlike tennis.",
+        "Patience and placement usually beat raw power."
+      ],
+      "example": "A ball rebounds off the back glass and a player lets it pass, then plays it after the bounce.",
+      "remember": "Walls are teammates, not boundaries."
+    },
+    {
+      "title": "Court and walls",
+      "plain": "The back and side walls keep rallies alive, but the ball must bounce on the floor first before hitting a wall on your side.",
+      "points": [
+        "A shot that hits the opponent's wall before bouncing on their floor is out.",
+        "After bouncing on the floor, the ball may hit one or more walls.",
+        "The net divides the court; service boxes are marked on each side.",
+        "Fencing above the walls can produce unpredictable rebounds.",
+        "Positioning for the rebound matters as much as the swing."
+      ],
+      "example": "Your lob bounces in court, hits the back glass, and comes back toward you to play.",
+      "remember": "Floor first, then wall."
+    },
+    {
+      "title": "Serve and scoring",
+      "plain": "Padel uses tennis-style scoring with an underarm serve into the diagonal service box.",
+      "points": [
+        "Serve underarm, bouncing the ball before striking it.",
+        "The serve must land in the diagonal service box.",
+        "A serve touching the net and landing in is usually replayed as a let.",
+        "Scoring follows 15, 30, 40, game, with sets and tiebreaks in many formats.",
+        "Some competitions use a deciding point at deuce instead of advantage."
+      ],
+      "example": "At 40-30, the server bounces the ball and serves diagonally to try to close the game.",
+      "remember": "Underarm serve, tennis score."
+    },
+    {
+      "title": "Grip and basic strokes",
+      "plain": "A continental-style grip and short swings suit padel because reactions near the net are fast.",
+      "points": [
+        "Hold the racket as if shaking hands for a versatile grip.",
+        "Keep swings compact, especially at the net.",
+        "Use the wrist strap so the racket cannot fly loose.",
+        "Volleys are blocked or punched, not swung like groundstrokes.",
+        "A ready position with racket up helps on defence and attack."
+      ],
+      "example": "At the net you block a fast ball with almost no backswing and it drops short.",
+      "remember": "Short swing, racket up."
+    },
+    {
+      "title": "Defence from the back",
+      "plain": "Good defence buys time: use the walls, lift lobs, and avoid giving easy volleys.",
+      "points": [
+        "Let balls pass to the back glass when that gives a better angle.",
+        "A high, deep lob pushes opponents away from the net.",
+        "Low, soft shots are harder to attack than floating ones.",
+        "Defend as a pair, moving together side to side.",
+        "The goal of defence is to reset, not to win instantly."
+      ],
+      "example": "Pinned back, you lob deep over the net pair and both of you step forward.",
+      "remember": "Defence resets; the lob buys ground."
+    },
+    {
+      "title": "Attacking at the net",
+      "plain": "The net position is where points are finished, with volleys, bandeja and smash choices.",
+      "points": [
+        "Take the net together after a good lob or approach.",
+        "The bandeja is a controlled overhead that keeps net position.",
+        "A full smash suits a short, high ball you can hit down or out of court.",
+        "Hitting into the fence or side glass can make returns awkward.",
+        "Do not both chase the same ball; call early."
+      ],
+      "example": "A weak lob sits up, so you bandeja it deep and stay at the net.",
+      "remember": "Own the net, choose the overhead."
+    },
+    {
+      "title": "Tactics and teamwork",
+      "plain": "Padel rewards pairs who move as one unit and target space, not just the ball.",
+      "points": [
+        "Move up and back together with your partner.",
+        "Aim at feet, middle gaps and the weaker side under pressure.",
+        "Change pace: slow balls can disrupt powerful hitters.",
+        "The middle ball needs a clear call to avoid collisions.",
+        "Build the point before trying the winner."
+      ],
+      "example": "You play soft into the middle, the opponents hesitate, and your partner volleys the reply.",
+      "remember": "Move together, play the gaps."
+    },
+    {
+      "title": "Equipment and safety",
+      "plain": "The right shoes, racket weight and warm-up protect joints and improve control.",
+      "points": [
+        "Court shoes with grip suited to the surface reduce slipping.",
+        "Heavier rackets add power but can strain the arm.",
+        "New balls are livelier; worn balls bounce less and change rallies.",
+        "Warm up shoulders, wrists, calves and hips before full pace.",
+        "Hydrate and rest in heat; dizziness means stop."
+      ],
+      "example": "Before playing you warm up, check your wrist strap, and confirm shoes grip the court.",
+      "remember": "Prepare the body, check the gear."
+    }
+  ],
+  "questions": [
+    {
+      "id": "padel-001",
+      "topic": "Basics",
+      "difficulty": "easy",
+      "q": "How many players are on court in standard padel?",
+      "options": [
+        "Four, in two pairs",
+        "Two",
+        "Six",
+        "Eight"
+      ],
+      "answer": 0,
+      "why": "Padel is normally doubles.",
+      "remember": "Two pairs."
+    },
+    {
+      "id": "padel-002",
+      "topic": "Basics",
+      "difficulty": "easy",
+      "q": "What makes padel different from tennis most obviously?",
+      "options": [
+        "There is no net",
+        "Walls are in play",
+        "Scoring uses goals",
+        "Players may catch the ball"
+      ],
+      "answer": 1,
+      "why": "Rebounds off walls can be played.",
+      "remember": "Walls play."
+    },
+    {
+      "id": "padel-003",
+      "topic": "Basics",
+      "difficulty": "medium",
+      "q": "A ball bounces on your floor, hits the back glass, then you hit it. Is that allowed?",
+      "options": [
+        "No, glass ends the point",
+        "Only on serve",
+        "Yes, if it has not bounced twice",
+        "Only if it hits the fence too"
+      ],
+      "answer": 2,
+      "why": "After one floor bounce, wall rebounds remain live.",
+      "remember": "One bounce, then glass is fine."
+    },
+    {
+      "id": "padel-004",
+      "topic": "Basics",
+      "difficulty": "medium",
+      "q": "Your shot hits the opponent's back glass before bouncing on their floor. Result?",
+      "options": [
+        "Play continues",
+        "Replay the point",
+        "You win the point",
+        "You lose the point"
+      ],
+      "answer": 3,
+      "why": "The ball must bounce in court before the wall.",
+      "remember": "Floor before wall."
+    },
+    {
+      "id": "padel-005",
+      "topic": "Basics",
+      "difficulty": "hard",
+      "q": "A ball bounces once, hits side glass then back glass, and you play it before a second bounce. Legal?",
+      "options": [
+        "No, only one wall is allowed",
+        "Only in a tiebreak",
+        "Yes",
+        "Only if your partner calls it"
+      ],
+      "answer": 2,
+      "why": "Multiple wall rebounds after the bounce are allowed.",
+      "remember": "Walls can combine."
+    },
+    {
+      "id": "padel-006",
+      "topic": "Court",
+      "difficulty": "easy",
+      "q": "What divides a padel court?",
+      "options": [
+        "A net",
+        "A low wall",
+        "A painted river",
+        "Nothing"
+      ],
+      "answer": 0,
+      "why": "The net separates the two sides.",
+      "remember": "Net in the middle."
+    },
+    {
+      "id": "padel-007",
+      "topic": "Court",
+      "difficulty": "easy",
+      "q": "Compared with a tennis court, a padel court is generally:",
+      "options": [
+        "Larger and open",
+        "Circular",
+        "Without service boxes",
+        "Smaller and enclosed"
+      ],
+      "answer": 3,
+      "why": "Padel courts are compact and walled.",
+      "remember": "Small and enclosed."
+    },
+    {
+      "id": "padel-008",
+      "topic": "Court",
+      "difficulty": "medium",
+      "q": "Why can fencing rebounds be tricky?",
+      "options": [
+        "They always stop the ball",
+        "They are less predictable than glass",
+        "They speed the ball up legally",
+        "They count as two bounces"
+      ],
+      "answer": 1,
+      "why": "Mesh can deflect balls at odd angles.",
+      "remember": "Fence equals surprise."
+    },
+    {
+      "id": "padel-009",
+      "topic": "Court",
+      "difficulty": "medium",
+      "q": "Where should a serve land?",
+      "options": [
+        "In the diagonal service box",
+        "Anywhere beyond the net",
+        "On the back glass",
+        "In the same-side box"
+      ],
+      "answer": 0,
+      "why": "Serves go diagonally into the service box.",
+      "remember": "Diagonal box."
+    },
+    {
+      "id": "padel-010",
+      "topic": "Court",
+      "difficulty": "hard",
+      "q": "A rally ball hits the net cord and drops into the opponent's court. Usually:",
+      "options": [
+        "Automatic replay",
+        "Play continues",
+        "Server loses",
+        "Receiver wins instantly"
+      ],
+      "answer": 1,
+      "why": "Net cords in rallies are normally live if the ball lands in.",
+      "remember": "Rally cord: play on."
+    },
+    {
+      "id": "padel-011",
+      "topic": "Serve and scoring",
+      "difficulty": "easy",
+      "q": "How is the padel serve struck?",
+      "options": [
+        "Overarm like tennis",
+        "With a throw",
+        "Underarm after a bounce",
+        "From a volley"
+      ],
+      "answer": 2,
+      "why": "The serve is underarm.",
+      "remember": "Underarm serve."
+    },
+    {
+      "id": "padel-012",
+      "topic": "Serve and scoring",
+      "difficulty": "easy",
+      "q": "Which is a normal padel game score sequence?",
+      "options": [
+        "1, 2, 3, goal",
+        "10, 20, 30, set",
+        "Love, ace, match",
+        "15, 30, 40, game"
+      ],
+      "answer": 3,
+      "why": "Padel borrows tennis scoring.",
+      "remember": "15-30-40."
+    },
+    {
+      "id": "padel-013",
+      "topic": "Serve and scoring",
+      "difficulty": "medium",
+      "q": "At deuce in a format with advantage scoring, winning the next point gives:",
+      "options": [
+        "The set",
+        "A tiebreak",
+        "Advantage",
+        "Two points"
+      ],
+      "answer": 2,
+      "why": "Advantage must be converted by the following point.",
+      "remember": "Deuce, advantage, game."
+    },
+    {
+      "id": "padel-014",
+      "topic": "Serve and scoring",
+      "difficulty": "medium",
+      "q": "A serve clips the net and lands in the correct box. Usually this is:",
+      "options": [
+        "A let, replayed",
+        "An ace",
+        "A fault",
+        "A point to receiver"
+      ],
+      "answer": 0,
+      "why": "Net-touch serves landing in are lets.",
+      "remember": "Serve let: replay."
+    },
+    {
+      "id": "padel-015",
+      "topic": "Serve and scoring",
+      "difficulty": "hard",
+      "q": "In a golden-point format, deuce is settled by:",
+      "options": [
+        "Three more games",
+        "A coin toss",
+        "Serving underarm twice",
+        "One deciding point"
+      ],
+      "answer": 3,
+      "why": "The next point wins the game.",
+      "remember": "Golden point decides."
+    },
+    {
+      "id": "padel-016",
+      "topic": "Serve and scoring",
+      "difficulty": "medium",
+      "q": "How many serves does a player normally get per point?",
+      "options": [
+        "One attempt",
+        "Two attempts",
+        "Three attempts",
+        "Unlimited"
+      ],
+      "answer": 1,
+      "why": "A fault allows a second serve.",
+      "remember": "Two chances."
+    },
+    {
+      "id": "padel-017",
+      "topic": "Technique",
+      "difficulty": "easy",
+      "q": "Why wear the wrist strap?",
+      "options": [
+        "To stop the racket flying loose",
+        "To add spin",
+        "To measure grip size",
+        "To replace the grip"
+      ],
+      "answer": 0,
+      "why": "The strap is a safety requirement in play.",
+      "remember": "Strap for safety."
+    },
+    {
+      "id": "padel-018",
+      "topic": "Technique",
+      "difficulty": "easy",
+      "q": "At the net, volleys are best played with:",
+      "options": [
+        "A huge backswing",
+        "A short, compact motion",
+        "Closed eyes",
+        "A jump every time"
+      ],
+      "answer": 1,
+      "why": "Fast exchanges need compact blocks.",
+      "remember": "Block, do not swing big."
+    },
+    {
+      "id": "padel-019",
+      "topic": "Technique",
+      "difficulty": "medium",
+      "q": "A versatile grip for volleys and overheads is commonly:",
+      "options": [
+        "A two-handed baseball grip",
+        "Holding the racket head",
+        "Continental-style",
+        "Fingertips only"
+      ],
+      "answer": 2,
+      "why": "Continental grip suits most padel shots.",
+      "remember": "Shake-hands grip."
+    },
+    {
+      "id": "padel-020",
+      "topic": "Technique",
+      "difficulty": "medium",
+      "q": "Ready position means:",
+      "options": [
+        "Racket down by your ankle",
+        "Standing sideways always",
+        "Leaning on the glass",
+        "Racket up, knees soft, watching the ball"
+      ],
+      "answer": 3,
+      "why": "A ready stance speeds reactions.",
+      "remember": "Racket up, knees soft."
+    },
+    {
+      "id": "padel-021",
+      "topic": "Technique",
+      "difficulty": "hard",
+      "q": "Why can a very heavy racket be a poor choice for a beginner?",
+      "options": [
+        "It is illegal everywhere",
+        "It makes balls bounce twice",
+        "It can strain the arm and slow reactions",
+        "It removes the need for footwork"
+      ],
+      "answer": 2,
+      "why": "Weight adds load and reduces manoeuvrability.",
+      "remember": "Heavy is not free power."
+    },
+    {
+      "id": "padel-022",
+      "topic": "Technique",
+      "difficulty": "medium",
+      "q": "To hit a low ball cleanly, you should mainly:",
+      "options": [
+        "Bend your knees and get low",
+        "Only bend from the waist",
+        "Jump",
+        "Hit it behind your back"
+      ],
+      "answer": 0,
+      "why": "Legs lower the body while keeping balance.",
+      "remember": "Bend knees, not just back."
+    },
+    {
+      "id": "padel-023",
+      "topic": "Defence",
+      "difficulty": "easy",
+      "q": "A deep lob is mainly used to:",
+      "options": [
+        "End every rally",
+        "Hit the fence",
+        "Avoid scoring",
+        "Push opponents back from the net"
+      ],
+      "answer": 3,
+      "why": "Lobs regain court position.",
+      "remember": "Lob to move them back."
+    },
+    {
+      "id": "padel-024",
+      "topic": "Defence",
+      "difficulty": "easy",
+      "q": "When a ball is heading for the back glass, often the smart play is to:",
+      "options": [
+        "Always volley it early",
+        "Let it rebound and play it after",
+        "Catch it",
+        "Duck and concede"
+      ],
+      "answer": 1,
+      "why": "Using the glass gives time and angle.",
+      "remember": "Let the glass help."
+    },
+    {
+      "id": "padel-025",
+      "topic": "Defence",
+      "difficulty": "medium",
+      "q": "Which defensive shot is hardest to attack?",
+      "options": [
+        "Low and soft at the opponents' feet",
+        "High and floating to the net player",
+        "Straight at their racket",
+        "Slow into the middle of their swing"
+      ],
+      "answer": 0,
+      "why": "Low balls force opponents to hit up.",
+      "remember": "Make them hit up."
+    },
+    {
+      "id": "padel-026",
+      "topic": "Defence",
+      "difficulty": "medium",
+      "q": "Good pair defence means partners:",
+      "options": [
+        "Stand in opposite corners always",
+        "Move together and cover gaps",
+        "Both chase every ball",
+        "Never communicate"
+      ],
+      "answer": 1,
+      "why": "Unit movement keeps the court covered.",
+      "remember": "Move as one."
+    },
+    {
+      "id": "padel-027",
+      "topic": "Defence",
+      "difficulty": "hard",
+      "q": "You are stretched wide and off balance. Best percentage choice?",
+      "options": [
+        "Try a low-percentage winner down the line",
+        "Smash from the back glass",
+        "Lift a high lob to reset",
+        "Hit into the net cord deliberately"
+      ],
+      "answer": 2,
+      "why": "Resetting keeps the rally alive.",
+      "remember": "Reset when stretched."
+    },
+    {
+      "id": "padel-028",
+      "topic": "Defence",
+      "difficulty": "hard",
+      "q": "Why avoid lobbing short against strong net players?",
+      "options": [
+        "Lobs are banned",
+        "The ball becomes heavier",
+        "It gives your partner a point",
+        "They can smash or bandeja with control"
+      ],
+      "answer": 3,
+      "why": "Short lobs invite attacking overheads.",
+      "remember": "Deep lob or no lob."
+    },
+    {
+      "id": "padel-029",
+      "topic": "Attack",
+      "difficulty": "easy",
+      "q": "The best court position to finish points is usually:",
+      "options": [
+        "Behind the back glass",
+        "Outside the court",
+        "At the net",
+        "On the service line facing away"
+      ],
+      "answer": 2,
+      "why": "Net position allows volleys and angles.",
+      "remember": "Finish at net."
+    },
+    {
+      "id": "padel-030",
+      "topic": "Attack",
+      "difficulty": "easy",
+      "q": "The bandeja is best described as:",
+      "options": [
+        "A controlled overhead to keep net position",
+        "A serve",
+        "A defensive lob",
+        "A trick shot off the fence"
+      ],
+      "answer": 0,
+      "why": "Bandeja prioritises control and position.",
+      "remember": "Bandeja keeps the net."
+    },
+    {
+      "id": "padel-031",
+      "topic": "Attack",
+      "difficulty": "medium",
+      "q": "A full smash is most suitable when the ball is:",
+      "options": [
+        "Low at your feet",
+        "Behind the back glass",
+        "Rolling on the floor",
+        "Short and high enough to hit down"
+      ],
+      "answer": 3,
+      "why": "Smashes need height and proximity.",
+      "remember": "Short and high: smash."
+    },
+    {
+      "id": "padel-032",
+      "topic": "Attack",
+      "difficulty": "medium",
+      "q": "Volleying at opponents' feet works because:",
+      "options": [
+        "Feet are out of bounds",
+        "They must lift the ball defensively",
+        "It counts double",
+        "They cannot move"
+      ],
+      "answer": 1,
+      "why": "Low volleys force weak replies.",
+      "remember": "At the feet, force the lift."
+    },
+    {
+      "id": "padel-033",
+      "topic": "Attack",
+      "difficulty": "hard",
+      "q": "After your bandeja, your pair should generally:",
+      "options": [
+        "Recover forward to the net together",
+        "Retreat to the glass",
+        "Split to opposite corners",
+        "Stop watching"
+      ],
+      "answer": 0,
+      "why": "Bandeja is designed to retain net position.",
+      "remember": "Bandeja, then reclaim net."
+    },
+    {
+      "id": "padel-034",
+      "topic": "Attack",
+      "difficulty": "hard",
+      "q": "Hitting an overhead into the side fence area can help because:",
+      "options": [
+        "Fence shots score two",
+        "The rebound can be awkward to return",
+        "Opponents must catch it",
+        "It ends the set"
+      ],
+      "answer": 1,
+      "why": "Unpredictable rebounds trouble defenders.",
+      "remember": "Fence rebound troubles."
+    },
+    {
+      "id": "padel-035",
+      "topic": "Tactics",
+      "difficulty": "easy",
+      "q": "Calling 'mine' helps to:",
+      "options": [
+        "Change the score",
+        "Make the ball slower",
+        "Avoid both partners chasing one ball",
+        "Replace footwork"
+      ],
+      "answer": 2,
+      "why": "Clear calls prevent collisions and hesitation.",
+      "remember": "Call early."
+    },
+    {
+      "id": "padel-036",
+      "topic": "Tactics",
+      "difficulty": "easy",
+      "q": "Aiming into the middle gap can:",
+      "options": [
+        "Guarantee a point",
+        "Break the rules",
+        "Remove the net",
+        "Create confusion between opponents"
+      ],
+      "answer": 3,
+      "why": "Middle balls test communication.",
+      "remember": "Middle tests teamwork."
+    },
+    {
+      "id": "padel-037",
+      "topic": "Tactics",
+      "difficulty": "medium",
+      "q": "Changing pace with soft shots can:",
+      "options": [
+        "Make scoring faster",
+        "Turn balls into lets",
+        "Disrupt powerful hitters' timing",
+        "Replace positioning"
+      ],
+      "answer": 2,
+      "why": "Variety breaks rhythm.",
+      "remember": "Slow can unsettle."
+    },
+    {
+      "id": "padel-038",
+      "topic": "Tactics",
+      "difficulty": "medium",
+      "q": "Building a point means:",
+      "options": [
+        "Using several shots to create an opening",
+        "Hitting every ball as hard as possible",
+        "Only lobbing",
+        "Waiting for a let"
+      ],
+      "answer": 0,
+      "why": "Openings are constructed, not forced.",
+      "remember": "Build, then finish."
+    },
+    {
+      "id": "padel-039",
+      "topic": "Tactics",
+      "difficulty": "hard",
+      "q": "Opponents dominate the net. Your pair's best first adjustment?",
+      "options": [
+        "Volley from behind the glass",
+        "Serve overarm",
+        "Stand both on one side",
+        "Lob deeper and more often"
+      ],
+      "answer": 3,
+      "why": "Deep lobs move net players back.",
+      "remember": "Lob them off the net."
+    },
+    {
+      "id": "padel-040",
+      "topic": "Tactics",
+      "difficulty": "hard",
+      "q": "Your partner is pulled wide. You should usually:",
+      "options": [
+        "Stay frozen",
+        "Shift to cover the exposed middle",
+        "Run off court",
+        "Chase the same ball"
+      ],
+      "answer": 1,
+      "why": "Covering space protects the pair.",
+      "remember": "Partner wide, cover middle."
+    },
+    {
+      "id": "padel-041",
+      "topic": "Equipment and safety",
+      "difficulty": "easy",
+      "q": "Before full-pace play you should:",
+      "options": [
+        "Warm up muscles and joints",
+        "Only stretch one finger",
+        "Skip water",
+        "Play in bare feet"
+      ],
+      "answer": 0,
+      "why": "Warm-ups prepare the body for load.",
+      "remember": "Warm up first."
+    },
+    {
+      "id": "padel-042",
+      "topic": "Equipment and safety",
+      "difficulty": "easy",
+      "q": "Court shoes mainly help by:",
+      "options": [
+        "Adding height for smashes",
+        "Providing grip suited to the surface",
+        "Making serves legal",
+        "Changing ball bounce"
+      ],
+      "answer": 1,
+      "why": "Grip reduces slipping.",
+      "remember": "Grip prevents slips."
+    },
+    {
+      "id": "padel-043",
+      "topic": "Equipment and safety",
+      "difficulty": "medium",
+      "q": "Worn, soft balls tend to:",
+      "options": [
+        "Bounce higher forever",
+        "Become illegal to touch",
+        "Bounce less and slow rallies",
+        "Fly through glass"
+      ],
+      "answer": 2,
+      "why": "Pressure loss reduces bounce.",
+      "remember": "Old balls, lower bounce."
+    },
+    {
+      "id": "padel-044",
+      "topic": "Equipment and safety",
+      "difficulty": "medium",
+      "q": "In hot conditions, dizziness during play means you should:",
+      "options": [
+        "Play faster",
+        "Ignore it",
+        "Remove the wrist strap",
+        "Stop, rest, hydrate and seek help if needed"
+      ],
+      "answer": 3,
+      "why": "Dizziness is a warning sign.",
+      "remember": "Dizzy means stop."
+    },
+    {
+      "id": "padel-045",
+      "topic": "Equipment and safety",
+      "difficulty": "hard",
+      "q": "Sharp shoulder pain on overheads is a signal to:",
+      "options": [
+        "Add a heavier racket",
+        "Smash harder",
+        "Stop overheads and get assessed if it persists",
+        "Skip warm-ups"
+      ],
+      "answer": 2,
+      "why": "Pain is information, not a challenge.",
+      "remember": "Pain means pause."
+    },
+    {
+      "id": "padel-046",
+      "topic": "Etiquette",
+      "difficulty": "easy",
+      "q": "If unsure whether a ball was in, good etiquette is to:",
+      "options": [
+        "Give the benefit or replay by agreement",
+        "Claim the point loudly",
+        "Hide the ball",
+        "Change the score later"
+      ],
+      "answer": 0,
+      "why": "Fair play keeps matches friendly.",
+      "remember": "Benefit of the doubt."
+    },
+    {
+      "id": "padel-047",
+      "topic": "Etiquette",
+      "difficulty": "medium",
+      "q": "A ball from another court rolls into yours mid-rally. Safest action:",
+      "options": [
+        "Kick it at opponents",
+        "Ignore it underfoot",
+        "Use it as a second ball",
+        "Stop play and replay the point"
+      ],
+      "answer": 3,
+      "why": "Stray balls are a trip hazard.",
+      "remember": "Stray ball: stop."
+    },
+    {
+      "id": "padel-048",
+      "topic": "Etiquette",
+      "difficulty": "medium",
+      "q": "Between points, partners help most by:",
+      "options": [
+        "Blaming each other",
+        "Briefly agreeing the next plan",
+        "Silent treatment",
+        "Arguing with opponents"
+      ],
+      "answer": 1,
+      "why": "Short plans reset focus.",
+      "remember": "Plan the next point."
+    },
+    {
+      "id": "padel-049",
+      "topic": "Etiquette",
+      "difficulty": "hard",
+      "q": "Your shot may have touched you before crossing. Honest play means:",
+      "options": [
+        "Concede the point",
+        "Say nothing",
+        "Ask for two points",
+        "Blame the glass"
+      ],
+      "answer": 0,
+      "why": "Self-called faults protect integrity.",
+      "remember": "Call it on yourself."
+    },
+    {
+      "id": "padel-050",
+      "topic": "Basics",
+      "difficulty": "hard",
+      "q": "Why does patience beat power for many padel pairs?",
+      "options": [
+        "Power is banned",
+        "Walls return hard shots, so errors decide rallies",
+        "Points end after one shot",
+        "Nets are higher than tennis"
+      ],
+      "answer": 1,
+      "why": "Defence via walls punishes impatience.",
+      "remember": "Patience outlasts power."
+    }
+  ]
+}

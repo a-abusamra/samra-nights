@@ -1,0 +1,864 @@
+{
+  "pack": "workout",
+  "title": "Workout and Training Foundations",
+  "exam": "Workout and Training Foundations — Samra Exam",
+  "disclaimer": "Original practice material for learning. This is general education, not medical advice. Needs vary with health conditions, medicines, pregnancy, age and allergies; seek a qualified clinician or registered dietitian for personal guidance, and urgent care for concerning symptoms.",
+  "lessons": [
+    {
+      "title": "Training principles",
+      "plain": "Fitness improves when you challenge the body a little more than it is used to, then recover.",
+      "points": [
+        "Specificity: train the quality you want to improve.",
+        "Progressive overload: gradually increase load, reps, time or difficulty.",
+        "Recovery is where adaptation happens.",
+        "Consistency beats occasional heroic sessions.",
+        "Pain that is sharp, worsening or alters movement is a stop signal."
+      ],
+      "example": "Adding one repetition per week to a push-up set is progressive overload.",
+      "remember": "Challenge, recover, repeat."
+    },
+    {
+      "title": "Strength training",
+      "plain": "Resistance training builds muscle, bone strength and everyday capacity.",
+      "points": [
+        "Use major movement patterns: squat, hinge, push, pull and carry.",
+        "Technique comes before heavier load.",
+        "Train each major muscle group regularly across the week.",
+        "Leave some repetitions in reserve while learning.",
+        "Rest long enough between hard sets to perform well."
+      ],
+      "example": "A beginner might do goblet squats, rows, push-ups and carries twice weekly.",
+      "remember": "Move well, then load gradually."
+    },
+    {
+      "title": "Cardio and conditioning",
+      "plain": "Aerobic training improves heart, lung and endurance capacity.",
+      "points": [
+        "Moderate effort lets you speak in short sentences.",
+        "Vigorous effort makes full sentences difficult.",
+        "Build duration gradually, especially for running.",
+        "Low-impact options include cycling, swimming and brisk walking.",
+        "Intervals are potent and need recovery."
+      ],
+      "example": "Brisk walking uphill can be moderate-to-vigorous without running impact.",
+      "remember": "Talk test sets the zone."
+    },
+    {
+      "title": "Mobility and flexibility",
+      "plain": "Mobility is usable range of motion with control, not just stretching.",
+      "points": [
+        "Move joints through comfortable ranges regularly.",
+        "Strength at end range helps control new mobility.",
+        "Warm tissues tolerate stretching better than cold tissues.",
+        "Brief daily practice often beats rare long sessions.",
+        "Forcing painful range can irritate joints."
+      ],
+      "example": "Ankle rocks and deep-squat holds can improve squat comfort over time.",
+      "remember": "Range you can control."
+    },
+    {
+      "title": "Programming and recovery",
+      "plain": "A good programme balances stress, rest, sleep and life demands.",
+      "points": [
+        "Hard days should be followed by easier days or rest.",
+        "Sleep and adequate food support adaptation.",
+        "Deloads reduce fatigue when performance stalls.",
+        "Soreness alone does not prove a workout worked.",
+        "Illness, fever or chest symptoms mean stop and seek advice."
+      ],
+      "example": "Three strength days with walking between them can work well for many beginners.",
+      "remember": "Stress plus rest equals progress."
+    },
+    {
+      "title": "Technique and safety",
+      "plain": "Safe technique protects joints and makes training repeatable.",
+      "points": [
+        "Brace the trunk for heavy lifts.",
+        "Keep loads close to the body when lifting from the floor.",
+        "Use spotters or safety arms for risky barbell lifts.",
+        "Warm up with lighter versions of the movement.",
+        "Stop for chest pain, faintness or severe breathlessness and seek urgent help."
+      ],
+      "example": "Practising a hip hinge with a dowel teaches a deadlift pattern safely.",
+      "remember": "Technique is the first weight."
+    },
+    {
+      "title": "Warm-up and cool-down",
+      "plain": "A warm-up prepares tissues and skill; a cool-down eases the transition back to rest.",
+      "points": [
+        "Raise temperature with easy general movement.",
+        "Mobilise the joints you will use.",
+        "Rehearse the session's movements lightly.",
+        "Increase intensity gradually.",
+        "Finish with easy movement and breathing if it helps you feel settled."
+      ],
+      "example": "Five minutes of cycling, leg swings and bodyweight squats precede squats.",
+      "remember": "Warm, mobilise, rehearse."
+    },
+    {
+      "title": "Tracking and adherence",
+      "plain": "What gets tracked can be adjusted; what is enjoyable gets repeated.",
+      "points": [
+        "Log exercises, loads, reps and effort.",
+        "Track performance trends, not single days.",
+        "Set process goals you control, such as sessions per week.",
+        "Plan sessions around your real schedule.",
+        "Review and adjust every few weeks."
+      ],
+      "example": "Recording 'push-ups 3x8, effort 7/10' makes next week's target clear.",
+      "remember": "Log it, then nudge it."
+    }
+  ],
+  "questions": [
+    {
+      "id": "workout-001",
+      "topic": "Principles",
+      "difficulty": "easy",
+      "q": "Progressive overload means:",
+      "options": [
+        "Doing the hardest workout daily",
+        "Gradually increasing training demand over time",
+        "Changing exercises every session",
+        "Training only when sore"
+      ],
+      "answer": 1,
+      "why": "Gradual increases drive adaptation while managing risk.",
+      "remember": "A little more, over time."
+    },
+    {
+      "id": "workout-002",
+      "topic": "Principles",
+      "difficulty": "easy",
+      "q": "Specificity means:",
+      "options": [
+        "All exercise improves everything equally",
+        "Stretching builds maximal strength",
+        "Walking replaces all training",
+        "You improve most at what you practise"
+      ],
+      "answer": 3,
+      "why": "Adaptations match the stimulus.",
+      "remember": "Train the target quality."
+    },
+    {
+      "id": "workout-003",
+      "topic": "Principles",
+      "difficulty": "medium",
+      "q": "Adaptation mainly happens:",
+      "options": [
+        "Only while lifting",
+        "During recovery after training",
+        "During the warm-up alone",
+        "When you skip sleep"
+      ],
+      "answer": 1,
+      "why": "Training is the stimulus; recovery builds capacity.",
+      "remember": "Rest builds the result."
+    },
+    {
+      "id": "workout-004",
+      "topic": "Principles",
+      "difficulty": "medium",
+      "q": "Which is the best sign to stop and seek assessment?",
+      "options": [
+        "Sharp pain that alters how you move",
+        "Mild muscle burn during a set",
+        "Breathing harder during cardio",
+        "Feeling warm in a warm-up"
+      ],
+      "answer": 0,
+      "why": "Sharp or movement-altering pain is a warning sign.",
+      "remember": "Sharp pain means stop."
+    },
+    {
+      "id": "workout-005",
+      "topic": "Principles",
+      "difficulty": "hard",
+      "q": "A lifter adds load every session, sleeps poorly and performance falls for two weeks. Best response?",
+      "options": [
+        "Add more maximal sessions",
+        "Remove all rest days",
+        "Train through illness",
+        "Reduce load/volume, restore sleep and food, then rebuild"
+      ],
+      "answer": 3,
+      "why": "Fatigue is outpacing recovery; deload and restore basics.",
+      "remember": "Fatigue masks fitness."
+    },
+    {
+      "id": "workout-006",
+      "topic": "Principles",
+      "difficulty": "easy",
+      "q": "Consistency matters because:",
+      "options": [
+        "Repeated moderate sessions accumulate adaptation",
+        "One session permanently fixes fitness",
+        "Rest days erase all progress",
+        "Only daily training counts"
+      ],
+      "answer": 0,
+      "why": "Regular stimulus plus recovery compounds.",
+      "remember": "Show up repeatedly."
+    },
+    {
+      "id": "workout-007",
+      "topic": "Strength",
+      "difficulty": "easy",
+      "q": "Which is a hip-hinge movement?",
+      "options": [
+        "Bicep curl",
+        "Calf raise",
+        "Deadlift",
+        "Neck stretch"
+      ],
+      "answer": 2,
+      "why": "The hips move back and forward with a braced trunk.",
+      "remember": "Hinge at the hips."
+    },
+    {
+      "id": "workout-008",
+      "topic": "Strength",
+      "difficulty": "easy",
+      "q": "Before adding heavy load, prioritise:",
+      "options": [
+        "New shoes",
+        "Technique",
+        "A larger audience",
+        "Maximal soreness"
+      ],
+      "answer": 1,
+      "why": "Good positions make load safer and more effective.",
+      "remember": "Technique before load."
+    },
+    {
+      "id": "workout-009",
+      "topic": "Strength",
+      "difficulty": "medium",
+      "q": "Leaving repetitions in reserve means:",
+      "options": [
+        "Skipping the exercise",
+        "Resting between weeks",
+        "Stopping a set while you could do a few more good reps",
+        "Using no weight ever"
+      ],
+      "answer": 2,
+      "why": "It manages fatigue and protects form, especially while learning.",
+      "remember": "Stop with reps spare."
+    },
+    {
+      "id": "workout-010",
+      "topic": "Strength",
+      "difficulty": "medium",
+      "q": "Which set trains a push pattern?",
+      "options": [
+        "Row and pull-up",
+        "Squat and lunge",
+        "Push-up and overhead press",
+        "Deadlift and carry"
+      ],
+      "answer": 2,
+      "why": "Pushing moves load away from the body.",
+      "remember": "Push away, pull toward."
+    },
+    {
+      "id": "workout-011",
+      "topic": "Strength",
+      "difficulty": "hard",
+      "q": "Why rest longer between heavy strength sets?",
+      "options": [
+        "To avoid all adaptation",
+        "Because short rest is always dangerous",
+        "To restore performance for high-quality force production",
+        "To cool down completely"
+      ],
+      "answer": 2,
+      "why": "Phosphocreatine and neural readiness recover over minutes.",
+      "remember": "Heavy sets need real rest."
+    },
+    {
+      "id": "workout-012",
+      "topic": "Strength",
+      "difficulty": "medium",
+      "q": "A carry exercise mainly trains:",
+      "options": [
+        "Only the neck",
+        "Flexibility alone",
+        "Grip, trunk stability and whole-body tension while walking",
+        "Breathing only"
+      ],
+      "answer": 2,
+      "why": "Loaded carries integrate grip and posture.",
+      "remember": "Walk tall under load."
+    },
+    {
+      "id": "workout-013",
+      "topic": "Cardio",
+      "difficulty": "easy",
+      "q": "During moderate cardio, you can usually:",
+      "options": [
+        "Sing comfortably at full volume",
+        "Not speak at all",
+        "Speak in short sentences",
+        "Only whisper one word"
+      ],
+      "answer": 2,
+      "why": "The talk test estimates intensity.",
+      "remember": "Short sentences = moderate."
+    },
+    {
+      "id": "workout-014",
+      "topic": "Cardio",
+      "difficulty": "easy",
+      "q": "Which is a low-impact cardio option?",
+      "options": [
+        "Cycling",
+        "Box jumps",
+        "Sprinting downhill",
+        "Jump rope on concrete"
+      ],
+      "answer": 0,
+      "why": "Cycling loads the heart with less joint impact.",
+      "remember": "Low impact, high benefit."
+    },
+    {
+      "id": "workout-015",
+      "topic": "Cardio",
+      "difficulty": "medium",
+      "q": "A new runner should build mileage:",
+      "options": [
+        "Gradually, with walk breaks if needed",
+        "By doubling weekly",
+        "Only at maximal speed",
+        "Without rest days"
+      ],
+      "answer": 0,
+      "why": "Tissues adapt slower than motivation.",
+      "remember": "Build the base slowly."
+    },
+    {
+      "id": "workout-016",
+      "topic": "Cardio",
+      "difficulty": "medium",
+      "q": "Intervals are best described as:",
+      "options": [
+        "Alternating harder efforts with recovery",
+        "One steady pace forever",
+        "Stretching between meals",
+        "Lifting without rest"
+      ],
+      "answer": 0,
+      "why": "The contrast creates a strong conditioning stimulus.",
+      "remember": "Hard, easy, repeat."
+    },
+    {
+      "id": "workout-017",
+      "topic": "Cardio",
+      "difficulty": "hard",
+      "q": "Two people do the same pace; one can chat, the other cannot. This shows:",
+      "options": [
+        "The slower talker is lazy",
+        "Pace alone defines effort for everyone",
+        "Intensity is relative to individual fitness",
+        "Heart rate is irrelevant"
+      ],
+      "answer": 2,
+      "why": "Relative effort matters more than absolute pace.",
+      "remember": "Effort is personal."
+    },
+    {
+      "id": "workout-018",
+      "topic": "Cardio",
+      "difficulty": "hard",
+      "q": "Chest pain or faintness during exercise requires:",
+      "options": [
+        "Pushing through to finish",
+        "Stopping and seeking urgent medical help",
+        "Adding caffeine",
+        "Holding your breath"
+      ],
+      "answer": 1,
+      "why": "These are red-flag symptoms.",
+      "remember": "Red flags stop the session."
+    },
+    {
+      "id": "workout-019",
+      "topic": "Mobility",
+      "difficulty": "easy",
+      "q": "Mobility is best defined as:",
+      "options": [
+        "Usable range of motion with control",
+        "Only touching your toes",
+        "Joint looseness without strength",
+        "Stretching through pain"
+      ],
+      "answer": 0,
+      "why": "Control through range is the goal.",
+      "remember": "Range plus control."
+    },
+    {
+      "id": "workout-020",
+      "topic": "Mobility",
+      "difficulty": "medium",
+      "q": "Strength at end range helps because it:",
+      "options": [
+        "Removes the need to move",
+        "Makes joints unstable",
+        "Replaces warm-ups",
+        "Teaches control in newly available positions"
+      ],
+      "answer": 3,
+      "why": "Loaded end-range work consolidates mobility.",
+      "remember": "Own the end range."
+    },
+    {
+      "id": "workout-021",
+      "topic": "Mobility",
+      "difficulty": "medium",
+      "q": "Stretching is usually better tolerated when:",
+      "options": [
+        "You are completely cold and forceful",
+        "Pain is sharp",
+        "Tissues are warm",
+        "You bounce aggressively"
+      ],
+      "answer": 2,
+      "why": "Warm tissue and gradual load reduce irritation.",
+      "remember": "Warm before you stretch."
+    },
+    {
+      "id": "workout-022",
+      "topic": "Mobility",
+      "difficulty": "hard",
+      "q": "A joint repeatedly pinches painfully at end range. Best action?",
+      "options": [
+        "Reduce range/load and get assessed if it persists",
+        "Force through daily",
+        "Add heavy load at that angle",
+        "Ignore it for months"
+      ],
+      "answer": 0,
+      "why": "Pinching pain may signal irritation needing modification.",
+      "remember": "Pinch means modify."
+    },
+    {
+      "id": "workout-023",
+      "topic": "Mobility",
+      "difficulty": "easy",
+      "q": "Which habit best supports mobility?",
+      "options": [
+        "One extreme session yearly",
+        "Brief regular movement through comfortable ranges",
+        "Never moving joints",
+        "Only stretching when injured"
+      ],
+      "answer": 1,
+      "why": "Frequency maintains range.",
+      "remember": "Little and often."
+    },
+    {
+      "id": "workout-024",
+      "topic": "Mobility",
+      "difficulty": "medium",
+      "q": "Ankle mobility matters for squatting because it helps:",
+      "options": [
+        "The bar weigh less",
+        "Breathing stop",
+        "Grip improve",
+        "Knees travel while heels stay grounded"
+      ],
+      "answer": 3,
+      "why": "Limited dorsiflexion can shift squat mechanics.",
+      "remember": "Ankles enable the squat."
+    },
+    {
+      "id": "workout-025",
+      "topic": "Programming",
+      "difficulty": "easy",
+      "q": "Hard training days should generally be followed by:",
+      "options": [
+        "A harder day immediately",
+        "No food",
+        "No sleep",
+        "Easier training or rest"
+      ],
+      "answer": 3,
+      "why": "Recovery allows adaptation.",
+      "remember": "Hard, then easy."
+    },
+    {
+      "id": "workout-026",
+      "topic": "Programming",
+      "difficulty": "medium",
+      "q": "A deload is:",
+      "options": [
+        "Quitting training forever",
+        "Adding maximal attempts",
+        "A planned reduction in load or volume to shed fatigue",
+        "Skipping warm-ups"
+      ],
+      "answer": 2,
+      "why": "Deloads restore performance.",
+      "remember": "Back off to move forward."
+    },
+    {
+      "id": "workout-027",
+      "topic": "Programming",
+      "difficulty": "medium",
+      "q": "Muscle soreness alone proves:",
+      "options": [
+        "The workout was optimal",
+        "Very little about workout quality",
+        "Muscle growth is guaranteed",
+        "You must train the same muscle harder tomorrow"
+      ],
+      "answer": 1,
+      "why": "Novelty causes soreness; progress is measured by performance.",
+      "remember": "Soreness is not a score."
+    },
+    {
+      "id": "workout-028",
+      "topic": "Programming",
+      "difficulty": "hard",
+      "q": "Performance stalls, motivation drops and sleep worsens during a heavy block. The best first lever is:",
+      "options": [
+        "Reduce training stress and restore recovery basics",
+        "Add stimulants and more volume",
+        "Remove protein",
+        "Train twice daily"
+      ],
+      "answer": 0,
+      "why": "Accumulated fatigue likely exceeds recovery.",
+      "remember": "Fix recovery first."
+    },
+    {
+      "id": "workout-029",
+      "topic": "Programming",
+      "difficulty": "easy",
+      "q": "Sleep supports training by aiding:",
+      "options": [
+        "Replacing exercise",
+        "Removing the need for food",
+        "Recovery, learning and appetite regulation",
+        "Making warm-ups unnecessary"
+      ],
+      "answer": 2,
+      "why": "Sleep is a core recovery input.",
+      "remember": "Sleep is training too."
+    },
+    {
+      "id": "workout-030",
+      "topic": "Programming",
+      "difficulty": "hard",
+      "q": "Training with fever or chest symptoms is:",
+      "options": [
+        "Ideal for sweating it out",
+        "Unwise; rest and seek medical advice",
+        "Safe if intensity is maximal",
+        "Required to keep fitness"
+      ],
+      "answer": 1,
+      "why": "Systemic illness raises risk and impairs recovery.",
+      "remember": "Sick chest, rest."
+    },
+    {
+      "id": "workout-031",
+      "topic": "Technique and safety",
+      "difficulty": "easy",
+      "q": "When lifting a heavy box from the floor, keep it:",
+      "options": [
+        "At arm's length",
+        "Close to your body",
+        "Twisted to one side",
+        "Above your head immediately"
+      ],
+      "answer": 1,
+      "why": "A close load reduces spinal leverage.",
+      "remember": "Close load, strong lift."
+    },
+    {
+      "id": "workout-032",
+      "topic": "Technique and safety",
+      "difficulty": "medium",
+      "q": "Bracing the trunk during a heavy lift means:",
+      "options": [
+        "Creating tension around the midsection before moving",
+        "Holding breath forever",
+        "Relaxing completely",
+        "Rounding the back on purpose"
+      ],
+      "answer": 0,
+      "why": "Bracing stabilises the spine under load.",
+      "remember": "Brace, then move."
+    },
+    {
+      "id": "workout-033",
+      "topic": "Technique and safety",
+      "difficulty": "medium",
+      "q": "Safety arms or a spotter are most important for:",
+      "options": [
+        "Walking",
+        "Stretching",
+        "Light warm-up sets",
+        "Heavy barbell lifts where failure could trap you"
+      ],
+      "answer": 3,
+      "why": "They provide an exit when a rep fails.",
+      "remember": "Plan the exit."
+    },
+    {
+      "id": "workout-034",
+      "topic": "Technique and safety",
+      "difficulty": "hard",
+      "q": "A deadlift keeps drifting away from the shins. The likely cost is:",
+      "options": [
+        "No cost at all",
+        "Greater leverage on the back and harder lockout",
+        "Better grip automatically",
+        "Less need to brace"
+      ],
+      "answer": 1,
+      "why": "Bar distance increases moment arm.",
+      "remember": "Bar close, hips strong."
+    },
+    {
+      "id": "workout-035",
+      "topic": "Technique and safety",
+      "difficulty": "easy",
+      "q": "The best warm-up for squats includes:",
+      "options": [
+        "Only arm circles",
+        "Maximal jumps cold",
+        "Sitting still",
+        "Lighter squats and related movements"
+      ],
+      "answer": 3,
+      "why": "Specific rehearsal prepares pattern and tissues.",
+      "remember": "Rehearse the lift light."
+    },
+    {
+      "id": "workout-036",
+      "topic": "Technique and safety",
+      "difficulty": "medium",
+      "q": "If form breaks down badly on every rep, the load is:",
+      "options": [
+        "Too heavy for the current goal",
+        "Perfect for learning",
+        "Proof of effort",
+        "A reason to add weight"
+      ],
+      "answer": 0,
+      "why": "Quality reps drive safe progress.",
+      "remember": "Form sets the load."
+    },
+    {
+      "id": "workout-037",
+      "topic": "Warm-up",
+      "difficulty": "easy",
+      "q": "A warm-up should first:",
+      "options": [
+        "Raise body temperature with easy movement",
+        "Start with a personal record",
+        "Exhaust you",
+        "Replace the workout"
+      ],
+      "answer": 0,
+      "why": "Gradual temperature and intensity prepare tissues.",
+      "remember": "Warm before hard."
+    },
+    {
+      "id": "workout-038",
+      "topic": "Warm-up",
+      "difficulty": "medium",
+      "q": "The three parts of a good warm-up are:",
+      "options": [
+        "Maximal lift, sprint, collapse",
+        "Stretching only",
+        "Food, caffeine, music only",
+        "General movement, mobility, specific rehearsal"
+      ],
+      "answer": 3,
+      "why": "Each part prepares a different system.",
+      "remember": "Warm, mobilise, rehearse."
+    },
+    {
+      "id": "workout-039",
+      "topic": "Warm-up",
+      "difficulty": "medium",
+      "q": "A cool-down mainly helps by:",
+      "options": [
+        "Guaranteeing no soreness",
+        "Easing heart rate and breathing back toward rest",
+        "Removing all fatigue instantly",
+        "Replacing sleep"
+      ],
+      "answer": 1,
+      "why": "Gradual transition feels better for many people.",
+      "remember": "Ease back down."
+    },
+    {
+      "id": "workout-040",
+      "topic": "Warm-up",
+      "difficulty": "hard",
+      "q": "Static stretching long and hard immediately before maximal power work may:",
+      "options": [
+        "Always increase jump height",
+        "Replace specific warm-up",
+        "Temporarily reduce power output for some people",
+        "Prevent all injury"
+      ],
+      "answer": 2,
+      "why": "Long static holds can blunt force briefly; dynamic rehearsal fits better.",
+      "remember": "Dynamic before power."
+    },
+    {
+      "id": "workout-041",
+      "topic": "Warm-up",
+      "difficulty": "easy",
+      "q": "Warm-up intensity should:",
+      "options": [
+        "Start maximal",
+        "Increase gradually",
+        "Stay identical to rest",
+        "Exhaust you before training"
+      ],
+      "answer": 1,
+      "why": "Gradual ramping prepares without fatigue.",
+      "remember": "Ramp, don't jump."
+    },
+    {
+      "id": "workout-042",
+      "topic": "Warm-up",
+      "difficulty": "medium",
+      "q": "Before sprinting, the most specific preparation is:",
+      "options": [
+        "Long passive stretching only",
+        "Heavy squats to failure",
+        "Progressive accelerations and drills",
+        "Sitting in a sauna"
+      ],
+      "answer": 2,
+      "why": "Speed needs progressive speed exposure.",
+      "remember": "Prepare at speed, gradually."
+    },
+    {
+      "id": "workout-043",
+      "topic": "Tracking",
+      "difficulty": "easy",
+      "q": "Logging workouts helps you:",
+      "options": [
+        "Guarantee results without training",
+        "See trends and plan progression",
+        "Avoid recovery",
+        "Replace technique"
+      ],
+      "answer": 1,
+      "why": "Records turn guesses into adjustments.",
+      "remember": "Log to learn."
+    },
+    {
+      "id": "workout-044",
+      "topic": "Tracking",
+      "difficulty": "medium",
+      "q": "A process goal is:",
+      "options": [
+        "Lose a fixed amount by tomorrow",
+        "Win every workout",
+        "Never feel tired",
+        "Train three times this week"
+      ],
+      "answer": 3,
+      "why": "Process goals are under your control.",
+      "remember": "Control the process."
+    },
+    {
+      "id": "workout-045",
+      "topic": "Tracking",
+      "difficulty": "medium",
+      "q": "Judging progress by a single day is risky because:",
+      "options": [
+        "Performance never changes",
+        "Logs are always wrong",
+        "Only body weight matters",
+        "Sleep, stress and food cause daily fluctuation"
+      ],
+      "answer": 3,
+      "why": "Trends over weeks are more reliable.",
+      "remember": "Trends over days."
+    },
+    {
+      "id": "workout-046",
+      "topic": "Tracking",
+      "difficulty": "hard",
+      "q": "Reps rise but effort and joint pain also rise sharply. The log suggests:",
+      "options": [
+        "Progress is being bought at rising cost; adjust load or exercise",
+        "Ignore pain because reps rose",
+        "Add more volume immediately",
+        "Stop tracking"
+      ],
+      "answer": 0,
+      "why": "Performance and cost must be read together.",
+      "remember": "Progress at what cost?"
+    },
+    {
+      "id": "workout-047",
+      "topic": "Tracking",
+      "difficulty": "easy",
+      "q": "The best programme is usually one you:",
+      "options": [
+        "Hate and quit in a week",
+        "Copy from an elite athlete unchanged",
+        "Change daily without record",
+        "Can repeat consistently and recover from"
+      ],
+      "answer": 3,
+      "why": "Adherence and recovery determine results.",
+      "remember": "Repeatable beats perfect."
+    },
+    {
+      "id": "workout-048",
+      "topic": "Tracking",
+      "difficulty": "medium",
+      "q": "When reviewing a programme, change:",
+      "options": [
+        "Everything at once",
+        "One main variable at a time where possible",
+        "Nothing ever",
+        "Only the music"
+      ],
+      "answer": 1,
+      "why": "Single changes reveal what worked.",
+      "remember": "One lever at a time."
+    },
+    {
+      "id": "workout-049",
+      "topic": "Strength",
+      "difficulty": "hard",
+      "q": "A beginner can often progress faster than an advanced lifter because:",
+      "options": [
+        "Beginners need no recovery",
+        "Advanced lifters should not train",
+        "Muscles stop adapting after a month",
+        "They are farther from their potential and adapt to novel stimulus"
+      ],
+      "answer": 3,
+      "why": "Novel stimulus and headroom speed early gains.",
+      "remember": "New lifters gain fast."
+    },
+    {
+      "id": "workout-050",
+      "topic": "Cardio",
+      "difficulty": "medium",
+      "q": "Brisk uphill walking can be vigorous because:",
+      "options": [
+        "Grade raises energy cost without running impact",
+        "Hills remove gravity",
+        "Walking cannot raise heart rate",
+        "It only trains arms"
+      ],
+      "answer": 0,
+      "why": "Incline increases workload.",
+      "remember": "Incline adds effort."
+    }
+  ]
+}

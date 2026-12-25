@@ -1,0 +1,864 @@
+{
+  "pack": "history",
+  "title": "History",
+  "exam": "History — Samra Exam",
+  "disclaimer": "Original practice material for learning. Historical summaries simplify complex events and interpretations differ; verify details against scholarly sources.",
+  "lessons": [
+    {
+      "title": "Ancient civilisations",
+      "plain": "Farming surpluses let cities, writing, law and states emerge along great rivers.",
+      "points": [
+        "Irrigation supported dense populations in Mesopotamia and Egypt.",
+        "Writing began largely for records and administration.",
+        "Law codes made rules public and predictable.",
+        "Trade linked regions long before empires unified them.",
+        "Monuments show organised labour and belief."
+      ],
+      "example": "Cuneiform tablets record grain, debts and contracts, not only epics.",
+      "remember": "Surplus built the city."
+    },
+    {
+      "title": "Greece and Rome",
+      "plain": "Greek city-states experimented with citizenship; Rome scaled law, engineering and empire.",
+      "points": [
+        "Athens developed a direct form of democracy for citizens.",
+        "Greek philosophy asked systematic questions about nature and ethics.",
+        "Rome spread roads, aqueducts, law and Latin.",
+        "Republic gave way to empire under Augustus.",
+        "Citizenship expanded as Rome absorbed peoples."
+      ],
+      "example": "Roman concrete and arches still shape building.",
+      "remember": "Greece debated, Rome organised."
+    },
+    {
+      "title": "Medieval worlds",
+      "plain": "Medieval societies were connected by faith, trade and empire, not isolated or static.",
+      "points": [
+        "Byzantium preserved Roman law and Greek learning.",
+        "Feudal ties bound land, loyalty and military service.",
+        "Monasteries copied texts and ran estates.",
+        "Towns and guilds revived commerce in Europe.",
+        "Mongol conquests linked Eurasian trade routes."
+      ],
+      "example": "A medieval merchant could travel routes spanning continents.",
+      "remember": "Medieval means connected, not dark."
+    },
+    {
+      "title": "Islamic Golden Age and trade",
+      "plain": "From the 8th century, scholars in Baghdad and beyond advanced mathematics, medicine, astronomy and philosophy.",
+      "points": [
+        "Translation movements preserved and extended Greek, Persian and Indian works.",
+        "Algebra and algorithms carry Arabic scholarly roots.",
+        "Hospitals, observatories and libraries were endowed institutions.",
+        "Trade networks linked Arabia, Persia, India, Africa and China.",
+        "Optics, medicine and astronomy made original advances."
+      ],
+      "example": "Ibn al-Haytham's work on optics insisted on experiment and observation.",
+      "remember": "Translation became creation."
+    },
+    {
+      "title": "Exploration and empires",
+      "plain": "Oceanic voyages after 1500 connected continents, enriching empires and devastating many Indigenous peoples.",
+      "points": [
+        "Navigation, ship design and finance enabled long voyages.",
+        "Columbian exchange moved crops, animals and diseases.",
+        "Colonial empires extracted resources and labour.",
+        "Enslavement of Africans was central to Atlantic economies.",
+        "Resistance and adaptation shaped colonial societies."
+      ],
+      "example": "Potatoes and maize from the Americas transformed diets worldwide.",
+      "remember": "Connection carried both crops and catastrophe."
+    },
+    {
+      "title": "Revolutions and industry",
+      "plain": "Steam, factories and new political ideas remade work, cities and states from the late 1700s.",
+      "points": [
+        "Industrialisation began in Britain and spread unevenly.",
+        "Factories concentrated labour and pollution in cities.",
+        "Revolutions challenged monarchy and inherited privilege.",
+        "Railways and telegraphs shrank distance.",
+        "Workers organised for rights and safety."
+      ],
+      "example": "A railway timetable forced towns to share standard time.",
+      "remember": "Steam changed time itself."
+    },
+    {
+      "title": "World wars",
+      "plain": "Industrialised warfare in 1914-18 and 1939-45 killed tens of millions and redrew the map.",
+      "points": [
+        "Alliances and imperial rivalry preceded the First World War.",
+        "Trench warfare showed defence outpacing attack.",
+        "The Second World War combined ideology, occupation and genocide.",
+        "Civilians became central targets through bombing and persecution.",
+        "New institutions aimed to prevent repeat catastrophe."
+      ],
+      "example": "The United Nations was founded in 1945 after the Second World War.",
+      "remember": "Industrial war, global consequences."
+    },
+    {
+      "title": "Cold War to the present",
+      "plain": "Superpower rivalry, decolonisation and digital technology shaped the world after 1945.",
+      "points": [
+        "Decolonisation created many new independent states.",
+        "Nuclear weapons made direct superpower war too dangerous.",
+        "Space race mixed science with prestige.",
+        "Globalisation integrated supply chains and finance.",
+        "The internet changed communication, work and politics."
+      ],
+      "example": "A phone now connects a village to global markets and news.",
+      "remember": "After 1945: decolonise, digitise, globalise."
+    }
+  ],
+  "questions": [
+    {
+      "id": "history-001",
+      "topic": "Ancient civilisations",
+      "difficulty": "easy",
+      "q": "Early writing in Mesopotamia is called:",
+      "options": [
+        "Cuneiform",
+        "Hieroglyphs only",
+        "Latin alphabet",
+        "Runes"
+      ],
+      "answer": 0,
+      "why": "Wedge-shaped marks were pressed into clay.",
+      "remember": "Cuneiform means wedge-shaped."
+    },
+    {
+      "id": "history-002",
+      "topic": "Ancient civilisations",
+      "difficulty": "easy",
+      "q": "Ancient Egypt's civilisation centred on which river?",
+      "options": [
+        "The Euphrates",
+        "The Nile",
+        "The Indus",
+        "The Yellow River"
+      ],
+      "answer": 1,
+      "why": "Nile floods supported Egyptian farming.",
+      "remember": "Egypt is the Nile's gift."
+    },
+    {
+      "id": "history-003",
+      "topic": "Ancient civilisations",
+      "difficulty": "medium",
+      "q": "Hammurabi is remembered for:",
+      "options": [
+        "Building the Great Wall",
+        "Founding Athens",
+        "A famous early law code in Babylon",
+        "Inventing printing"
+      ],
+      "answer": 2,
+      "why": "His code made penalties public and specific.",
+      "remember": "Hammurabi wrote the law down."
+    },
+    {
+      "id": "history-004",
+      "topic": "Ancient civilisations",
+      "difficulty": "medium",
+      "q": "The Indus Valley civilisation is noted for:",
+      "options": [
+        "Pyramids of Giza",
+        "Roman roads",
+        "Viking ships",
+        "Planned cities with drainage systems"
+      ],
+      "answer": 3,
+      "why": "Mohenjo-daro shows sophisticated urban planning.",
+      "remember": "Indus cities planned drainage."
+    },
+    {
+      "id": "history-005",
+      "topic": "Ancient civilisations",
+      "difficulty": "hard",
+      "q": "Why did writing emerge in several early states?",
+      "options": [
+        "Administrators needed durable records of tax, grain and obligations",
+        "Poets demanded books",
+        "Armies needed songs",
+        "Merchants banned memory"
+      ],
+      "answer": 0,
+      "why": "Bureaucracy drove early literacy.",
+      "remember": "Records came before literature."
+    },
+    {
+      "id": "history-006",
+      "topic": "Ancient civilisations",
+      "difficulty": "medium",
+      "q": "The Phoenicians are especially associated with:",
+      "options": [
+        "Building Stonehenge",
+        "Maritime trade and an early alphabet",
+        "Conquering Persia",
+        "Inventing paper"
+      ],
+      "answer": 1,
+      "why": "Their alphabet influenced Greek and later scripts.",
+      "remember": "Phoenicians spread letters by sea."
+    },
+    {
+      "id": "history-007",
+      "topic": "Ancient civilisations",
+      "difficulty": "hard",
+      "q": "A surplus of food matters historically because it:",
+      "options": [
+        "Ends all conflict",
+        "Makes writing unnecessary",
+        "Frees people for crafts, priesthood, armies and administration",
+        "Stops trade"
+      ],
+      "answer": 2,
+      "why": "Specialisation needs surplus.",
+      "remember": "Surplus frees specialists."
+    },
+    {
+      "id": "history-008",
+      "topic": "Greece and Rome",
+      "difficulty": "easy",
+      "q": "Athens is associated with early:",
+      "options": [
+        "Feudalism",
+        "Industrial factories",
+        "Colonial railways",
+        "Democracy"
+      ],
+      "answer": 3,
+      "why": "Citizens voted directly on many matters.",
+      "remember": "Athens voted."
+    },
+    {
+      "id": "history-009",
+      "topic": "Greece and Rome",
+      "difficulty": "easy",
+      "q": "The first Roman emperor, from 27 BCE, was:",
+      "options": [
+        "Augustus",
+        "Julius Caesar",
+        "Constantine",
+        "Nero"
+      ],
+      "answer": 0,
+      "why": "Augustus founded the imperial system.",
+      "remember": "Augustus began the empire."
+    },
+    {
+      "id": "history-010",
+      "topic": "Greece and Rome",
+      "difficulty": "medium",
+      "q": "Alexander the Great came from:",
+      "options": [
+        "Sparta",
+        "Macedon",
+        "Rome",
+        "Carthage"
+      ],
+      "answer": 1,
+      "why": "He conquered Persia and spread Hellenistic culture.",
+      "remember": "Alexander of Macedon."
+    },
+    {
+      "id": "history-011",
+      "topic": "Greece and Rome",
+      "difficulty": "medium",
+      "q": "Roman aqueducts were built to:",
+      "options": [
+        "Move armies underground",
+        "Store grain",
+        "Carry water into cities over long distances",
+        "Generate electricity"
+      ],
+      "answer": 2,
+      "why": "Gravity-fed channels supplied baths and fountains.",
+      "remember": "Aqueducts carry water."
+    },
+    {
+      "id": "history-012",
+      "topic": "Greece and Rome",
+      "difficulty": "hard",
+      "q": "Athens' democracy was limited because:",
+      "options": [
+        "No one could speak",
+        "Votes were bought by Rome",
+        "Only kings attended",
+        "Women, enslaved people and most foreign residents could not vote"
+      ],
+      "answer": 3,
+      "why": "Citizenship excluded most residents.",
+      "remember": "Democracy, but for few."
+    },
+    {
+      "id": "history-013",
+      "topic": "Greece and Rome",
+      "difficulty": "medium",
+      "q": "The Punic Wars were fought between Rome and:",
+      "options": [
+        "Carthage",
+        "Persia",
+        "Egypt",
+        "Macedon"
+      ],
+      "answer": 0,
+      "why": "Hannibal of Carthage famously crossed the Alps.",
+      "remember": "Rome versus Carthage."
+    },
+    {
+      "id": "history-014",
+      "topic": "Greece and Rome",
+      "difficulty": "hard",
+      "q": "Rome's expansion endured partly because it often:",
+      "options": [
+        "Expelled every conquered people",
+        "Granted forms of citizenship and incorporated local elites",
+        "Avoided building roads",
+        "Refused all alliances"
+      ],
+      "answer": 1,
+      "why": "Incorporation turned subjects into stakeholders.",
+      "remember": "Rome absorbed, not only conquered."
+    },
+    {
+      "id": "history-015",
+      "topic": "Medieval worlds",
+      "difficulty": "easy",
+      "q": "The Byzantine capital was:",
+      "options": [
+        "Rome",
+        "Baghdad",
+        "Constantinople",
+        "Paris"
+      ],
+      "answer": 2,
+      "why": "Constantinople guarded trade between Europe and Asia.",
+      "remember": "Constantinople bridged continents."
+    },
+    {
+      "id": "history-016",
+      "topic": "Medieval worlds",
+      "difficulty": "medium",
+      "q": "Feudalism in medieval Europe centred on exchanges of:",
+      "options": [
+        "Shares for dividends",
+        "Oil for gold",
+        "Votes for taxes",
+        "Land and protection for loyalty and military service"
+      ],
+      "answer": 3,
+      "why": "Land tenure structured obligation.",
+      "remember": "Land for loyalty."
+    },
+    {
+      "id": "history-017",
+      "topic": "Medieval worlds",
+      "difficulty": "medium",
+      "q": "The Mongol Empire's conquests in the 1200s:",
+      "options": [
+        "Linked much of Eurasia under connected rule and trade",
+        "Ended all trade",
+        "Unified the Americas",
+        "Built the Panama Canal"
+      ],
+      "answer": 0,
+      "why": "Pax Mongolica eased Silk Road travel.",
+      "remember": "Mongols connected Eurasia."
+    },
+    {
+      "id": "history-018",
+      "topic": "Medieval worlds",
+      "difficulty": "easy",
+      "q": "Medieval guilds were associations of:",
+      "options": [
+        "Knights only",
+        "Craftspeople and merchants regulating their trades",
+        "Monks only",
+        "Farmers abroad"
+      ],
+      "answer": 1,
+      "why": "Guilds set standards and training.",
+      "remember": "Guilds guarded the craft."
+    },
+    {
+      "id": "history-019",
+      "topic": "Medieval worlds",
+      "difficulty": "hard",
+      "q": "Calling the Middle Ages simply a dark age is misleading because:",
+      "options": [
+        "Nothing was built",
+        "No one travelled",
+        "Learning, trade and state-building continued and advanced in many regions",
+        "Writing vanished everywhere"
+      ],
+      "answer": 2,
+      "why": "Byzantium, Islamic lands and European towns all developed.",
+      "remember": "Medieval was not empty."
+    },
+    {
+      "id": "history-020",
+      "topic": "Medieval worlds",
+      "difficulty": "medium",
+      "q": "The printing press with movable type in Europe is associated with:",
+      "options": [
+        "Leonardo da Vinci",
+        "William Shakespeare",
+        "Isaac Newton",
+        "Johannes Gutenberg in the 1400s"
+      ],
+      "answer": 3,
+      "why": "Gutenberg's press cut book costs dramatically.",
+      "remember": "Gutenberg multiplied books."
+    },
+    {
+      "id": "history-021",
+      "topic": "Islamic Golden Age",
+      "difficulty": "easy",
+      "q": "Baghdad was founded as capital of which caliphate in the 8th century?",
+      "options": [
+        "The Abbasid Caliphate",
+        "The Umayyad Caliphate in Spain",
+        "The Ottoman Empire",
+        "The Fatimid Caliphate"
+      ],
+      "answer": 0,
+      "why": "The Abbasids made Baghdad a scholarly centre.",
+      "remember": "Abbasid Baghdad."
+    },
+    {
+      "id": "history-022",
+      "topic": "Islamic Golden Age",
+      "difficulty": "medium",
+      "q": "The word algebra derives from the work of:",
+      "options": [
+        "Ibn Khaldun",
+        "Al-Khwarizmi",
+        "Al-Ghazali",
+        "Omar Khayyam"
+      ],
+      "answer": 1,
+      "why": "Al-Khwarizmi's book gave algebra its name; algorithm echoes his name too.",
+      "remember": "Algebra from al-Khwarizmi."
+    },
+    {
+      "id": "history-023",
+      "topic": "Islamic Golden Age",
+      "difficulty": "medium",
+      "q": "Ibn al-Haytham is celebrated for advances in:",
+      "options": [
+        "Cartography of America",
+        "Steam engines",
+        "Optics and experimental method",
+        "Genetics"
+      ],
+      "answer": 2,
+      "why": "His Book of Optics tested claims by experiment.",
+      "remember": "Optics by experiment."
+    },
+    {
+      "id": "history-024",
+      "topic": "Islamic Golden Age",
+      "difficulty": "easy",
+      "q": "The House of Wisdom in Baghdad was:",
+      "options": [
+        "A royal prison",
+        "A market only",
+        "A military fort",
+        "A centre for translation and scholarship"
+      ],
+      "answer": 3,
+      "why": "Scholars translated and extended earlier works there.",
+      "remember": "Wisdom had a house."
+    },
+    {
+      "id": "history-025",
+      "topic": "Islamic Golden Age",
+      "difficulty": "hard",
+      "q": "Translation movements matter because they:",
+      "options": [
+        "Preserve knowledge and let scholars criticise and extend it",
+        "Freeze ideas unchanged",
+        "Replace original research",
+        "Hide books from readers"
+      ],
+      "answer": 0,
+      "why": "Translation was a platform for creation.",
+      "remember": "Translate, then create."
+    },
+    {
+      "id": "history-026",
+      "topic": "Islamic Golden Age",
+      "difficulty": "medium",
+      "q": "Ibn Sina (Avicenna) is famous for influential work in:",
+      "options": [
+        "Navigation",
+        "Medicine and philosophy",
+        "Architecture only",
+        "Music theory only"
+      ],
+      "answer": 1,
+      "why": "His Canon of Medicine taught for centuries.",
+      "remember": "Avicenna codified medicine."
+    },
+    {
+      "id": "history-027",
+      "topic": "Islamic Golden Age",
+      "difficulty": "hard",
+      "q": "Silk Road trade was mainly:",
+      "options": [
+        "One paved highway from China to Rome",
+        "Sea trade only",
+        "A network of relay routes, not one single road",
+        "A railway"
+      ],
+      "answer": 2,
+      "why": "Goods changed hands many times en route.",
+      "remember": "Many roads, relay trade."
+    },
+    {
+      "id": "history-028",
+      "topic": "Exploration and empires",
+      "difficulty": "easy",
+      "q": "Columbus reached the Americas in:",
+      "options": [
+        "1392",
+        "1592",
+        "1692",
+        "1492"
+      ],
+      "answer": 3,
+      "why": "His 1492 voyage began sustained Atlantic colonisation.",
+      "remember": "1492 crossed the Atlantic."
+    },
+    {
+      "id": "history-029",
+      "topic": "Exploration and empires",
+      "difficulty": "medium",
+      "q": "The Columbian Exchange refers to:",
+      "options": [
+        "Transfer of crops, animals, people and diseases between hemispheres",
+        "A stock market",
+        "A peace treaty",
+        "Currency reform"
+      ],
+      "answer": 0,
+      "why": "It transformed diets and demographics worldwide.",
+      "remember": "Exchange of worlds."
+    },
+    {
+      "id": "history-030",
+      "topic": "Exploration and empires",
+      "difficulty": "medium",
+      "q": "Vasco da Gama reached India by sea in:",
+      "options": [
+        "1448",
+        "1498",
+        "1548",
+        "1648"
+      ],
+      "answer": 1,
+      "why": "The Portuguese route bypassed overland intermediaries.",
+      "remember": "1498: sea route to India."
+    },
+    {
+      "id": "history-031",
+      "topic": "Exploration and empires",
+      "difficulty": "hard",
+      "q": "Why did European diseases devastate many Indigenous American populations?",
+      "options": [
+        "Diseases were unknown in Europe",
+        "Climate alone caused it",
+        "Populations had little prior exposure and thus little immunity",
+        "Indigenous peoples had no medicine at all"
+      ],
+      "answer": 2,
+      "why": "New pathogens met immunologically naive populations.",
+      "remember": "No prior exposure, catastrophic loss."
+    },
+    {
+      "id": "history-032",
+      "topic": "Exploration and empires",
+      "difficulty": "medium",
+      "q": "Atlantic plantation economies depended heavily on:",
+      "options": [
+        "Free wage labour only",
+        "Robots",
+        "Volunteer migration only",
+        "Enslaved African labour"
+      ],
+      "answer": 3,
+      "why": "Enslavement was central and brutal.",
+      "remember": "Plantations ran on enslavement."
+    },
+    {
+      "id": "history-033",
+      "topic": "Exploration and empires",
+      "difficulty": "hard",
+      "q": "Potatoes and maize spreading worldwide shows:",
+      "options": [
+        "Colonisation reshaped global food systems, not only politics",
+        "Crops never move",
+        "Europe invented both crops",
+        "Trade had no effects"
+      ],
+      "answer": 0,
+      "why": "American crops raised calories on other continents.",
+      "remember": "New crops, new diets."
+    },
+    {
+      "id": "history-034",
+      "topic": "Revolutions and industry",
+      "difficulty": "easy",
+      "q": "The Industrial Revolution began first in:",
+      "options": [
+        "Japan",
+        "Britain",
+        "Brazil",
+        "Egypt"
+      ],
+      "answer": 1,
+      "why": "Coal, capital and markets combined in Britain.",
+      "remember": "Industry started in Britain."
+    },
+    {
+      "id": "history-035",
+      "topic": "Revolutions and industry",
+      "difficulty": "easy",
+      "q": "The French Revolution began in:",
+      "options": [
+        "1689",
+        "1889",
+        "1789",
+        "1989"
+      ],
+      "answer": 2,
+      "why": "1789 challenged monarchy and privilege.",
+      "remember": "1789 stormed privilege."
+    },
+    {
+      "id": "history-036",
+      "topic": "Revolutions and industry",
+      "difficulty": "medium",
+      "q": "Steam engines mattered because they:",
+      "options": [
+        "Replaced all workers instantly",
+        "Worked without fuel",
+        "Only powered toys",
+        "Provided power independent of rivers, wind and muscle"
+      ],
+      "answer": 3,
+      "why": "Factories could locate near coal and ports.",
+      "remember": "Steam freed power from rivers."
+    },
+    {
+      "id": "history-037",
+      "topic": "Revolutions and industry",
+      "difficulty": "medium",
+      "q": "Railways forced the adoption of:",
+      "options": [
+        "Standard time zones and timetables",
+        "Local solar time everywhere",
+        "Horse transport",
+        "Sundials"
+      ],
+      "answer": 0,
+      "why": "Trains made local time impractical.",
+      "remember": "Trains standardised time."
+    },
+    {
+      "id": "history-038",
+      "topic": "Revolutions and industry",
+      "difficulty": "hard",
+      "q": "Industrial cities grew fast but brought:",
+      "options": [
+        "Perfect sanitation immediately",
+        "Overcrowding, pollution and dangerous work alongside new jobs",
+        "An end to poverty",
+        "No need for unions"
+      ],
+      "answer": 1,
+      "why": "Growth and harm arrived together.",
+      "remember": "Jobs and slums together."
+    },
+    {
+      "id": "history-039",
+      "topic": "Revolutions and industry",
+      "difficulty": "hard",
+      "q": "Workers' unions emerged mainly to:",
+      "options": [
+        "Abolish all industry",
+        "Run monarchies",
+        "Bargain collectively over wages, hours and safety",
+        "Ban education"
+      ],
+      "answer": 2,
+      "why": "Collective bargaining balanced employer power.",
+      "remember": "Together, workers bargain."
+    },
+    {
+      "id": "history-040",
+      "topic": "World wars",
+      "difficulty": "easy",
+      "q": "The First World War began in:",
+      "options": [
+        "1904",
+        "1924",
+        "1939",
+        "1914"
+      ],
+      "answer": 3,
+      "why": "It began in the summer of 1914.",
+      "remember": "1914 began the Great War."
+    },
+    {
+      "id": "history-041",
+      "topic": "World wars",
+      "difficulty": "easy",
+      "q": "The Second World War in Europe began in:",
+      "options": [
+        "1939",
+        "1929",
+        "1949",
+        "1919"
+      ],
+      "answer": 0,
+      "why": "Germany's invasion of Poland in 1939 is the conventional start.",
+      "remember": "1939 began WWII in Europe."
+    },
+    {
+      "id": "history-042",
+      "topic": "World wars",
+      "difficulty": "medium",
+      "q": "Trench warfare on the Western Front resulted largely from:",
+      "options": [
+        "A lack of soldiers",
+        "Defensive firepower outpacing offensive tactics",
+        "Naval blockades only",
+        "Desert terrain"
+      ],
+      "answer": 1,
+      "why": "Machine guns and wire favoured defenders.",
+      "remember": "Defence outran attack."
+    },
+    {
+      "id": "history-043",
+      "topic": "World wars",
+      "difficulty": "medium",
+      "q": "The Holocaust was:",
+      "options": [
+        "A battle in France",
+        "A treaty",
+        "The systematic murder of six million Jews and millions of other victims by Nazi Germany and collaborators",
+        "An economic policy"
+      ],
+      "answer": 2,
+      "why": "Genocide was central to Nazi rule.",
+      "remember": "Name the crime precisely."
+    },
+    {
+      "id": "history-044",
+      "topic": "World wars",
+      "difficulty": "hard",
+      "q": "Why did civilian deaths rise so sharply in the Second World War?",
+      "options": [
+        "Wars avoided cities",
+        "Weapons were weaker",
+        "Populations were smaller",
+        "Bombing, occupation, persecution and food systems made civilians targets and victims"
+      ],
+      "answer": 3,
+      "why": "Total war erased the front-line boundary.",
+      "remember": "Total war targeted societies."
+    },
+    {
+      "id": "history-045",
+      "topic": "World wars",
+      "difficulty": "medium",
+      "q": "The United Nations was founded in:",
+      "options": [
+        "1945",
+        "1919",
+        "1965",
+        "1985"
+      ],
+      "answer": 0,
+      "why": "It was created after the Second World War.",
+      "remember": "UN born in 1945."
+    },
+    {
+      "id": "history-046",
+      "topic": "Cold War to present",
+      "difficulty": "easy",
+      "q": "The Cold War was rivalry mainly between:",
+      "options": [
+        "Britain and France",
+        "The United States and the Soviet Union",
+        "China and Japan",
+        "India and Pakistan"
+      ],
+      "answer": 1,
+      "why": "It structured world politics for decades.",
+      "remember": "Two superpowers, no direct war."
+    },
+    {
+      "id": "history-047",
+      "topic": "Cold War to present",
+      "difficulty": "medium",
+      "q": "Decolonisation after 1945 means:",
+      "options": [
+        "Empires expanded everywhere",
+        "Trade ended",
+        "Many colonies gained independence as empires dissolved",
+        "Monarchies returned"
+      ],
+      "answer": 2,
+      "why": "New states joined the United Nations in waves.",
+      "remember": "Empires dissolved, states multiplied."
+    },
+    {
+      "id": "history-048",
+      "topic": "Cold War to present",
+      "difficulty": "medium",
+      "q": "The first human Moon landing occurred during:",
+      "options": [
+        "The First World War",
+        "The medieval period",
+        "The Industrial Revolution's start",
+        "The Cold War space race"
+      ],
+      "answer": 3,
+      "why": "Apollo was both science and superpower prestige.",
+      "remember": "Space race reached the Moon."
+    },
+    {
+      "id": "history-049",
+      "topic": "Cold War to present",
+      "difficulty": "hard",
+      "q": "Nuclear deterrence rests on the idea that:",
+      "options": [
+        "Retaliation would be so devastating that starting war is irrational",
+        "Nuclear weapons are harmless",
+        "Defence shields are perfect",
+        "Wars become impossible everywhere"
+      ],
+      "answer": 0,
+      "why": "Mutual vulnerability restrained direct conflict.",
+      "remember": "Fear restrained the superpowers."
+    },
+    {
+      "id": "history-050",
+      "topic": "Cold War to present",
+      "difficulty": "hard",
+      "q": "The internet changed politics mainly by:",
+      "options": [
+        "Ending disagreement",
+        "Lowering the cost of publishing and organising across distance",
+        "Replacing all governments",
+        "Making information scarce"
+      ],
+      "answer": 1,
+      "why": "Cheap communication empowers movements and misinformation alike.",
+      "remember": "Cheap publishing, new politics."
+    }
+  ]
+}
