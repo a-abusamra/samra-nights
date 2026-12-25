@@ -5077,5 +5077,59 @@ if(window.MutationObserver)new MutationObserver(function(){moveTeachExam();}).ob
  addEventListener('scroll',function(){if(scrollY)scrollTo(0,0)},{passive:true});
 })();
 </script>
+
+<style id="samra-persistent-nav-css">
+/* Persistent bottom nav 2026-12-25: app control bar stays above Teach/Exam
+   panel (was z-40 under #st-panel z-9999, so only Close worked). */
+#dc-nav{z-index:10060!important}
+#dc-nav button[aria-current="page"]{background:linear-gradient(92deg,#aef6cf,#5fe6a0)!important;color:#04140b!important;font-weight:800!important;border-radius:999px!important;align-self:center}
+@media(max-width:640px){
+ #st-panel{padding-bottom:calc(104px + env(safe-area-inset-bottom))!important}
+ #st-panel .st-x{display:none!important} /* phone: bottom bar controls, no close-only */
+}
+</style>
+<script id="samra-persistent-nav-js">
+(function(){
+"use strict";
+function nav(){return document.getElementById("dc-nav");}
+function panel(){return document.getElementById("st-panel");}
+function setActive(match){
+  var n=nav();if(!n)return;
+  n.querySelectorAll("button").forEach(function(b){
+    if(match(b))b.setAttribute("aria-current","page");else b.removeAttribute("aria-current");
+  });
+}
+function activeForView(){
+  var v=document.querySelector("#dc-shell .dc-view:not([hidden])");
+  if(!v)return;
+  var key=v.id.replace("dc-","");
+  setActive(function(b){return b.dataset.dcView===key;});
+}
+function sync(){
+  var n=nav(),p=panel();if(!n)return;
+  var viewVisible=!!document.querySelector("#dc-shell .dc-view:not([hidden])");
+  var panelVisible=!!(p&&!p.hidden);
+  if(viewVisible||panelVisible){n.hidden=false;n.style.display="flex";}
+  if(panelVisible&&!n.querySelector('[aria-current="page"]'))activeForView();
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest?e.target.closest("button"):null;if(!b)return;
+  if(b.id==="st-teach"){setActive(function(x){return x.id==="st-teach";});return;}
+  if(b.id==="st-exam"||b.id==="st-goexam"||b.id==="st-test"){setActive(function(x){return x.id==="st-exam";});return;}
+  if(b.id==="st-teachfirst"||b.id==="st-lessons"){setActive(function(x){return x.id==="st-teach";});return;}
+  if(b.closest&&b.closest("#dc-nav")&&b.dataset.dcView){
+    var p=panel();if(p)p.hidden=true;
+    setActive(function(x){return x===b;});
+    return;
+  }
+  if(b.id==="st-close"){setTimeout(activeForView,0);}
+},true);
+sync();setInterval(sync,600);
+if(window.MutationObserver){
+  var p=panel();
+  if(p)new MutationObserver(function(){sync();if(p.hidden)activeForView();}).observe(p,{attributes:true,attributeFilter:["hidden"]});
+}
+})();
+</script>
 </body>
 </html>
