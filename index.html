@@ -5503,5 +5503,55 @@ tick();setInterval(tick,500);
 new MutationObserver(tick).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
 })();
 </script>
+<style id="sm-palette">
+/* palette 2026-12-25: desert-night editorial. Bone tiles, ink text, jewel
+   spines. Kills navy+mint neon (AI tell). Impeccable colorize + frontend-design
+   anti-default; alive-game soul (starfield/guides/motion) untouched. */
+:root{--sm-ink:#211710;--sm-night:#17110c;--sm-bone:#f6ecd7;--sm-sand:#e6d3ab;--sm-amber:#e9a13b;--sm-terra:#a83e20;--sm-olive:#5f7031;--sm-teal:#17685c;--sm-plum:#7c3f58}
+body{background:var(--sm-night)!important;color:var(--sm-bone)}
+.dc-page-head h1,#dc-library-heading,#dc-characters-heading,#st-panel .st-top h1{color:var(--sm-bone)!important}
+.dc-page-head p,#st-panel .st-lede{color:var(--sm-sand)!important}
+/* segmented + nav: warm dark, amber selected */
+.sm-seg{background:#2a1e14!important;border-color:#57432c!important}
+.sm-seg button{color:var(--sm-sand)!important}
+.sm-seg button[aria-selected="true"]{background:var(--sm-amber)!important;color:var(--sm-ink)!important}
+#dc-nav{background:rgba(33,23,16,.96)!important;border-color:#57432c!important}
+#dc-nav button{color:var(--sm-sand)!important;background:transparent!important}
+#dc-nav button[aria-current="page"]{background:var(--sm-amber)!important;color:var(--sm-ink)!important}
+/* Library + Teach/Exam rows: bone tiles, ink text, jewel spine per pack */
+.lib-row,#st-panel .st-row{background:var(--sm-bone)!important;color:var(--sm-ink)!important;border:1px solid #d8c49a!important;box-shadow:inset 6px 0 0 var(--sm-amber)}
+.lib-row small,#st-panel .st-row small{color:#5c4a33!important}
+.lib-row:hover,#st-panel .st-row:hover{background:#fff6e3!important}
+.lib-pill{border-color:var(--sm-ink)!important;color:var(--sm-ink)!important;background:transparent!important}
+.lib-pill.play{background:var(--sm-terra)!important;border-color:var(--sm-terra)!important;color:#fff6e3!important}
+.lib-group,.st-group{color:var(--sm-amber)!important}
+#dc-topic-list .lib-row:nth-child(3n+1),#st-panel .st-row:nth-child(3n+1){box-shadow:inset 6px 0 0 var(--sm-terra)}
+#dc-topic-list .lib-row:nth-child(3n+2),#st-panel .st-row:nth-child(3n+2){box-shadow:inset 6px 0 0 var(--sm-teal)}
+#dc-topic-list .lib-row:nth-child(4n),#st-panel .st-row:nth-child(4n){box-shadow:inset 6px 0 0 var(--sm-plum)}
+#dc-topic-list .lib-row:nth-child(5n),#st-panel .st-row:nth-child(5n){box-shadow:inset 6px 0 0 var(--sm-olive)}
+/* Teach/Exam panel + questions */
+#st-panel{background:var(--sm-night)!important;color:var(--sm-bone)}
+#st-panel .st-q{background:var(--sm-bone)!important;color:var(--sm-ink)!important;border-color:#d8c49a!important}
+#st-panel .st-opt{background:#fff6e3!important;color:var(--sm-ink)!important;border:1px solid #d8c49a!important}
+#st-panel .st-opt:hover{background:var(--sm-bone)!important}
+#st-panel .st-opt.right{background:#dde3c2!important;border-color:var(--sm-olive)!important;color:var(--sm-ink)!important}
+#st-panel .st-opt.wrong{background:#f3d2c4!important;border-color:var(--sm-terra)!important;color:var(--sm-ink)!important}
+#st-panel .st-fb{background:var(--sm-sand)!important;color:var(--sm-ink)!important;border-color:var(--sm-amber)!important}
+#st-panel .st-fb .st-note,#st-panel .st-note{color:#5c4a33!important}
+#st-panel .st-ask,#st-panel .st-qmeta{color:var(--sm-sand)!important}
+#st-panel .st-qmeta b{color:var(--sm-amber)!important}
+#st-panel .st-progress i,#st-panel .st-stepnav span.on{background:var(--sm-amber)!important}
+#st-panel .st-btn{background:var(--sm-terra)!important;color:#fff6e3!important;border-color:var(--sm-terra)!important}
+#st-panel .st-point{background:var(--sm-bone)!important;color:var(--sm-ink)!important;border-color:#d8c49a!important}
+#st-panel .st-num{color:var(--sm-terra)!important}
+#st-panel .st-meta{color:#5c4a33!important}
+/* Today + Cast + settings cohesion */
+#dc-start-today{background:var(--sm-terra)!important;color:#fff6e3!important;border-color:var(--sm-terra)!important}
+#dc-abu-card{background:var(--sm-bone)!important;color:var(--sm-ink)!important;border-color:#d8c49a!important}
+.dc-cast-card,.dc-species-card{background:var(--sm-bone)!important;color:var(--sm-ink)!important;border-color:#d8c49a!important}
+:focus-visible{outline:3px solid var(--sm-amber)!important;outline-offset:2px}
+.lib-row .lib-pill{background:#efe0c0!important;color:var(--sm-ink)!important;border:1px solid #b99b67!important;box-shadow:none!important}
+.lib-row .lib-pill.play{background:var(--sm-terra)!important;color:#fff6e3!important;border-color:var(--sm-terra)!important}
+</style>
 </body>
 </html>
