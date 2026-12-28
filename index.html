@@ -2687,7 +2687,7 @@ function copyHero(){
  var src=hero.querySelectorAll("canvas"),dst=slot.querySelectorAll("canvas");
  dst.forEach(function(c,i){if(src[i]){try{c.getContext("2d").drawImage(src[i],0,0)}catch(e){}}});
 }
-setInterval(copyHero,400);
+setInterval(copyHero,1000);
 /* crowd figures */
 var crowd=$("spl-crowd");
 for(var fi=0;fi<18;fi++){var f=document.createElement("span");f.className="spl-fan";f.style.setProperty("--i",fi);f.style.setProperty("--dir",fi<9?-1:1);crowd.appendChild(f)}
@@ -3257,7 +3257,7 @@ function transform(){
 }
 new MutationObserver(transform).observe(panel,{childList:true});
 new MutationObserver(transform).observe(view,{attributes:true,attributeFilter:["hidden"]});
-setInterval(transform,700);transform();
+setInterval(transform,1500);transform();
 window.__v9all={version:"v9-all-stations",active:function(){return document.body.classList.contains("v9g2")}};
 })();
 
@@ -3310,7 +3310,7 @@ function tick(){var k=pack(),art=document.querySelector('.dc-station-in');
   m.innerHTML='<span></span><b></b>';m.children[0].textContent=CFG[k].motif;m.children[1].textContent=CFG[k].tag;
   var meta=art.querySelector('.dc-station-meta'); if(meta&&meta.nextSibling)art.insertBefore(m,meta.nextSibling);else art.prepend(m);}}
 new MutationObserver(tick).observe(document.body,{childList:true,subtree:true});
-setInterval(tick,600);tick();window.__v9packs={cfg:Object.keys(CFG)};
+setInterval(tick,1500);tick();window.__v9packs={cfg:Object.keys(CFG)};
 })();
 </script>
 
@@ -3506,7 +3506,7 @@ function tick(){var k=packOf(),art=document.querySelector('.dc-station-in');
    sc.querySelectorAll('.v10-bar u').forEach(function(u,i){var w=parseInt(u.style.width)||50;u.style.width=Math.max(8,Math.min(97,w+(ok?12:-10)+i*2))+'%'});
    }}
 new MutationObserver(tick).observe(document.body,{childList:true,subtree:true,characterData:true});
-setInterval(tick,700);tick();window.__v10={packs:Object.keys(CFG)};
+setInterval(tick,1500);tick();window.__v10={packs:Object.keys(CFG)};
 })();
 </script>
 
@@ -4051,7 +4051,7 @@ function tick(){
  }catch(e){/* layout layer must never break play */}
 }
 new MutationObserver(tick).observe(document.body,{childList:true,subtree:true});
-setInterval(tick,600);tick();
+setInterval(tick,1500);tick();
 window.__v12={version:"samra"};
 })();
 </script>
@@ -4073,7 +4073,7 @@ document.querySelectorAll('.v10-scene').forEach(function(h){if(h.offsetParent)pu
 var sw=document.getElementById('dc-sw-wrap');if(sw&&sw.offsetParent&&!document.querySelector('.v10-scene')){sw.style.position='relative';put(sw,'Maha');}
 var spl=document.querySelector('.spl-panel');if(spl&&spl.offsetParent)put(spl,'Saqr');
 }catch(e){}}
-new MutationObserver(tick).observe(document.body,{childList:true,subtree:true});setInterval(tick,700);tick();window.__v13={version:"samra"};})();
+new MutationObserver(tick).observe(document.body,{childList:true,subtree:true});setInterval(tick,1500);tick();window.__v13={version:"samra"};})();
 </script>
 
 <script type="module">
@@ -4113,13 +4113,13 @@ const lerp = (a,b,t)=>a+(b-a)*t;
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   || document.documentElement.getAttribute('data-dc-motion') === 'calm';
 // DEVIATION: DPR cap (prompt: setPixelRatio(window.devicePixelRatio) uncapped)
-const dprCap = () => Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.5 : 2);
+const dprCap = () => Math.min(window.devicePixelRatio || 1, window.innerWidth < 768 ? 1.5 : 1.25);
 
 const canvas = document.getElementById('scene');
 const renderer = new THREE.WebGL1Renderer({ canvas, antialias: true });
 renderer.setPixelRatio(dprCap());
 renderer.setSize(window.innerWidth, window.innerHeight, false);
-renderer.shadowMap.enabled = true;
+renderer.shadowMap.enabled = false; /* laptop-fix: VSM shadow pass, no visible casters in sky */
 renderer.shadowMap.type = THREE.VSMShadowMap;
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x000000);
@@ -4136,12 +4136,12 @@ const torusComposer = new EffectComposer(renderer);
 torusComposer.renderToScreen = false;
 torusComposer.addPass(renderScene);
 torusComposer.addPass(new ShaderPass(GammaCorrectionShader));
-torusComposer.addPass(new UnrealBloomPass(new THREE.Vector2(window.innerWidth, window.innerHeight), 0.22, 0.2, 0));
+torusComposer.addPass(new UnrealBloomPass(new THREE.Vector2(window.innerWidth/2, window.innerHeight/2), 0.22, 0.2, 0));
 torusComposer.addPass(new ShaderPass(CopyShader));
 const bloomComposer = new EffectComposer(renderer);
 bloomComposer.renderToScreen = false;
 bloomComposer.addPass(renderScene);
-bloomComposer.addPass(new UnrealBloomPass(new THREE.Vector2(window.innerWidth, window.innerHeight), 0.4, 0.55, 0));
+bloomComposer.addPass(new UnrealBloomPass(new THREE.Vector2(window.innerWidth/2, window.innerHeight/2), 0.4, 0.55, 0));
 bloomComposer.addPass(new ShaderPass(GammaCorrectionShader));
 
 const FinalPass = {
@@ -4333,13 +4333,15 @@ function renderFrame(nowMs){
   camera.layers.set(LAYERS.ENTIRE_SCENE); finalComposer.render();
   frames++;
 }
-function loop(nowMs){
-  scrollSmooth = lerp(scrollSmooth, scrollTarget, 0.10);
+let lfLastRender=0;
+ function loop(nowMs){
+   if (document.hidden){ setTimeout(function(){requestAnimationFrame(loop);},250); return; }
+   scrollSmooth = lerp(scrollSmooth, scrollTarget, 0.10);
   scrollCurrent = lerp(scrollCurrent, scrollSmooth, 0.06);
   mouseSmooth.x = lerp(mouseSmooth.x, POINTER.ndc.x, 0.06);
   mouseSmooth.y = lerp(mouseSmooth.y, POINTER.ndc.y, 0.06);
   updatePointer();
-  if (!document.hidden) renderFrame(nowMs);
+  if (nowMs-lfLastRender>=33){ lfLastRender=nowMs; renderFrame(nowMs); } /* laptop-fix: sky at 30fps, still living */
   requestAnimationFrame(loop);
 }
 function onResize(){
@@ -4433,7 +4435,7 @@ if (reduced){
   document.body.classList.toggle('rh-hero-active',!!on);
  }
  if(shell)shell.addEventListener('scroll',heroState,{passive:true});
- window.addEventListener('resize',heroState);heroState();setInterval(heroState,800);
+ window.addEventListener('resize',heroState);heroState();setInterval(heroState,1500);
 })();
 </script>
 <script id="samra-engine">
@@ -4747,7 +4749,7 @@ if (reduced){
     var root = document.getElementById("root");
     if (root) new MutationObserver(schedule).observe(root, { childList: true, subtree: true, characterData: true });
   }
-  setInterval(render, 500);
+  setInterval(render, 1500);
   render();
 })();
 
@@ -5249,7 +5251,7 @@ if(window.MutationObserver)new MutationObserver(function(){moveTeachExam();}).ob
    /* No page scroll ever: reset any stray window scroll */
    if(scrollY)scrollTo(0,0);
  }
- sweep();setInterval(sweep,800);
+ sweep();setInterval(sweep,1500);
  addEventListener('scroll',function(){if(scrollY)scrollTo(0,0)},{passive:true});
 })();
 </script>
@@ -5300,7 +5302,7 @@ document.addEventListener("click",function(e){
   }
   if(b.id==="st-close"){setTimeout(activeForView,0);}
 },true);
-sync();setInterval(sync,600);
+sync();setInterval(sync,1500);
 if(window.MutationObserver){
   var p=panel();
   if(p)new MutationObserver(function(){sync();if(p.hidden)activeForView();}).observe(p,{attributes:true,attributeFilter:["hidden"]});
@@ -5575,7 +5577,7 @@ function cast(){
  pick(0);
 }
 function tick(){library();panel();abu();stationTop();cast()}
-tick();setInterval(tick,500);
+tick();setInterval(tick,1500);
 new MutationObserver(tick).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});
 })();
 </script>
@@ -5629,5 +5631,108 @@ body{background:var(--sm-night)!important;color:var(--sm-bone)}
 .lib-row .lib-pill{background:#efe0c0!important;color:var(--sm-ink)!important;border:1px solid #b99b67!important;box-shadow:none!important}
 .lib-row .lib-pill.play{background:var(--sm-terra)!important;color:#fff6e3!important;border-color:var(--sm-terra)!important}
 </style>
+
+<style id="samra-laptop-fix-css">
+/* Laptop fix 2026-12-28, PRIVATE test. Soul kept: pixel guides/sprites,
+   Starfield template, bone/ink/amber/terracotta, animation, living sky,
+   bottom nav. Fixes: (1) planet/constellation chips were opacity:0 +
+   pointer-events:none under body.rh-hero-active and offset +224px by a
+   stale rail rule, so the space essence was invisible/unpressable on
+   laptop and chips sat over SAMRA NIGHTS; (2) fixed bottom nav covered
+   the AbuWordle card / title wording at 768px height; (3) perf profile:
+   heading background-clip shimmer repaint + hero drop-shadow + 3 full-res
+   bloom composers were the frame cost (headless laptop 27fps vs phone 60). */
+
+/* Blur off the always-on chrome (nav/chips/settings): solid ink instead. */
+#dc-nav,.dc-sky-labels button,#dc-settings-btn,.sm-confirm{
+  -webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+#dc-nav{background:rgba(33,23,16,.97)!important;contain:layout paint;will-change:auto}
+/* Nav carried a "Samra Nights / by Abdulrahman Abusamra" ::before/::after
+   brand block overflowing the pill and covering the Library label —
+   the wording the bottom tab was covering. Title lives in the hero. */
+#dc-nav::before,#dc-nav::after{content:none!important;display:none!important}
+#dc-nav button{text-align:center!important}
+/* Long lists render lazily. */
+#dc-topic-list>*,.dc-cast-grid>*,.dc-species-grid>*{
+  content-visibility:auto;contain-intrinsic-size:auto 76px}
+/* Pause CSS motion while tab hidden (JS sky parks itself in the module). */
+html.lf-hidden *,html.lf-hidden *:before,html.lf-hidden *:after{
+  animation-play-state:paused!important}
+/* killInvisible() can catch Start/AbuWordle mid view-in animation
+   (opacity<0.05) and permanently pointer-events:none them. Visible
+   primary controls must stay pressable. */
+body:has(#dc-today:not([hidden])) #dc-start-today,
+body:has(#dc-today:not([hidden])) #dc-abu-card{pointer-events:auto!important}
+
+@media (min-width:1024px){
+  /* --- Planets/constellations back, pressable, clear of hero text --- */
+  body:has(#dc-today:not([hidden])) .dc-sky-labels{
+    left:0!important;opacity:1!important;visibility:visible!important;
+    pointer-events:none!important}
+  body:not(:has(#dc-today:not([hidden]))) .dc-sky-labels{
+    opacity:0!important;pointer-events:none!important}
+  .dc-sky-labels button{
+    pointer-events:auto!important;min-height:48px!important;min-width:48px!important;
+    transform:none!important;background:rgba(10,18,38,.8)!important;
+    contain:layout paint}
+  /* Safe zones at 1366x768: left/right margins + empty mid-right sky.
+     Content column ends x~701, guide sprite x928-1218/y54-344,
+     nav y688+, settings top-right. No chip overlaps any of them. */
+  .dc-planet-venus{left:14px!important;top:12vh!important}
+  .dc-planet-jupiter{left:10px!important;top:38vh!important}
+  .dc-chip-ursa{left:6px!important;top:63vh!important}
+  .dc-planet-moon{left:57vw!important;top:16px!important}
+  .dc-chip-lyra{left:54vw!important;top:16vh!important}
+  .dc-chip-orion{left:60vw!important;top:52vh!important}
+  .dc-chip-scorpius{left:71vw!important;top:57vh!important}
+  .dc-planet-mars{left:auto!important;right:14px!important;top:16vh!important}
+  .dc-chip-cassiopeia{left:auto!important;right:12px!important;top:33vh!important}
+  .dc-planet-saturn{left:auto!important;right:14px!important;top:45vh!important}
+  .dc-planet-neptune{left:auto!important;right:14px!important;top:61vh!important}
+
+  /* --- Perf: static gradient title (shimmer repaint was ~half the frame),
+         softer hero glow. Gradient + glow stay; only per-frame repaint goes. --- */
+  #dc-today-heading .rh-line2{animation:none!important;background-position:35% 0}
+  #dc-today-hero{filter:drop-shadow(0 0 16px rgba(95,230,160,.4))!important}
+
+  /* --- Nav never covers content: clear space under every view --- */
+  .dc-view{padding-bottom:132px!important;scroll-padding-bottom:132px}
+  #dc-shell{scroll-padding-bottom:132px}
+}
+
+/* Short laptop screens: whole Today (title -> AbuWordle) fits above the nav. */
+@media (min-width:1024px) and (max-height:900px){
+  #dc-today{padding-top:16px!important;min-height:0!important;padding-bottom:118px!important}
+  #dc-today-heading{font-size:78px!important;line-height:.9!important;margin:0!important}
+  .dc-byline{margin:8px 0 0!important}
+  .dc-today-promise{font-size:36px!important;line-height:1.08!important;
+    margin:10px 0 4px!important;max-width:15ch}
+  .dc-today-stations{margin:4px 0!important}
+  .dc-route-strip{margin-top:8px!important}
+  .dc-today-topic{margin:10px 0!important}
+  #dc-today .dc-home-start{min-height:56px!important;margin-bottom:14px!important}
+  #dc-abu-card{padding:14px 20px!important;min-height:0!important}
+  #dc-today-hero{width:248px!important;top:34px!important}
+}
+</style>
+<script id="samra-laptop-fix-js">
+(function(){
+  /* Pause CSS animation work while the tab is hidden; resume on return. */
+  function sync(){document.documentElement.classList.toggle('lf-hidden',document.hidden);}
+  document.addEventListener('visibilitychange',sync);sync();
+  /* Undo killInvisible false-positives on visible primary controls. */
+  function restore(){
+    ['dc-start-today','dc-abu-card'].forEach(function(id){
+      var b=document.getElementById(id);if(!b)return;
+      var r=b.getBoundingClientRect(),cs=getComputedStyle(b);
+      if(r.width&&parseFloat(cs.opacity)>0.5&&cs.visibility!=='hidden'){
+        b.style.pointerEvents='';b.removeAttribute('aria-hidden');
+        if(b.tabIndex<0)b.tabIndex=0;
+      }
+    });
+  }
+  restore();setInterval(restore,1000);
+})();
+</script>
 </body>
 </html>
